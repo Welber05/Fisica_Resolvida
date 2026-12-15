@@ -752,7 +752,9 @@ export default function QuestionsClient({
                       ? 'DISCURSIVA · SEM GABARITO OBJETIVO'
                       : active.status === 'Adaptada'
                         ? 'ADAPTADA · GABARITO CONFERIDO'
-                        : '✓ GABARITO CONFERIDO'}
+                        : active.status === 'Objetiva incompleta'
+                          ? 'OBJETIVA · ALTERNATIVAS INCOMPLETAS NA EXTRAÇÃO'
+                          : '✓ GABARITO CONFERIDO'}
               </span>
             </div>
             <h1>{active.title}</h1>
@@ -885,7 +887,7 @@ export default function QuestionsClient({
                         ? 'Questão discursiva de treino.'
                         : active.status === 'Anulada'
                           ? 'Questão anulada pelo gabarito oficial.'
-                          : 'Questão sem alternativa objetiva extraída.'
+                          : active.status === 'Objetiva incompleta' ? 'Questão objetiva com alternativas incompletas na extração.' : 'Questão sem alternativa objetiva extraída.'
                     : choice === active.answer
                       ? 'Muito bem! Resposta correta.'
                       : 'Ainda não. Revise a estratégia.'}
@@ -898,7 +900,7 @@ export default function QuestionsClient({
                         ? 'Resolva por escrito, item a item. Não há alternativa nem gabarito objetivo nesta questão.'
                         : active.status === 'Anulada'
                           ? 'A banca considerou a questão correta para todos os candidatos.'
-                          : 'Consulte a página original e use a resolução como referência de correção.'
+                          : active.status === 'Objetiva incompleta' ? 'Confira as alternativas na página original; o gabarito será recuperado do livro.' : 'Consulte a página original e use a resolução como referência de correção.'
                     : 'Gabarito oficial: alternativa ' +
                       active.answerLabel +
                       '.'}

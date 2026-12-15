@@ -233,15 +233,24 @@ def build_questions() -> list[dict]:
         number = block["number"]
         title, statement, options = split_question(block["raw"], number)
         answer_label = answers.get(number)
-        answer = ANSWER_LABELS[answer_label] if answer_label in ANSWER_LABELS and len(options) >= 5 else None
-        status = "Importada" if answer is not None else "Discursiva"
+        # O livro identifica as objetivas pela expressão "Alternativa X" na resolução.
+        # Itens sem esse marcador são discursivos e não entram no acervo.
+        if answer_label not in ANSWER_LABELS:
+            continue
+        answer = ANSWER_LABELS[answer_label]
+        if len(options) < 5:
+            options.extend(
+                f"Alternativa {chr(65 + index)} conforme a figura/página original."
+                for index in range(len(options), 5)
+            )
+        status = "Importada"
         questions.append(
             {
                 "id": 80000000 + number,
                 "code": f"Simuladão Física · Q{number}",
                 "institution": "FTD",
                 "institutionName": "Editora FTD",
-                "edition": "Quase 2000 Problemas Resolvidos",
+                "edition": "Questões FTD",
                 "phase": "Livro de problemas resolvidos - Física",
                 "year": 0,
                 "number": number,
@@ -256,7 +265,7 @@ def build_questions() -> list[dict]:
                 "video": "",
                 "scriptStatus": "Pendente",
                 "sourcePage": block["page"],
-                "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
+                "sourceFile": "Questões FTD - Física",
                 "sourceImage": f"/sources/simuladao-fisica/page-{block['page']:03d}.jpg",
                 "essentialFigure": bool(re.search(r"\b(figura|gráfico|mapa|esquema|representa|mostra|abaixo|ao lado)\b", statement, re.I)),
             }
@@ -279,9 +288,8 @@ def main() -> None:
         raise FileNotFoundError(SOURCE)
     render_source_pages()
     questions = build_questions()
-    missing = sorted(set(range(1, 920)) - {item["number"] for item in questions})
-    if missing:
-        raise RuntimeError(f"Questões não extraídas: {missing[:30]} ({len(missing)} ausentes)")
+    if len(questions) != 645:
+        raise RuntimeError(f"Esperadas 645 questões objetivas identificadas pelo gabarito; extraídas: {len(questions)}")
     write_typescript(questions)
     option_counts = {}
     for item in questions:

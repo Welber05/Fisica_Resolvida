@@ -22,9 +22,9 @@ export const simuladaoQuestions: Question[] = [
       "A velocidade do mosquito é a mesma, tanto em relação ao meus colegas, quanto em relação ao professor",
       "Mesmo para o professor, que não pára de andar pela sala, seria possível achar um referencial em relação ao qual ele estivesse em repouso"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 2,
@@ -52,9 +52,9 @@ export const simuladaoQuestions: Question[] = [
       "-18 km e 18 km",
       "38 km e 18 km"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 2,
@@ -82,9 +82,9 @@ export const simuladaoQuestions: Question[] = [
       "10 000",
       "18 000"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 2,
@@ -112,9 +112,9 @@ export const simuladaoQuestions: Question[] = [
       "v < v < v I H A A H I",
       "v < v < v A I H H I A"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 2,
@@ -169,11 +169,12 @@ export const simuladaoQuestions: Question[] = [
       "0,5 km/ano",
       "8,0 km/ano",
       "24 km/ano",
-      "2,0 km/ano"
+      "2,0 km/ano",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 2,
@@ -614,9 +615,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unifor-CE - problema 21",
     "text": "Um móvel se desloca, em movimento uniforme, sobre o eixo\nx (m)\nx durante o intervalo de\ntempo de t = 0 a t = 30 s.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -639,12 +638,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "Vunesp-SP - problema 22",
-    "text": "O movimento de um corpo ocorre\nsobre um eixo x, de acordo com o gráfico, em que\nas distâncias são dadas em metros e o tempo, em\nsegundos. A partir do gráfico, determine:",
-    "options": [
-      "a distância percorrida em 1 segundo entre o instante t = 0,5 s e t = 1,5 s; 1 2",
-      "a velocidade média do corpo entre t = 0,0 s e 1 t = 2,0 s; 2",
-      "a velocidade instantânea em t = 2,0 s. x (m) 40 30 20 10 0 0,5 1,0 1,5 2,0 t (s)"
-    ],
+    "text": "O movimento de um corpo ocorre\nsobre um eixo x, de acordo com o gráfico, em que\nas distâncias são dadas em metros e o tempo, em\nsegundos. A partir do gráfico, determine:\na) a distância percorrida em 1 segundo entre o instante t = 0,5 s e t = 1,5 s; 1 2\nb) a velocidade média do corpo entre t = 0,0 s e 1 t = 2,0 s; 2\nc) a velocidade instantânea em t = 2,0 s. x (m) 40 30 20 10 0 0,5 1,0 1,5 2,0 t (s)",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -699,11 +694,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFLA-MG - problema 24",
     "text": "O gráfico representa a variação das\nposições de um móvel em função do tempo (s = f(t)).\nS (m)\n10\n0\n1 2 3 4 5 6 7 8 t (s)\n-10\nO gráfico de v x t que melhor representa o movimento dado, é:",
     "options": [
-      "V (m) V (m) 10 10 5 5 0 0 2 4 6 8 t (s) 2 4 6 8 t (s) -5 -5"
+      "V (m) V (m) 10 10 5 5 0 0 2 4 6 8 t (s) 2 4 6 8 t (s) -5 -5",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 5,
@@ -851,9 +850,9 @@ export const simuladaoQuestions: Question[] = [
       "4 m",
       "8 m"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 6,
@@ -881,9 +880,9 @@ export const simuladaoQuestions: Question[] = [
       "4",
       "5"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 6,
@@ -934,9 +933,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 32",
     "text": "Numa competição automobilística, um\ncarro se aproxima de uma curva em grande velocidade. O piloto, então, pisa o freio durante 4 s e consegue reduzir a velocidade do carro para 30 m/s.\nDurante a freada o carro percorre 160 m.\nSupondo que os freios imprimam ao carro uma aceleração retardadora constante, calcule a velocidade\ndo carro no instante em que o piloto pisou o freio.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -959,11 +956,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "Unicamp-SP - problema 33",
-    "text": "Um automóvel trafega com velocidade constante de 12 m/s por uma avenida e se\naproxima de um cruzamento onde há um semáforo\ncom fiscalização eletrônica. Quando o automóvel se\nencontra a uma distância de 30 m do cruzamento,\no sinal muda de verde para amarelo. O motorista\ndeve decidir entre parar o carro antes de chegar ao\ncruzamento ou acelerar o carro e passar pelo cruzamento antes do sinal mudar para vermelho. Este sinal permanece amarelo por 2,2 s. O tempo de reação do motorista (tempo decorrido entre o momento em que o motorista vê a mudança de sinal e o\nmomento em que realiza alguma ação) é 0,5 s.",
-    "options": [
-      "Determine a mínima aceleração constante que o carro deve ter para parar antes de atingir o cruzamento e não ser multado",
-      "Calcule a menor aceleração constante que o carro deve ter para passar pelo cruzamento sem ser multado. Aproxime 1,72 - 3,0"
-    ],
+    "text": "Um automóvel trafega com velocidade constante de 12 m/s por uma avenida e se\naproxima de um cruzamento onde há um semáforo\ncom fiscalização eletrônica. Quando o automóvel se\nencontra a uma distância de 30 m do cruzamento,\no sinal muda de verde para amarelo. O motorista\ndeve decidir entre parar o carro antes de chegar ao\ncruzamento ou acelerar o carro e passar pelo cruzamento antes do sinal mudar para vermelho. Este sinal permanece amarelo por 2,2 s. O tempo de reação do motorista (tempo decorrido entre o momento em que o motorista vê a mudança de sinal e o\nmomento em que realiza alguma ação) é 0,5 s.\na) Determine a mínima aceleração constante que o carro deve ter para parar antes de atingir o cruzamento e não ser multado\nb) Calcule a menor aceleração constante que o carro deve ter para passar pelo cruzamento sem ser multado. Aproxime 1,72 - 3,0",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1017,9 +1011,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 35",
     "text": "O gráV (m/s)\nfico representa a\nvelocidade escalar\nde um corpo, em\nfunção do tempo.\n0 8 t (s)\n-4",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1103,9 +1095,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 38",
     "text": "Nas provas de atletismo de curta distância\n(até 200 m) observa-se um aumento muito rápido\nda velocidade nos primeiros segundos da prova, e\ndepois um intervalo de tempo relativamente longo,\nem que a velocidade do atleta permanece pratica-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1129,9 +1119,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 39",
     "text": "O gráfico mostra a variação da velocidade\nde um automóvel em função do tempo. Supondose que o automóvel passe pela origem em t = 0,\ncalcule o deslocamento total, em metros, depois de\ntranscorridos 25 segundos.\nv (m/s)\n15,0\n10,0\n5,0\n0\n5,0 10,0 15,0 20,0 25,0 t (s)\n-5,0\n-10,0\n-15,0",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1154,11 +1142,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "UERJ - problema 40",
-    "text": "A distância entre duas estações de metrô\né igual a 2,52 km. Partindo do repouso na primeira\nestação, um trem deve chegar à segunda estação\nem um intervalo de tempo de três minutos. O trem\nacelera com uma taxa constante até atingir sua velocidade máxima no trajeto, igual a 16 m/s. Permanece com essa velocidade por um certo tempo. Em\nseguida, desacelera com a mesma taxa anterior até\nparar na segunda estação.",
-    "options": [
-      "Calcule a velocidade média do trem, em metros por segundo",
-      "Esboce o gráfico velocidade x tempo e calcule o tempo gasto para alcançar a velocidade máxima, em segundos"
-    ],
+    "text": "A distância entre duas estações de metrô\né igual a 2,52 km. Partindo do repouso na primeira\nestação, um trem deve chegar à segunda estação\nem um intervalo de tempo de três minutos. O trem\nacelera com uma taxa constante até atingir sua velocidade máxima no trajeto, igual a 16 m/s. Permanece com essa velocidade por um certo tempo. Em\nseguida, desacelera com a mesma taxa anterior até\nparar na segunda estação.\na) Calcule a velocidade média do trem, em metros por segundo\nb) Esboce o gráfico velocidade x tempo e calcule o tempo gasto para alcançar a velocidade máxima, em segundos",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1181,11 +1166,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "UFRJ - problema 41",
-    "text": "No livreto fornecido pelo fabricante de um\nautomóvel há a informação de que ele vai do repouso a 108 km/h (30 m/s) em 10 s e que a sua velocidade varia em função do tempo de acordo com\no seguinte gráfico.\nx (m)\n30\n0 10 t (s)\nSuponha que você queira fazer esse mesmo carro\npassar do repouso a 30 m/s também em 10 s, mas\ncom aceleração escalar constante.",
-    "options": [
-      "Calcule qual deve ser essa aceleração",
-      "Compare as distâncias d e dDelta percorridas pelo carro nos dois casos, verificando se a distância dDelta percorrida com aceleração escalar constante é maior, menor ou igual à distância d percorrida na situação representada pelo gráfico"
-    ],
+    "text": "No livreto fornecido pelo fabricante de um\nautomóvel há a informação de que ele vai do repouso a 108 km/h (30 m/s) em 10 s e que a sua velocidade varia em função do tempo de acordo com\no seguinte gráfico.\nx (m)\n30\n0 10 t (s)\nSuponha que você queira fazer esse mesmo carro\npassar do repouso a 30 m/s também em 10 s, mas\ncom aceleração escalar constante.\na) Calcule qual deve ser essa aceleração\nb) Compare as distâncias d e dDelta percorridas pelo carro nos dois casos, verificando se a distância dDelta percorrida com aceleração escalar constante é maior, menor ou igual à distância d percorrida na situação representada pelo gráfico",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1240,11 +1222,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFAL - problema 43",
     "text": "Cada questão de proposições múltiplas\nconsistirá de 5 (cinco) afirmações, das quais algumas são verdadeiras, as outras são falsas, podendo\nocorrer que todas as afirmações sejam verdadeiras\nou que todas sejam falsas. As alternativas verdadei-",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 8,
@@ -1264,11 +1250,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "Problema 44 de Cinemática",
-    "text": "O gráfico representa a aceleração de um móvel\nem função do tempo. A velocidade inicial do móvel\né de 2 m/s.\na (m/s2)\n4\n2\n0 2 4 t",
-    "options": [
-      "Qual a velocidade do móvel no instante 4 s?",
-      "Construa o gráfico da velocidade do móvel em função do tempo nos 4 s iniciais do movimento"
-    ],
+    "text": "O gráfico representa a aceleração de um móvel\nem função do tempo. A velocidade inicial do móvel\né de 2 m/s.\na (m/s2)\n4\n2\n0 2 4 t\na) Qual a velocidade do móvel no instante 4 s?\nb) Construa o gráfico da velocidade do móvel em função do tempo nos 4 s iniciais do movimento",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1324,11 +1307,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma bola é lançada de uma torre, para\nbaixo. A bola não é deixada cair mas, sim, lançada\ncom uma certa velocidade inicial para baixo. Sua\naceleração para baixo é (g refere-se à aceleração da\ngravidade):",
     "options": [
       "exatamente igual a g",
-      "maior do que g"
+      "maior do que g",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 8,
@@ -1349,9 +1335,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "FUC-MT - problema 47",
     "text": "Um corpo é lançado verticalmente para\ncima com uma velocidade inicial de v = 30 m/s.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1466,11 +1450,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 51",
     "text": "Quanto ao movimento de um corpo lançado verticalmente para cima e submetido somente\nà ação da gravidade, é correto afirmar que:\n01. A velocidade do corpo no ponto de altura máxima é zero instantaneamente.\n02. A velocidade do corpo é constante para todo o\npercurso.\n04. O tempo necessário para a subida é igual ao\ntempo de descida, sempre que o corpo é lançado\nde um ponto e retorna ao mesmo ponto.\n08. A aceleração do corpo é maior na descida do\nque na subida.\n16. Para um dado ponto na trajetória, a velocidade\ntem os mesmos valores, em módulo, na subida e na\ndescida.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 9,
@@ -1491,9 +1479,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "EFEI-MG - problema 52",
     "text": "A velocidade de um projétil lançado\nverticalmente para cima varia de acordo com o gráfico da figura. Determine a altura máxima atingida\npelo projétil, considerando que esse lançamento se\ndá em um local onde o campo gravitacional é diferente do da Terra.\nv (m/s)\n20\n10\n0 5 t (s)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1521,11 +1507,12 @@ export const simuladaoQuestions: Question[] = [
       "impossível, porque a altura da queda não era grande o suficiente",
       "possível, porque o corpo mais pesado cai com maior velocidade",
       "possível, porque o tempo de queda de cada corpo depende de sua forma",
-      "impossível, porque a aceleração da gravidade não depende da massa dos corpos"
+      "impossível, porque a aceleração da gravidade não depende da massa dos corpos",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 9,
@@ -1550,11 +1537,12 @@ export const simuladaoQuestions: Question[] = [
       "$15 \\frac{m}{s}$",
       "$10 \\frac{m}{s}$",
       "$5 \\frac{m}{s}$",
-      "$0 \\frac{m}{s}$"
+      "$0 \\frac{m}{s}$",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 10,
@@ -1605,9 +1593,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 56",
     "text": "Um malabarista consegue manter cinco\nbolas em movimento, arremessando-as para cima,\numa de cada vez, a intervalos de tempo regulares,\nde modo que todas saem da mão esquerda, alcançam uma mesma altura, igual a 2,5 m, e chegam à\nmão direita. Desprezando a distância entre as mãos,\ndetermine o tempo necessário para uma bola sair\nde uma das mãos do malabarista e chegar à outra,\nconforme o descrito acima.\n(Adote g = 10 m/s2.)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1660,11 +1646,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "UFRJ - problema 58",
-    "text": "Um pára-quedista radical pretende atingir\na velocidade do som. Para isso, seu plano é saltar\nde um balão estacionário na alta atmosfera, equipado com roupas pressurizadas. Como nessa altitude o ar é muito rarefeito, a força de resistência\ndo ar é desprezível. Suponha que a velocidade inicial do pára-quedista em relação ao balão seja nula\ne que a aceleração da gravidade seja igual a 10 m/s2.\nA velocidade do som nessa altitude é 300 m/s.\nCalcule:",
-    "options": [
-      "em quanto tempo ele atinge a velocidade do som;",
-      "a distância percorrida nesse intervalo de tempo"
-    ],
+    "text": "Um pára-quedista radical pretende atingir\na velocidade do som. Para isso, seu plano é saltar\nde um balão estacionário na alta atmosfera, equipado com roupas pressurizadas. Como nessa altitude o ar é muito rarefeito, a força de resistência\ndo ar é desprezível. Suponha que a velocidade inicial do pára-quedista em relação ao balão seja nula\ne que a aceleração da gravidade seja igual a 10 m/s2.\nA velocidade do som nessa altitude é 300 m/s.\nCalcule:\na) em quanto tempo ele atinge a velocidade do som;\nb) a distância percorrida nesse intervalo de tempo",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1748,9 +1731,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 61",
     "text": "Observando-se os vetores indicados no\nesquema, pode-se concluir que\n ←\nB\n ←\nA\n ←\nC\n ←",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1774,9 +1755,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 62 de Cinemática",
     "text": "Na figura, o retângulo representa a janela de um\ntrem que se move com velocidade constante e não\nnula, enquanto a seta indica o sentido de movimento do trem em relação ao solo.\nDentro do trem, um passageiro sentado nota que\ncomeça a chover. Vistas por um observador em repouso em relação ao solo terrestre, as gotas da chuva caem verticalmente.\nRepresente vetorialmente a velocidade das gotas de\nchuva para o passageiro que se encontra sentado.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1800,9 +1779,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 63",
     "text": "Num mesmo plano vertical, perpendicular à rua, temos os segmentos de reta AB e PQ,\nparalelos entre si. Um ônibus se desloca com velocidade constante de módulo v , em relação à rua, ao\n1\nlongo de A B, no sentido de A para B, enquanto um\npassageiro se desloca no interior do ônibus, com\nvelocidade constante de módulo v , em relação ao\n2\nveículo, ao longo de P Q no sentido de P para Q.\n ←\nb\n ←\nc\n ←\nd\n ←\na\n ←\nQ P\nA B",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -1887,11 +1864,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFOP-MG - problema 66",
     "text": "Os vetores velocidade ( →v ) e aceleração ( →a ) de uma partícula em movimento circular uniforme, no sentido indicado, estão melhor representados na figura:",
     "options": [
-      "v"
+      "v",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 11,
@@ -1912,9 +1893,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fiube-MG - problema 67",
     "text": "Na figura está representada a trajetória de um móvel que vai do ponto P ao ponto Q\nem 5 s. O módulo de sua velocidade vetorial média,\nem metros por segundo e nesse intervalo de tempo,\né igual a:\n ←\na ←\nv ←\na ←\nv ←\na ←\nv ←\na ←\nv ←\na ←",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2029,11 +2008,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 71",
     "text": "Uma jogadora de basquete joga uma bola\ncom velocidade de módulo 8,0 m/s, formando\num ângulo de 60º com a horizontal, para cima. O\narremesso é tão perfeito que a atleta faz a cesta\nsem que a bola toque no aro. Desprezando a resistência do ar, assinale a(s) proposição(ões)\nverdadeira(s).\n01. O tempo gasto pela bola para alcançar o ponto\nmais alto da sua trajetória é de 0,5 s.\n02. O módulo da velocidade da bola, no ponto mais\nalto da sua trajetória, é igual a 4,0 m/s.\n04. A aceleração da bola é constante em módulo,\ndireção e sentido desde o lançamento até a bola\natingir a cesta.\n08. A altura que a bola atinge acima do ponto de\nlançamento é de 1,8 m.\n16. A trajetória descrita pela bola desde o lançamento até atingir a cesta é uma parábola.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 12,
@@ -2054,9 +2037,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 72 de Cinemática",
     "text": "Numa partida de futebol, o goleiro bate o tiro de\nmeta e a bola, de massa 0,5 kg, sai do solo com\nvelocidade de módulo igual a 10 m/s, conforme\nmostra a figura.\nP\n2 m\n→ v\n60°\nNo ponto P, a 2 metros do solo, um jogador da defesa adversária cabeceia a bola. Considerando\ng = 10 m/s2, determine a velocidade da bola no\nponto P.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2080,9 +2061,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 73",
     "text": "Dois bocais de mangueiras de jardim, A e\nB, estão fixos ao solo. O bocal A é perpendicular ao\nsolo e o outro está inclinado 60° em relação à direção de A. Correntes de água jorram dos dois bocais\ncom velocidades idênticas. Qual a razão entre as alturas máximas de elevação da água?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2136,9 +2115,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unitau-SP - problema 75",
     "text": "Numa competição de motocicletas,\nos participantes devem ultrapassar um fosso e, para\ntornar possível essa tarefa, foi construída uma rampa conforme mostra a figura.\n10° L\nDesprezando as dimensões da moto e considerando\nL = 7,0 m, cos 10° = 0,98 e sen 10° = 0,17, determine a mínima velocidade com que as motos devem deixar a rampa a fim de que consigam atravessar o fosso. Faça g = 10 m/s2.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2162,9 +2139,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 76",
     "text": "Um motociclista de motocross movese com velocidade v = 10 m/s, sobre uma superfície\nplana, até atingir uma rampa (em A), inclinada 45°\ncom a horizontal, como indicado na figura.\nv\ng\nA\nH\n45°\nD",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2248,9 +2223,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFU-MG - problema 79",
     "text": "Em uma certa marca de máquina de\nlavar, as roupas ficam dentro de um cilindro oco que\npossui vários furos em sua parede lateral (veja a\nfigura).",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2308,11 +2281,12 @@ export const simuladaoQuestions: Question[] = [
       "8 min",
       "12,5 min",
       "3,98 min",
-      "n.d.a"
+      "n.d.a",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 14,
@@ -2333,9 +2307,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 82 de Cinemática",
     "text": "Uma pedra se engasta num pneu de automóvel\nque está com uma velocidade uniforme de 90 km/h.\nConsiderando que o\npneu não patina nem\nescorrega e que o sentido de movimento do\nautomóvel é o positivo, calcule os valores\nmáximo e mínimo da\nvelocidade da pedra\nem relação ao solo.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2366,9 +2338,9 @@ export const simuladaoQuestions: Question[] = [
       "a a v v",
       "a v"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 14,
@@ -2449,9 +2421,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 86 de Cinemática",
     "text": "Determine o número de pedaladas, por segundo, necessárias para que ele percorra essa distância\nem 30 s, considerando o movimento uniforme.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2475,9 +2445,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 87 de Cinemática",
     "text": "Em outro momento, o monociclo começa a se\nmover a partir do repouso com aceleração constante de 0,50 m/s2. Calcule a velocidade média do\nequilibrista no trajeto percorrido nos primeiros 6,0 s.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2590,11 +2558,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 91",
-    "text": "A figura mostra, em escala, duas forças →a e → b , atuando num ponto material P.\nb\nReproduza a figura, juntamente com o quadriculado, em sua folha de respostas.\n→",
-    "options": [
-      "Represente na figura reproduzida a força R , resultante das forças →a e → b , e determine o valor de seu módulo em newtons",
-      "Represente, também, na mesma figura, o vetor →c , de tal modo → a + → b + →c = → 0"
-    ],
+    "text": "A figura mostra, em escala, duas forças →a e → b , atuando num ponto material P.\nb\nReproduza a figura, juntamente com o quadriculado, em sua folha de respostas.\n→\na) Represente na figura reproduzida a força R , resultante das forças →a e → b , e determine o valor de seu módulo em newtons\nb) Represente, também, na mesma figura, o vetor →c , de tal modo → a + → b + →c = → 0",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2649,11 +2614,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "Furg-RS - problema 93",
     "text": "Duas forças de módulo F e uma de móF\ndulo atuam sobre uma partícula de massa m,\n2\nsendo as suas direções e sentidos mostrados na\nfigura.\nA direção e o sentido do vetor aceleração são mais\nbem representados pela figura da alternativa:",
     "options": [
-      "← a ← P escala"
+      "← a ← P escala",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 16,
@@ -2674,9 +2643,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unipa-MG - problema 94",
     "text": "Um objeto de massa m = 3,0 kg é\ncolocado sobre uma superfície sem atrito, no plano\nxy. Sobre esse objeto atuam 3 forças, conforme o\ndesenho abaixo.\nF",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2760,9 +2727,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 97",
     "text": "Um corpo de 3,0 kg está se movendo sobre uma superfície horizontal sem atrito com velocidade v . Em um determinado instante (t = 0) uma\n0\nforça de 9,0 N é aplicada no sentido contrário ao\nmovimento. Sabendo-se que o corpo atinge o repouso no instante t = 9,0 s, qual a velocidade inicial\nv , em m/s, do corpo?\n0",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2845,11 +2810,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "UFRJ - problema 100",
-    "text": "O bloco 1, de 4 kg, e o bloco 2, de 1 kg,\nrepresentados na figura, estão justapostos e apoiados sobre uma superfície plana e horizontal. Eles são\n→\nacelerados pela força horizontal F , de módulo igual\na 10 N, aplicada ao bloco 1 e passam a deslizar sobre a superfície com atrito desprezível.\nF\n→",
-    "options": [
-      "Determine a direção e o sentido da força F 1, 2 exercida pelo bloco 1 sobre o bloco 2 e calcule seu módulo. →",
-      "Determine a direção e o sentido da força F 2, 1 exercida pelo bloco 2 sobre o bloco 1 e calcule seu módulo"
-    ],
+    "text": "O bloco 1, de 4 kg, e o bloco 2, de 1 kg,\nrepresentados na figura, estão justapostos e apoiados sobre uma superfície plana e horizontal. Eles são\n→\nacelerados pela força horizontal F , de módulo igual\na 10 N, aplicada ao bloco 1 e passam a deslizar sobre a superfície com atrito desprezível.\nF\n→\na) Determine a direção e o sentido da força F 1, 2 exercida pelo bloco 1 sobre o bloco 2 e calcule seu módulo. →\nb) Determine a direção e o sentido da força F 2, 1 exercida pelo bloco 2 sobre o bloco 1 e calcule seu módulo",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2873,9 +2835,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 101",
     "text": "Uma locomotiva puxa 3 vagões de carga\ncom uma aceleração de 2,0 m/s2. Cada vagão tem\n10 toneladas de massa. Qual a tensão na barra de\nengate entre o primeiro e o segundo vagões, em unidades de 103 N? (Despreze o atrito com os trilhos.)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2929,9 +2889,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 103",
     "text": "Um operário usa uma empilhadeira de\nmassa total igual a uma tonelada para levantar verticalmente uma caixa de massa igual a meia tonelada, com uma aceleração inicial de 0,5 m/s2, que se\n ←\n1\n2\n3 2 1\nB\nA",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2954,11 +2912,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Problema 104 de Dinâmica",
-    "text": "No sistema da figura, m = 4,5 kg, m = 12 kg\nA B\ne g = 10 m/s2. Os fios e\nas polias são ideais.",
-    "options": [
-      "Qual a aceleração dos corpos? A",
-      "Qual a tração no fio ligado ao corpo A? B"
-    ],
+    "text": "No sistema da figura, m = 4,5 kg, m = 12 kg\nA B\ne g = 10 m/s2. Os fios e\nas polias são ideais.\na) Qual a aceleração dos corpos? A\nb) Qual a tração no fio ligado ao corpo A? B",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -2981,11 +2936,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "ESFAO - problema 105",
-    "text": "No salvamento de um homem em altomar, uma bóia é largada de um helicóptero e leva\n2,0 s para atingir a superfície da água.\nConsiderando a aceleração da gravidade igual a\n10 m/s2 e desprezando o atrito com o ar, determine:",
-    "options": [
-      "a velocidade da bóia ao atingir a superfície da água;",
-      "a tração sobre o cabo usado para içar o homem, sabendo que a massa deste é igual a 120 kg e que a aceleração do conjunto é 0,5 m/s2"
-    ],
+    "text": "No salvamento de um homem em altomar, uma bóia é largada de um helicóptero e leva\n2,0 s para atingir a superfície da água.\nConsiderando a aceleração da gravidade igual a\n10 m/s2 e desprezando o atrito com o ar, determine:\na) a velocidade da bóia ao atingir a superfície da água;\nb) a tração sobre o cabo usado para içar o homem, sabendo que a massa deste é igual a 120 kg e que a aceleração do conjunto é 0,5 m/s2",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3008,11 +2960,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 106",
-    "text": "Uma carga de $10 \\times 10^{3}$ kg é abaixada para o porão de um navio atracado. A velocidade de descida da carga em função do tempo está\nrepresentada no gráfico da figura.\nx (m/s)\n3\n0 6 12 14 t (s)",
-    "options": [
-      "Esboce um gráfico da aceleração a em função do tempo t para esse movimento",
-      "Considerando g = 10 m/s2, determine os módulos das forças de tração T , T e T no cabo que susten1 2 3, ta a carga, entre 0 e 6 segundos, entre 6 e 12 segundos e entre 12 e 14 segundos, respectivamente"
-    ],
+    "text": "Uma carga de $10 \\times 10^{3}$ kg é abaixada para o porão de um navio atracado. A velocidade de descida da carga em função do tempo está\nrepresentada no gráfico da figura.\nx (m/s)\n3\n0 6 12 14 t (s)\na) Esboce um gráfico da aceleração a em função do tempo t para esse movimento\nb) Considerando g = 10 m/s2, determine os módulos das forças de tração T , T e T no cabo que susten1 2 3, ta a carga, entre 0 e 6 segundos, entre 6 e 12 segundos e entre 12 e 14 segundos, respectivamente",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3036,9 +2985,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 107",
     "text": "Uma balança na portaria de um prédio\nindica que o peso de Chiquinho é de 600 newtons.\nA seguir, outra pesagem é feita na mesma balança,\nno interior de um elevador, que sobe com aceleração de sentido contrário ao da aceleração da gravidade e módulo a = g/10, em que g = 10 m/s2.\nNessa nova situação, o ponteiro da balança aponta\npara o valor que está indicado corretamente na seguinte figura:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3048,58 +2995,6 @@ export const simuladaoQuestions: Question[] = [
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
     "essentialFigure": true
-  },
-  {
-    "id": 80000540,
-    "code": "Simuladão Física · Q540",
-    "institution": "FTD",
-    "institutionName": "Editora FTD",
-    "edition": "Quase 2000 Problemas Resolvidos",
-    "phase": "Livro de problemas resolvidos - Física",
-    "year": 0,
-    "number": 540,
-    "topic": "Ondulatória",
-    "level": "Médio",
-    "title": "Problema 540 de Ondulatória",
-    "text": "N 630 N\nb) d)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
-    "video": "",
-    "scriptStatus": "Pendente",
-    "sourcePage": 18,
-    "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
-    "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
-    "essentialFigure": false
-  },
-  {
-    "id": 80000570,
-    "code": "Simuladão Física · Q570",
-    "institution": "FTD",
-    "institutionName": "Editora FTD",
-    "edition": "Quase 2000 Problemas Resolvidos",
-    "phase": "Livro de problemas resolvidos - Física",
-    "year": 0,
-    "number": 570,
-    "topic": "Ondulatória",
-    "level": "Médio",
-    "title": "Problema 570 de Ondulatória",
-    "text": "N 660 N",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
-    "video": "",
-    "scriptStatus": "Pendente",
-    "sourcePage": 18,
-    "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
-    "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
-    "essentialFigure": false
   },
   {
     "id": 80000108,
@@ -3144,9 +3039,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Vunesp-SP - problema 109",
     "text": "Dois planos inclinados, unidos por\num plano horizontal, estão colocados um em frente\nao outro, como mostra a figura. Se não houvesse\natrito, um corpo que fosse abandonado num dos\nplanos inclinados desceria por ele e subiria pelo outro até alcançar a altura original H.\nposição inicial posição final\nH",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3171,11 +3064,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 110",
     "text": "Uma partícula de massa m desliza\ncom movimento progressivo ao longo do trilho ilustrado abaixo, desde o ponto A até o ponto E, sem\nperder contato com o mesmo. Desprezam-se as forças de atrito. Em relação ao trilho, o gráfico que\nmelhor representa a aceleração escalar da partícula\nem função da distância percorrida é:\nA\ng\nD 0,9 m E\n12 m\n0,6 m\nB C\n0,9 m 1,0 m 0,45 m",
     "options": [
-      "← a (m/s2) 8,0 2,5 3,25 0 1,5 4,25 x (m) -8,0 a (m/s2) 8,0 2,5 3,25 0 1,5 4,25 x (m) -8,0 a (m/s2) 8,0 0 1,5 2,5 3,25 4,25 x (m)"
+      "← a (m/s2) 8,0 2,5 3,25 0 1,5 4,25 x (m) -8,0 a (m/s2) 8,0 2,5 3,25 0 1,5 4,25 x (m) -8,0 a (m/s2) 8,0 0 1,5 2,5 3,25 4,25 x (m)",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 19,
@@ -3196,9 +3093,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 111",
     "text": "Duas pequenas esferas de aço são abandonadas a uma mesma altura h do solo. A esfera (1)\ncai verticalmente. A esfera (2) desce uma rampa inclinada 30° com a horizontal, como mostra a figura.\n(1) (2)\nh\n30°\nConsiderando os atritos desprezíveis, calcule a razão\nt\n1 entre os tempos gastos pelas esferas (1) e (2),\nt\n2\nrespectivamente, para chegarem ao solo.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3222,9 +3117,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFG - problema 112",
     "text": "Nas academias de ginástica, usa-se um\naparelho chamado pressão com pernas (leg press),\nque tem a função de fortalecer a musculatura das\npernas. Este aparelho possui uma parte móvel que\ndesliza sobre um plano inclinado, fazendo um ângulo de 60° com a horizontal. Uma pessoa, usando\no aparelho, empurra a parte móvel de massa igual a\n100 kg, e a faz mover ao longo do plano, com velocidade constante, como é mostrado na figura.\n→ v\n60°",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3247,11 +3140,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "UENF-RJ - problema 113",
-    "text": "A figura abaixo mostra um corpo de\nI de massa m = 2 kg apoiado em um plano inclinaI\ndo e amarrado a uma corda, que passa por uma\nroldana e sustenta um outro corpo II de massa\nm = 3 kg.\nII\nDespreze a massa da corI\nII da e atritos de qualquer\n30° natureza.",
-    "options": [
-      "Esboce o diagrama de forças para cada um dos dois corpos",
-      "Se o corpo II move-se para baixo com aceleração a = 4 m/s2, determine a tração T na corda"
-    ],
+    "text": "A figura abaixo mostra um corpo de\nI de massa m = 2 kg apoiado em um plano inclinaI\ndo e amarrado a uma corda, que passa por uma\nroldana e sustenta um outro corpo II de massa\nm = 3 kg.\nII\nDespreze a massa da corI\nII da e atritos de qualquer\n30° natureza.\na) Esboce o diagrama de forças para cada um dos dois corpos\nb) Se o corpo II move-se para baixo com aceleração a = 4 m/s2, determine a tração T na corda",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3305,9 +3195,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unitau-SP - problema 115",
     "text": "Um corpo de massa 20 kg se encontra apoiado sobre uma mesa horizontal. O coeficiente de atrito estático entre o corpo e a mesa é igual\na 0,30 e o movimento somente poderá ocorrer ao\nlongo do eixo X e no sentido indicado na figura.\nConsiderando-se o valor da aceleração da gravidade igual a 10 m/s2, examine as afirmações:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3331,9 +3219,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 116",
     "text": "Um plano perfeitamente liso e horizontal é continuado por outro áspero. Um corpo de\nmassa 5,0 kg move-se no plano liso onde percorre\n100 m a cada 10 s e, ao atingir o plano áspero, ele\npercorre 20 m até parar. Determine a intensidade\nda força de atrito, em newtons, que atua no corpo\nquando está no plano áspero.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3357,9 +3243,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 117",
     "text": "Um caminhão está se deslocando numa\nestrada plana, retilínea e horizontal. Ele transporta\numa caixa de 100 kg apoiada sobre o piso horizontal de sua carroceria, como mostra a figura.\nNum dado instante, o motorista do caminhão pisa o\nfreio. A figura a seguir representa, em gráfico cartersiano, como a ve- v (m/s)\nlocidade do caminhão\n10\nvaria em função do\ntempo.\n0 1,0 2,0 3,0 3,5 t (s)\nO coeficiente de atrito estático entre a caixa e o piso\nda carroceria vale 0,30. Considere g = 10 m/s2.\nVerifique se, durante a freada, a caixa permanece\nem repouso em relação ao caminhão ou desliza sobre o piso da carroceria. Justifique sua resposta.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3382,7 +3266,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "PUCC-SP - problema 118",
-    "text": "Dois corpos A e B, de massas\nM = 3,0 kg e M = 2,0 kg, estão ligados por uma\nA B\ncorda de peso desprezível que passa sem atrito pela\npolia C, como mostra a figura abaixo.\nB\nA\nEntre A e o apoio existe atrito de coeficiente mu = 0,5,\na aceleração da gravidade vale g = 10 m/s2 e o sistema é mantido inicialmente em repouso. Liberado\no sistema após 2,0 s de movimento a distância percorrida por A, em metros, é:",
+    "text": "Dois corpos A e B, de massas\nM = 3,0 kg e M = 2,0 kg, estão ligados por uma\nA B\ncorda de peso desprezível que passa sem atrito pela\npolia C, como mostra a figura abaixo.\nB\nA\nEntre A e o apoio existe atrito de coeficiente µ = 0,5,\na aceleração da gravidade vale g = 10 m/s2 e o sistema é mantido inicialmente em repouso. Liberado\no sistema após 2,0 s de movimento a distância percorrida por A, em metros, é:",
     "options": [
       "5,0",
       "2,5",
@@ -3415,11 +3299,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Dois blocos, A e B, ambos de massa\nm, estão ligados por um fio leve e flexível que passa\npor uma polia de massa desprezível, girando sem\natrito. O bloco A está apoiado sobre um carrinho de\nmassa 4 m, que pode se deslocar sobre a superfície\nhorizontal sem encontrar qualquer resistência. A figura mostra a situação descrita.\nm\n4 m\nm\nQuando o conjunto é liberado, B desce e A se desloca com atrito constante sobre o carrinho, acelerando-o. Sabendo que a força de atrito entre A e o carrinho, durante o deslocamento, equivale a 0,2 do\npeso de A (ou seja, f = 0,2 mg) e fazendo\nat\ng = 10 m/s2, determine:",
     "options": [
       "a aceleração do carrinho",
-      "a aceleração do sistema constituído por A e B"
+      "a aceleração do sistema constituído por A e B",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 21,
@@ -3440,9 +3327,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Cesgranrio-RJ - problema 120",
     "text": "Três blocos, A, B e C, de mesmo\npeso P, estão empilhados\nsobre um plano horizontal. A\nF\nO coeficiente de atrito en- B\ntre esses blocos e entre o C\nbloco C e o plano vale 0,5.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3495,7 +3380,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 122",
-    "text": "Na figura, o carrinho A tem 10 kg e\no bloco B, 0,5 kg. O conjunto está em movimento e\no bloco B, simplesmente encostado, não cai devido\nao atrito com A (mu = 0,4). O menor módulo da aceleração do conjunto, necessário para que isso ocorra, é: Adote g = 10 m/s2.\nmovimento\nA B",
+    "text": "Na figura, o carrinho A tem 10 kg e\no bloco B, 0,5 kg. O conjunto está em movimento e\no bloco B, simplesmente encostado, não cai devido\nao atrito com A (µ = 0,4). O menor módulo da aceleração do conjunto, necessário para que isso ocorra, é: Adote g = 10 m/s2.\nmovimento\nA B",
     "options": [
       "$25 \\frac{m}{s2}$",
       "$20 \\frac{m}{s2}$",
@@ -3556,9 +3441,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 124",
     "text": "Em uma experiência de Física, abandonam-se do alto de uma torre duas esferas A e B,\nde mesmo raio e massas m = 2m . Durante a queA B",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3582,9 +3465,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPel-RS - problema 125",
     "text": "As rodas de um automóvel que procura movimentar-se para frente, exercem claramente forças para trás sobre o solo. Para cientificar-se\ndisso, pense no que acontece, se houver uma fina\ncamada de areia entre as rodas e o piso.\nExplique como é possível, então, ocorrer o deslocamento do automóvel para frente.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3612,11 +3493,12 @@ export const simuladaoQuestions: Question[] = [
       "vinha acelerando na descida e passou a frear no plano horizontal;",
       "descia livremente no plano inclinado e passou a frear no plano horizontal;",
       "vinha freando desde o trecho no plano inclinado;",
-      "não reduziu a velocidade até o choque"
+      "não reduziu a velocidade até o choque",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 22,
@@ -3637,9 +3519,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPA - problema 127",
     "text": "Para revestir uma rampa foram encontrados 5 (cinco) tipos de piso, cujos coeficientes de\natrito estático, com calçados com sola de couro, são\ndados na tabela abaixo.\nPiso 1 Piso 2 Piso 3 Piso 4 Piso 5\nCoeficiente\n0,2 0,3 0,4 0,5 0,6\nde atrito",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3692,10 +3572,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "UECE - problema 129",
-    "text": "Na figura m = 100 kg, m = 76 kg, a\n1 2\nroldana é ideal e o coeficiente de atrito entre o bloco de massa m e o plano inclinado é mu = 0,3. O\n1\nbloco de massa m se moverá:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Na figura m = 100 kg, m = 76 kg, a\n1 2\nroldana é ideal e o coeficiente de atrito entre o bloco de massa m e o plano inclinado é µ = 0,3. O\n1\nbloco de massa m se moverá:",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3749,9 +3627,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Uniube-MG - problema 131",
     "text": "A figura abaixo mostra uma mola\nde massa desprezível e de constante elástica k em\ntrês situações distintas de equilíbrio estático.\nP = 9N",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3775,9 +3651,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 132",
     "text": "Uma bolinha pendurada na extremidade de uma mola vertical executa um movimento oscilatório. Na situação da figura, a mola encontra-se comprimida e a bolinha está subindo com ve→ →\nlocidade V . Indicando por F a força da mola e por\n→\nP a força-peso aplicadas na bolinha, o único esquema que pode representar tais forças na situação descrita acima é:\ng\n ←\nv\n ←",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -3802,11 +3676,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFPel-RS - problema 133",
     "text": "Em um parque de diversões, existe\num carrossel que gira com velocidade angular constante, como mostra a figura. Analisando o movimento de um dos cavalinhos, visto de cima e de fora do\ncarrossel, um estudante tenta fazer uma figura onde\napareçam a velocidade →v , a aceleração →a e a resul→\ntante das forças que atuam sobre o cavalinho, R .\nCertamente a figura correta é:",
     "options": [
-      "← P ← P ← P ← F ← P ← F ← P ← F ← R ← v ← a ← R ← v ← a ← v ← a ← R R = 0 ← v ← a ← R ← v ← a ← W"
+      "← P ← P ← P ← F ← P ← F ← P ← F ← R ← v ← a ← R ← v ← a ← v ← a ← R R = 0 ← v ← a ← R ← v ← a ← W",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 23,
@@ -3829,11 +3707,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A seqüência representa um menino que gira uma pedra através de um fio, de massa\ndesprezível, numa velocidade constante. Num determinado instante, o fio se rompe.\nfigura A figura B figura C",
     "options": [
       "Transcreva a figura C para sua folha de respostas e represente a trajetória da pedra após o rompimento do fio",
-      "Supondo-se que a pedra passe a percorrer uma superfície horizontal, sem atrito, que tipo de movimento ela descreverá após o rompimento do fio? Justifique sua resposta"
+      "Supondo-se que a pedra passe a percorrer uma superfície horizontal, sem atrito, que tipo de movimento ela descreverá após o rompimento do fio? Justifique sua resposta",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 24,
@@ -3857,11 +3738,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "A intensidade da força radial horizontal F, em newtons, exercida pelo prego sobre o rotor",
       "A massa M , em kg, de um pequeno contrapeso 0 que deve ser colocado em um ponto D , sobre a 0 borda do rotor, para que a resultante das forças horizontais, agindo sobre o rotor, seja nula",
-      "A posição do ponto D , localizando-a no esque0 ma da folha de respostas. (Se necessário utilize pi - 3)"
+      "A posição do ponto D , localizando-a no esque0 ma da folha de respostas. (Se necessário utilize pi - 3)",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 24,
@@ -3972,9 +3855,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "FGV-SP - problema 139",
     "text": "A figura\nrepresenta uma rodagigante que gira com\nvelocidade angular\nconstante em torno do\neixo horizontal fixo\nque passa por seu centro C.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4028,9 +3909,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFES - problema 141",
     "text": "A figura 01 abaixo representa uma esfera da massa m, em repouso, suspensa por um fio\ninextensível de massa desprezível. A figura 02 representa o mesmo conjunto oscilando como um pêndulo, no instante em que a esfera passa pelo ponto\nmais baixo de sua trajetória.\nFigura 01 Figura 02\nm m",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4054,9 +3933,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 142",
     "text": "O período de um pêndulo simples é dado\npor T = 2 pi L , sendo L o comprimento do fio e\ng\ng a aceleração local da gravidade. Qual a razão entre o período de um pêndulo na Terra e num planeta hipotético onde a aceleração gravitacional é quatro vezes maior que a terrestre?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4140,9 +4017,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPR - problema 145",
     "text": "Como resultado de uma série de experiências, concluiu-se que o período T das pequenas\noscilações de um pêndulo simples de comprimento",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4170,11 +4045,12 @@ export const simuladaoQuestions: Question[] = [
       "F e f",
       "F e N",
       "f e N c c",
-      "f e P c"
+      "f e P c",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 26,
@@ -4405,9 +4281,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 154 de Dinâmica",
     "text": "Uma mola pendurada num suporte apresenta\ncomprimento igual a 20 cm. Na sua extremidade livre dependura-se um balde vazio, cuja massa é\n0,50 kg. Em seguida coloca-se água no balde até\nque o comprimento da mola atinja 40 cm. O gráfico\nabaixo ilustra a força que a mola exerce sobre o balde em função do seu comprimento. Adote\ng = 10 m/s2.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4461,9 +4335,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Uniube-MG - problema 156",
     "text": "Para verificar se o motor de um\nelevador forneceria potência suficiente ao efetuar\ndeterminados trabalhos, esse motor passou pelos\nseguintes testes:\nI –Transportar 1 000 kg até 20 m de altura em 10 s.\nII –Transportar 2 000 kg até 10 m de altura em 20 s.\nIII – Transportar 3 000 kg até 15 m de altura em 30 s.\nIV –Transportar 4 000 kg até 30 m de altura em\n100 s.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4489,11 +4361,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "O brasileiro Ronaldo da Costa, também\nconhecido por Ronaldinho, 28 anos, bateu, em\n20/09/98, o recorde mundial da maratona de Berlim\n(42,195 km), com o tempo de 2h06min05s, atingindo a velocidade média aproximada de 5,58 m/s.\nEm relação a essa maratona, assinale com (",
     "options": [
       "as afirmativas certas e com (",
-      "as erradas: 1 – ( ) Nessa maratona Ronaldinho superou a velocidade de 20,00 km/h. 2 – ( ) A energia química produzida no corpo do maratonista é transformada em energia mecânica e calor. 3 – ( ) A grande quantidade de água perdida pelo corpo dos maratonistas, durante o percurso, é essencial para evitar o aumento da temperatura do corpo dos atletas. 4 – ( ) Se a potência média desenvolvida pelos maratonistas, nessa atividade física, for de 800 watts, pode-se afirmar que Ronaldinho consumiu, nessa corrida, uma energia superior a 6 000 kJ"
+      "as erradas: 1 – ( ) Nessa maratona Ronaldinho superou a velocidade de 20,00 km/h. 2 – ( ) A energia química produzida no corpo do maratonista é transformada em energia mecânica e calor. 3 – ( ) A grande quantidade de água perdida pelo corpo dos maratonistas, durante o percurso, é essencial para evitar o aumento da temperatura do corpo dos atletas. 4 – ( ) Se a potência média desenvolvida pelos maratonistas, nessa atividade física, for de 800 watts, pode-se afirmar que Ronaldinho consumiu, nessa corrida, uma energia superior a 6 000 kJ",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 28,
@@ -4574,9 +4449,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 160 de Dinâmica",
     "text": "Uma força é aplicada na direção e no sentido\ndo movimento de um certo automóvel de massa\nigual a 800 kg, cuja intensidade (F) varia em função\nda posição (S) deste automóvel, conforme mostrado no gráfico a seguir. Com base neste gráfico, determine a potência média desenvolvida, sabendo que\nos 20 m são realizados em 1 minuto.\nF (N)\n6\n4\n2\n0 5 10 15 20 S (m)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4630,9 +4503,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ITA-SP - problema 162",
     "text": "Deixa-se cair continuamente areia de\num reservatório a uma taxa de 3,0 kg/s diretamente\nsobre uma esteira que se move na direção horizon→\ntal com velocidade V . Considere que a camada de\nareia depositada sobre a esteira se locomove com a",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4689,11 +4560,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "o trabalho da força motora necessária para elevar um passageiro de 80 kg de A até B;",
       "a potência correspondente ao item anterior empregada pelo motor que aciona o mecanismo efetuando o transporte em 30 s;",
-      "o rendimento do motor, sabendo-se que sua potência total é 400 watts (sen 30º = 0,5; g = 10 m/s2)"
+      "o rendimento do motor, sabendo-se que sua potência total é 400 watts (sen 30º = 0,5; g = 10 m/s2)",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 29,
@@ -4714,9 +4587,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ENEM - problema 165",
     "text": "O esquema abaixo mostra, em termos\nde potência (energia/tempo), aproximadamente, o\nfluxo de energia, a partir de uma certa quantidade\nde combustível vinda do tanque de gasolina, em um\ncarro viajando com velocidade constante.\n ←\nEnergia\ndos hidrocarbonetos\nnão queimados, Luzes,\nenergia ventilador,\ntérmica dos gerador,\ngases de direção,\nescape e bomba\ntransferida ao hidráulica, Energia\nEvaporação ar ambiente etc. térmica\n1 kW 58,8 kW 2,2 kW 3 kW\ndo tanque\nde gasolina\n72 kW Rodas\n71 kW 14,2 kW 12 kW 9 kW\nMotor de Transmissão e\ncombustão engrenagens",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4740,9 +4611,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 166",
     "text": "Em uma caminhada, um jovem consome 1 litro de O por minuto, quantidade exigida\n2\npor reações que fornecem a seu organismo\n20 kJ/minuto (ou 5 “calorias dietéticas”/minuto). Em\ndado momento, o jovem passa a correr, voltando\ndepois a caminhar. O gráfico representa seu consumo de oxigênio em função do tempo.\nConsumo\nde O",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4768,11 +4637,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A fotossíntese é uma reação bioquímica que ocorre nas plantas, para a qual é necessária a energia da luz do Sol, cujo espectro de freqüência é dado a seguir.\nCor vermelha laranja amarela verde azul violeta\nf(1014 Hz) 3,8–4,8 4,8–5,0 5,0–5,2 5,2–6,1 6,1–6,6 6,6–7,7",
     "options": [
       "Sabendo que a fotossíntese ocorre predominantemente nas folhas verdes, de qual ou quais faixas de freqüências do espectro da luz solar as plantas absorvem menos energia nesse processo? Justifique",
-      "Num determinado local, a energia radiante do Sol atinge a superfície da Terra com intensidade de 1 000 W/m2. Se a área de uma folha exposta ao Sol é de 50 cm2 e 20% da radiação incidente é aproveitada na fotossíntese, qual a energia absorvida por essa folha em 10 minutos de insolação?"
+      "Num determinado local, a energia radiante do Sol atinge a superfície da Terra com intensidade de 1 000 W/m2. Se a área de uma folha exposta ao Sol é de 50 cm2 e 20% da radiação incidente é aproveitada na fotossíntese, qual a energia absorvida por essa folha em 10 minutos de insolação?",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 29,
@@ -4793,9 +4665,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 168 de Dinâmica",
     "text": "169 (Fuvest-SP) Um ciclista em estrada plana mantém velocidade constante V = 5,0 m/s (18 km/h).",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4819,9 +4689,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFG - problema 169",
     "text": "Cada turbina de uma hidroelétrica recebe cerca de 103 m3 de água por segundo, numa\nqueda de 100 m. Se cada turbina assegura uma\npotência de 700 000 kW, qual é a perda percentual\nde energia nesse processo? Dados: g = 10 m/s2 e\nd = 103 kg/m3\nágua",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -4874,7 +4742,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 171",
-    "text": "No conjunto abaixo, os fios e as polias são ideais e o coeficiente de atrito cinético entre\no bloco B e a mesa é mu = 0,2. Num dado instante,\nesse corpo passa pelo ponto X com velocidade\n0,50 m/s. No instante em que ele passar pelo ponto\nY, a energia cinética do corpo A será:\n5,0 kg\nB\nX Y\n0,25 m\nA\nC\n2,0 kg\n2,0 kg",
+    "text": "No conjunto abaixo, os fios e as polias são ideais e o coeficiente de atrito cinético entre\no bloco B e a mesa é µ = 0,2. Num dado instante,\nesse corpo passa pelo ponto X com velocidade\n0,50 m/s. No instante em que ele passar pelo ponto\nY, a energia cinética do corpo A será:\n5,0 kg\nB\nX Y\n0,25 m\nA\nC\n2,0 kg\n2,0 kg",
     "options": [
       "0,125 J",
       "1,25 J",
@@ -4905,9 +4773,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 172",
     "text": "Uma pessoa puxa um caixote, com\numa força F, ao longo de uma rampa inclinada 30°\ncom a horizontal, conforme a figura, sendo desprezível o atrito entre o caixote e a rampa. O caixote,\nde massa m, desloca-se com velocidade v constante, durante um certo intervalo de tempo Deltat. Considere as seguintes afirmações:\nV F\ng\n30°\nIII – O trabalho realizado pela força F é igual a F x v x Deltat.\nIII – O trabalho realizado pela força F é igual a\nm x g x v x\nDeltat\n.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5021,9 +4887,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unip-SP - problema 176",
     "text": "Uma pedra é lançada verticalmente\npara cima, de um ponto A, com velocidade de módulo\nV . Após um certo intervalo de tempo a pedra retorna\n1\nao ponto A com velocidade de módulo V .",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5047,9 +4911,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFJF-MG - problema 177",
     "text": "Considere as seguintes afirmações:\n1. O trabalho realizado por uma força não conservativa\nrepresenta uma transferência irreversível de energia.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5077,11 +4939,12 @@ export const simuladaoQuestions: Question[] = [
       "50 J",
       "25 J",
       "5,0 J",
-      "nula"
+      "nula",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 31,
@@ -5102,9 +4965,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFLA-MG - problema 179",
     "text": "Um bloco de massa M = 10 kg desliza sem atrito entre os trechos A e B indicados na\nfigura abaixo. Supondo g (aceleração da gravidade)\n= 10 m/s2, h = 10 m e h = 5 m.\n1 2\nA\nM\nB\nh",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5128,9 +4989,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 180",
     "text": "Um praticante de esqui sobre gelo, inicialmente em repouso, parte da altura h em uma\npista sem atrito, conforme indica a figura abaixo.\nSabendo-se que sua velocidade é de 20 m/s no ponto A, calcule a altura h, em metros.\nh A\nh\n2",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5214,9 +5073,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Vunesp-SP - problema 183",
     "text": "Para tentar vencer um desnível de\n0,5 m entre duas calçadas planas e horizontais, mostradas na figura, um garoto de 50 kg, brincando com\num skate (de massa desprezível), impulsiona-se até\nadquirir uma energia cinética de 300 J.\n0,5 m",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5244,11 +5101,12 @@ export const simuladaoQuestions: Question[] = [
       "0",
       "5",
       "10",
-      "15"
+      "15",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 32,
@@ -5359,9 +5217,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 188",
     "text": "Num bate-estaca, um bloco de ferro\nde massa superior a 500 kg cai de uma certa altura\nsobre a estaca, atingindo o repouso logo após a\nqueda. São desprezadas as dissipações de energia\nnas engrenagens do motor.\nA respeito da situação descrita são feitas as seguintes afirmações:\nIII – Houve transformação de energia potencial\ngravitacional do bloco de ferro, em energia cinética,",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5385,9 +5241,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Cesupa - problema 189",
     "text": "No playcenter de São Paulo, uma das\nmais emocionantes diversões é o Skycoaster, representado na figura abaixo, com capacidade para até\n3 pessoas. Os pontos 1 e 3 são extremos da trajetória, com forma aproximada de um arco de circunferência, percorrida pelos corajosos usuários. O ponto\n2 é o mais baixo dessa trajetória. A partir do ponto\n1 inicia-se o movimento pendular sem velocidade\ninicial. A tabela abaixo indica dados aproximados\npara essa situação.\n1\n3",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5443,11 +5297,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um trenó, com um esquimó, começa a descer por uma rampa de gelo, partindo do\nrepouso no ponto C, à altura de 20 m. Depois de\npassar pelo ponto A, atinge uma barreira de proteção em B, conforme a figura abaixo. O conjunto trenó-esquimó possui massa total de 90 kg. O trecho\nAB encontra-se na horizontal. Despreze as dimensões do conjunto, o atrito e a resistência do ar durante o movimento.\nC\n20 m\nA B",
     "options": [
       "Usando o princípio da conservação da energia mecânica, calcule a velocidade com que o conjunto chega ao ponto A, na base da rampa",
-      "Em B encontra-se uma barreira de proteção feita de material deformável, usada para parar o conjunto após a descida. Considere que, durante o choque, a barreira não se desloca e que o conjunto choca-se contra ele e pára. Sabendo-se que a barreira de proteção sofreu uma deformação de 1,5 m durante o choque, calcule a força média exercida por ela sobre o conjunto"
+      "Em B encontra-se uma barreira de proteção feita de material deformável, usada para parar o conjunto após a descida. Considere que, durante o choque, a barreira não se desloca e que o conjunto choca-se contra ele e pára. Sabendo-se que a barreira de proteção sofreu uma deformação de 1,5 m durante o choque, calcule a força média exercida por ela sobre o conjunto",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 34,
@@ -5468,9 +5325,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFMG - problema 192",
     "text": "Um bloco de massa 0,20 kg desce deslizando sobre a superfície mostrada na figura.\nA\n60 m\nB C\nNo ponto A, a 60 cm acima do plano horizontal EBC,\no bloco tem uma velocidade de 2,0 m/s e ao passar\npelo ponto B sua velocidade é de 3,0 m/s. (Considere g = 10 m/s2.)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5494,9 +5349,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFGO - problema 193",
     "text": "A energia potencial de um carrinho em\numa montanha-russa varia, como mostra a figura a\nseguir.\nE (J)\nPot\n12\n9\n6\n3\n0 1 2 5 7 12 x (m)\nSabe-se que em x = 2 m, a energia cinética é igual a",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5520,9 +5373,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFCE - problema 194",
     "text": "Um bloco de massa m = 5 kg encontrase numa superfície curva a uma altura h = 10 m do\n0\nchão, como mostra a figura. Na região plana da figura, de comprimento 10 m existe atrito. O coeficiente de atrito dinâmico entre o bloco e o chão é\nm = 0,1. O bloco é solto a partir do repouso.\n10 m\n=\nm\n01\nh a",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5636,9 +5487,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UECE - problema 198",
     "text": "Um corpo de massa m = 250 g está em\ncontato com uma mola, de massa desprezível, comprimida de uma distância de 25 cm do seu tamanho\noriginal. A mola é então solta e empurra o corpo em\ndireção a um círculo de raio 50 cm, conforme indicado na figura. Suponha que não haja atrito em\nnenhuma superfície.\n50 cm\nK\nm\n25 cm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5661,12 +5510,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "UFV-MG - problema 199",
-    "text": "Um bloco de massa m é mantido em\nrepouso no ponto A da figura, comprimindo de uma\ndistância x uma mola de constante elástica k. O bloco, após abandonado, é empurrado pela mola e após\nliberado por essa passa pelo ponto B chegando em\nC. Imediatamente depois de chegar no ponto C, esse\nbloco tem uma colisão perfeitamente inelástica com\noutro bloco, de massa M, percorrendo o conjunto\numa distância L até parar no ponto D. São desprezíveis os atritos no trecho compreendido entre os pontos A e C. Considere os valores de m, x, k, h, M e L,\nbem como o módulo da aceleração gravitacional\nlocal, g, apresentados a seguir:\nm x k h M L g\n2,0 kg 10 cm 3 200 N/m 1,0 m 4,0 kg 2,0 m 10 m/s2\nB A\nh\nnível de referência\nD C",
-    "options": [
-      "Calcule a(s) modalidade(s) de energia mecânica em cada ponto apresentado abaixo, completando o quadro, no que couber, atentando para o nível de referência para energia potencial gravitacional, assinalado na figura. Modalidade de Energia Mecânica Energia Mecânica Ponto Energia Energia Energia Outra Total Potencial Potencial Cinética (J) (J) Gravitacional Elástica (J) (J) (J) A B",
-      "Calcule a velocidade do bloco quando chega em C",
-      "Supondo os dois blocos do mesmo material, determine o coeficiente de atrito cinético entre os blocos e a superfície plana"
-    ],
+    "text": "Um bloco de massa m é mantido em\nrepouso no ponto A da figura, comprimindo de uma\ndistância x uma mola de constante elástica k. O bloco, após abandonado, é empurrado pela mola e após\nliberado por essa passa pelo ponto B chegando em\nC. Imediatamente depois de chegar no ponto C, esse\nbloco tem uma colisão perfeitamente inelástica com\noutro bloco, de massa M, percorrendo o conjunto\numa distância L até parar no ponto D. São desprezíveis os atritos no trecho compreendido entre os pontos A e C. Considere os valores de m, x, k, h, M e L,\nbem como o módulo da aceleração gravitacional\nlocal, g, apresentados a seguir:\nm x k h M L g\n2,0 kg 10 cm 3 200 N/m 1,0 m 4,0 kg 2,0 m 10 m/s2\nB A\nh\nnível de referência\nD C\na) Calcule a(s) modalidade(s) de energia mecânica em cada ponto apresentado abaixo, completando o quadro, no que couber, atentando para o nível de referência para energia potencial gravitacional, assinalado na figura. Modalidade de Energia Mecânica Energia Mecânica Ponto Energia Energia Energia Outra Total Potencial Potencial Cinética (J) (J) Gravitacional Elástica (J) (J) (J) A B\nb) Calcule a velocidade do bloco quando chega em C\nc) Supondo os dois blocos do mesmo material, determine o coeficiente de atrito cinético entre os blocos e a superfície plana",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5780,9 +5625,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 203",
     "text": "O corpo C, de massa m, é abandonado do repouso no ponto A do trilho liso abaixo e,\napós realizar o looping de raio R, atinge o trecho\nhorizontal. Desprezando qualquer resistência ao deslocamento e sabendo que a aceleração gravitacional\nlocal é →g , o módulo da quantidade de movimento\ndesse corpo, ao passar pelo ponto B do trilho, é:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -5868,11 +5711,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma esfera de aço de massa 0,20 kg\né abandonada de uma altura de 5,0 m, atinge o solo\ne volta, alcançando a altura máxima de 1,8 m. Despreze a resistência do ar e suponha que o choque\nda esfera como o solo ocorra durante um intervalo\nde tempo de 0,050 s. Levando em conta esse intervalo de tempo, determine:",
     "options": [
       "a perda de energia mecânica e o módulo da variação da quantidade de movimento da esfera;",
-      "a força média exercida pelo solo sobre a esfera. Adote g = 10 m/s2"
+      "a força média exercida pelo solo sobre a esfera. Adote g = 10 m/s2",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 36,
@@ -5957,11 +5803,12 @@ export const simuladaoQuestions: Question[] = [
       "$1,2 \\frac{m}{s}$",
       "$2,4 \\frac{m}{s}$",
       "$3,6 \\frac{m}{s}$",
-      "$4,8 \\frac{m}{s}$"
+      "$4,8 \\frac{m}{s}$",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 37,
@@ -6072,9 +5919,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 213 de Dinâmica",
     "text": "Um corpo de massa 2 kg colide com um corpo\nparado, de massa 1 kg, que, imediatamente após a\ncolisão, passa a mover-se com energia cinética de 2 J.\nConsidera-se o choque central e perfeitamente elástico. Calcule a velocidade do primeiro corpo imediatamente antes da colisão.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6098,9 +5943,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ITA-SP - problema 214",
     "text": "Um martelo de bate-estacas funciona\nlevantando um corpo de pequenas dimensões e de\nmassa 70,0 kg acima do topo de uma estaca de\nmassa 30,0 kg. Quando a altura do corpo acima da\nestaca é de 2,00 m, ela afunda 0,50 m no solo. Supondo uma aceleração da gravidade de 10,0 m/s2 e\nconsiderando o choque inelástico, determine a força média de resistência à penetração da estaca.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6124,9 +5967,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UECE - problema 215",
     "text": "Oito esferas estão suspensas, sendo\nquatro de massa M = 150 g e quatro de massa\nm = 50 g, por fios flexíveis, inextensíveis e de massas desprezíveis, conforme a figura. Se uma esfera\nde massa M for deslocada de sua posição inicial e\nsolta, ela colidirá frontalmente com o grupo de esferas estacionadas.\nM\nM M M m m m m",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6182,11 +6023,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma esfera de massa igual a 100 g está\nsobre uma superfície horizontal sem atrito, e prende-se à extremidade de uma mola de massa desprezível e constante elástica igual a 9 N/m. A outra extremidade da mola está presa a um suporte fixo,\nconforme mostra a figura (no alto, à direita). Inicialmente a esfera encontra-se em repouso e a mola\nnos seu comprimento natural. A esfera é então atingida por um pêndulo de mesma massa que cai de\numa altura igual a 0,5 m. Suponha a colisão elástica\ne g = 10 m/s2.\nM\nM 0,5 m\nCalcule:",
     "options": [
       "as velocidades da esfera e do pêndulo imediatamente após a colisão",
-      "a compressão máxima da mola"
+      "a compressão máxima da mola",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 38,
@@ -6207,9 +6051,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 218",
     "text": "Um certo núcleo atômico N, inicialmente em repouso, sofre uma desintegração radioativa,\nfragmentando-se em três partículas, cujos momen→ → →\ntos lineares são: P , P e P . A figura abaixo mostra\n1 2 3\nos vetores que representam os momentos lineares\n→ →\ndas partículas 1 e 2, P e P , imediatamente após a\n1 2\ndesintegração.\nN\nO vetor que melhor\nrepresenta o momento\nlinear da partícula 3, P → , é: P 2\n3",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6294,11 +6136,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 221",
     "text": "Sobre as leis de Kepler, assinale a(s)\nproposição(ões) verdadeira(s) para o sistema solar.\n(01) O valor da velocidade de revolução da Terra em\ntorno do Sol, quando sua trajetória está mais próxima do Sol, é maior do que quando está mais afastada do mesmo.\n(02) Os planetas mais afastados do Sol têm um período de revolução em torno do mesmo maior que os\nmais próximos.\n(04) Os planetas de maior massa levam mais tempo\npara dar uma volta em torno do Sol, devido à sua\ninércia.\n(08) O Sol está situado num dos focos da órbita\nelíptica de um dado planeta.\n(16) Quanto maior for o período de rotação de um\ndado planeta, maior será o seu período de revolução em torno do Sol.\n(32) No caso especial da Terra, a órbita é exatamente uma circunferência.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 39,
@@ -6319,9 +6165,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 222 de Dinâmica",
     "text": "Um satélite artificial A se move em órbita circular em torno da Terra com um período de 25 dias.\nUm outro satélite B possui órbita circular de raio 9 vezes maior do que A. Calcule o período do satélite B.\nR A",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6349,11 +6193,12 @@ export const simuladaoQuestions: Question[] = [
       "14,1 dias",
       "18,2 dias",
       "27,3 dias",
-      "41,0 dias"
+      "41,0 dias",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 39,
@@ -6378,11 +6223,12 @@ export const simuladaoQuestions: Question[] = [
       "0,02",
       "0,05",
       "0,10",
-      "0,90"
+      "0,90",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 39,
@@ -6410,9 +6256,9 @@ export const simuladaoQuestions: Question[] = [
       "4",
       "8 1"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 39,
@@ -6582,11 +6428,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Unicamp-SP - problema 231",
-    "text": "Um míssil é lançado horizontalmente em órbita circular rasante à superfície da Terra. Adote o raio da Terra R = 6 400 km e, para simplificar, tome 3 como valor aproximado de pi.",
-    "options": [
-      "Qual é a velocidade de lançamento?",
-      "Qual é o período da órbita?"
-    ],
+    "text": "Um míssil é lançado horizontalmente em órbita circular rasante à superfície da Terra. Adote o raio da Terra R = 6 400 km e, para simplificar, tome 3 como valor aproximado de pi.\na) Qual é a velocidade de lançamento?\nb) Qual é o período da órbita?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6640,9 +6483,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Inatel-MG - problema 233",
     "text": "Um satélite permanece em órbita\ncircular terrestre de raio R com velocidade tangencial\nv. Qual deverá ser a velocidade tangencial desse satélite para permanecer em órbita circular lunar de\nmesmo raio R? Considere a massa da Lua 81 vezes\nmenor que a da Terra.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6666,9 +6507,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 234",
     "text": "A tabela abaixo ilustra uma das leis do\nmovimento dos planetas: a razão entre o cubo da\ndistância D de um planeta ao Sol e o quadrado do\nseu período de revolução T em torno do Sol é constante. O período é medido em anos e a distância em\nunidades astronômicas (UA). A unidade astronômica é igual à distância média entre o Sol e a Terra.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6691,12 +6530,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Fuvest-SP - problema 235",
-    "text": "Estamos no ano de 2095 e a\n“interplanetariamente” famosa FIFA (Federação\nInterplanetária de Futebol Amador) está organizando o Campeonato Interplanetário de Futebol, a se\nrealizar em Marte no ano 2100. Ficou estabelecido\nque o comprimento do campo deve corresponder à\ndistância do chute de máximo alcance conseguido\npor um bom jogador. Na Terra esta distância vale\nL = 100 m. Suponha que o jogo seja realizado numa\nT\natmosfera semelhante à da Terra e que, como na\nTerra, possamos desprezar os efeitos do ar, e ainda,\nque a máxima velocidade que um bom jogador consegue imprimir à bola seja igual à na Terra. Suponha\nM R\nque M = 0,1 e M = 0,5, onde M e R são a\nM R M M\nT T\nmassa e o raio de Marte e M e R são a massa e raio\nT T\nda Terra.\ng",
-    "options": [
-      "Determine a razão M entre os valores da aceg T leração da gravidade em Marte e na Terra",
-      "Determine o valor aproximado L , em metros, do M comprimento do campo em Marte",
-      "Determine o valor aproximado do tempo t , em M segundos, gasto pela bola, em um chute de máximo alcance, para atravessar o campo em Marte (adote g = 10 m/s2). T"
-    ],
+    "text": "Estamos no ano de 2095 e a\n“interplanetariamente” famosa FIFA (Federação\nInterplanetária de Futebol Amador) está organizando o Campeonato Interplanetário de Futebol, a se\nrealizar em Marte no ano 2100. Ficou estabelecido\nque o comprimento do campo deve corresponder à\ndistância do chute de máximo alcance conseguido\npor um bom jogador. Na Terra esta distância vale\nL = 100 m. Suponha que o jogo seja realizado numa\nT\natmosfera semelhante à da Terra e que, como na\nTerra, possamos desprezar os efeitos do ar, e ainda,\nque a máxima velocidade que um bom jogador consegue imprimir à bola seja igual à na Terra. Suponha\nM R\nque M = 0,1 e M = 0,5, onde M e R são a\nM R M M\nT T\nmassa e o raio de Marte e M e R são a massa e raio\nT T\nda Terra.\ng\na) Determine a razão M entre os valores da aceg T leração da gravidade em Marte e na Terra\nb) Determine o valor aproximado L , em metros, do M comprimento do campo em Marte\nc) Determine o valor aproximado do tempo t , em M segundos, gasto pela bola, em um chute de máximo alcance, para atravessar o campo em Marte (adote g = 10 m/s2). T",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6720,9 +6555,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UnB-DF - problema 236",
     "text": "O estabelecimento das idéias a respeito da gravitação universal é considerado uma das\nconquistas mais importantes no desenvolvimento das\nciências em geral e, particularmente, da Física. A sua\ncompreensão é fundamental para o entendimento\ndos movimentos da Lua, dos planetas, dos satélites\ne mesmo dos corpos próximos à superfície da Terra.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6776,9 +6609,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 238",
     "text": "Para abrir uma porta, você aplica sobre a\nmaçaneta, colocada a uma distância d da dobradiça, conforme a figura abaixo, uma força de módulo\nF perpendicular à porta.\nPara obter o mesmo efeito, o módulo da força que\nvocê deve aplicar em uma maçaneta colocada a uma\nd\ndistância da dobradiça desta mesma porta, é:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6802,9 +6633,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSM - problema 239",
     "text": "Segundo o manual da moto Honda CG125,\no valor aconselhado do torque, para apertar a porca\ndo eixo dianteiro, sem danificá-la, é 60 Nm.\n→F\n20 cm F",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6828,9 +6657,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 240 de Estática",
     "text": "Dois homens exercem as forças F = 80 N e",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6854,9 +6681,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 241 de Estática",
     "text": "Ricardo quer remover o parafuso sextavado da\nroda do automóvel aplicando uma força vertical\nF = 40 N no ponto A da chave. Verifique se Ricardo\nconseguirá realizar essa tarefa, sabendo-se que é necessário um torque inicial de 18 Nm em relação ao\neixo para desapertar o parafuso.\nDados: AC = 0,3 m e AD = 0,5 m\nB\nA\nD\nC",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6880,9 +6705,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 242 de Estática",
     "text": "O lado do triângulo eqüilátero da figura mede\n→\n1 m. Calcule a intensidade da força F para que o\n3\nmomento do binário resultante que age no triângulo seja de 600 Nm no sentido horário.\nDados: F = 400 N e F = 300 N\n1 2\nF\n1",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6906,9 +6729,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 243 de Estática",
     "text": "Na pesagem de um caminhão, no posto fiscal\nde uma estrada, são utilizadas três balanças. Sobre\ncada balança são posicionadas todas as rodas de um\nmesmo eixo. As balanças indicaram 30 000 N,\n20 000 N e 10 000 N.\nA leitura da balança indica a força que o pneu exerce sobre a estrada. Substitua esse sistema de forças\npor uma força resultante equivalente e determine\nsua localização em relação ao ponto A.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6932,9 +6753,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 244",
     "text": "Uma fotografia tirada de cima mostra a\nposição de 4 leões dentro da jaula, como indica o\nesquema abaixo.\nSabendo que as massas são, respectivamente,\nm = m = 200 kg e m = m = 250 kg, deter-1 -3 -2 -4\nmine as coordenadas, no plano xy, do centro de\nmassa desses leões.\n ←\nF\n3\n ←\nF\n3\n ←\nF\n1\n ←\nF\n2\n ←\nF\n2\n ←\n1 m 1 m\n1 m\nponto A\n30 000 20 000 10 000\n0,9 m 3,4 m\ny\n3\n2\n0 x\n-1 4",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -6962,11 +6781,12 @@ export const simuladaoQuestions: Question[] = [
       "1 e 4",
       "2 e 5",
       "3 e 4",
-      "3 e 6"
+      "3 e 6",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 42,
@@ -6987,9 +6807,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSM - problema 246",
     "text": "Observe a seguinte figura:\nm 2 m 3\nm Dinamômetro",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7013,9 +6831,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Vunesp - problema 247",
     "text": "Um bloco de peso 6 N está suspenso\npor um fio, que se junta a dois outros num ponto P,\ncomo mostra a figura.\ny\n90°\n45°\n90° 90°\nP x",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7101,11 +6917,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Na figura, a corda ideal suporta um homem pendurado num ponto eqüidistante dos dois apoios\n(A e A ), a uma certa altura do solo, formando um\n1 2\nângulo + de 120°.\nT\nA razão entre as intensidades da tensão na corP\nda (T) e do peso do homem (P) corresponde a:\n1 1",
     "options": [
       "1",
-      "2 4 2"
+      "2 4 2",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 43,
@@ -7155,10 +6974,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Estática",
     "level": "Médio",
     "title": "FAFI-BH - problema 252",
-    "text": "Os blocos A e B da figura pesam, respectivamente, 980 N e 196 N. O sistema está em\nrepouso. Afirma-se que:\nDados:\ncos 45° = 0,707;\nsen 45° = 0,707;\nmu = 0,30\nK\n ←\nA A\n1 2\n+\nA\n135°\nB B",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Os blocos A e B da figura pesam, respectivamente, 980 N e 196 N. O sistema está em\nrepouso. Afirma-se que:\nDados:\ncos 45° = 0,707;\nsen 45° = 0,707;\nµ = 0,30\nK\n ←\nA A\n1 2\n+\nA\n135°\nB B",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7242,9 +7059,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 255",
     "text": "Numa academia de ginástica, dois estudantes observam uma barra apoiada em dois pontos e que sustenta duas massas de 10 kg, uma de\ncada lado, conforme a figura a seguir.\n40 cm 40 cm 60 cm 40 cm 40 cm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7418,9 +7233,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 261",
     "text": "L L\n1,0 m 1,5 m 2,0 m 0,5 m\nA B\n54 kg 36 kg 27 kg x",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7444,9 +7257,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFGO - problema 262",
     "text": "Três crianças, Juquinha, Carmelita e\nZezinho, de massas 40, 30 e 25 kg, respectivamente,\nestão brincando numa gangorra. A gangorra possui\numa prancha homogênea de 4 m e massa de 20 kg.\nConsiderando que o suporte da gangorra seja centralizado na prancha e que g = 10 m/s2, pode-se afirmar:\n(01) se os meninos sentarem nas extremidades da\nprancha, só poderá existir equilíbrio se Carmelita\nsentar-se em um determinado ponto da prancha do\nlado de Juquinha;\n(02) se Carmelita sentar-se junto com Zezinho, bem\npróximos da extremidade da prancha, não existirá\numa posição em que Juquinha consiga equilibrar a\ngangorra;\n(04) se Juquinha sentar-se, no lado esquerdo, a 1 m\ndo centro da gangorra, Zezinho terá que se sentar\nno lado direito e a 1,6 m do centro, para a gangorra\nficar em equilíbrio;\n(08) se Juquinha sentar-se na extremidade esquerda\n(a 2 m do centro) e Zezinho na extremidade direita,\nhaverá equilíbrio se Carmelita sentar-se a 1 m à direita do suporte;",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7507,9 +7318,9 @@ export const simuladaoQuestions: Question[] = [
       "$F = 3 500 N$",
       "$F = 5 000 N$"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 46,
@@ -7530,9 +7341,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fatec-SP - problema 265",
     "text": "Um homem de massa 80 kg suspende, com velocidade constante, um corpo de massa",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7706,9 +7515,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unicamp-SP - problema 271",
     "text": "As fronteiras entre real e imaginário vão se tornando cada vez mais sutis à medida\nque melhoramos nosso conhecimento e desenvolvemos nossa capacidade de abstração. Átomos e\nmoléculas: sem enxergá-los podemos imaginá-los.\nQual será o tamanho dos átomos e das moléculas?\nQuantos átomos ou moléculas há numa certa quantidade de matéria? Parece que essas perguntas só\npodem ser respondidas com o uso de aparelhos sofisticados. Porém, um experimento simples pode nos\ndar respostas adequadas a essas questões. Numa\nbandeja com água espalha-se sobre a superfície um\npó muito fino que fica boiando. A seguir, no centro\nda bandeja adiciona-se $1,6 \\times 10^{-5}$ cm3 de um ácido\norgânico (densidade = 0,9 g/cm3), insolúvel em\nágua. Com a adição do ácido, forma-se imediata-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7821,11 +7628,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "UFRJ - problema 275",
-    "text": "Considere um avião comercial em vôo\nde cruzeiro. Sabendo que a pressão externa a uma\njanela de dimensões\n0,30 m x 0,20 m é um quarto da pressão interna,\nque por sua vez é igual a 1 atm (105 N/m2):",
-    "options": [
-      "indique a direção e o sentido da força sobre a janela em razão da diferença de pressão",
-      "calcule o seu módulo"
-    ],
+    "text": "Considere um avião comercial em vôo\nde cruzeiro. Sabendo que a pressão externa a uma\njanela de dimensões\n0,30 m x 0,20 m é um quarto da pressão interna,\nque por sua vez é igual a 1 atm (105 N/m2):\na) indique a direção e o sentido da força sobre a janela em razão da diferença de pressão\nb) calcule o seu módulo",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7878,7 +7682,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "UFES - problema 277",
-    "text": "Um automóvel de massa 800 kg em repouso apóia-se sobre quatro pneus idênticos. Considerando que o peso do automóvel seja distribuído\nigualmente sobre os quatro pneus e que a pressão\nem cada pneu seja de $1,6 \\times 10^{5}$ N/m2 (equivalente a\n24 lbf/pol2) a superfície de contato de cada pneu\ncom o solo é, em centímetros cúbicos:",
+    "text": "Um automóvel de massa 800 kg em repouso apóia-se sobre quatro pneus idênticos. Considerando que o peso do automóvel seja distribuído\nigualmente sobre os quatro pneus e que a pressão\nem cada pneu seja de $1,6 \\times 10^{5}$ N/m2 (equivalente a\n24 lbf/pol2) a superfície de contato de cada pneu\ncom o solo é, em centímetros quadrados:",
     "options": [
       "100",
       "125",
@@ -7909,9 +7713,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "USJT-SP - problema 278",
     "text": "Nos sistemas esquematizados abaixo,\no líquido é o mesmo e as áreas das bases são iguais.\nIndique o sistema no qual o fundo corre o maior\nrisco de romper-se:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -7994,11 +7796,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "Problema 281 de Hidrostática",
-    "text": "O organismo humano pode ser submetido, sem\nconseqüências danosas, a uma pressão de, no máximo, $4 \\times 10^{5}$ N/m2 e a uma taxa de variação de pressão de, no máximo, 104 N/m2 por segundo. Nestas\ncondições:",
-    "options": [
-      "Qual a máxima profundidade recomendada a um mergulhador? Adote pressão atmosférica igual a 105 N/m2; g = 10 m/s2 e densidade da água = 103 kg/m3",
-      "Qual a máxima velocidade de movimentação na vertical recomendada para um mergulhador?"
-    ],
+    "text": "O organismo humano pode ser submetido, sem\nconseqüências danosas, a uma pressão de, no máximo, $4 \\times 10^{5}$ N/m2 e a uma taxa de variação de pressão de, no máximo, 104 N/m2 por segundo. Nestas\ncondições:\na) Qual a máxima profundidade recomendada a um mergulhador? Adote pressão atmosférica igual a 105 N/m2; g = 10 m/s2 e densidade da água = 103 kg/m3\nb) Qual a máxima velocidade de movimentação na vertical recomendada para um mergulhador?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8022,9 +7821,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 282",
     "text": "Se o fluxo sangüíneo não fosse ajustado\npela expansão das artérias, para uma pessoa em pé\na diferença de pressão arterial entre o coração e a\ncabeça seria de natureza puramente hidrostática.\nNesse caso, para uma pessoa em que a distância\nentre a cabeça e o coração vale 50 cm, qual o valor\nem mmHg dessa diferença de pressão? (Considere\na densidade do sangue igual a 103 kg/m3).",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8079,11 +7876,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFRN - problema 284",
     "text": "O princípio de Pascal diz que qualquer\naumento de pressão num fluido se transmite integralmente a todo o fluido e às paredes do recipiente que o\ncontém. Uma experiência simples pode ser realizada,\naté mesmo em casa, para verificar esse princípio e a\ninfluência da pressão atmosférica sobre fluidos. São feitos três furos, todos do mesmo diâmetro, na vertical, na\nmetade superior de uma garrafa plástica de refrigerante vazia, com um deles a meia distância dos outros dois.\nA seguir, enche-se a garrafa com água, até um determinado nível acima do furo superior; tampa-se a garrafa,\nvedando-se totalmente o gargalo, e coloca-se a mesma\nem pé, sobre uma superfície horizontal.\nAbaixo, estão ilustradas quatro situações para representar como ocorreria o escoamento inicial da\nágua através dos furos, após efetuarem-se todos\nesses procedimentos.\nAssinale a opção correspondente ao que ocorrerá\nna prática.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 49,
@@ -8103,11 +7904,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "UFV-MG - problema 285",
-    "text": "O esquema abaixo ilustra um dispositivo, usado pelos técnicos de uma companhia petrolífera, para trabalhar em águas profundas (sino\nsubmarino).\nSino submarino 150 m\nAr a alta\npressão",
-    "options": [
-      "Explique porque a água não ocupa todo o interior do sino, uma vez que todo ele está imerso em água",
-      "Determine a pressão no interior do sino. Dados: pressão atmosférica: $1,0 \\times 10^{5}$ N/m2 aceleração da gravidade: 9,8 m/s2 massa específica da água do mar: $1,2 \\times 10^{3}$ kg/m3"
-    ],
+    "text": "O esquema abaixo ilustra um dispositivo, usado pelos técnicos de uma companhia petrolífera, para trabalhar em águas profundas (sino\nsubmarino).\nSino submarino 150 m\nAr a alta\npressão\na) Explique porque a água não ocupa todo o interior do sino, uma vez que todo ele está imerso em água\nb) Determine a pressão no interior do sino. Dados: pressão atmosférica: $1,0 \\times 10^{5}$ N/m2 aceleração da gravidade: 9,8 m/s2 massa específica da água do mar: $1,2 \\times 10^{3}$ kg/m3",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8135,11 +7933,12 @@ export const simuladaoQuestions: Question[] = [
       "1",
       "2",
       "4",
-      "2 4"
+      "2 4",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 49,
@@ -8160,9 +7959,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Vunesp-SP - problema 287",
     "text": "A pressão atmosférica é equivalente\nà pressão exercida por uma coluna vertical de mercúrio de 76 cm de altura, sobre uma superfície horizontal. Sendo as massas específicas do mercúrio e da água, respectivamente, d = 13,6 g/cm3\ne d = 1,0 g/cm H 3 g , analise o de- h\na\nsenho do sifão e calcule a altura máxima h em que o sifão\npode operar, para drenar água\nde um reservatório. Explique o\nraciocínio. Adote g = 9,8 m/s2.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8186,9 +7983,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 288",
     "text": "Um adestrador quer saber o peso de um\nelefante. Utilizando uma prensa hidráulica, consegue equilibrar o elefante sobre um pistão de\n2 000 cm2 de área, exercendo uma força vertical F",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8305,11 +8100,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "o volume, em litros, do bloco A que se encontrava fora da água antes do corpo B ser colocado sobre ele",
       "a massa m do corpo B",
-      "o empuxo E (em newtons) da água sobre o conjunto (bloco A + corpo"
+      "o empuxo E (em newtons) da água sobre o conjunto (bloco A + corpo",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 50,
@@ -8334,11 +8131,12 @@ export const simuladaoQuestions: Question[] = [
       "X e Z",
       "X e Y",
       "Y e Z",
-      "Y e X"
+      "Y e X",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 50,
@@ -8363,11 +8161,12 @@ export const simuladaoQuestions: Question[] = [
       "não flutuará",
       "ficará parcialmente submerso",
       "afundará com a velocidade constante",
-      "afundará com a velocidade variável"
+      "afundará com a velocidade variável",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 50,
@@ -8418,9 +8217,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 296",
     "text": "Num dia em que a temperatura ambiente é de 14,5 °C, ao se submergir totalmente um\ncubo maciço de uma liga metálica com 450 g em\nágua pura (ohm = 1,0 g/cm3), verifica-se um desloH O\n2",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8506,11 +8303,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma esfera de isopor de volume 400 cm3\ne massa 120 g flutua em água,\nde densidade\n1,0 g/cm3. Adote g = 10 m/s2\nAnalise as afirmações a respeito da situação descrita acima.",
     "options": [
       "A densidade do isopor é de 3,3 g/cm3",
-      "O volume do isopor imerso na água corresponde a 70% do volume total"
+      "O volume do isopor imerso na água corresponde a 70% do volume total",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 51,
@@ -8535,11 +8335,12 @@ export const simuladaoQuestions: Question[] = [
       "4",
       "2",
       "1",
-      "2 4"
+      "2 4",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 51,
@@ -8590,9 +8391,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unitau-SP - problema 302",
     "text": "A figura mostra um corpo de massa m pendurado na extremidade de uma mola. Quando solto vagarosamente no ar, a máxima deformação da mola é h. Quando solto, nas mesmas condições, completamente\nimerso num líquido de\nmassaespecífica d, a máxima deformação da\nh\nmola é . h\n2 2\nDetermine o volume do h\ncorpo, considerando a\nmassa específica do ar\nigual a d .\n0",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8676,9 +8475,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UnB-DF - problema 305",
     "text": "A camada mais externa da Terra, denominada crosta, não possui resistência suficiente\npara suportar o peso de grandes cadeias de montanhas. Segundo uma das teorias atualmente aceitas,\npara que as cadeias de montanhas mantenham-se\nem equilíbrio, é necessário que possuam raízes profundas, como ilustrado no lado esquerdo da figura\nabaixo, para flutuar sobre o manto mais denso, assim como os icebergs flutuam nos oceanos. Para",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8704,11 +8501,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um cilindro de altura h, imerso totalmente num líquido, é puxado lentamente para\ncima, com velocidade constante, por meio de um fio\n(figura 1), até emergir do líquido. A figura 2 mostra o\ngráfico da força de tração T no fio em função da distância y, medida a partir do fundo do recipiente até a\nbase do cilindro, como mostra a figura 1. São desprezíveis a força devida à tensão superficial do líquido e\no empuxo exercido pelo ar sobre o cilindro.\nT (N)\nar T\n1,8\nlíquido\n1,6\nh\n1,4\ny\n1,2\n0 10 20 30 40 50 y (cm)\nfigura 1 figura 2\nConsiderando a altura do nível do líquido independente do movimento do cilindro e a aceleração da\ngravidade igual a 10 m/s2, determine",
     "options": [
       "a altura h do cilindro e o empuxo E do líquido sobre ele enquanto está totalmente imerso",
-      "a massa específica (densidade) ohm do líquido, em kg/m3, sabendo que a seção transversal do cilindro tem área de 2,5 cm2"
+      "a massa específica (densidade) ohm do líquido, em kg/m3, sabendo que a seção transversal do cilindro tem área de 2,5 cm2",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 52,
@@ -8729,9 +8529,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 307 de Hidrodinâmica",
     "text": "Por um tubo de 10 cm de diâmetro interno passam 80 - de água em 4 s. Qual a velocidade de escoamento da água?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8755,9 +8553,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 308 de Hidrodinâmica",
     "text": "Por um tubo de 0,4 m de diâmetro passam\n200 - de água por segundo. O tubo sofre um\nestreitamento e passa a ter 0,3 m de diâmetro. Determine a velocidade da água nas\nágua\nduas partes do\ntubo. Considere\npi = 3.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8781,9 +8577,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 309 de Hidrodinâmica",
     "text": "Um tubo A tem 10 cm de diâmetro. Qual o diâmetro de um tubo B para que a velocidade do fluido\nseja o dobro da velocidade do fluido no tubo A?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8807,9 +8601,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 310 de Hidrodinâmica",
     "text": "Dois manômetros, A e B, são colocados num\ntubo horizontal, de seções variáveis, por onde circula água à velocidade de 1,2 m/s e 1,5 m/s, respectivamente.\nO manômetro colocado em A registra 24 N/\nA\ncm2. Calcule a pressão B\nregistrada pelo manômetro em B.\n(Dado: d = 1 g/cm3.)\nágua",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8832,12 +8624,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrodinâmica",
     "level": "Médio",
     "title": "UFPA - problema 311",
-    "text": "Em 5 minutos, um carro-tanque descarrega 5 000 - de gasolina, através de um mangote cuja\nseção transversal tem área igual a 0,00267 m2. (Vide\nfigura.) Pergunta-se:",
-    "options": [
-      "Qual a vazão volumétrica média desse escoamento, em litros por segundo?",
-      "Considerando os dados indicados na figura e g = 10 m/s2, qual a vazão volumétrica, em litros por segundo, no início do processo de descarga do combustível?",
-      "O valor obtido no item b deve ser maior, menor ou igual ao do item a? ---3 m"
-    ],
+    "text": "Em 5 minutos, um carro-tanque descarrega 5 000 - de gasolina, através de um mangote cuja\nseção transversal tem área igual a 0,00267 m2. (Vide\nfigura.) Pergunta-se:\na) Qual a vazão volumétrica média desse escoamento, em litros por segundo?\nb) Considerando os dados indicados na figura e g = 10 m/s2, qual a vazão volumétrica, em litros por segundo, no início do processo de descarga do combustível?\nc) O valor obtido no item b deve ser maior, menor ou igual ao do item a? ---3 m",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8860,11 +8648,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrodinâmica",
     "level": "Médio",
     "title": "Problema 312 de Hidrodinâmica",
-    "text": "O tubo da figura tem 50 cm de diâmetro na\nseção A e 40 cm na seção B. A pressão em A é\n$2 \\times 10^{5}$ N/m2.\nv\nB\nv B\nA 3 m\nA\nO óleo transmitido por este tubo tem massa específica igual a 0,8 g/cm3 e sua vazão é de 70 -/s. Considere pi = 3,14.",
-    "options": [
-      "Calcule v e v . A B",
-      "Calcule a pressão no ponto B"
-    ],
+    "text": "O tubo da figura tem 50 cm de diâmetro na\nseção A e 40 cm na seção B. A pressão em A é\n$2 \\times 10^{5}$ N/m2.\nv\nB\nv B\nA 3 m\nA\nO óleo transmitido por este tubo tem massa específica igual a 0,8 g/cm3 e sua vazão é de 70 -/s. Considere pi = 3,14.\na) Calcule v e v . A B\nb) Calcule a pressão no ponto B",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8888,9 +8673,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 313 de Hidrodinâmica",
     "text": "A figura mostra a água contida num reservatório de grande seção transversal. Cinco metros abaixo da superfície livre existe um pequeno orifício de\nárea igual a 3 cm2. Admitindo g = 10 m/s2, calcule\na vazão através desse orifício, em litros por segundo.\n5 m",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8921,9 +8704,9 @@ export const simuladaoQuestions: Question[] = [
       "H 2 8",
       "H 4 16 1 7"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 53,
@@ -8944,9 +8727,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Uniube-MG - problema 315",
     "text": "No gráfico está representada a relação entre a escala termométrica Celsius (t ) e uma\nc\nescala X (t ). Qual é a relação de t em função de t ?\nx c x\nt\nx\n(°X)\n80\n20\n0 100 t\nc\n(°C)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -8970,9 +8751,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 316 de Termologia",
     "text": "Um corpo está numa temperatura que, em ºC,\ntem a metade do valor medido em ºF. Determine\nessa temperatura na escala Fahrenheit.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -9210,11 +8989,12 @@ export const simuladaoQuestions: Question[] = [
       "$t = ⎜ ⎟ t + 5$",
       "$t = E$",
       "$t = t - 10 E ⎝ 2 ⎠ G G E (2t + 50)$",
-      "$t = 2t - 5 G 3 G E$"
+      "$t = 2t - 5 G 3 G E$",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 55,
@@ -9358,11 +9138,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "a folga irá aumentar, pois o pino ao ser aquecido irá contrair-se",
       "a folga diminuirá, pois ao aquecermos a chapa a área do orifício diminui",
-      "a folga diminuirá, pois o pino se dilata muito mais que o orifício"
+      "a folga diminuirá, pois o pino se dilata muito mais que o orifício",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 55,
@@ -9566,11 +9348,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "A área do orifício sofre um aumento de aproximadamente 280 mm2",
       "Embora a chapa de aço aumente de tamanho, o orifício permanece com seu tamanho inalterado",
-      "O diâmetro do orifício sofre um aumento linear de aproximadamente 4,4 mm"
+      "O diâmetro do orifício sofre um aumento linear de aproximadamente 4,4 mm",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 56,
@@ -9625,11 +9409,12 @@ export const simuladaoQuestions: Question[] = [
       "80",
       "160",
       "375",
-      "625"
+      "625",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 57,
@@ -9680,9 +9465,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 340",
     "text": "No estudo dos materiais utilizados para a restauração de dentes, os cientistas pesquisam\nentre outras características o coeficiente de dilatação térmica. Se utilizarmos um material de coeficien-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -9708,11 +9491,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Duas esferas de cobre, uma oca e outra maciça, possuem raios iguais. Quando submetidas à mesma elevação de temperatura, a dilatação\nda esfera oca, comparada com a da maciça, é:\n1 4",
     "options": [
       "a mesma 4",
-      "n.r.a. 3 3 3"
+      "n.r.a. 3 3 3",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 57,
@@ -9765,11 +9551,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A dilatação de um corpo, ocorrida\npor causa do aumento de temperatura a que foi submetido, pode ser estudada analiticamente. Se esse\ncorpo, de massa invariável e sempre no estado sólido, inicialmente com temperatura t , for aquecido até\n0\natingir a temperatura 2t , sofrerá uma dilatação\n0\nvolumétrica DeltaV. Conseqüentemente, sua densidade:",
     "options": [
       "passará a ser o dobro da inicial",
-      "passará a ser a metade da inicial"
+      "passará a ser a metade da inicial",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 57,
@@ -9970,9 +9759,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unifor-CE - problema 350",
     "text": "Um recipiente de vidro de capacidade 500 cm3 contém 200 cm3 de mercúrio, a 0 °C.\nVerifica-se que, em qualquer temperatura, o volume da parte vazia é sempre o mesmo. Nessas condições, sendo beta o coeficiente de dilatação volumétrica\ndo mercúrio, o coeficiente de dilatação linear do vidro vale:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -9996,9 +9783,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 351",
     "text": "Dois termômetros de vidro idênticos,\num contendo mercúrio M e outro água A, foram calibrados entre 0 °C e 37 °C, obtendo-se as curvas M e\nA, da altura da coluna do líquido em função da temperatura. A dilatação do vidro pode ser desprezada.\nh (mm)\n70\n60",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10052,9 +9837,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 353",
     "text": "O gráfico representa a temperatura em\nfunção do tempo para 1,0 kg de um líquido não volátil, inicialmente a 20 °C. A taxa de aquecimento foi",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10168,9 +9951,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 357",
     "text": "Uma barra de alumínio, inicialmente a\n20 °C, tem, nessa temperatura, uma densidade linear de massa igual a $2,8 \\times 10^{-3}$ g/mm. A barra é\naquecida, sofrendo uma variação de comprimento\nde 3 mm. Sabe-se que o alumínio tem coeficiente",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10194,9 +9975,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPel-RS - problema 358",
     "text": "No nordeste do Brasil, as condições\nde insolação favorecem o uso do fogão solar, cujo\nfuncionamento é baseado na concentração de energia por meio de espelhos. A água absorve $2 \\times 10^{4}$\ncalorias por minuto quando aquecida num determinado tipo de fogão solar. Determine o tempo necessário para aquecer 4 kg de água de 30 °C a 80 °C.\nConsidere o calor específico da água a 1 cal/g °C.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10227,9 +10006,9 @@ export const simuladaoQuestions: Question[] = [
       "360 s",
       "300 s"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 60,
@@ -10252,11 +10031,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma barra de chocolate de 100 g\npode fornecer ao nosso organismo cerca de 470 kcal.",
     "options": [
       "Se essa quantidade de calor fosse transferida à água a 0 °C, na fase líquida, que massa de água poderia ser levada a 100 °C?",
-      "Se uma pessoa de massa 80 kg quisesse consumir essa energia subindo uma escadaria cujos degraus têm 25 cm de altura, quantos degraus ela deveria subir? Dados: calor específico da água = 1 cal/g °C; 1 cal = 4,2 J e g = 10 m/s2"
+      "Se uma pessoa de massa 80 kg quisesse consumir essa energia subindo uma escadaria cujos degraus têm 25 cm de altura, quantos degraus ela deveria subir? Dados: calor específico da água = 1 cal/g °C; 1 cal = 4,2 J e g = 10 m/s2",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 60,
@@ -10307,9 +10089,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UnB - problema 362",
     "text": "Um carro com massa de uma tonelada,\ndesenvolvendo uma velocidade de 72,0 km/h, freia",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10334,11 +10114,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 363",
     "text": "A garota possui um aquário de 60 ,, com\npeixes tropicais de água doce, muito sensíveis a baixas temperaturas. Para mantê-los na temperatura\nideal de 23 °C, utiliza um aquecedor com termostato.\nTendo observado o funcionamento desse tipo de\naquário, ao longo de um ano, ela constata uma\nmáxima diminuição de temperatura de 1,5 °C por\nhora. Sabendo-se que alguns peixes não sobrevivem\nmais de 5 horas em temperaturas inferiores a 23 °C\ne que na sua cidade a temperatura mínima pode\nchegar a 8 °C, é CORRETO afirmar: (Dado: 1 cal = 4 J)\n01. A potência mínima do aquecedor deverá ser",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 60,
@@ -10359,9 +10143,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unitau-SP - problema 364",
     "text": "Uma garota ingeriu, durante uma\nrefeição, $1,0 \\times 10^{3}$ calorias em alimentos, que corresponde a $1,0 \\times 10^{6}$ calorias das que normalmente se\nusa em Física. A fim de “eliminar” essas calorias, a\nestudante resolveu praticar exercícios e, para tanto,\nse propôs a levantar várias vezes um corpo de massa\n50 kg até uma altura de 2,0 m e depois soltá-lo.\nQual o número de vezes que o exercício deve ser\nrepetido até que sejam “queimadas” todas as calorias ingeridas?\nConsidere: 1 cal = 4,18 J; aceleração da gravidade:\ng = 10 m/s2.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10422,9 +10204,9 @@ export const simuladaoQuestions: Question[] = [
       "a água ferve na mesma temperatura de 100 °C, independente da pressão atmosférica",
       "a água não consegue ferver nessa altitude"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 61,
@@ -10448,11 +10230,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "apenas I está correta",
       "apenas II está correta",
-      "”, três estudantes, I, II e III, forneceram as explicações seguintes: III – Se não ocorrer mudança de estado, a transferência de 3 joules de energia térmica para 1 grama dessa substância provoca elevação de 1 grau Celsius na sua temperatura. III – Qualquer massa em gramas de um corpo constituído com essa substância necessita de 3 joules de energia térmica para que sua temperatura se eleve de 1 grau Celsius. III – Se não ocorrer mudança de estado, a transferência de 1 joule de energia térmica para 3 gramas dessa substância provoca elevação de 1 grau Celsius na sua temperatura. Dentre as explicações apresentadas:"
+      "”, três estudantes, I, II e III, forneceram as explicações seguintes: III – Se não ocorrer mudança de estado, a transferência de 3 joules de energia térmica para 1 grama dessa substância provoca elevação de 1 grau Celsius na sua temperatura. III – Qualquer massa em gramas de um corpo constituído com essa substância necessita de 3 joules de energia térmica para que sua temperatura se eleve de 1 grau Celsius. III – Se não ocorrer mudança de estado, a transferência de 1 joule de energia térmica para 3 gramas dessa substância provoca elevação de 1 grau Celsius na sua temperatura. Dentre as explicações apresentadas:",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 61,
@@ -10502,11 +10286,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFPl-RS - problema 369",
-    "text": "Uma barra de alumínio, de massa igual\na 100 g, tem comprimento de 50,00 cm e encontrase à temperatura de 20 °C. A partir dessa condição\ninicial, a barra é aquecida. Considerando a situação\nproposta, responda às questões abaixo.",
-    "options": [
-      "Qual será a temperatura da barra, quando seu comprimento se tornar igual a 50,12 cm?",
-      "Que quantidade de calor deve ser fornecida a essa barra, a partir de sua condição inicial, para conseguir derretê-la completamente, sob pressão normal? São dados, para o alumínio, os seguintes valores: coeficiente de dilatação linear = $24 \\times 10^{-6}$ °C-1; calor específico = 0,22 cal/g x °C; calor latente de fusão = 95 cal/g; temperatura de fusão = 660 °C"
-    ],
+    "text": "Uma barra de alumínio, de massa igual\na 100 g, tem comprimento de 50,00 cm e encontrase à temperatura de 20 °C. A partir dessa condição\ninicial, a barra é aquecida. Considerando a situação\nproposta, responda às questões abaixo.\na) Qual será a temperatura da barra, quando seu comprimento se tornar igual a 50,12 cm?\nb) Que quantidade de calor deve ser fornecida a essa barra, a partir de sua condição inicial, para conseguir derretê-la completamente, sob pressão normal? São dados, para o alumínio, os seguintes valores: coeficiente de dilatação linear = $24 \\times 10^{-6}$ °C-1; calor específico = 0,22 cal/g x °C; calor latente de fusão = 95 cal/g; temperatura de fusão = 660 °C",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10534,11 +10315,12 @@ export const simuladaoQuestions: Question[] = [
       "o gelo irá transferir frio para a água",
       "a água irá transferir calor para o gelo",
       "o gelo irá transferir frio para o meio ambiente",
-      "a água irá transferir calor para o meio ambiente"
+      "a água irá transferir calor para o meio ambiente",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 61,
@@ -10559,9 +10341,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UNEB-BA - problema 371",
     "text": "Um bloco de gelo de 200 g encontra-se a -20 °C. Se o calor específico do gelo é\n0,5 cal/g °C, o calor latente de fusão do gelo é\n80 cal/g e o calor específico da água é 1 cal/g °C, a",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10618,11 +10398,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "Em que intervalo de tempo ocorre a fusão?",
       "Em que intervalo de tempo ocorre a vaporização?",
-      "Considerando o calor específico do gelo igual a 0,55 cal/g °C e o calor latente de fusão igual a 80 cal/g, qual é a quantidade de calor absorvida pelo sistema, do instante inicial ao instante t ? 2"
+      "Considerando o calor específico do gelo igual a 0,55 cal/g °C e o calor latente de fusão igual a 80 cal/g, qual é a quantidade de calor absorvida pelo sistema, do instante inicial ao instante t ? 2",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 62,
@@ -10643,9 +10425,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 374",
     "text": "Uma menina deseja fazer um chá de camomila, mas só possui 200 g de gelo a 0 °C e um forno\nde microondas cuja potência máxima é 800 W. Considere que a menina está no nível do mar, o calor\nlatente de fusão do gelo é 80 cal/g, o calor específico da água é 1 cal/g °C e que 1 cal vale aproximadamente 4 joules.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10699,9 +10479,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ITA-SP - problema 376",
     "text": "Um vaporizador contínuo possui um bico\npelo qual entra água a 20 °C, de tal maneira que o\n)mta(\noãsserP\nlíquido\nvapor\nTemperatura (°C)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10724,12 +10502,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFGO - problema 377",
-    "text": "Uma nuvem eletrizada se descarrega através de um pára-raio de cobre. O fenômeno dura 10-4\nsegundos e funde cerca de 500 g de cobre, inicialmente a 30 °C.",
-    "options": [
-      "Considerando a temperatura de fusão do cobre igual a 1 100 °C, o calor específico médio do cobre igual a 0,080 cal/g °C, o calor latente de fusão igual a 43 cal/g e que 1 cal = 4,2 J, qual a energia em joules desprendida para aquecer e fundir esta massa de cobre?",
-      "Qual a potência média da descarga?",
-      "Quantas lâmpadas de 100 W poderiam ser acendidas, com luminosidade total, com esta energia desprendida?"
-    ],
+    "text": "Uma nuvem eletrizada se descarrega através de um pára-raio de cobre. O fenômeno dura 10-4\nsegundos e funde cerca de 500 g de cobre, inicialmente a 30 °C.\na) Considerando a temperatura de fusão do cobre igual a 1 100 °C, o calor específico médio do cobre igual a 0,080 cal/g °C, o calor latente de fusão igual a 43 cal/g e que 1 cal = 4,2 J, qual a energia em joules desprendida para aquecer e fundir esta massa de cobre?\nb) Qual a potência média da descarga?\nc) Quantas lâmpadas de 100 W poderiam ser acendidas, com luminosidade total, com esta energia desprendida?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10783,9 +10557,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UnB-DF - problema 379",
     "text": "Em um laboratório, um estudante misturou uma certa massa de água, a 30 °C, com igual\nquantidade de gelo, a -40 °C. Determine, em graus\nCelsius, a temperatura de equilíbrio da mistura obtida pelo estudante. Considere os dados: calor latente de fusão do gelo = 80 cal/g; calor específico do\ngelo = 0,5 cal/g °C; e calor específico da água =\n1,0 cal/g °C.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10809,9 +10581,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 380",
     "text": "Dois corpos A e B, termicamente isolados\ndo resto do ambiente e inicialmente a diferentes temperaturas t e t , respectivamente, são colocados em\nA B\ncontato até que atinjam o equilíbrio térmico à tem-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10834,12 +10604,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFJF-MG - problema 381",
-    "text": "Um corpo, de massa 10 kg e calor\nespecífico 0,60 cal/g °C, se encontra à temperatura\nde 40 °C, no interior de um recipiente termicamente isolado. Para resfriá-lo, introduzimos no recipiente uma certa massa de água (calor específico\n1,00 cal/g °",
-    "options": [
-      "Qual a massa de água que deve ser usada para que a temperatura de equilíbrio seja de 37 °C?",
-      "Se a água estivesse inicialmente a 20 °C, qual seria a massa necessária?",
-      "Compare as respostas dos itens a e b e interprete seus resultados"
-    ],
+    "text": "Um corpo, de massa 10 kg e calor\nespecífico 0,60 cal/g °C, se encontra à temperatura\nde 40 °C, no interior de um recipiente termicamente isolado. Para resfriá-lo, introduzimos no recipiente uma certa massa de água (calor específico\n1,00 cal/g °\na) Qual a massa de água que deve ser usada para que a temperatura de equilíbrio seja de 37 °C?\nb) Se a água estivesse inicialmente a 20 °C, qual seria a massa necessária?\nc) Compare as respostas dos itens a e b e interprete seus resultados",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10893,9 +10659,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 383",
     "text": "Os cinco corpos, apresentados na tabela, estavam à temperatura ambiente de 15 °C\nquando foram, simultaneamente, colocados num\nrecipiente que continha água a 60 °C.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -10919,9 +10683,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSC - problema 384",
     "text": "Um bloco de gelo de 200 g está a uma\ntemperatura de -10 °C. Ele é colocado num calorímetro, de capacidade térmica desprezível, contendo\n400 g de água, cuja temperatura é de 12,5 °C. Sabendo que c = 1 cal/g °C, c = 0,5 cal/g °C,\nágua gelo\nL = 80 cal/g, calcule a massa do gelo, em gramas, que\nf\né fundido até o sistema atingir o equilíbrio térmico.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11125,9 +10887,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 391",
     "text": "Um calorímetro de capacidade térmica\ndesprezível tem uma de suas paredes inclinada como\nmostra a figura.\nposição em que\nfoi abandonado\n$1,68 \\times 10^{-1}$ m posição em\nque pára\nUm bloco de gelo, a 0 °C, é abandonado a\n$1,68 \\times 10^{-1}$ m de altura e desliza até atingir a base\ndo calorímetro, quando pára.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11150,11 +10910,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFU-MG - problema 392",
-    "text": "A figura a esquematiza uma repetição das famosas experiências de Joule (1818-1889).\nUm corpo de 2 kg de massa, conectado a um calorímetro contendo 400 g de água a uma temperatura\ninicial de 298 K, cai de uma altura de 5 m. Este procedimento foi repetido n vezes, até que a temperatura do conjunto água mais calorímetro atingisse\n298,4 K, conforme mostra a figura b. Considere que\napenas 60% da energia mecânica total liberada nas n quedas\ndo corpo é utilizada\npara aquecer o conjunto (calorímetro\nmais água) e adote h = 5 m\ng = 10 m/s2.\nfigura a\nT (K)\nágua calorímetro\n298,4\n298,0\n0 320 640 Q (Joule)\nfigura b",
-    "options": [
-      "Calcule a capacidade térmica do calorímetro, em J/°C",
-      "Determine n. (UFPA) Esta explicação se refere aos exercícios 79 e 80. A figura representa o diagrama de fase de uma substância simples. p ponto crítico A B ponto tríplice 0 t"
-    ],
+    "text": "A figura a esquematiza uma repetição das famosas experiências de Joule (1818-1889).\nUm corpo de 2 kg de massa, conectado a um calorímetro contendo 400 g de água a uma temperatura\ninicial de 298 K, cai de uma altura de 5 m. Este procedimento foi repetido n vezes, até que a temperatura do conjunto água mais calorímetro atingisse\n298,4 K, conforme mostra a figura b. Considere que\napenas 60% da energia mecânica total liberada nas n quedas\ndo corpo é utilizada\npara aquecer o conjunto (calorímetro\nmais água) e adote h = 5 m\ng = 10 m/s2.\nfigura a\nT (K)\nágua calorímetro\n298,4\n298,0\n0 320 640 Q (Joule)\nfigura b\na) Calcule a capacidade térmica do calorímetro, em J/°C\nb) Determine n. (UFPA) Esta explicação se refere aos exercícios 79 e 80. A figura representa o diagrama de fase de uma substância simples. p ponto crítico A B ponto tríplice 0 t",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11269,11 +11026,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "F.M.ABC-SP - problema 396",
     "text": "O gráfico representa o diagrama\nde fases do “gelo seco”. PT e PC representam, respectivamente, ponto triplo e ponto crítico da substância. Analise este diagrama e assinale a alternativa correta.\np (atm)\nPC",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 65,
@@ -11324,9 +11085,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UA-AM - problema 398",
     "text": "A sala de estudo será refrigerada\nde modo a manter a temperatura interna em 23 ºC.\nConsidere que a temperatura externa atinge um\nmáximo de 33 ºC. Calcule o fluxo de calor transferido, por condução, através das paredes, teto e piso\nda sala e indique, dentre os valores apresentados na\ntabela abaixo, a potência mínima que um aparelho\nde ar-condicionado deve possuir para satisfazer as\ncondições desejadas.\nDados: Condutibilidade térmica média das paredes,\nteto e piso: k = 2 x 10–4 kcal (s x m x ºC)–1; espessura\nmédia das paredes, teto e piso e = 10 cm; áreas das\nparedes, teto e piso A = 50 m2; desprezar as trocas\nde calor por convecção e irradiação.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11380,9 +11139,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 400",
     "text": "Num ambiente, os objetos componentes estão todos em equilíbrio térmico; ao tocarmos\na mão numa mesa de madeira e numa travessa de\nalumínio, temos então sensações térmicas diferentes. Por que isso ocorre?\nSe aquecermos uma das extremidades de duas barras idênticas, uma de madeira e outra de alumínio,\nambas com uma bola de cera presa na extremidade\noposta, em qual das barras a cera derreterá antes?\nHá relação entre esse fato e a situação inicial?\nDados: condutibilidade térmica do Al = 0,58 cal/s x\ncm x °C; condutibilidade térmica da madeira: 0,0005\ncal/s x cm x °C.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11406,9 +11163,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 401",
     "text": "Numa indústria têxtil, desenvolveuse uma pesquisa com o objetivo de produzir um novo\ntecido com boas condições de isolamento para a condução térmica. Obteve-se, assim, um material adequado para a produção de cobertores de pequena espessura (uniforme). Ao se estabelecer, em regime estacionário, uma diferença de temperatura de 40 °C entre\nas faces opostas do cobertor, o fluxo de calor por con-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11462,9 +11217,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPel-RS - problema 403",
     "text": "Uma pessoa, ao comprar uma geladeira e ler as instruções de uso, encontrou as seguintes recomendações:\n1ª-) Degelar semanalmente o refrigerador, de modo\na evitar o acúmulo de gelo no congelador.\n2ª-) Não forrar as prateleiras com chapas de papelão\nou outro material.\n3ª-) Não colocar roupas para secar atrás da geladeira.\nAnalise, fisicamente, cada uma das recomendações,\ndizendo se os fabricantes têm ou não razão.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11518,9 +11271,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFJF-MG - problema 405",
     "text": "Um mineiro vai pela primeira vez à\npraia no Rio de Janeiro em fevereiro. Depois de passar o dia todo na praia do Flamengo e deixar o carro\ntotalmente fechado estacionado ao Sol, ele nota, ao\nvoltar, que a temperatura dentro do carro está mui-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11548,11 +11299,12 @@ export const simuladaoQuestions: Question[] = [
       "Que exigências a condutividade térmica, o calor específico e o coeficiente de dilatação de um material devem satisfazer para que possam ser utilizados na confecção de utensílios de cozinha?",
       "Se você puser a mão dentro de um forno quente para tirar uma assadeira, queimará os dedos ao tocar nela. No entanto, o ar dentro do forno está à mesma temperatura da assadeira, mas não queima seus dedos. Explique por que isso ocorre",
       "Em caso de febre alta, os médicos recomendam envolver o doente com uma toalha úmida. Explique em que fundamento físico os médicos se baseiam",
-      "Como o ser humano mantém sua temperatura corporal a 36,5 °C, independentemente da temperatura ambiente?"
+      "Como o ser humano mantém sua temperatura corporal a 36,5 °C, independentemente da temperatura ambiente?",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 67,
@@ -11603,9 +11355,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 408",
     "text": "São propriedades de qualquer substância no estado gasoso:\nIII. Ocupar toda a capacidade do recipiente que a\ncontém.\nIII. Apresentar densidade bastante inferior à do líquido obtido pela sua condensação.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11662,11 +11412,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "540B 60",
       "25c) 40V A A",
-      "60e) 3600 360 540 T (k)"
+      "60e) 3600 360 540 T (k)",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 68,
@@ -11694,9 +11446,9 @@ export const simuladaoQuestions: Question[] = [
       "4,5",
       "20"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 68,
@@ -11777,9 +11529,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRGS - problema 414",
     "text": "Os pontos A, B e C do gráfico, que\nrepresenta o volu- V\nme (V) como fun4V\n0\nção da temperaB",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -11837,11 +11587,12 @@ export const simuladaoQuestions: Question[] = [
       "1,5",
       "2,0",
       "2,5",
-      "3,0"
+      "3,0",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 68,
@@ -11982,9 +11733,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 421",
     "text": "Uma massa de certo gás ideal, inicialmente nas CNTP, está contida num recipiente\nprovido com uma válvula de segurança. Devido ao",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12038,9 +11787,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFG - problema 423",
     "text": "Desde os primórdios dos tempos o homem procura entender os fenômenos relacionados\nà temperatura e ao calor. Na busca desse entendimento originou-se a Termologia, segundo a qual é\ncorreto afirmar que:\n(01) o vácuo existente entre as paredes de uma garrafa térmica evita a perda de calor por radiação\n(02) sendo o calor latente de fusão do gelo 80 cal/g,\nisto significa que devemos fornecer 80 calorias\npara derreter cada grama de um pedaço de gelo\nque esteja a 0 °C\n(04) a água ferve a uma temperatura maior no pico\ndo monte Everest do que em Goiânia\n(08) se diminuirmos o volume de um gás isotermicamente, este sofrerá uma queda na sua pressão\n(16) uma lata de refrigerante aparenta estar mais\ngelada que uma garrafa que esteja à mesma\ntemperatura, devido à lata roubar calor de nossa\nmão mais rapidamente, ou seja, a lata possui\num coeficiente de condutibilidade térmica maior\nque o vidro\nDê como resposta a soma dos números que precedem as afirmativas corretas.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12064,9 +11811,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unifor-CE - problema 424",
     "text": "Um gás ideal sofre a transformação A → B → C indicada no diagrama.\nP (105 N/m2)\n5,0 A B\n4,0\n3,0\n2,0\n1,0 C\n0 1,0 2,0 3,0 4,0 5,0 V (m3)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12120,9 +11865,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UNI-RIO - problema 426",
     "text": "Um gás, inicialmente a 0 °C, sofre a\ntransformação A → B → C representada no diagrama p x V da figura.\np (atm)\nA\nC\n1,0 B",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12178,11 +11921,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um gás ideal sofre uma expansão\nadiabática. Então, o gás ______ energia na forma\nde calor com a vizinhança, e a sua temperatura final\né ______ inicial.\nAssinale a alternativa que completa, corretamente,\nas lacunas.",
     "options": [
       "não troca – menor que a",
-      "não troca – maior que a"
+      "não troca – maior que a",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 70,
@@ -12210,9 +11956,9 @@ export const simuladaoQuestions: Question[] = [
       "+2 100 J",
       "-2 100 J"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 70,
@@ -12263,9 +12009,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFCE - problema 431",
     "text": "Um gás sofre uma série de transformações com estado inicial A e estado final B, como\nmostra a figura. A energia interna do estado A é\nU = 1 000 J e a do estado B é U = 2 000 J.\nA B\nP (N/m2)\nB\n200 processo I\nprocesso II",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12289,9 +12033,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "IME - problema 432",
     "text": "Um cilindro contém oxigênio à pressão\nde 2 atmosferas e ocupa um volume de 3 litros à\ntemperatura de 300 K. O gás, cujo comportamento\né considerado ideal, executa um ciclo termodinâmico\natravés dos seguintes processos:\nProcesso 1 – 2: aquecimento à pressão constante\naté 500 K.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12315,9 +12057,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFBA - problema 433",
     "text": "Uma certa quantidade de gás ideal realiza o ciclo ABCDA, representado na figura:\nP (102 N/m2)\nA B\n4",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12372,11 +12112,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFJF-MG - problema 435",
     "text": "Assinale a alternativa que explica,\ncom base na termodinâmica, um ciclo do funcionamento de um refrigerador:",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 71,
@@ -12517,9 +12261,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 440",
     "text": "A um aluno foi dada a tarefa de medir\na altura do prédio da escola que freqüentava. O aluno, então, pensou em utilizar seus conhecimentos\nde ótica geométrica e mediu, em determinada hora\nda manhã, o comprimento das sombras do prédio e\na dele próprio projetadas na calçada (L e -, respectivamente). Facilmente chegou à conclusão de que a\naltura do prédio da escola era de cerca de 22,1 m.\nAs medidas por ele obtidas para as sombras foram\nL = 10,4 m e - = 0,8 m. Qual é a altura do aluno?\nH\nh\nL",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12603,9 +12345,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 443",
     "text": "Um estudante interessado em comparar a distância da Terra à Lua com a distância da",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12633,11 +12373,12 @@ export const simuladaoQuestions: Question[] = [
       "P",
       "P",
       "P",
-      "P P"
+      "P P",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 72,
@@ -12658,9 +12399,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ENEM - problema 445",
     "text": "A figura mostra um eclipse solar no\ninstante em que é fotografado em cinco diferentes\npontos do planeta.\nSol\nI\nII\nIII\nIV\nV\nTrês dessas fotografias estão reproduzidas abaixo.\nP\nP\nP",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -12774,9 +12513,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFV-MG - problema 449",
     "text": "Três feixes de luz, de mesma intensidade, podem ser vistos atravessando uma sala, como\nmostra a figura.\nO feixe 1 é vermelho, o 2\n2 é verde e o 3 é azul. Os\n1 3 três feixes se cruzam na\nposição A e atingem o anteparo nas regiões B, C e\nA\nD. As cores que podem ser\nvistas nas regiões A, B, C\nB C D e D, respectivamente, são:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13014,11 +12751,12 @@ export const simuladaoQuestions: Question[] = [
       "55 cm",
       "70 cm",
       "95 cm",
-      "110 cm 5 4 5 4 5 54 40 cm 15 cm"
+      "110 cm 5 4 5 4 5 54 40 cm 15 cm",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 74,
@@ -13041,11 +12779,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Quando você se aproxima de um espelho plano de grandes dimensões, preso a uma parede vertical, tem a impressão de que sua imagem se\naproxima do espelho e vai aumentando de tamanho.",
     "options": [
       "Isso realmente acontece? Justifique",
-      "Quais as características da imagem observada num espelho plano?"
+      "Quais as características da imagem observada num espelho plano?",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 74,
@@ -13066,9 +12807,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFCE - problema 459",
     "text": "A figura mostra uma sala quadrada,\nABCD, de 12 m de lado, com uma parede de 6 m de\ncomprimento, indo do ponto M (ponto médio de\nAB) até o ponto O (centro geométrico da sala). Um\nespelho plano deve ser colocado na parede DC, de\nmodo que uma pessoa situada em P (ponto médio\nde AM), possa ver o máximo possível do trecho de\nparede MB. Determine a largura mínima do espelho, não importando sua altura.\nD C\nO\nA P M B",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13122,9 +12861,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 461",
     "text": "Numa fábrica, um galpão tem o teto\nparcialmente rebaixado, criando um compartimento superior que é utilizado como depósito.\nPara ter acesso visual ao compartimento superior,\nconstrói-se um sistema ótico simples, com dois espelhos planos, de modo que uma pessoa no andar\nde baixo possa ver as imagens dos objetos guardados no depósito (como o objeto AB, por exemplo).",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13148,9 +12885,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Vunesp-SP - problema 462",
     "text": "As coordenadas (X; Y) das extremidades A e B do objeto AB mostrado na figura são\n(0; 0) e (2; 0), respectivamente.\ny (m)\n8",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13234,9 +12969,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 465 de Óptica Geométrica",
     "text": "Construa a imagem do quadrado ABCD indicado na figura, sabendo que o ponto C é o centro\nde curvatura do espelho.\nB A\nC D F V",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13262,11 +12995,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Dois espelhos distintos, A e B, estão\nfixos em uma mesma moldura, conforme a figura.\nUma vela acesa é colocada em frente e a uma mesma distância dos espelhos. Observa-se que a imagem, formada pelos espelhos, é maior que a vela no\nespelho B e menor no espelho A. A respeito desses\nespelhos, é CORRETO afirmar:\nA B",
     "options": [
       "Ambos os espelhos são convexos",
-      "O espelho A é convexo, e B é côncavo"
+      "O espelho A é convexo, e B é côncavo",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 75,
@@ -13317,9 +13053,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unicamp-SP - problema 468",
     "text": "Uma das primeiras aplicações militares da ótica ocorreu no século III a.C., quando\nSiracusa estava sitiada pelas forças navais romanas.\nNa véspera da batalha, Arquimedes ordenou que 60\nsoldados polissem seus escudos retangulares de\nbronze, medindo 0,5 m de largura por 1,0 m de altura. Quando o primeiro navio romano se encontrava a aproximadamente 30 m da praia para atacar, à",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13343,9 +13077,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRN - problema 469",
     "text": "Os espelhos retrovisores do lado direito\ndos veículos são, em geral, convexos (como os espelhos usados dentro de ônibus urbanos, ou mesmo em agências bancárias ou supermercados).\nO carro de Dona Beatriz tem um espelho retrovisor\nconvexo cujo raio de curvatura mede 5 m. Considere que esse carro está se movendo em uma rua\nretilínea, com velocidade constante, e que, atrás dele,\nvem um outro carro. No instante em que Dona Beatriz olha por aquele retrovisor, o carro de trás está a\n10 m de distância do espelho.\nSeja D a distância do objeto ao espelho (que é uma\no\ngrandeza positiva); D a distância da imagem ao esi\npelho (considerada positiva se a imagem for real e\nnegativa se a imagem for virtual) e r o raio de curvatura do espelho (considerado negativo, para espelhos convexos). A equação dos pontos conjugados\n1 1 2\né + = , e o aumento linear transversal,\nD",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13488,11 +13220,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "IME-RJ - problema 474",
-    "text": "a) Um observador, estando a 20 cm de distância de\num espelho esférico, vê sua imagem direita e ampliada três vezes. Qual é o tipo de espelho utilizado? Justifique.\nb) Suponha que raios solares incidam no espelho do\nitem a e que, quando refletidos, atinjam uma esfera\nde cobre de dimensões desprezíveis. Calcule a posição que esta deva ser colocada em relação ao espelho, para que seu aumento de temperatura seja\nmáximo. Calcule, ainda, a intensidade da força necessária para manter a esfera em repouso, nessa\nposição, uma vez que a esfera está ligada ao espelho através de uma mola distendida, cujo comprimento é de 17 cm quando não solicitada. Despreze\no atrito e suponha que a constante elástica da mola\nseja de 100 N/m.",
-    "options": [
-      "Um observador, estando a 20 cm de distância de um espelho esférico, vê sua imagem direita e ampliada três vezes. Qual é o tipo de espelho utilizado? Justifique",
-      "Suponha que raios solares incidam no espelho do item a e que, quando refletidos, atinjam uma esfera de cobre de dimensões desprezíveis. Calcule a posição que esta deva ser colocada em relação ao espelho, para que seu aumento de temperatura seja máximo. Calcule, ainda, a intensidade da força necessária para manter a esfera em repouso, nessa posição, uma vez que a esfera está ligada ao espelho através de uma mola distendida, cujo comprimento é de 17 cm quando não solicitada. Despreze o atrito e suponha que a constante elástica da mola seja de 100 N/m"
-    ],
+    "text": "a) Um observador, estando a 20 cm de distância de\num espelho esférico, vê sua imagem direita e ampliada três vezes. Qual é o tipo de espelho utilizado? Justifique.\nb) Suponha que raios solares incidam no espelho do\nitem a e que, quando refletidos, atinjam uma esfera\nde cobre de dimensões desprezíveis. Calcule a posição que esta deva ser colocada em relação ao espelho, para que seu aumento de temperatura seja\nmáximo. Calcule, ainda, a intensidade da força necessária para manter a esfera em repouso, nessa\nposição, uma vez que a esfera está ligada ao espelho através de uma mola distendida, cujo comprimento é de 17 cm quando não solicitada. Despreze\no atrito e suponha que a constante elástica da mola\nseja de 100 N/m.\na) Um observador, estando a 20 cm de distância de um espelho esférico, vê sua imagem direita e ampliada três vezes. Qual é o tipo de espelho utilizado? Justifique\nb) Suponha que raios solares incidam no espelho do item a e que, quando refletidos, atinjam uma esfera de cobre de dimensões desprezíveis. Calcule a posição que esta deva ser colocada em relação ao espelho, para que seu aumento de temperatura seja máximo. Calcule, ainda, a intensidade da força necessária para manter a esfera em repouso, nessa posição, uma vez que a esfera está ligada ao espelho através de uma mola distendida, cujo comprimento é de 17 cm quando não solicitada. Despreze o atrito e suponha que a constante elástica da mola seja de 100 N/m",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13576,9 +13305,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "FURRN - problema 477",
     "text": "Dispõe-se de uma cuba semicircular,\nque contém um líquido transparente, imersa no ar\n(n = 1). Um raio de luz 0° R\nmonocromática incidente\n(I) e o respectivo raio refratado (R) estão representa- 270° 90°\nlíquido\ndos na figura ao lado.\nI\n180°",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13662,9 +13389,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unifor-CE - problema 480",
     "text": "Um raio de luz monocromática incide na superfície de um líquido, dando origem aos",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13718,9 +13443,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 482",
     "text": "O apresentador anuncia o número do\nilusionista que, totalmente amarrado e imerso em um\ntanque transparente, cheio de água, escapará de\nmodo surpreendente. Durante esse número, o ilusionista vê, em um certo instante, um dos holofotes do\ncirco, que lhe parece estar a 53° acima da horizontal.\n53°\n⎧ sen 37° = cos 53° = 0,6\nDados: c ⎨\n⎩\nos 37° = sen 53° = 0,8",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13746,11 +13469,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Em dias chuvosos, podemos ver no\ncéu o fenômeno da dispersão da luz solar, formando o arco-íris. A figura abaixo mostra o que ocorre\ncom um raio de luz solar, ao atingir uma gota de\nágua. Representamos, para simplificar a figura, apenas os raios de luz vermelha e violeta, que limitam o\nespectro da luz branca.\nluz branca I\nConsiderando as\nII\ninformações acima, responda às\nseguintes perluz violeta\nIII guntas:\nluz vermelha",
     "options": [
       "Quais os fenômenos, mostrados acima, que ocorrem com o raio de luz vermelha nas posições I, II e III?",
-      "O índice de refração da água é maior para a luz violeta do que para a luz vermelha. Qual delas propaga-se, dentro da gota, com maior velocidade? Justifique sua resposta"
+      "O índice de refração da água é maior para a luz violeta do que para a luz vermelha. Qual delas propaga-se, dentro da gota, com maior velocidade? Justifique sua resposta",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 79,
@@ -13805,11 +13531,12 @@ export const simuladaoQuestions: Question[] = [
       "1",
       "2",
       "2 ar 90° 2 líquido",
-      "$3 i = L$"
+      "$3 i = L$",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 79,
@@ -13861,11 +13588,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFRJ - problema 487",
     "text": "Temos dificuldade em enxergar com nitidez debaixo da água porque os índices de refração\nda córnea e das demais estruturas do olho são muito\npróximos do índice de refração da água ( ⎛ ⎜n = 4 ⎞ ⎟).\n⎝ água 3 ⎠\nPor isso usamos máscaras de mergulho, o que interpõe uma pequena camada de ar (n = 1) entre a\nar\nágua e o olho. Um peixe está a uma distância de 2,0 m\nde um mergulhador. Suponha o vidro da máscara plano e de espessura desprezível.\nCalcule a que distância o mergulhador vê a imagem\ndo peixe. Lembre-se que para ângulos pequenos\nsen (",
     "options": [
-      "- tg ("
+      "- tg (",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 79,
@@ -13916,9 +13647,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 489",
     "text": "Um raio de luz I, no plano da folha,\nincide no ponto C do eixo de um semicilindro de\nplástico transparente, segundo um ângulo de 45°\ncom a normal OC à face plana. O raio emerge pela\nsuperfície cilíndrica segundo um ângulo de 30° com\na direção de OC. Um raio II incide perpendicularmente à superfície cilíndrica formando um ângulo +\ncom a direção OC e emerge com direção praticamente paralela à face plana. Podemos concluir que:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13942,9 +13671,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSM-RS - problema 490",
     "text": "Um raio luminoso sofre as refrações\nmostradas na figura, ao atravessar os meios com\níndices de refração n , n e n .\n1 2 3\nN N\n1 2\nn\n1 dioptro 1\nn\n2\ndioptro 2\nn",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -13967,11 +13694,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "VUNESP - problema 491",
-    "text": "Observe a tabela.\nSubstância Massa Índice de\nlíquida específica refração\n(ordem alfabética) (g/cm3) em relação ao ar\nágua 1,00 1,33\ndissulfeto de carbono 1,26 1,63\nVolumes iguais desses dois líquidos foram colocados cuidadosamente em um recipiente cilíndrico de\ngrande diâmetro, mantido em repouso sobre uma\nsuperfície horizontal, formando-se duas camadas\ndistintas, I e II, de mesma altura, conforme figura.\nar\nI\nII",
-    "options": [
-      "Qual dessas substâncias forma a camada I? Justifique sua resposta",
-      "Um raio de luz incide com ângulo i < 0° num ponto da superfície do líquido I e se refrata sucessivamente, nas duas superfícies de separação, atingindo o fundo do recipiente. Esboce qualitativamente a trajetória desse raio, desde o ar até o fundo do recipiente"
-    ],
+    "text": "Observe a tabela.\nSubstância Massa Índice de\nlíquida específica refração\n(ordem alfabética) (g/cm3) em relação ao ar\nágua 1,00 1,33\ndissulfeto de carbono 1,26 1,63\nVolumes iguais desses dois líquidos foram colocados cuidadosamente em um recipiente cilíndrico de\ngrande diâmetro, mantido em repouso sobre uma\nsuperfície horizontal, formando-se duas camadas\ndistintas, I e II, de mesma altura, conforme figura.\nar\nI\nII\na) Qual dessas substâncias forma a camada I? Justifique sua resposta\nb) Um raio de luz incide com ângulo i < 0° num ponto da superfície do líquido I e se refrata sucessivamente, nas duas superfícies de separação, atingindo o fundo do recipiente. Esboce qualitativamente a trajetória desse raio, desde o ar até o fundo do recipiente",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14055,9 +13779,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 494 de Óptica Geométrica",
     "text": "Um prisma imerso no ar deve ser usado para\nmudar a direção do feixe de luz incidente por 90°,\nde modo que a luz não é transmitida através da superfície BC. Qual o menor valor admissível para o\níndice de refração do prisma?\nA C\n45°\n90°\n45°\nB",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14141,9 +13863,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEPI - problema 497",
     "text": "Com relação às propriedades geométricas da propagação do raio luminoso através de lentes, são feitas as afirmações seguintes:\nIII – Todo raio de luz que atravessa a lente, passando\npelo seu centro óptico, não sofre desvio.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14234,9 +13954,9 @@ export const simuladaoQuestions: Question[] = [
       "uma lente convergente",
       "uma lente divergente"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 82,
@@ -14286,12 +14006,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "UFPel-RS - problema 502",
-    "text": "É comum as crianças, brincando com\numa lente, em dias de Sol, atearem fogo em papéis\nou em pedaços de madeira, ao concentrarem a luz\ndo Sol nesses materiais.\nConsiderando essa situação:",
-    "options": [
-      "diga qual o tipo de lente utilizada",
-      "represente, através de um esboço gráfico, onde se forma a imagem do Sol",
-      "dê as características dessa imagem"
-    ],
+    "text": "É comum as crianças, brincando com\numa lente, em dias de Sol, atearem fogo em papéis\nou em pedaços de madeira, ao concentrarem a luz\ndo Sol nesses materiais.\nConsiderando essa situação:\na) diga qual o tipo de lente utilizada\nb) represente, através de um esboço gráfico, onde se forma a imagem do Sol\nc) dê as características dessa imagem",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14315,9 +14031,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 503",
     "text": "Na figura, em escala, estão representados uma lente L delgada, divergente, com seus\nfocos F, e um espelho plano E, normal ao eixo da\nlente. Uma fina haste AB está colocada normal ao\neixo da lente. Um observador O, próximo ao eixo e\nà esquerda da lente, mas bastante afastado desta,\nobserva duas imagens da haste. A primeira, A B , é\n1 1",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14521,9 +14235,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFBA - problema 510",
     "text": "A imagem de uma estrela distante aparece a 10 cm de uma lente convergente. Determine\nem centímetros a que distância da lente está a imagem\nde um objeto localizado a 30 cm dessa mesma lente.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14547,9 +14259,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unicamp-SP - problema 511",
     "text": "Um sistema de lentes produz a\nimagem real de um objeto, conforme a figura. Calcule a distância focal e localize a posição de uma\nlente delgada que produza o mesmo efeito.\nobjeto\n4 cm\n100 cm\n1 cm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14573,9 +14283,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unifor-CE - problema 512",
     "text": "Uma pequena lâmpada fluorescente está acesa e posicionada perpendicularmente ao\neixo principal de uma lente delgada convergente. A\nimagem da lâmpada conjugada por essa lente tem",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14779,9 +14487,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 519",
     "text": "Um projetor de diapositivos (slides)\nusa uma lente convergente para produzir uma imagem na tela que se encontra a 5 m da lente. Um",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -14868,11 +14574,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "5",
       "10",
-      "20 5 3"
+      "20 5 3",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 84,
@@ -14952,11 +14660,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "UFRJ - problema 525",
-    "text": "Um escoteiro usa uma lupa para acender uma fogueira, concentrando os raios solares num\núnico ponto a 20 cm da lupa. Utilizando a mesma\nlupa, o escoteiro observa os detalhes da asa de uma\nborboleta ampliada quatro vezes.",
-    "options": [
-      "Qual é a distância focal da lente? Justifique sua resposta",
-      "Calcule a que distância da asa da borboleta o escoteiro está posicionando a lupa"
-    ],
+    "text": "Um escoteiro usa uma lupa para acender uma fogueira, concentrando os raios solares num\núnico ponto a 20 cm da lupa. Utilizando a mesma\nlupa, o escoteiro observa os detalhes da asa de uma\nborboleta ampliada quatro vezes.\na) Qual é a distância focal da lente? Justifique sua resposta\nb) Calcule a que distância da asa da borboleta o escoteiro está posicionando a lupa",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15163,11 +14868,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "circular e uniforme",
       "harmônico simples",
-      "retilíneo uniforme"
+      "retilíneo uniforme",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 85,
@@ -15225,9 +14932,9 @@ export const simuladaoQuestions: Question[] = [
       "5,7 m",
       "8,0 m"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 85,
@@ -15249,11 +14956,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFBA - problema 535",
     "text": "O gráfico representa as posições ocupadas, em função do tempo, por um móvel de massa igual a 1 kg, que oscila em MHS. Nessas condições, é correto afirmar:\nx (m)\n5\n0 2 4 6 8 t (s)\n-5\n(01) A função horária da elongação é\nx = 5 cos ⎛ pi 3pi ⎞ .\n⎜ t + ⎟\n⎝ 4 2 ⎠\n(02) A função horária da velocidade escalar instantânea é v = - 5pi sen ⎛ ⎜ pi t ⎞ ⎟ .\n4 ⎝ 4 ⎠\n(04) No instante 2 s, a velocidade escalar do móvel\né nula.\n(08) No instante 6 s, a aceleração escalar do móvel\n5pi2\né igual a m/s2.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 85,
@@ -15336,11 +15047,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um corpo de massa m, ligado a\numa mola de constante elástica k, está animado de\num movimento harmônico simples. Nos pontos em\nque ocorre a inversão no sentido do movimento:",
     "options": [
       "são nulas a velocidade e a aceleração",
-      "são nulas a velocidade e a energia potencial"
+      "são nulas a velocidade e a energia potencial",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 86,
@@ -15391,9 +15105,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 541",
     "text": "A partícula de massa m, presa à extremidade de uma mola, oscila num plano horizontal\nde atrito desprezível, em trajetória retilínea em torno do ponto de equilíbrio O. O movimento é harmônico simples, de amplitude x.\nm\n-x O +x\nConsidere as afirmações:\nI – O período do movimento independe de m.\nII – A energia mecânica do sistema, em qualquer\nponto da trajetória, é constante.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15447,9 +15159,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UNI-RIO - problema 543",
     "text": "Na figura, um sistema mecânico é\nformado por uma roda R, uma haste H e um êmbolo E, que desliza entre as guias G e G . As extremi1 2\ndades da haste H são articuladas em P e PDelta, o que\npermite que o movimento circular da roda R produza um movimento de vai-e-vem de PDelta, entre os pontos A e B, marcados no eixo x.\nP\nG",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15475,11 +15185,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A propagação de ondas envolve, necessariamente:",
     "options": [
       "transporte de matéria e energia",
-      "transformação de energia"
+      "transformação de energia",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 87,
@@ -15537,9 +15250,9 @@ export const simuladaoQuestions: Question[] = [
       "1,5 s após o instante fixado na figura",
       "3,0 s após o instante fixado na figura"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 87,
@@ -15560,9 +15273,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 547",
     "text": "Numa corda, uma fonte de ondas realiza um movimento vibratório com freqüência de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15616,9 +15327,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 549",
     "text": "O gráfico representa, num dado instante, a velocidade transversal dos pontos de uma\ncorda, na qual se propaga uma onda senoidal na\ndireção do eixo dos x.\nv (m/s)\n+2\n+1",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15703,11 +15412,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 552",
     "text": "A equação de uma onda senoidal propagando-se ao longo do eixo x é dada por\ny = 0,005 x cos ⎛ ⎜ pi x x - pi x t ⎞ ⎟ no sistema in⎝ 10 40 ⎠\nternacional de unidades. Assinale a(s) proposição(ões) verdadeira(s) e dê como resposta a soma\ndos números associados a essas proposições.\n(01) A amplitude da onda é de 0,005 m.\n(02) O comprimento de onda dessa onda é de 10 m.\n(04) O sentido de propagação da onda é o do eixo x\npositivo.\n(08) O período da onda é de 40 s.\n(16) A velocidade da onda é de 0,25 m/s.\n(32) A velocidade angular da onda é de (0,025pi) rd/s.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 88,
@@ -15728,9 +15441,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "FAFEOD-MG - problema 553",
     "text": "A ilustração representa uma antena transmissora de ondas de rádio em operação.\nAs linhas circulares correspondem ao corte das frentes esféricas irradiadas pela antena.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15791,9 +15502,9 @@ export const simuladaoQuestions: Question[] = [
       "$550 \\times 10^{3} m e 108 \\times 10^{6} m$",
       "$1,6 \\times 10^{14} m e 3,2 \\times 10^{16} m$"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 89,
@@ -15814,9 +15525,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFCE - problema 556",
     "text": "A figura mostra duas fotografias de um\nmesmo pulso que se propaga em uma corda de 15 m\nde comprimento e densidade uniforme, tensionada\nao longo da direção x. As fotografias foram tiradas\nem dois instantes de tempo, separados de 1,5 segundo. Durante esse intervalo de tempo o pulso\nsofreu uma reflexão na extremidade da corda que\nestá fixa na parede P.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15870,9 +15579,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 558",
     "text": "A figura mostra uma onda transversal periódica, que se propaga com velocidade\nv = 8 m/s em uma corda AB, cuja densidade linear\n1\né mu . Essa corda está ligada a uma outra, BC, cuja\n1\ndensidade é mu , sendo que a velocidade de propa2\ngação da onda nesta segunda corda é v = 10 m/s.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -15898,11 +15605,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma onda na superfície da água do\nmar desloca-se do mar para a praia. À medida que\ndiminui a profundidade da água, a onda:",
     "options": [
       "aumenta sua velocidade",
-      "mantém sua freqüência"
+      "mantém sua freqüência",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 89,
@@ -16103,9 +15813,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRN - problema 566",
     "text": "Duas ondas de mesma amplitude se propagam numa corda uniforme, em sentidos contrários, conforme a ilustração.\n(1)\n(2)\nNo instante em que o pulso 1 ficar superposto ao\npulso 2, a forma da corda será:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -16343,11 +16051,12 @@ export const simuladaoQuestions: Question[] = [
       "40 e 60 000 hertz",
       "25 e 40 000 hertz",
       "30 e 60 000 hertz",
-      "20 e 20 000 hertz"
+      "20 e 20 000 hertz",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 92,
@@ -16495,9 +16204,9 @@ export const simuladaoQuestions: Question[] = [
       "108 Hz",
       "$9 \\times 10^{13} Hz$"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 93,
@@ -16517,11 +16226,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "UEPA - problema 581",
-    "text": "A voz humana, produzida pela vibração\ndas cordas vocais, fica alterada durante processos\ninflamatórios caracterizados pelo aumento do volume de fluidos nas cordas, produzindo a rouquidão.\nConsidere que as cordas vocais se comportam como\ncordas vibrantes, com extremidades fixas. Considere ainda, como um modelo para rouquidão, que o\nefeito do inchaço é apenas aumentar a densidade\nda corda. Nestas condições:",
-    "options": [
-      "Qual a qualidade fisiológica do som que diferencia a voz rouca da voz normal?",
-      "Qual a alteração de freqüência produzida pela rouquidão? Justifique utilizando o modelo da corda vibrante"
-    ],
+    "text": "A voz humana, produzida pela vibração\ndas cordas vocais, fica alterada durante processos\ninflamatórios caracterizados pelo aumento do volume de fluidos nas cordas, produzindo a rouquidão.\nConsidere que as cordas vocais se comportam como\ncordas vibrantes, com extremidades fixas. Considere ainda, como um modelo para rouquidão, que o\nefeito do inchaço é apenas aumentar a densidade\nda corda. Nestas condições:\na) Qual a qualidade fisiológica do som que diferencia a voz rouca da voz normal?\nb) Qual a alteração de freqüência produzida pela rouquidão? Justifique utilizando o modelo da corda vibrante",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -16545,9 +16251,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Cefet-PR - problema 582",
     "text": "Analise as proposições:\nI) Uma onda sonora é elástica porque as partículas\nde ar são submetidas a uma força de restituição,\nque tende a fazê-las voltar às posições iniciais.\nII) Um som grave tem um período menor do que\num som agudo.\nIII) A intensidade do som depende da energia que\nchega a nossos ouvidos em cada segundo.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -16578,9 +16282,9 @@ export const simuladaoQuestions: Question[] = [
       "0,06",
       "0,04"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 93,
@@ -16845,11 +16549,12 @@ export const simuladaoQuestions: Question[] = [
       "2",
       "1",
       "4",
-      "2 8 1"
+      "2 8 1",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 94,
@@ -16871,11 +16576,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "Cefet-PR - problema 593",
     "text": "Preencha a coluna II de acordo com\nas opções da coluna I e assinale a alternativa correspondente:",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 94,
@@ -16896,9 +16605,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUCC-SP - problema 594",
     "text": "Uma proveta graduada tem 40,0 cm\nde altura e está com água no nível de 10,0 cm de\naltura. Um diapasão de freqüência 855 Hz, vibrando próximo à extremidade aberta da proveta, indica\nressonância.\nUma onda sonora estacionária possível é representada na figura abaixo.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -16922,9 +16629,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 595",
     "text": "Uma fonte emite ondas sonoras de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17100,11 +16805,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um geotécnico a bordo de uma pequena embarcação está a uma certa distância de um\nparedão vertical que apresenta uma parte submersa.\nUsando um sonar que funciona tanto na água quanto no ar, ele observa que quando o aparelho está\nemerso, o intervalo de tempo entre a emissão do sinal e a recepção do eco é de 0,731 s, e que quando o\naparelho está imerso, o intervalo de tempo entre a\nemissão e a recepção diminui para 0,170 s. Calcule:\nV",
     "options": [
       "A razão água entre a velocidade do som na V ar água e a velocidade do som no ar",
-      "A razão água entre o comprimento de onda do ar som na água e o comprimento de onda do som no ar"
+      "A razão água entre o comprimento de onda do ar som na água e o comprimento de onda do som no ar",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 96,
@@ -17245,9 +16953,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-PR - problema 606",
     "text": "Uma ambulância dotada de uma\nsirene percorre, numa estrada plana, a trajetória\nABCDE, com velocidade de módulo constante de\n50 km/h. Os trechos AB e DE são retilíneos, e BCD,\num arco de circunferência de raio de 20 m, com centro no ponto O, onde se posiciona um observador\nque pode ouvir o som emitido pela sirene:\nA B\nC\nAo passar pelo ponto A, o\nmotorista aciona a sirene\nD\nO\ncujo som é emitido na freqüência de 350 Hz. Analise as proposições a seguir:\nE\nI – Quando a ambulância percorre o trecho AB, o\nobservador ouve um som mais grave que o som de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17301,9 +17007,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "FAAP-SP - problema 608",
     "text": "Considere que a velocidade máxima\npermitida nas estradas seja exatamente de 80 km/h. A\nsirene de um posto rodoviário soa com freqüência de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17357,9 +17061,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ITA-SP - problema 609",
     "text": "Um violinista deixa cair um diapasão\nde freqüência 440 Hz. A freqüência que o violinista\nouve na iminência do diapasão tocar no chão é de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17390,9 +17092,9 @@ export const simuladaoQuestions: Question[] = [
       "só pode existir como múltipla de uma quantidade mínima definida",
       "pode ser positiva ou negativa"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 98,
@@ -17444,11 +17146,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFLA-MG - problema 612",
     "text": "No modelo atômico atual, o nêutron\ntem a composição (u, d,",
     "options": [
-      "representa o quark down. O quark up"
+      "representa o quark down. O quark up",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 98,
@@ -17469,9 +17175,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unimep-SP - problema 613",
     "text": "Analise as afirmações abaixo:\nI. Cargas elétricas de sinais diferentes se repelem.\nII. Cargas elétricas de mesmo sinal se repelem.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17494,7 +17198,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UNI-RIO - problema 614",
-    "text": "Três esferas idênticas, muito leves,\nestão penduradas por fios perfeitamente isolantes,\nnum ambiente seco, conforme mostra a figura. Num\ndeterminado instante, a esfera A (Q = 20 muC) toca\nA\na esfera B (Q = -2 muC); após alguns instantes, afasB\nta-se e toca na esfera C (Q = -6 muC), retornando\nC\nà posição inicial.\nA B C\nQ Q Q\nC A B\nApós os contatos descritos, as cargas das esferas A,\nB e C são, respectivamente, iguais a (em muC):",
+    "text": "Três esferas idênticas, muito leves,\nestão penduradas por fios perfeitamente isolantes,\nnum ambiente seco, conforme mostra a figura. Num\ndeterminado instante, a esfera A (Q = 20 µC) toca\nA\na esfera B (Q = -2 µC); após alguns instantes, afasB\nta-se e toca na esfera C (Q = -6 µC), retornando\nC\nà posição inicial.\nA B C\nQ Q Q\nC A B\nApós os contatos descritos, as cargas das esferas A,\nB e C são, respectivamente, iguais a (em µC):",
     "options": [
       "$Q = 1,5 Q = 9,0 Q = 1,5 A B C$",
       "$Q = 1,5 Q = 11 Q = 9,0 A B C$",
@@ -17555,9 +17259,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 616",
     "text": "Não é possível eletrizar uma barra\nmetálica segurando-a com a mão, porque:\na) a barra metálica é isolante e o corpo humano é\nbom condutor",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17611,9 +17313,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFJF-MG - problema 618",
     "text": "Três esferas metálicas neutras, eletricamente isoladas do ambiente, estão encostadas\numas nas outras com seus centros alinhados. Carrega-se um dos extremos de um bastão de vidro positivamente. Este extremo carregado é aproximado a\numa das esferas ao longo da linha formada por seus\ncentros (veja a figura abaixo para uma ilustração).",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -17638,11 +17338,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "Fuvest-SP - problema 619",
     "text": "Aproxi-mando-se uma barra eletrizada de duas esferas condutoras, inicialmente\ndescarregadas e encostadas uma na outra, observase a distribuição de cargas esquematizada na figura\nabaixo.\n+\n+ - - + +\n+ - +\n+ - +\n- +\n+ - +\n+\nEm seguida, sem tirar do lugar a barra eletrizada, afasta-se um pouco uma esfera da outra. Finalmente, sem\nmexer mais nas esferas, remove-se a barra, levando-a\npara muito longe das esferas. Nessa situação final, a\nfigura que melhor representa a distribuição de cargas\nnas duas esferas é:",
     "options": [
-      "-- ++ + + + + -- ++ + + + + + + + + + + ++ + + + + - + - + - + - + - + - + + + + + + + ---"
+      "-- ++ + + + + -- ++ + + + + + + + + + + ++ + + + + - + - + - + - + - + - + + + + + + + ---",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 99,
@@ -17820,9 +17524,9 @@ export const simuladaoQuestions: Question[] = [
       "atrativa de intensidade $1,0 \\times 10^{-1}$ N",
       "atrativa de intensidade $2,0 \\times 10^{-1}$ N"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 101,
@@ -17875,11 +17579,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A figura mostra a configuração\nde equilíbrio de uma pequena esfera A e um pêndulo B que possuem cargas de mesmo módulo.\ntheta\n0,1 m\nA\nB",
     "options": [
       "O que pode ser afirmado sobre os sinais das cargas de A e B?",
-      "Se tg theta = 4 e a massa de B é 0,1 kg, determine 3 os módulos das cargas de A e B. (Dados: aceleração da gravidade g = 10 m/s2; k = 0 $9 \\times 10^{9}$ N x m2/C2)"
+      "Se tg theta = 4 e a massa de B é 0,1 kg, determine 3 os módulos das cargas de A e B. (Dados: aceleração da gravidade g = 10 m/s2; k = 0 $9 \\times 10^{9}$ N x m2/C2)",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 101,
@@ -17904,11 +17611,12 @@ export const simuladaoQuestions: Question[] = [
       "apenas cargas de sinal contrário ao das cargas do indutor, sendo, portanto, atraídas",
       "apenas cargas de mesmo sinal das cargas do indutor, sendo, portanto, atraídas",
       "cargas das duas espécies, porém, as de sinal contrário ao das cargas do indutor são mais numerosas e a força de atração é maior que a de repulsão",
-      "cargas das duas espécies, porém, as de sinal contrário ao das cargas do indutor, ficam mais próximas deste e a força de atração é maior que a de repulsão"
+      "cargas das duas espécies, porém, as de sinal contrário ao das cargas do indutor, ficam mais próximas deste e a força de atração é maior que a de repulsão",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 101,
@@ -17936,9 +17644,9 @@ export const simuladaoQuestions: Question[] = [
       "$x = 20 cm$",
       "$x = 25 cm$"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 102,
@@ -17962,11 +17670,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "2",
       "9",
-      "36 3 2"
+      "36 3 2",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 102,
@@ -17986,11 +17696,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UERJ - problema 631",
-    "text": "Duas partículas de cargas +4Q e -Q\ncoulombs estão localizadas sobre uma linha, dividida em três regiões, I, II e III, conforme a figura:\nsigma sigmasigma sigmasigmasigma\n+4Q -Q\n0 1 2 3 4 5 6 7 8 9 10 11 12 13\nObserve que as distâncias entre os pontos são todas\niguais.",
-    "options": [
-      "Indique a região em que uma partícula positivamente carregada (+Q coulomb) pode ficar em equilíbrio",
-      "Determine esse ponto de equilíbrio"
-    ],
+    "text": "Duas partículas de cargas +4Q e -Q\ncoulombs estão localizadas sobre uma linha, dividida em três regiões, I, II e III, conforme a figura:\nsigma sigmasigma sigmasigmasigma\n+4Q -Q\n0 1 2 3 4 5 6 7 8 9 10 11 12 13\nObserve que as distâncias entre os pontos são todas\niguais.\na) Indique a região em que uma partícula positivamente carregada (+Q coulomb) pode ficar em equilíbrio\nb) Determine esse ponto de equilíbrio",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18014,9 +17721,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unitau-SP - problema 632",
     "text": "Um tubo de vidro na posição vertical contém duas esferas iguais A e B, de massas\n$1,0 \\times 10^{-4}$ kg. A esfera A é fixada no fundo do\ntubo enquanto B pode subir ou descer dentro do\ntubo, acima de A. Quando a carga q = -$4,0 \\times 10^{-8}$ C\né colocada em cada esfera, a esfera B permanece",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18040,9 +17745,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 633 de Eletrostática",
     "text": "Duas pequenas esferas, A e B, de massas iguais\na 50 g e 100 g, respectivamente, são colocadas à\ndistância de 30 cm sobre a linha de maior declive de\num plano inclinado, cujo ângulo de inclinação é 30o.\nFixa-se a esfera B ao plano e fornece-se a cada esfera a mesma quantidade de carga elétrica.\nConsiderando desprezível o atrito entre as esferas\ne o plano, indique qual deverá ser o valor e o sinal\nda carga fornecida a cada esfera, de modo que a\nesfera A se mantenha em equilíbrio na sua posição\ninicial.\nB\nA\n30°",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18065,12 +17768,12 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFPel-RS - problema 634",
-    "text": "Numa certa experiência, verificou-se\nque a carga de 5 mC, colocada num certo ponto\ndo espaço, ficou submetida a uma força de origem\nelétrica de valor $4 \\times 10^{-3}$ N. Nesse ponto, a intensidade do campo elétrico é igual a:",
+    "text": "Numa certa experiência, verificou-se\nque a carga de 5 µC, colocada num certo ponto\ndo espaço, ficou submetida a uma força de origem\nelétrica de valor $4 \\times 10^{-3}$ N. Nesse ponto, a intensidade do campo elétrico é igual a:",
     "options": [
       "$20 \\frac{kN}{C}$",
-      "0,8 muN/C",
+      "0,8 µN/C",
       "$0,8 \\frac{kN}{C}$",
-      "20 muN/C",
+      "20 µN/C",
       "$0,8 \\frac{N}{C}$"
     ],
     "answer": 2,
@@ -18095,7 +17798,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Ceetps-SP - problema 635",
-    "text": "Uma partícula de massa $1,0 \\times 10^{-5}$ kg\ne carga elétrica 2,0 mC fica em equilíbrio quando\ncolocada em certa região de um campo elétrico.\nAdotando-se g = 10 m/s2, o campo elétrico naquela região tem intensidade, em V/m, de:",
+    "text": "Uma partícula de massa $1,0 \\times 10^{-5}$ kg\ne carga elétrica 2,0 µC fica em equilíbrio quando\ncolocada em certa região de um campo elétrico.\nAdotando-se g = 10 m/s2, o campo elétrico naquela região tem intensidade, em V/m, de:",
     "options": [
       "500",
       "0,050",
@@ -18125,7 +17828,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UCS-RS - problema 636",
-    "text": "Uma carga elétrica q fica sujeita a\numa força elétrica de 4,0 mN ao ser colocada num\ncampo elétrico de 2,0 kN/C. O valor da carga elétrica q, em microcoulomb (muC), é de:",
+    "text": "Uma carga elétrica q fica sujeita a\numa força elétrica de 4,0 mN ao ser colocada num\ncampo elétrico de 2,0 kN/C. O valor da carga elétrica q, em microcoulomb (µC), é de:",
     "options": [
       "4,0",
       "3,0",
@@ -18155,7 +17858,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFAC - problema 637",
-    "text": "Uma carga elétrica de 6 muC pode produzir em um ponto situado a 30 cm da carga um\ncampo elétrico de:",
+    "text": "Uma carga elétrica de 6 µC pode produzir em um ponto situado a 30 cm da carga um\ncampo elétrico de:",
     "options": [
       "$6 \\times 10^{5} \\frac{N}{C}$",
       "$9 \\times 10^{5} \\frac{N}{C}$",
@@ -18215,7 +17918,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFAC - problema 639",
-    "text": "Uma carga elétrica de 1 muC suspensa de\num fio inextensível e\nsem massa está equilibrada, na posição mostrada na figura, pela 30° E\nação de um campo\nm\neletrostático de intensidade 107 V/m.\nO ângulo formado entre o fio e a direção vertical é\nde 30º. O valor da tensão no fio será de:",
+    "text": "Uma carga elétrica de 1 µC suspensa de\num fio inextensível e\nsem massa está equilibrada, na posição mostrada na figura, pela 30° E\nação de um campo\nm\neletrostático de intensidade 107 V/m.\nO ângulo formado entre o fio e a direção vertical é\nde 30º. O valor da tensão no fio será de:",
     "options": [
       "20 N",
       "1 N",
@@ -18245,11 +17948,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UEMA - problema 640",
-    "text": "A figura mostra linhas de força do campo eletrostático criado por um sistema de duas cargas puntiformes q e q .\n1 2\nq q\n1 2\nPergunta-se:",
-    "options": [
-      "Nas proximidades de que carga o campo eletrostático é mais intenso? Por quê?",
-      "Qual é o sinal do produto q x q ? 1 2"
-    ],
+    "text": "A figura mostra linhas de força do campo eletrostático criado por um sistema de duas cargas puntiformes q e q .\n1 2\nq q\n1 2\nPergunta-se:\na) Nas proximidades de que carga o campo eletrostático é mais intenso? Por quê?\nb) Qual é o sinal do produto q x q ? 1 2",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18274,11 +17974,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 641",
     "text": "A figura mostra duas situações distintas:\nna situação 1 estão representados uma carga pontual negativa, -Q e um ponto P; na situação 2 es1\ntão representados uma carga pontual positiva, +Q ,\n2\numa carga pontual negativa, -Q e um ponto R,\n3\nlocalizado entre elas.\n-Q 1 P +Q 2 P -Q 3\nSituação 1 Situação 2\nAssinale a(s) proposição(ões) verdadeira(s).\n(01) O campo elétrico no ponto P aponta horizontalmente para a direita.\n(02) O campo elétrico no ponto R pode ser igual a zero,\ndependendo das intensidades das cargas Q e -Q .\n2 3\n(04) O campo elétrico no ponto P tem o mesmo sentido que o campo elétrico no ponto R.\n(08) O campo elétrico no ponto R, causado pela carga -Q , tem sentido oposto ao do campo elétrico\n3\nno ponto P.\n(16) As forças elétricas que as cargas Q e -Q exer2 3\ncem uma sobre a outra são forças idênticas.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 103,
@@ -18298,7 +18002,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "MACK-SP - problema 642",
-    "text": "As cargas puntiformes q = 20 muC e\n1\nq = 64 mC estão fixas no vácuo (k = $9 \\times 10^{9}$ N x m2/C2),\n2 0\nrespectivamente nos pontos A e B.\nq 1 P q 2\nA B\n20 cm\n1 m\nO campo elétrico resultante no ponto P tem intensidade de:",
+    "text": "As cargas puntiformes q = 20 µC e\n1\nq = 64 µC estão fixas no vácuo (k = $9 \\times 10^{9}$ N x m2/C2),\n2 0\nrespectivamente nos pontos A e B.\nq 1 P q 2\nA B\n20 cm\n1 m\nO campo elétrico resultante no ponto P tem intensidade de:",
     "options": [
       "$3,0 \\times 10^{6} \\frac{N}{C}$",
       "$3,6 \\times 10^{6} \\frac{N}{C}$",
@@ -18333,11 +18037,12 @@ export const simuladaoQuestions: Question[] = [
       "à direita da carga positiva",
       "à esquerda da carga negativa",
       "entre as duas cargas e mais próximo da carga positiva",
-      "entre as duas cargas e mais próximo da carga negativa"
+      "entre as duas cargas e mais próximo da carga negativa",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 104,
@@ -18388,9 +18093,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-MG - problema 645",
     "text": "A figura mostra duas cargas de mesmo módulo e sinais opostos, colocadas a uma distância 2a, formando o que chamamos dipolo elétrico.\nE",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18416,11 +18119,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Duas cargas elétricas positivas, de\nvalor q, estão colocadas nos pontos A e B, cujas respectivas coordenadas, em metros, são (3, 0) e (-3,\n0). Qual é o módulo e a direção do campo elétrico no\nponto P, situado a (0, 3 3 )?\n3",
     "options": [
       "E = kq N/C, direção y positivo 36 1",
-      "E = kq N/C, direção y negativo 12"
+      "E = kq N/C, direção y negativo 12",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 104,
@@ -18443,11 +18149,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Considere um retângulo de lados 3,0 cm\ne 4,0 cm. Uma carga elétrica q colocada num dos\nvértices do retângulo gera no vértice mais distante\num campo elétrico de módulo E. Nos outros dois\nvértices, o módulo do campo elétrico é:\nE E 5E 5E",
     "options": [
       "e",
-      "e 9 16 4 3"
+      "e 9 16 4 3",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 104,
@@ -18468,9 +18177,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unifor-CE - problema 648",
     "text": "Considere os vértices consecutivos de\num quadrado P , P e P . Uma carga elétrica Q, que\n1 2 3\nestá posicionada no vértice P , gera nos vértices P e\n1 2\nP os campos elétricos cujos módulos são, respecti",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18524,9 +18231,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 650",
     "text": "Considere duas cargas elétricas\npuntiformes fixas, q e Q, e o ponto P.\nP Q\nq\nVerifique se as afirmações são verdadeiras ou falsas.\n(00) Se q = Q, o campo elétrico resultante gerado\npelas duas cargas no ponto P é nulo.\n(11) Se q = Q, o potencial elétrico gerado por essas\ncargas no ponto P é nulo.\n(22) Se q = -Q, o campo elétrico gerado pelas cargas é nulo em dois pontos.\n(33) Se q = -Q, o potencial elétrico gerado por essas cargas é nulo ao longo da reta que une as cargas.\n(44) Se q = Q, parte das linhas de força que iniciam\nem Q terminam em q.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18550,9 +18255,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFBA - problema 651",
     "text": "O campo elétrico criado por um dipolo\nelétrico tem intensidade $4,5 \\times 10^{8}$ N/C no ponto\nmédio da reta que une as cargas.\nSabendo que a constante eletrostática do meio é\n$9 \\times 10^{9}$ N x m2/C2, a distância entre as cargas é igual a\n20 cm e o módulo de cada uma das cargas que constituem o dipolo é X x 10-5, determine o valor de X.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18608,11 +18311,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Quando duas partículas eletrizadas com\ncargas simétricas são fixadas em dois pontos de uma\nmesma região do espaço, verifica-se, nesta região,\num campo elétrico resultante que pode ser representado por linhas de força. Sobre essas linhas de\nforça é correto afirmar que se originam na carga:",
     "options": [
       "positiva e podem cruzar-se entre si",
-      "positiva e não se podem cruzar entre si"
+      "positiva e não se podem cruzar entre si",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 105,
@@ -18726,11 +18432,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "1",
       "2",
-      "4 4 2"
+      "4 4 2",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 106,
@@ -18785,11 +18493,12 @@ export const simuladaoQuestions: Question[] = [
       "$3,0 \\times 10^{5} \\frac{N}{C}$",
       "$2,0 \\times 10^{7} \\frac{N}{C}$",
       "$5,0 \\times 10^{3} \\frac{N}{C}$",
-      "$8,0 \\times 10^{-3} \\frac{N}{C}$"
+      "$8,0 \\times 10^{-3} \\frac{N}{C}$",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 106,
@@ -18810,9 +18519,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRN - problema 660",
     "text": "Uma das aplicações tecnológicas modernas da eletrostática foi a invenção da impressora a\njato de tinta. Esse tipo de impressora utiliza pequenas gotas de tinta, que podem ser eletricamente\nneutras ou eletrizadas positiva ou negativamente.\nEssas gotas são jogadas entre as placas defletoras\nda impressora, região onde existe um campo elétrico\nuniforme E, atingindo, então, o papel para formar as\nletras. A figura a seguir mostra três gotas de tinta,\nque são lançadas para baixo, a partir do emissor.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18838,11 +18545,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A figura representa duas placas metálicas paralelas de largura L = $1,0 \\times 10^{-2}$ m entre as\nquais é criado um campo elétrico uniforme, vertical,\nperpendicular às placas, dirigido para baixo e de\nmódulo E = $1,0 \\times 10^{4}$ V/m.\nUm elétron incide no ponto O, com velocidade horizontal v = $1,0 \\times 10^{7}$ m/s, percorrendo a região entre\nas placas. Após emergir desta região, o elétron atingirá uma tela vertical situada à distância de 0,40 m\ndas placas. (Dados: massa do elétron = $9,1 \\times 10^{-31}$ kg;\ncarga do elétron = $1,6 \\times 10^{-19}$",
     "options": [
       "o módulo da força elétrica que atua no elétron entre as placas, representando, na figura a seguir, sua direção e sentido",
-      "Tela L 0,40 m V O Considerando desprezíveis o campo elétrico na região externa às placas e a ação gravitacional, calcule:"
+      "Tela L 0,40 m V O Considerando desprezíveis o campo elétrico na região externa às placas e a ação gravitacional, calcule:",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 106,
@@ -18865,11 +18575,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um próton penetra com energia\ncinética K = $2,4 \\times 10^{-16}$ J numa região extensa de\num campo elétrico uniforme, cuja intensidade é\nE = $3,0 \\times 10^{4}$ N/C. A trajetória descrita é retilínea,\ncom a partícula invertendo o sentido do movimento\napós percorrer uma distância d. Sabendo-se que a\nmassa do próton é m = $1,67 \\times 10^{-27}$ kg e que sua\ncarga é q = $1,6 \\times 10^{-19}$ C, determine:",
     "options": [
       "o valor de d",
-      "o tempo gasto para percorrer a distância d"
+      "o tempo gasto para percorrer a distância d",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 107,
@@ -18919,10 +18632,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFBA - problema 664",
-    "text": "A figura representa uma placa condutora\nA, eletricamente carregada, que gera um campo elétrico uniforme E, de módulo igual a $7 \\times 10^{4}$ N/C. A\nbolinha B, de 10 g de massa e carga negativa igual a\n-1 muC, é lançada verticalmente para cima, com velocidade de módulo igual a 6 m/s. Considerando que\no módulo da aceleração da gravidade local vale\n10 m/s2, que não há colisão entre a bolinha e a placa e desprezando a resistência do ar, determine o tempo, em segunA\ndos, necessário para a g E\nbolinha retornar ao v\nponto de lançamento. B",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "A figura representa uma placa condutora\nA, eletricamente carregada, que gera um campo elétrico uniforme E, de módulo igual a $7 \\times 10^{4}$ N/C. A\nbolinha B, de 10 g de massa e carga negativa igual a\n-1 µC, é lançada verticalmente para cima, com velocidade de módulo igual a 6 m/s. Considerando que\no módulo da aceleração da gravidade local vale\n10 m/s2, que não há colisão entre a bolinha e a placa e desprezando a resistência do ar, determine o tempo, em segunA\ndos, necessário para a g E\nbolinha retornar ao v\nponto de lançamento. B",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -18947,11 +18658,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UEM-PR - problema 665",
     "text": "Sobre uma placa horizontal fixa são\nmantidas em repouso, sob ação de forças externas,\nduas esferas idênticas, eletrizadas, conforme a figura, sendo P o ponto médio entre elas.\n-q P -q\nNessas condições, assinale o que for correto.\n(01) No ponto P, o campo elétrico resultante é nulo.\n(02) No ponto P, o potencial elétrico resultante é nulo.\n(04) A energia potencial do sistema formado pelas\nduas esferas eletrizadas é inversamente proporcional ao quadrado da distância entre elas.\n(08) Se colocarmos uma outra esfera com carga +q,\nno ponto P, a força resultante sobre ela será nula.\n(16) Retirando-se as forças externas e colocando-se\numa outra esfera com carga +q no ponto P, esta\nesfera permanecerá onde está e as esferas externas\nse avizinharão a ela.\n(32) Se for colocada uma outra carga +q, no ponto\nP, o sistema se neutralizará.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 107,
@@ -18972,9 +18687,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 666",
     "text": "Duas cargas elétricas puntiformes de\n$1,0 \\times 10^{-7}$ C e $2,0 \\times 10^{-8}$ C estão a uma distância de\n10 cm uma da outra. Aumentando-se a distância\nentre elas de Deltad, a energia potencial elétrica do sistema diminui $1,35 \\times 10^{-4}$ J. Sendo a constante\neletrostática igual a $9,0 \\times 10^{9}$ N x m2/C2, determine o\nvalor de Deltad, em centímetros.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19089,11 +18802,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UEL-PR - problema 670",
     "text": "Duas cargas elétricas positivas, Q e Q ,\n1 2\nposicionadas conforme está indicado no esquema,\ngeram um campo elétrico na região. Nesse campo\nelétrico, o potencial assume o mesmo valor nos pontos M e N.\nM N\nQ Q\n1 2\nAs informações e o esquema permitem concluir que\nQ\na razão 1 vale:\nQ\n2\n3 1 2 3",
     "options": [
-      "2 8 2 3 2"
+      "2 8 2 3 2",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 108,
@@ -19113,7 +18830,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Uneb-BA - problema 671",
-    "text": "Duas cargas pontuais, q = 5 muC e\nA\nq = -2 muC, estão distantes 20 cm uma da outra. O\nB\npotencial eletrostático, em kV, no ponto médio entre as cargas é:",
+    "text": "Duas cargas pontuais, q = 5 µC e\nA\nq = -2 µC, estão distantes 20 cm uma da outra. O\nB\npotencial eletrostático, em kV, no ponto médio entre as cargas é:",
     "options": [
       "630",
       "580",
@@ -19144,9 +18861,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 672",
     "text": "No vácuo, as cargas Q e -Q são\ncolocadas nos pontos B e C da figura.\nSendo k a constante ele- A 4 m -Q",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19170,9 +18885,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPB - problema 673",
     "text": "O potencial a uma distância de 3 m de\numa dada carga elétrica é de 40 V. Se em dois vértices de um triângulo eqüilátero de 3 m de lado forem colocadas duas cargas iguais a esta, qual o potencial, em volts, gerado por essas cargas no terceiro vértice?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19203,9 +18916,9 @@ export const simuladaoQuestions: Question[] = [
       "+2Q +Q C C +Q -Q -2Q -Q",
       "+Q -Q C C Q -2Q -Q +Q"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 108,
@@ -19225,7 +18938,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Uniube-MG - problema 675",
-    "text": "Uma carga elétrica puntiforme\nQ = 4 muC vai de um ponto X a um ponto Y situados\nem uma região de campo elétrico onde o potencial\nV = 800 V e V = 1 200 V. O trabalho realizado\nx y\npela força elétrica em Q no percurso citado é:",
+    "text": "Uma carga elétrica puntiforme\nQ = 4 µC vai de um ponto X a um ponto Y situados\nem uma região de campo elétrico onde o potencial\nV = 800 V e V = 1 200 V. O trabalho realizado\nx y\npela força elétrica em Q no percurso citado é:",
     "options": [
       "$-1,6 \\times 10^{-3} J$",
       "$1,6 \\times 10^{-3} J$",
@@ -19293,9 +19006,9 @@ export const simuladaoQuestions: Question[] = [
       "DeltaV = +4 KV",
       "DeltaV = +2 KV"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 109,
@@ -19349,11 +19062,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "$4,8 \\times 10^{-6} N e 6 \\times 10^{-3} m$",
       "$4,8 \\times 10^{-6} J e 6 \\times 10^{-3} m$",
-      "$2,4 \\times 10^{-5} J e 8 \\times 10^{-3} m$"
+      "$2,4 \\times 10^{-5} J e 8 \\times 10^{-3} m$",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 109,
@@ -19404,9 +19119,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 681",
     "text": "Considere o campo\nelétrico gerado por uma carga elé- C\ntrica puntiforme +q\n1\n, localizada R +q\n1\nno centro de um círculo de raio R. D\nUma outra carga elétrica puntiforme, q , é levada da posi- A\n2\nção A para B, de B para C, de C para D e, finalmente, de D para A, conforme mostra a figura.\nSobre isso, considere as afirmativas.\nI. O trabalho é menor na trajetória BC que na trajetória DA.\nII. O trabalho na trajetória AB é positivo se a carga\nq for positiva.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19520,9 +19233,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UECE - problema 685",
     "text": "Em uma região do espaço existe uma distribuição de cargas que causam um campo elétrico\nrepresentado na figura através de suas linhas\neqüipotenciais.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19547,11 +19258,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "PUC-SP - problema 686",
     "text": "Uma partícula emitida por um núcleo\nradioativo incide na direção do eixo central de um\ncampo elétrico uniforme de intensidade $5 \\times 10^{3}$ N/C,\nde direção e sentido indicados na figura, gerado por\nduas placas uniformemente carregadas e distanciadas de 2 cm.\nE\nAssinale a alternativa que representa uma possível\nsituação quanto à:\nI. natureza da carga elétrica da partícula;\nII. trajetória descrita pela partícula no interior do\ncampo elétrico e\nIII. ddp entre o ponto de incidência sobre o campo\nelétrico e o ponto de colisão numa das placas.",
     "options": [
-      "← V 0 ← O I. carga elétrica II. trajetória III. ddp negativa = 50 V positiva 300 V negativa = -300 V negativa -50 V positiva = -50 V = ="
+      "← V 0 ← O I. carga elétrica II. trajetória III. ddp negativa = 50 V positiva 300 V negativa = -300 V negativa -50 V positiva = -50 V = =",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 110,
@@ -19573,11 +19288,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 687",
     "text": "A figura abaixo mostra um arranjo de placas metálicas paralelas. As placas 2 e 3 possuem um\nfuro em seus centros. Assinale a(s) proposição(ões)\nverdadeira(s) e dê como resposta a soma delas.\n1 2 3 4\n0,03 m 0,03 m 0,03 m\nA",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 111,
@@ -19598,9 +19317,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-MG - problema 688",
     "text": "Uma partícula de massa m e carga q,\npositiva, é abandonada em repouso num campo elétrico uniforme, produzido por duas placas metálicas\nP e P , movendo-se então unicamente sob a ação\n1 2\ndesse campo.\ny\nP\n2 - - - - - -V\n+ + + + + + +\nP",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19624,9 +19341,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 689",
     "text": "Um elétron-volt (eV) é, por definição, a\nenergia cinética adquirida por um elétron quando\nacelerado, a partir do repouso, por uma diferença\nde potencial de 1,0 V.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19684,11 +19399,12 @@ export const simuladaoQuestions: Question[] = [
       "ficam distribuídas na superfície interna do veículo",
       "ficam distribuídas na superfície externa do veículo",
       "escoam para a Terra através dos pneus",
-      "se neutralizam na lataria, não provocando danos no estudante"
+      "se neutralizam na lataria, não provocando danos no estudante",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 111,
@@ -19709,9 +19425,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UnB-DF - problema 692",
     "text": "Resumidamente, raios ocorrem porque\nregiões carregadas são criadas nas nuvens por processos de polarização e de separação de cargas em",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19736,11 +19450,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFSC - problema 693",
     "text": "Assinale a(s) proposição(ões) corretas(s):\n(01) O campo elétrico, no interior de um condutor\neletrizado em equilíbrio eletrostático, é nulo.\n(02) O campo elétrico, no interior de um condutor eletrizado, é sempre diferente de zero, fazendo com que o\nexcesso de carga se localize na superfície do condutor.\n(04) Uma pessoa dentro de um carro está protegida\nde raios e descargas elétricas porque uma estrutura\nmetálica blinda o seu interior contra efeitos elétricos externos.\n(08) Numa região pontiaguda de um condutor, há\numa concentração de cargas elétricas maior do\nque numa região plana, por isso a intensidade do\ncampo elétrico próximo às pontas do condutor é\nmuito maior do que nas proximidades de regiões\nmais planas.\n(16) Como a rigidez dielétrica do ar é $3 \\times 10^{6}$ N/C, a\ncarga máxima que podemos transferir a uma esfera\nde 30 cm de raio é de 10 microcoulombs.\n(32) O potencial elétrico, no interior de um condutor carregado, é nulo.\n(64) Devido ao poder das pontas, a carga que podemos transferir a um corpo condutor pontiagudo é\nmenor que a carga que podemos transferir para uma\nesfera condutora que tenha o mesmo volume.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 112,
@@ -19760,7 +19478,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UEL-PR - problema 694",
-    "text": "Um condutor esférico, de 20 cm de diâmetro, está uniformemente eletrizado com carga\nde 4,0 muC e em equilíbrio eletrostático. Em relação\na um referencial no infinito, o potencial elétrico de\num ponto P que está a 8,0 cm do centro do condutor vale, em volts:\n(Dado: constante eletrostática do meio = $9,0 \\times 10^{9}$\nN x m2/C2)",
+    "text": "Um condutor esférico, de 20 cm de diâmetro, está uniformemente eletrizado com carga\nde 4,0 µC e em equilíbrio eletrostático. Em relação\na um referencial no infinito, o potencial elétrico de\num ponto P que está a 8,0 cm do centro do condutor vale, em volts:\n(Dado: constante eletrostática do meio = $9,0 \\times 10^{9}$\nN x m2/C2)",
     "options": [
       "$3,6 \\times 10^{5}$",
       "$9,0 \\times 10^{4}$",
@@ -19790,10 +19508,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unicap-PE - problema 695",
-    "text": "Na figura, Q = 32 muC e Q = 18 muC\nA B\n(o meio é o vácuo)\nInformações para as proposições 0-0, 1-1 e 2-2.\n8 m\nQ C\nA\n5 m\nD 6 m\n5 m\nQ\nB\nVerifique se as afirmativas a seguir são verdadeiras\nou falsas.\n(0 0) O módulo do campo elétrico criado pela carga\nQ , no ponto C, é igual ao módulo do campo elétriA\nco criado pela carga Q no ponto C.\nB\n(1 1) O potencial elétrico, no ponto C, é $6,3 \\times 10^{4}$ V.\n(2 2) O trabalho necessário para se deslocar uma\ncarga de prova de C para D é independente do valor\nda carga e é numericamente igual à energia potencial eletrostática do sistema.\n(3 3) A carga de um condutor, em equilíbrio\neletrostático, está concentrada em seu centro.\n(4 4) O potencial, numa região de campo elétrico\nuniforme, é constante.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Na figura, Q = 32 µC e Q = 18 µC\nA B\n(o meio é o vácuo)\nInformações para as proposições 0-0, 1-1 e 2-2.\n8 m\nQ C\nA\n5 m\nD 6 m\n5 m\nQ\nB\nVerifique se as afirmativas a seguir são verdadeiras\nou falsas.\n(0 0) O módulo do campo elétrico criado pela carga\nQ , no ponto C, é igual ao módulo do campo elétriA\nco criado pela carga Q no ponto C.\nB\n(1 1) O potencial elétrico, no ponto C, é $6,3 \\times 10^{4}$ V.\n(2 2) O trabalho necessário para se deslocar uma\ncarga de prova de C para D é independente do valor\nda carga e é numericamente igual à energia potencial eletrostática do sistema.\n(3 3) A carga de um condutor, em equilíbrio\neletrostático, está concentrada em seu centro.\n(4 4) O potencial, numa região de campo elétrico\nuniforme, é constante.",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19911,11 +19627,12 @@ export const simuladaoQuestions: Question[] = [
       "$5,4 \\times 10^{-5} N; 5,4 \\times 10^{3} V$",
       "zero; $5,4 \\times 10^{3}$ V",
       "$5,4 \\times 10^{-5}$ N; depende da localização do ponto",
-      "zero; zero"
+      "zero; zero",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 113,
@@ -19935,11 +19652,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFR-RJ - problema 701",
-    "text": "Uma esfera condutora, de 2 m de diâmetro, uniformemente carregada, possui densidade superficial de cargas de 10-8 C/m2 (área da esfera = 4 piR2).",
-    "options": [
-      "Qual é a carga sobre a esfera?",
-      "Qual é a intensidade de campo elétrico na superfície da esfera?"
-    ],
+    "text": "Uma esfera condutora, de 2 m de diâmetro, uniformemente carregada, possui densidade superficial de cargas de 10-8 C/m2 (área da esfera = 4 piR2).\na) Qual é a carga sobre a esfera?\nb) Qual é a intensidade de campo elétrico na superfície da esfera?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -19993,9 +19707,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFMG - problema 703",
     "text": "Uma esfera metálica de raio R = 0,50 m\né carregada a um potencial de 300 V. A esfera ficará carregada com uma carga de (dado: k = $9 \\times 10^{9}$",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20079,9 +19791,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 706",
     "text": "Dois condutores esféricos, A e B, de\nraios respectivos R e 2R estão isolados e muito distantes um do outro. As cargas das duas esferas são\nde mesmo sinal e a densidade superficial de carga\nda primeira é igual ao dobro da densidade de carga\nda segunda. Interligam-se as duas esferas por um\nfio condutor.\nDiga se ocorre passagem de carga elétrica de um\ncondutor para outro. Justifique sua resposta.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20135,9 +19845,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UnB-DF - problema 708",
     "text": "Duas esferas metálicas, A e B, de raios",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20163,11 +19871,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Duas esferas metálicas, A e B,\nde raios 3R e R, estão isoladas e em equilíbrio\neletrostático. Ambas estão eletrizadas com cargas\npositivas 6Q e Q, respectivamente. Interligando-as\ncom fio metálico, podemos afirmar que:",
     "options": [
       "os elétrons vão de B para A",
-      "os elétrons vão de A para B"
+      "os elétrons vão de A para B",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 114,
@@ -20280,11 +19991,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um capacitor é carregado por uma bateria até atingir uma diferença de potencial de 600\nV entre suas placas. Em seguida, estas placas são\ndesligadas da bateria e interligadas através de um\nresistor, de grande valor, até que o capacitor esteja\ntotalmente descarregado. Durante o processo de\ndescarga, a quantidade total de calor produzida no\nresistor é 0,9 J. Determine:",
     "options": [
       "a capacitância deste capacitor",
-      "a carga nesse capacitor, quando a diferença de potencial entre suas placas for de 150 V"
+      "a carga nesse capacitor, quando a diferença de potencial entre suas placas for de 150 V",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 114,
@@ -20305,9 +20019,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 714",
     "text": "O gráfico a seguir representa a variação\nda diferença de potencial entre as placas de um\ncapacitor plano de placas paralelas e capacitância igual",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20333,11 +20045,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um capacitor está carregado com uma\ncarga de $5,4 \\times 10^{-5}$ C. Uma das placas do capacitor\nestá a um potencial de 90 V e a outra placa, a um\npotencial de 60 V.\nDetermine:",
     "options": [
       "a capacitância do capacitor",
-      "a energia potencial acumulada no capacitor"
+      "a energia potencial acumulada no capacitor",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 115,
@@ -20360,11 +20075,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um canhão eletrônico de um tubo de\nimagem de televisor consiste, basicamente, de duas\nplacas metálicas paralelas separadas por uma distância d, e mantidas a uma diferença de potencial\nDV. Elétrons liberados, em repouso, nas proximidades de uma das placas, são acelerados pelo campo\nelétrico uniforme existente entre elas, atingindo a\nposição da outra placa com uma energia cinética K.\nSendo d = 2 cm, a carga do elétron q = -$1,6 \\times 10^{-19}$ C\ne K = $3,2 \\times 10^{-15}$ J, determine:",
     "options": [
       "a diferença de potencial DeltaV entre as placas",
-      "o módulo do campo elétrico entre as placas"
+      "o módulo do campo elétrico entre as placas",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 115,
@@ -20414,10 +20132,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "MACK-SP - problema 718",
-    "text": "Na associação dada, a ddp entre as\narmaduras do capacitor de 4 muF é:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Na associação dada, a ddp entre as\narmaduras do capacitor de 4 µF é:",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20440,7 +20156,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Aman-RJ - problema 719",
-    "text": "Na figura aplica-se entre os pontos\nA e B uma ddp de 100 V.\n6 muF 3 muF\nB\n3 muF\nA\nA energia potencial elétrica armazenada na associação dos capacitores vale:",
+    "text": "Na figura aplica-se entre os pontos\nA e B uma ddp de 100 V.\n6 µF 3 µF\nB\n3 µF\nA\nA energia potencial elétrica armazenada na associação dos capacitores vale:",
     "options": [
       "$7,5 \\times 10^{-1} J$",
       "$2,5 \\times 10^{-2} J$",
@@ -20470,10 +20186,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Problema 720 de Eletrostática",
-    "text": "Dada a associação da figura, determine a carga\narmazenada pelo capacitor equivalente. Dado\nU = 10 V.\nAB\n⎧ C = 2,0 muF\n1\n⎪ C = 3,0 muF\n⎪ 2\nA\nC 1 C 2\nB\n⎪⎪ C\n3\n= 1,0 muF\n⎨\nC 3 ⎪ C 4 = 4,0 muF\nC 4 C 5 C 6 ⎪ C = 5,0 muF\n⎪ 5\n⎩⎪ C = 6,0 muF\n6",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Dada a associação da figura, determine a carga\narmazenada pelo capacitor equivalente. Dado\nU = 10 V.\nAB\n⎧ C = 2,0 µF\n1\n⎪ C = 3,0 µF\n⎪ 2\nA\nC 1 C 2\nB\n⎪⎪ C\n3\n= 1,0 µF\n⎨\nC 3 ⎪ C 4 = 4,0 µF\nC 4 C 5 C 6 ⎪ C = 5,0 µF\n⎪ 5\n⎩⎪ C = 6,0 µF\n6",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20557,9 +20271,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEMA - problema 723",
     "text": "Explique, de acordo com as leis da Física, porque um ferro elétrico, ligado a uma tomada,\nesquenta, enquanto o fio, que liga o ferro à tomada, continua frio.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20616,11 +20328,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "2piR",
       "v v qv",
-      "2piqRv R qv"
+      "2piqRv R qv",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 116,
@@ -20704,11 +20418,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "a carga elétrica que atravessa uma secção do condutor em 8 s",
       "o número de elétrons que atravessa uma secção do condutor durante esse mesmo tempo",
-      "a intensidade média da corrente entre os instantes 0 s e 8 s"
+      "a intensidade média da corrente entre os instantes 0 s e 8 s",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 116,
@@ -20728,11 +20444,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFGO - problema 729",
-    "text": "O transporte ativo de Na+ e K+ através\nda membrana celular é realizado por uma proteína\ncomplexa, existente na membrana, denominada\n“sódio-potássio-adenosina-trifosfatase” ou, simplesmente, bomba de sódio.\nCada bomba de sódio dos neurônios do cérebro\nhumano pode transportar, por segundo, até 200 Na+\npara fora da célula e, 130 K+ para dentro da célula.\nDado: carga elementar do elétron = $1,6 \\times 10^{-19}$ C.",
-    "options": [
-      "Sabendo-se que um pequeno neurônio possui cerca de um milhão de bombas de sódio, calcule a carga líquida que atravessa a membrana desse neurônio",
-      "Calcule também a corrente elétrica média através da membrana de um neurônio"
-    ],
+    "text": "O transporte ativo de Na+ e K+ através\nda membrana celular é realizado por uma proteína\ncomplexa, existente na membrana, denominada\n“sódio-potássio-adenosina-trifosfatase” ou, simplesmente, bomba de sódio.\nCada bomba de sódio dos neurônios do cérebro\nhumano pode transportar, por segundo, até 200 Na+\npara fora da célula e, 130 K+ para dentro da célula.\nDado: carga elementar do elétron = $1,6 \\times 10^{-19}$ C.\na) Sabendo-se que um pequeno neurônio possui cerca de um milhão de bombas de sódio, calcule a carga líquida que atravessa a membrana desse neurônio\nb) Calcule também a corrente elétrica média através da membrana de um neurônio",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20755,11 +20468,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Unicamp-SP - problema 730",
-    "text": "A figura mostra como se pode dar\num banho de prata em objetos, como por exemplo\nem talheres. O dispositivo consiste de uma barra de\nprata e do objeto que se quer banhar imersos em\numa solução condutora de eletricidade. Considere\nque uma corrente de 6,0 A passa pelo circuito e que\ncada coulomb de carga transporta aproximadamente\n1,1 mg de prata.\ni i\nobjeto que leva o\nbanho de prata barra de prata\nsolução",
-    "options": [
-      "Calcule a carga que passa nos eletrodos em uma hora",
-      "Determine quantos gramas de prata são depositados sobre o objeto da figura em um banho de 20 minutos"
-    ],
+    "text": "A figura mostra como se pode dar\num banho de prata em objetos, como por exemplo\nem talheres. O dispositivo consiste de uma barra de\nprata e do objeto que se quer banhar imersos em\numa solução condutora de eletricidade. Considere\nque uma corrente de 6,0 A passa pelo circuito e que\ncada coulomb de carga transporta aproximadamente\n1,1 mg de prata.\ni i\nobjeto que leva o\nbanho de prata barra de prata\nsolução\na) Calcule a carga que passa nos eletrodos em uma hora\nb) Determine quantos gramas de prata são depositados sobre o objeto da figura em um banho de 20 minutos",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -20877,11 +20587,12 @@ export const simuladaoQuestions: Question[] = [
       "à área de secção transversal e ao comprimento do condutor",
       "à resistividade e ao comprimento do condutor",
       "ao comprimento e à resistividade do condutor",
-      "ao comprimento e à área de secção transversal do condutor"
+      "ao comprimento e à área de secção transversal do condutor",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 117,
@@ -20935,11 +20646,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "R",
       "2R",
-      "4R R"
+      "4R R",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 117,
@@ -20962,11 +20675,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Dois fusíveis, F e F , são utilizados para\n1 2\nproteger circuitos diferentes da parte elétrica de um\nautomóvel. F é um fusível de 1,0 A, F é um fusível\n1 2\nde 2,0 A, e funcionam ambos sob a mesma voltagem. Esses fusíveis, feitos do mesmo material, têm\ncomprimentos iguais e a mesma forma cilíndrica de\nsecções transversais de áreas S e S .\n1 2\nS\nA razão 1 é igual a:\nS\n2\n3 1 1",
     "options": [
       "4",
-      "2 2 4"
+      "2 2 4",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 118,
@@ -20990,11 +20706,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "1",
       "2",
-      "2 4 5"
+      "2 4 5",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 118,
@@ -21015,9 +20733,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unicamp-SP - problema 739",
     "text": "O tamanho dos componentes\neletrônicos vem diminuindo de forma impressionante. Hoje podemos imaginar componentes formados por apenas alguns átomos. Seria esta a última\nfronteira?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21071,9 +20787,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UERJ - problema 741",
     "text": "Um ventilador dissipa uma potência de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21097,9 +20811,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFU-MG - problema 742",
     "text": "Um homem utilizava, para iluminar\nseu quarto, uma única lâmpada que dissipa 60 W\nde potência quando submetida a uma diferença de\npotencial de 110 V. Preocupado com a freqüência\ncom que “queimavam” lâmpadas nesse quarto, o\nhomem passou a utilizar uma lâmpada que dissipa",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21123,9 +20835,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSCar-SP - problema 743",
     "text": "Por recomendação de um eletricista, o proprietário substituiu a instalação elétrica\nde sua casa e o chuveiro, que estava ligado em",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21179,9 +20889,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 745",
     "text": "Um forno elétrico, ligado a uma tensão de 120 V, é percorrido por uma corrente de 15 A,\ndurante 6,0 minutos. Uma lâmpada comum, de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21204,12 +20912,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFF-RJ - problema 746",
-    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da ordem de $2,5 \\times 10^{7}$ V entre dois pontos da atmosfera.\nNessas circunstâncias, estima-se que a intensidade\nda corrente seja $2,0 \\times 10^{5}$ A e que o intervalo de\ntempo em que ocorre a descarga seja $1,0 \\times 10^{-3}$ s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g ºC)",
-    "options": [
-      "Calcule, em kWh, a energia total liberada durante a produção do raio",
-      "Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é $3,5 \\times 10^{2}$ kWh",
-      "Suponha que 30% da energia do raio seja utilizada para se elevar, em 10 ºC, a temperatura da água contida em um reservatório que abastece as n casas. Na hipótese de não haver perda de energia para o meio exterior e de a capacidade térmica do reservatório ser desprezível, calcule a massa de água nesse reservatório"
-    ],
+    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da ordem de $2,5 \\times 10^{7}$ V entre dois pontos da atmosfera.\nNessas circunstâncias, estima-se que a intensidade\nda corrente seja $2,0 \\times 10^{5}$ A e que o intervalo de\ntempo em que ocorre a descarga seja $1,0 \\times 10^{-3}$ s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g ºC)\na) Calcule, em kWh, a energia total liberada durante a produção do raio\nb) Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é $3,5 \\times 10^{2}$ kWh\nc) Suponha que 30% da energia do raio seja utilizada para se elevar, em 10 ºC, a temperatura da água contida em um reservatório que abastece as n casas. Na hipótese de não haver perda de energia para o meio exterior e de a capacidade térmica do reservatório ser desprezível, calcule a massa de água nesse reservatório",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21233,9 +20937,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 747",
     "text": "Um recipiente isolante térmico contém\ninicialmente 500 cm3 de água. Um resistor imerso\nna água está submetido inicialmente a uma corrente elétrica I e a uma tensão V. Nessas condições iniciais, a temperatura da água aumenta 1,0 ºC/min.\n(Dados: calor específico da água = 1,0 cal/g ºC;\n1,0 cal = 4 J e densidade da água = 1,0 g/cm3)\nConsiderando que toda energia elétrica dissipada\nseja absorvida pela água, analise as afirmações a\nseguir.\n00 – Inicialmente a potência dissipada pelo resistor\né de, aproximadamente, 33 W.\nI\n11 – Com uma corrente elétrica , a temperatura\n2\nda água deve aumentar 0,50 ºC/min.\nV\n22 – Reduzindo a tensão para , a potência ab2\nsorvida pela água se reduz a um quarto da inicial.\n33 – Substituindo-se a água por outro líquido que\ntenha a metade da capacidade térmica, a temperatura desse líquido aumentará mais depressa.\n44 – A troca do resistor por outro de menor resistência torna mais lento o aquecimento do líquido.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21318,11 +21020,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFRN - problema 750",
-    "text": "A transmissão de energia elétrica das\nusinas hidrelétricas para os centros consumidores é\nfeita através de fios metálicos que transmitem milhares de watts. Como esses fios não são condutores perfeitos, uma das formas de perda de energia\nna transmissão é por aquecimento, o chamado efeito Joule.\nA tabela mostra quatro projetos diferentes, que\ntêm como objetivo transmitir uma mesma potência elétrica numa linha de transmissão de 64 km\nde extensão.\nProjetos Resistência do Voltagem Corrente (",
-    "options": [
-      "Especifique, do ponto de vista técnico, qual o projeto que deve ser escolhido para que essa linha de transmissão tenha a menor perda por efeito Joule. Justifique sua resposta",
-      "Calcule a energia dissipada por efeito Joule, em uma hora, utilizando o projeto que você escolheu. Explicite seus cálculos"
-    ],
+    "text": "A transmissão de energia elétrica das\nusinas hidrelétricas para os centros consumidores é\nfeita através de fios metálicos que transmitem milhares de watts. Como esses fios não são condutores perfeitos, uma das formas de perda de energia\nna transmissão é por aquecimento, o chamado efeito Joule.\nA tabela mostra quatro projetos diferentes, que\ntêm como objetivo transmitir uma mesma potência elétrica numa linha de transmissão de 64 km\nde extensão.\nProjetos Resistência do Voltagem Corrente (\na) Especifique, do ponto de vista técnico, qual o projeto que deve ser escolhido para que essa linha de transmissão tenha a menor perda por efeito Joule. Justifique sua resposta\nb) Calcule a energia dissipada por efeito Joule, em uma hora, utilizando o projeto que você escolheu. Explicite seus cálculos",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21346,9 +21045,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRN - problema 751",
     "text": "Nos meses de maio e junho, a temperatura cai um pouco em várias cidades do Rio Grande\ndo Norte. Isso faz com que algumas famílias passem",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21372,9 +21069,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPA - problema 752",
     "text": "A figura representa uma usina geradora de corrente contínua alimentando uma fábrica\ndistante.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21402,11 +21097,12 @@ export const simuladaoQuestions: Question[] = [
       "R$ 0,032",
       "R$ 0,036",
       "R$ 0,043",
-      "R$ 0,054 • Potência total do microondas = 1,5 kW • Tempo para ferver 1 litro de água no microondas, a partir da mesma temperatura inicial que no fogão a gás = 0,12 h. • Custo de 1 kWh = R$ 0,18"
+      "R$ 0,054 • Potência total do microondas = 1,5 kW • Tempo para ferver 1 litro de água no microondas, a partir da mesma temperatura inicial que no fogão a gás = 0,12 h. • Custo de 1 kWh = R$ 0,18",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 122,
@@ -21427,9 +21123,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ENEM - problema 754",
     "text": "A distribuição média, por tipo de equipamento, do consumo de energia elétrica nas residências no Brasil é apresentada no gráfico.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21513,9 +21207,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSC - problema 757",
     "text": "O quadro apresenta os equipamentos\nelétricos de maior utilização em uma certa residência e os respectivos tempos médios de uso/funcionamento diário, por unidade de equipamento.\nTodos os equipamentos estão ligados em uma\núnica rede elétrica, alimentada com a voltagem\nde 220 V. Para proteção da instalação elétrica da\nresidência, ela está ligada a um disjuntor, isto é,\numa chave que abre, interrompendo o circuito,\nquando a corrente ultrapassa um certo valor.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21539,9 +21231,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ENEM - problema 758",
     "text": "Lâmpadas incandescentes são normalme\ntrica em que serão ligadas. Em 1997, contudo, lâmpad\ndo mercado e, em seu lugar, colocaram-se lâmpadas\nrecentes, essa substituição representou uma mudanç\nde 80 milhões de brasileiros que residem nas regiões\nA tabela apresenta algumas características de duas lâm\n(antiga) e 120 V (nova), quando ambas encontram-se\nLâmpada Tensão da Potên\n(projeto original) rede elétrica (",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21564,11 +21254,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFF-RJ - problema 759",
-    "text": "A figura ilustra a secção reta de um\nrecipiente isolante térmico cilíndrico cujo volume é\nregulado por um pistão que pode deslizar sem atrito. O pistão está preso à mola de constante elástica\nk = $1,0 \\times 10^{4}$ N/m, que se encontra relaxada quando o pistão está encostado no fundo do recipiente.\nCerta quantidade de um gás ideal é colocada no\nrecipiente e, em equilíbrio térmico à temperatura\nT = 27 oC, a mola comprime-se de Deltax = 0,50 m.\n(Dado: constante universal dos gases (R) =\n8,31 J/mol x K)\n∆x\nR\npistão\n6,0 V",
-    "options": [
-      "Calcule o número de mols do gás no recipiente",
-      "O gás é aquecido, durante 10 minutos, por meio de um resistor, com R = 20 Ω, ligado a uma fonte de tensão de 6,0 V. Calcule a quantidade de calor fornecida ao gás. Durante o aquecimento, o gás se expande quase estaticamente e, ao final, no equilíbrio térmico, o pistão encontra-se em uma nova posição, onde a mola está comprimida de Deltax = 0,55 m"
-    ],
+    "text": "A figura ilustra a secção reta de um\nrecipiente isolante térmico cilíndrico cujo volume é\nregulado por um pistão que pode deslizar sem atrito. O pistão está preso à mola de constante elástica\nk = $1,0 \\times 10^{4}$ N/m, que se encontra relaxada quando o pistão está encostado no fundo do recipiente.\nCerta quantidade de um gás ideal é colocada no\nrecipiente e, em equilíbrio térmico à temperatura\nT = 27 oC, a mola comprime-se de Deltax = 0,50 m.\n(Dado: constante universal dos gases (R) =\n8,31 J/mol x K)\n∆x\nR\npistão\n6,0 V\na) Calcule o número de mols do gás no recipiente\nb) O gás é aquecido, durante 10 minutos, por meio de um resistor, com R = 20 Ω, ligado a uma fonte de tensão de 6,0 V. Calcule a quantidade de calor fornecida ao gás. Durante o aquecimento, o gás se expande quase estaticamente e, ao final, no equilíbrio térmico, o pistão encontra-se em uma nova posição, onde a mola está comprimida de Deltax = 0,55 m",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21594,11 +21281,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um estudante deseja saber quantas árvores por minuto uma usina termelétrica precisa para\nabastecer com energia elétrica uma cidade do tamanho de Cuiabá. Para fazer uma estimativa desse\nnúmero, considerou que:",
     "options": [
       "a cidade de Cuiabá consome 10 kWh por segundo de energia elétrica",
-      "um quilo de madeira é capaz de prover energia suficiente para elevar a temperatura de 5 litros de água de 30 oC para 100 oC"
+      "um quilo de madeira é capaz de prover energia suficiente para elevar a temperatura de 5 litros de água de 30 oC para 100 oC",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 124,
@@ -21619,9 +21309,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unitau-SP - problema 761",
     "text": "Um motor fornece uma potência\nmecânica de $8,50 \\times 10^{2}$ W com eficiência de 85%\nquando atravessado por uma corrente elétrica de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21644,12 +21332,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Unicamp-SP - problema 762",
-    "text": "Um técnico em eletricidade notou que a lâmpada que ele havia retirado do\nalmoxarifado tinha seus valores nominais (valores\nimpressos no bulbo) um tanto apagados. Pôde ver\nque a tensão nominal era de 130 V, mas não pôde\nler o valor da potência. Ele obteve, então, através\nde medições em sua oficina, o seguinte gráfico:\n120\n100\n80\n60\n40\n20\n0\n0 20 40 60 80 100 120 140\nTensão (V)",
-    "options": [
-      "Determine a potência nominal da lâmpada a partir do gráfico",
-      "Calcule a corrente na lâmpada para os valores nominais de potência e tensão",
-      "Calcule a resistência da lâmpada quando ligada na tensão nominal"
-    ],
+    "text": "Um técnico em eletricidade notou que a lâmpada que ele havia retirado do\nalmoxarifado tinha seus valores nominais (valores\nimpressos no bulbo) um tanto apagados. Pôde ver\nque a tensão nominal era de 130 V, mas não pôde\nler o valor da potência. Ele obteve, então, através\nde medições em sua oficina, o seguinte gráfico:\n120\n100\n80\n60\n40\n20\n0\n0 20 40 60 80 100 120 140\nTensão (V)\na) Determine a potência nominal da lâmpada a partir do gráfico\nb) Calcule a corrente na lâmpada para os valores nominais de potência e tensão\nc) Calcule a resistência da lâmpada quando ligada na tensão nominal",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21673,9 +21357,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFBA - problema 763",
     "text": "Um aquecedor, operando à ddp de 100 V,\neleva a temperatura de 5 L de água de 20 oC para",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21699,9 +21381,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 764",
     "text": "Uma experiência é realizada para\nestimar o calor específico de um bloco de material\ndesconhecido, de massa m = 5,4 kg. Em recipiente\nb\nde isopor, uma quantidade de água é aquecida por\numa resistência elétrica R = 40 Ω, ligada a uma fonte de 120 V, conforme a figura. Nessas condições, e\ncom os devidos cuidados experimentais, é medida a\nvariação da temperatura T da água, em função do\ntempo t, obtendo-se a reta A do gráfico. A seguir,\nrepete-se a experiência desde o início, desta vez colocando o bloco imerso dentro d’água, obtendo-se\na reta B do gráfico.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21725,9 +21405,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unicamp-SP - problema 765",
     "text": "Uma usina hidrelétrica gera eletricidade a partir da transformação de energia potencial mecânica em energia elétrica. A usina de\nItaipu, responsável pela geração de 25% da energia\nelétrica utilizada no Brasil é formada por 18 unidades geradoras. Nelas, a água desce por um duto sob\na ação da gravidade, fazendo girar a turbina e o\ngerador, como indicado na figura. Pela tubulação\nde cada unidade passam 700 m3/s de água. O pro-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21737,34 +21415,6 @@ export const simuladaoQuestions: Question[] = [
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-125.jpg",
     "essentialFigure": true
-  },
-  {
-    "id": 80000766,
-    "code": "Simuladão Física · Q766",
-    "institution": "FTD",
-    "institutionName": "Editora FTD",
-    "edition": "Quase 2000 Problemas Resolvidos",
-    "phase": "Livro de problemas resolvidos - Física",
-    "year": 0,
-    "number": 766,
-    "topic": "Eletrodinâmica",
-    "level": "Médio",
-    "title": "UFF-RJ - problema 766",
-    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da\nordem de $2,5 \\times 10^{7}$ V entre dois pontos da atmosfera. Nessas circunstâncias, estima-se que a\nintensidade da corrente seja $2,0 \\times 10^{5}$ A e que o\nintervalo de tempo em que ocorre a descarga seja\n$1,0 \\times 10^{-3}$ s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g oC)",
-    "options": [
-      "Calcule, em kWh, a energia total liberada durante a produção do raio",
-      "Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é $3,5 \\times 10^{2}$ kWh",
-      "Suponha que 30% da energia do raio seja utilizada para se elevar, em 10 oC, a temperatura da água contida em um reservatório que abastece as n casas. Na hipótese de não haver perda de energia para o meio exterior e de a capacidade térmica do reservatório ser desprezível, calcule a massa de água nesse reservatório"
-    ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
-    "video": "",
-    "scriptStatus": "Pendente",
-    "sourcePage": 125,
-    "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
-    "sourceImage": "/sources/simuladao-fisica/page-125.jpg",
-    "essentialFigure": false
   },
   {
     "id": 80000767,
@@ -21783,11 +21433,12 @@ export const simuladaoQuestions: Question[] = [
       "2R",
       "R",
       "3",
-      "2 4 R"
+      "2 4 R",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 126,
@@ -21808,9 +21459,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ECM-AL - problema 768",
     "text": "3 ohm\n4 ohm\nA\n6 ohm\n1 ohm\n4 ohm\nB\n5 ohm 7 ohm\nPara a associação da figura, a resistência equivalente entre os terminais A e B é igual a:\n01) 8 Ω 03) 12 Ω 05) 16 Ω\n02) 10 Ω 04) 14 Ω",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21865,11 +21514,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UEPG-PR - problema 770",
     "text": "Verifique a alternativa que apresenta o valor da intensidade de corrente indicada na\nfigura.\ni 15 ohm 10 ohm 6 ohm\nA B",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 126,
@@ -21890,9 +21543,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEMA - problema 771",
     "text": "Duas lâmpadas, uma de resistência R\n1\ne a outra de resistência R , sendo",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21945,11 +21596,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFOP-MG - problema 773",
-    "text": "As figuras mostram os diagramas\ntensão versus corrente para dois condutores I e II.\ni (",
-    "options": [
-      "Qual dos dois condutores obedece à lei de Ohm? Determine a resistência elétrica deste condutor",
-      "Os dois condutores são ligados em série a uma bateria de força eletromotriz e. Se a diferença de potencial no condutor II é 5,0 V, determine a força eletromotriz e da bateria"
-    ],
+    "text": "As figuras mostram os diagramas\ntensão versus corrente para dois condutores I e II.\ni (\na) Qual dos dois condutores obedece à lei de Ohm? Determine a resistência elétrica deste condutor\nb) Os dois condutores são ligados em série a uma bateria de força eletromotriz e. Se a diferença de potencial no condutor II é 5,0 V, determine a força eletromotriz e da bateria",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -21973,9 +21621,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 774",
     "text": "A diferença de potencial entre os pontos X e Y do circuito representado no esquema é",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22029,9 +21675,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "EEM-SP - problema 776",
     "text": "A diferença de potencial elétrico entre\ndois pontos, A e B, é de 120 V. Quando os pontos são\ninterligados por 2 resistores em série, a intensidade da\ncorrente elétrica entre A e B é de 3,00 A e quando os\nmesmos resistores são associados em paralelo, a intensidade de corrente elétrica entre A e B é de 16,0 A.\nDeterminar a resistência elétrica de cada resistor.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22086,11 +21730,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFPR - problema 778",
     "text": "Dois fios condutores retos, A e B, de\nmesmo material, têm o mesmo comprimento, mas\na resistência elétrica de A é a metade da resistência\nde B. Sobre tais fios, é correto afirmar:\n01) A área da secção transversal de A é quatro vezes menor que a área da secção transversal de B.\n02) Quando percorridos por corrente elétrica de igual\nintensidade, a potência dissipada por B é maior que\na dissipada por A.\n04) Quando submetidos à mesma tensão elétrica, a\npotência dissipada por A é maior que a dissipada\npor B.\n08) Quando ligados em série, a tensão elétrica em B\né maior que a tensão elétrica em A.\n16) Quando ligados em paralelo, a corrente elétrica\nque passa por A é igual à corrente elétrica que passa por B.",
     "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
+      "Alternativa A conforme a figura/página original.",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 127,
@@ -22111,9 +21759,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPA - problema 779",
     "text": "Dispõe-se de duas pilhas idênticas para\nacender lâmpadas, cujas resistências elétricas são\nrepresentadas genericamente por R. Essas pilhas\npodem ser associadas em série, como mostra a figura A, ou em paralelo, como mostra a figura B.\nR R\nO gráfico mostra a potência útil dissipada, por cada\numa das associações, em função da resistência R da\nlâmpada que compõe o circuito externo.\n0,7\n0,6\n0,5\n0,4\n0,3\n0,2\n0,1\n0\n0 1 2 3 4 5 6 7 8 9 10\n)W(\nlitú\naicnêtoP\nSérie\nParalelo\nResistência (ohm)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22137,9 +21783,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 780",
     "text": "O circuito ilustra as resistências elétricas de um chuveiro elétrico residencial, onde a chave C permite ligar nas posições “inverno” e “verão”. Quando a chave está na posição A a potência consumida pelo chuveiro é 4 kW. Qual deve\nser o valor da resistência R , em ohms, para que o\n2\nchuveiro consuma 3 kW quando a chave estiver\nna posição B?\nR R\n1 2\nA B\nC",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22193,9 +21837,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 782",
     "text": "Dois resistores, um de resistência R = 2,0\nΩ e outro de resistência R’ = 5,0 Ω, estão ligados\ncomo mostra o esquema a seguir.\nR = 2,0 ohm\nA\nRDelta = 5,0 ohm V\nB\nConsidere o voltímetro ideal. Entre os pontos A e B\nmantém-se uma diferença de potencial V - V = 14 V.\nA B\nCalcule a indicação do voltímetro.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22279,9 +21921,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUCC-SP - problema 785",
     "text": "No circuito representado no esquema abaixo, os resistores R , R e R têm valores iguais\n1 2 3\na 12 ohms.\nA\nV",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22305,9 +21945,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 786",
     "text": "Quatro lâmpadas, associadas de\nacordo com o esquema, apresentam as seguintes\ninscrições nominais:\nL : (10 W, 20 V) L : (5 W, 10 V)\n1 3\nL : (20 W, 20 V) L : (10 W, 10 V)\n2 4\nL L\n1 3\nL",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22331,9 +21969,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 787 de Eletrodinâmica",
     "text": "A figura representa um circuito elétrico constituído de um voltímetro (V) e um amperímetro (A)\nideais, cinco resistores e uma bateria. A bateria fornece uma tensão de 12 V e o voltímetro registra 6 V.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22357,9 +21993,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fatec-SP - problema 788",
     "text": "No circuito, o amperímetro A indica\n1\numa corrente de 200 mA.\n12 ohm\nA\n1\n4 ohm 4 ohm 5 ohm 6 ohm 6 ohm\n5 ohm\nA",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22383,9 +22017,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRJ - problema 789",
     "text": "O esquema da figura mostra uma parte\nde um circuito elétrico de corrente contínua. O\namperímetro mede sempre uma corrente de 2 A e\nas resistências valem 1 W cada uma. O voltímetro\nestá ligado em paralelo com uma das resistências.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22469,9 +22101,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "EFEI-MG - problema 792",
     "text": "Qual deve ser a resistência X em função de R , R e R , de forma que nenhuma corrente\n1 2 3\ncircule no medidor G da figura?\nR X",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22495,9 +22125,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFLA-MG - problema 793",
     "text": "A ponte de Wheatstone mostrada\nestará em equilíbrio quando o galvanômetro G indicar zero volt.\n300 ohm 150 ohm\nG\n+\nR R\nV\n- R\n4",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22581,9 +22209,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 796 de Eletrodinâmica",
     "text": "O gráfico da figura representa a curva característica de um gerador. Qual o rendimento desse gerador quando a intensidade da corrente que o percorre é de 1 A?\nU (V)\n40\n0 4 i (A)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22607,9 +22233,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UMC-SP - problema 797",
     "text": "Na figura 1 aparece um gerador de\nforça eletromotriz $\\varepsilon$ e resistência interna r.\nB $\\varepsilon$ r i A\nV Figura 1\nAB\nV (V)\nAB",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22633,9 +22257,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 798 de Eletrodinâmica",
     "text": "A figura repre- P (w)\nsenta a curva de po25\ntência útil de um gerador de fem ($\\varepsilon$) e resistência interna (r).\nCalcular os valores de\nE e r. 0 5 10 i (A)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22688,13 +22310,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UMC-SP - problema 800",
-    "text": "Uma bateria elétrica, de resistência\ninterna r = 5 Ω e fem E = 9 V, fornece corrente a\num resistor cilíndrico de raio a = 0,02 cm e comprimento L = 31,4 cm. Um amperímetro ideal registra\numa corrente elétrica de 1,2 A passando pelo resistor.",
-    "options": [
-      "Faça um esboço do circuito",
-      "Qual a tensão elétrica que o gerador aplica nos extremos do resistor cilíndrico?",
-      "Qual a potência elétrica dissipada no resistor cilíndrico?",
-      "Qual a resistividade do metal do resistor cilíndrico em Ω. m? +A r E Bateria Amperímetro R Resistor cilíndrico"
-    ],
+    "text": "Uma bateria elétrica, de resistência\ninterna r = 5 Ω e fem E = 9 V, fornece corrente a\num resistor cilíndrico de raio a = 0,02 cm e comprimento L = 31,4 cm. Um amperímetro ideal registra\numa corrente elétrica de 1,2 A passando pelo resistor.\na) Faça um esboço do circuito\nb) Qual a tensão elétrica que o gerador aplica nos extremos do resistor cilíndrico?\nc) Qual a potência elétrica dissipada no resistor cilíndrico?\nd) Qual a resistividade do metal do resistor cilíndrico em Ω. m? +A r E Bateria Amperímetro R Resistor cilíndrico",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22718,9 +22335,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UCS-RS - problema 801",
     "text": "O circuito elétrico da figura é alimentado pela bateria de força eletromotriz E. O\nvoltímetro ideal V ligado nos extremos de R indica\n2\na diferença de potencial de 10 volts.\nE\nA B C\nR R\n1 1\nV\nSabendo-se que R = 10 ohms e R = 20 ohms, con1 2\nsidere as afirmações.\nI. A corrente elétrica que circula em R é a mesma\n1\nque circula em R .",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22743,11 +22358,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFJF-MG - problema 802",
-    "text": "Você dispõe de uma bateria\nde 12,0 V, com resistência interna desprezível, de\numa lâmpada com valores nominais de 6,0 V/24,0 W\ne de três resistores, R = 1,0 Ω, R = 2,0 Ω e\n1 2\nR = 3,0 Ω.\n3",
-    "options": [
-      "Calcule a resistência da lâmpada e a corrente que a percorre quando ela opera nas condições nominais",
-      "Desenhe o diagrama de um circuito que você poderia usar para ligar a lâmpada à bateria, de modo que ela funcione nas condições nominais, aproveitando um ou mais dos resistores dados"
-    ],
+    "text": "Você dispõe de uma bateria\nde 12,0 V, com resistência interna desprezível, de\numa lâmpada com valores nominais de 6,0 V/24,0 W\ne de três resistores, R = 1,0 Ω, R = 2,0 Ω e\n1 2\nR = 3,0 Ω.\n3\na) Calcule a resistência da lâmpada e a corrente que a percorre quando ela opera nas condições nominais\nb) Desenhe o diagrama de um circuito que você poderia usar para ligar a lâmpada à bateria, de modo que ela funcione nas condições nominais, aproveitando um ou mais dos resistores dados",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22773,11 +22385,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Considere que a uma residência cheguem dois fios da rede externa, um fase e um neutro, que são ligados à chave geral. O resistor da ducha instalada nesta residência com a inscrição (220 V\n– 4 200 W / 5 400 W) tem o aspecto da figura:\nEsse resistor é constituído de um fio de níquel-cromo, enrolado em espiral com três pontos de contato elétrico. Ao ponto A está conectado o fio fase e\naos pontos B e C, dependendo da posição da chave,\nliga-se o fio neutro, permitindo uma alteração na\ntemperatura da água que sai da ducha.",
     "options": [
       "Complete o esquema da ligação inverno, conectando o fio neutro aos pontos B ou C desta ducha, justificando a escolha. A B C fio fase fixo",
-      "Complete o esquema da ligação verão, conectando o fio neutro aos pontos B ou C desta ducha, justificando a escolha. A B C fio fase fixo"
+      "Complete o esquema da ligação verão, conectando o fio neutro aos pontos B ou C desta ducha, justificando a escolha. A B C fio fase fixo",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 132,
@@ -22798,9 +22413,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE - problema 804",
     "text": "Uma bateria elétrica real equivale a uma\nfonte ideal com força eletromotriz $\\varepsilon$ em série com\numa resistência R, como mostra a figura. Quando\nos terminais A e B são ligados em curto-circuito a\ncorrente é de 10 A. Quando se coloca entre os pontos A e B uma resistência de 1,8 Ω a corrente é de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22824,9 +22437,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFFRJ - problema 805",
     "text": "Uma bateria B\nB, de força eletromotriz r\nE = 12 V e resistência inε\nterna r desconhecida, é\nconectada a um circuito S\nelétrico que contém um\nresistor de resistência\nR\nR = 3,5 Ω e uma chave S. (Dados: calor especifico\nda água = 1,0 cal/g oC; 1,0 J = 0,24 cal)",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22850,9 +22461,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 806",
     "text": "O circuito elétrico esquematizado é constituído de um gerador ideal de fem E, dois resistores\nde resistências R = 4,0 Ω e R = 6,0 Ω e um reostato\n1 2\nR , cuja resistência pode variar de 0 a 50 Ω.\nV\nR",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22910,11 +22519,12 @@ export const simuladaoQuestions: Question[] = [
       "I e III",
       "apenas I",
       "I e II",
-      "II e III"
+      "II e III",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 133,
@@ -22935,9 +22545,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 809",
     "text": "O grá- V (volts)\nfico representa a\n1,5\ncurva característica\nde um gerador de\ntensão elétrica.\n0 0,75 i (A)\nConsiderando as indicações do gráfico, analise as\nafirmações que seguem.\n00. A resistência elétrica do gerador é 2,0 Ω.\n11. A corrente máxima que esse gerador fornece é\n0,375 A.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22961,9 +22569,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fafeod-MG - problema 810",
     "text": "Sobre o circuito dado, qual é a afirmativa incorreta?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -22986,11 +22592,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Problema 811 de Eletrodinâmica",
-    "text": "O circuito representado na figura é composto\npor um gerador de $1,0 \\times 10^{3}$ V, um amperímetro e\num recipiente, com a forma de paralelepípedo, contendo um gás. As faces opostas, A e B, do recipiente têm dimensões 10 cm x 10 cm e são separadas\npor 1,00 m. Essas faces são metálicas, enquanto que\nas demais são feitas de material isolante.\nRaios-X\nface A face B\n+\n1000 V\nAmperímetro\nQuando o recipiente é exposto a um feixe de raiosX, o gás é ionizado e mede-se uma corrente de\n$1,0 \\times 10^{-6}$ A através do circuito.",
-    "options": [
-      "Qual o sentido do movimento dos íons positivos no recipiente?",
-      "Qual a resistividade do gás?"
-    ],
+    "text": "O circuito representado na figura é composto\npor um gerador de $1,0 \\times 10^{3}$ V, um amperímetro e\num recipiente, com a forma de paralelepípedo, contendo um gás. As faces opostas, A e B, do recipiente têm dimensões 10 cm x 10 cm e são separadas\npor 1,00 m. Essas faces são metálicas, enquanto que\nas demais são feitas de material isolante.\nRaios-X\nface A face B\n+\n1000 V\nAmperímetro\nQuando o recipiente é exposto a um feixe de raiosX, o gás é ionizado e mede-se uma corrente de\n$1,0 \\times 10^{-6}$ A através do circuito.\na) Qual o sentido do movimento dos íons positivos no recipiente?\nb) Qual a resistividade do gás?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23018,11 +22621,12 @@ export const simuladaoQuestions: Question[] = [
       "se a chave S estiver aberta. O pássaro recebe um choque?",
       "se a chave S estiver fechada. O pássaro recebe um choque? Na situação 2 há um segundo pássaro (idêntico ao primeiro), apoiado no mesmo circuito: Calcule a corrente que atravessa o segundo pássaro:",
       "se a chave S estiver aberta. O segundo pássaro recebe um choque?",
-      "se a chave S estiver fechada. O segundo pássaro recebe um choque?"
+      "se a chave S estiver fechada. O segundo pássaro recebe um choque?",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 134,
@@ -23043,9 +22647,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPB - problema 813",
     "text": "No circuito da figura, para que a leitura\nno amperímetro A seja de 1 A, o valor da resistência\nR deve ser de:\nR\nA\n+",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23071,11 +22673,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "No cir- V\ncuito da figura, a fonte\nR\né uma bateria de fem\n$\\varepsilon$ = 12 V, o resistor tem\nresistência R = 1 000 Ω,\n$\\varepsilon$ A\nV representa um voltímetro e A um amperímetro.\nDetermine a leitura desses medidores:",
     "options": [
       "em condições ideais, ou seja, supondo que os fios e o amperímetro não tenham resistência elétrica e a resistência elétrica do voltímetro seja infinita",
-      "em condições reais, em que a s resistências elétricas da bateria, do amperímetro e do voltímetro são r = 1,0 Ω, R = 50 Ω e R = 10 000 Ω, respectivaA V mente, desprezando apenas a resistência dos fios de ligação. (Não é necessário, nos seus cálculos, utilizar mais de três algarismos significativos"
+      "em condições reais, em que a s resistências elétricas da bateria, do amperímetro e do voltímetro são r = 1,0 Ω, R = 50 Ω e R = 10 000 Ω, respectivaA V mente, desprezando apenas a resistência dos fios de ligação. (Não é necessário, nos seus cálculos, utilizar mais de três algarismos significativos",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 134,
@@ -23096,9 +22701,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 815 de Eletrodinâmica",
     "text": "No circuito, a corrente I é igual a 5 A. O gera1\ndor e os fios de ligação são ideais.\ni 3 ohm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23122,9 +22725,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAC - problema 816",
     "text": "O circuito elétrico está integrado por um\ngerador ideal e duas lâmpadas incandescentes, A e\nB, com resistências R e 2R, respectivamente. Nas resistências se dissipa a potência P. Num dado instante, a lâmpada B queima-se e é substituída por outra\nR\nde resistência .\n2",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23147,13 +22748,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UMC-SP - problema 817",
-    "text": "O diagrama representa, esquematicamente, o circuito de uma lanterna: três pilhas idênticas ligadas em série, uma lâmpada e uma chave\ninterruptora.\nB r r r A\n$\\varepsilon$ $\\varepsilon$ $\\varepsilon$\nL\nCh\nCom a chave Ch aberta, a diferença de potencial\nentre os pontos A e B é 4,5 V. Quando se fecha a\nchave Ch, a lâmpada, de resistência R = 10 Ω, acenL\nde-se e a diferença de potencial entre A e B cai para\n4,0 V. Resolva.",
-    "options": [
-      "Qual é a força eletromotriz de cada pilha?",
-      "Qual é a corrente que se estabelece no circuito quando se fecha Ch?",
-      "Qual é a resistência interna de cada pilha?",
-      "Qual é a resistência equivalente do circuito?"
-    ],
+    "text": "O diagrama representa, esquematicamente, o circuito de uma lanterna: três pilhas idênticas ligadas em série, uma lâmpada e uma chave\ninterruptora.\nB r r r A\n$\\varepsilon$ $\\varepsilon$ $\\varepsilon$\nL\nCh\nCom a chave Ch aberta, a diferença de potencial\nentre os pontos A e B é 4,5 V. Quando se fecha a\nchave Ch, a lâmpada, de resistência R = 10 Ω, acenL\nde-se e a diferença de potencial entre A e B cai para\n4,0 V. Resolva.\na) Qual é a força eletromotriz de cada pilha?\nb) Qual é a corrente que se estabelece no circuito quando se fecha Ch?\nc) Qual é a resistência interna de cada pilha?\nd) Qual é a resistência equivalente do circuito?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23176,11 +22772,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 818",
-    "text": "O poraquê (Electrophorus\nelectricus) é um peixe provido de células elétricas\n(eletrocitos) dispostas em série, enfileiradas em sua\ncauda. Cada célula tem uma fem $\\varepsilon$ = 60 mV\n(0,060 V). Num espécime típico, esse conjunto de\ncélulas é capaz de gerar tensões de até 480 V, com\ndescargas que produzem correntes elétricas de intensidade máxima de até 1,0 A.",
-    "options": [
-      "Faça um esquema representando a associação dessas células elétricas na cauda do poraquê. Indique, nesse esquema, o número n de células elétricas que um poraquê pode ter. Justifique a sua avaliação",
-      "Qual a potência elétrica máxima que o poraquê é capaz de gerar?"
-    ],
+    "text": "O poraquê (Electrophorus\nelectricus) é um peixe provido de células elétricas\n(eletrocitos) dispostas em série, enfileiradas em sua\ncauda. Cada célula tem uma fem $\\varepsilon$ = 60 mV\n(0,060 V). Num espécime típico, esse conjunto de\ncélulas é capaz de gerar tensões de até 480 V, com\ndescargas que produzem correntes elétricas de intensidade máxima de até 1,0 A.\na) Faça um esquema representando a associação dessas células elétricas na cauda do poraquê. Indique, nesse esquema, o número n de células elétricas que um poraquê pode ter. Justifique a sua avaliação\nb) Qual a potência elétrica máxima que o poraquê é capaz de gerar?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23241,9 +22834,9 @@ export const simuladaoQuestions: Question[] = [
       "IV",
       "V"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 135,
@@ -23324,9 +22917,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Problema 823 de Eletrodinâmica",
     "text": "Um motor de corrente contínua tem uma resistência interna 5 Ω e é ligado a uma fonte de tensão\nde 100 V. Nessas condições, a intensidade da corrente que o atravessa é de 8 A. Qual o valor da força\ncontra-eletromotriz do motor?",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23350,9 +22941,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unimep-SP - problema 824",
     "text": "Um motor elétrico tem fcem de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23526,9 +23115,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPA - problema 830",
     "text": "No circuito, E = 2,0 volts, E = 4,0 volts,\n1 2\nr = 1,0 ohm, r = 2,0 ohms e R = 5,0 ohms.\n1 2\nC A B\nr r",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23552,9 +23139,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSC - problema 831",
     "text": "No circuito representado, temos duas\nbaterias de forças eletromotrizes $\\varepsilon$ = 9,0 V e\n1\n$\\varepsilon$ = 3,0 V, cujas resistências internas valem r =\n2 1\nr = 1,0 Ω. São conhecidos, também, os valores das\n2\nresistências R = R = 4,0 Ω e R = 2,0 Ω. V , V\n1 2 3 1 2\ne V são voltímetros e A é um amperímetro, todos\n3\nideais.\nV\n1\nε1\nr\n1\n- +\nV R R R\n3 1 2 3\n- + r",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23578,9 +23163,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEM-PR - problema 832",
     "text": "No circuito esquematizado a seguir,\nE = 270 V, R = 20 Ω, R = R = 10 Ω e R = 50 Ω.\n1 2 3 4\nR",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23604,9 +23187,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPB - problema 833",
     "text": "Um automóvel possui dois faróis dianteiros, equipados com lâmpadas idênticas de",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23630,9 +23211,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPel-RS - problema 834",
     "text": "No circuito esquematizado, as lâmpadas são idênticas e a resistência de cada uma vale\n120 Ω. A diferença de potencial mantida entre os\npontos A e B é igual a 270 V.\nL",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23716,9 +23295,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUC-SP - problema 837",
     "text": "A figura mostra um circuito elétrico\nonde as fontes de tensão ideais têm fem e e e . As\n1 2\nresistências de ramo são R = 100 Ω, R = 50 Ω e R\n1 2 3\n= 20 Ω; no ramo de R a intensidade da corrente é\n3\nde 125 miliampères com o sentido indicado na figura. A fem e é 10 volts.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23742,9 +23319,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFMG - problema 838",
     "text": "Na figura, vê-se um circuito formado\npor dois resistores, R e R , de 5,0 Ω cada um, um\n1 2\ncapacitor de $1,0 \\times 10^{-5}$ F e uma bateria de 12 V; um\namperímetro está ligado em série com o capacitor.\nNesta situação, o capacitor está totalmente\ncarrregado.\nbateria R capacitor",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23768,9 +23343,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 839",
     "text": "No circuito elétrico representado a\nseguir, o voltímetro e o amperímetro são ideais.\nObserva-se que, com a chave ch aberta, o voltímetro\nmarca 30 V e, com ela fechada, o amperímetro marca 2 A.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23794,9 +23367,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFG-GO - problema 840",
     "text": "Considere que no circuito abaixo o\ncapacitor C esteja carregado.\n1\n20 ohm 20 ohm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23819,10 +23390,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "ITA-SP - problema 841",
-    "text": "Duas baterias, de fem de 10 V e 20 V,\nrespectivamente, estão ligadas a duas resistências\nde 200 Ω e 300 Ω e com um capacitor de 2 muF, como\nmostra a figura.\n200 ohm 300 ohm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Duas baterias, de fem de 10 V e 20 V,\nrespectivamente, estão ligadas a duas resistências\nde 200 Ω e 300 Ω e com um capacitor de 2 µF, como\nmostra a figura.\n200 ohm 300 ohm",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -23845,16 +23414,17 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "ITA-SP - problema 842",
-    "text": "No circuito mostrado na figura, a força\neletromotriz da bateria é E = 10 V e a sua resistência interna é r = 1,0 Ω.\na\nA\n$\\varepsilon$\nR C\nr\nb\nSabendo que R = 4,0 Ω e C = 2,0 muF, e que o\ncapacitor já se encontra totalmente carregado, considere as seguintes afirmações:\nI. A indicação no amperímetro é de 0 A.\nII. A carga armazenada no capacitor é 16 muC.\nIII. A tensão entre os pontos a e b é 2,0 V.\nIV. A corrente na resistência R é 2,5 A.\nDas afirmativas mencionadas, é(são) correta(s) :",
+    "text": "No circuito mostrado na figura, a força\neletromotriz da bateria é E = 10 V e a sua resistência interna é r = 1,0 Ω.\na\nA\n$\\varepsilon$\nR C\nr\nb\nSabendo que R = 4,0 Ω e C = 2,0 µF, e que o\ncapacitor já se encontra totalmente carregado, considere as seguintes afirmações:\nI. A indicação no amperímetro é de 0 A.\nII. A carga armazenada no capacitor é 16 µC.\nIII. A tensão entre os pontos a e b é 2,0 V.\nIV. A corrente na resistência R é 2,5 A.\nDas afirmativas mencionadas, é(são) correta(s) :",
     "options": [
       "apenas I",
       "I e II",
       "I e IVe) II e IV",
-      "II e III"
+      "II e III",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 139,
@@ -23874,7 +23444,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UEPG-PR - problema 843",
-    "text": "O circuito abaixo foi montado num\nlaboratório, sobre uma placa própria para conexões.\nA fonte de tensão tem resistência interna desprezível e o valor de e é 16 V. O capacitor (C = 3 muF)\nencontra-se carregado com 36 muC.\n$\\varepsilon$\nC\nR R\n1 2\nO valor da resistência R , para que o circuito seja\n1\natravessado por uma corrente de 2 A, deve ser:",
+    "text": "O circuito abaixo foi montado num\nlaboratório, sobre uma placa própria para conexões.\nA fonte de tensão tem resistência interna desprezível e o valor de e é 16 V. O capacitor (C = 3 µF)\nencontra-se carregado com 36 µC.\n$\\varepsilon$\nC\nR R\n1 2\nO valor da resistência R , para que o circuito seja\n1\natravessado por uma corrente de 2 A, deve ser:",
     "options": [
       "1 Ω",
       "2 Ω",
@@ -23939,11 +23509,12 @@ export const simuladaoQuestions: Question[] = [
       "a barra possui elétrons livres",
       "a barra encontra-se em sua temperatura Curie",
       "a barra sofreu indução eletrostática",
-      "a barra é de material ferromagnético"
+      "a barra é de material ferromagnético",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 140,
@@ -23971,9 +23542,9 @@ export const simuladaoQuestions: Question[] = [
       "retirados ímãs elementares da barra",
       "ordenados os ímãs elementares da barra"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 140,
@@ -23994,9 +23565,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 847",
     "text": "Um ímã, em forma de barra, de polaridade N (norte) e S (sul), é fixado numa mesa horizontal. Um outro ímã semelhante, de polaridade\ndesconhecida, indicada por A e T, quando colocado\nna posição mostrada na figura 1, é repelido para a\ndireita.\nImã fixo Repulsão\nN S A T\nQuebra-se esse ímã ao meio e, utilizando as duas\nmetades, fazem-se quatro experiências (I, II, III e IV),\nem que as metades são colocadas, uma de cada vez,\nnas proximidades do ímã fixo.\nExperiência I Experiência II\nN S A N S A",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24050,9 +23619,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 849",
     "text": "Considere o campo magnético nos\npontos P , P , P , P e P nas proximidades de um\n1 2 3 4 5\nímã em barra, conforme representado na figura.\nP",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24078,11 +23645,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A figura esquematiza um ímã permanente, em forma de cruz de pequena espessura,\ne oito pequenas bússolas, colocados sobre uma\nmesa. As letras N e S representam, respectivamente, pólos norte e sul do ímã e os círculos representam as bússolas nas quais você irá representar as\nagulhas magnéticas. O ímã é simétrico em relação\nàs retas NN e SS. Despreze os efeitos do campo\nmagnético terrestre.\nN\nS S\nN",
     "options": [
       "Desenhe na própria figura algumas linhas de força que permitam caracterizar a forma do campo magnético criado pelo ímã, no plano da figura",
-      "Desenhe nos oito círculos da figura a orientação da agulha da bússola em sua posição de equilíbrio. A agulha deve ser representada por uma flecha (→) cuja ponta indica o seu pólo norte"
+      "Desenhe nos oito círculos da figura a orientação da agulha da bússola em sua posição de equilíbrio. A agulha deve ser representada por uma flecha (→) cuja ponta indica o seu pólo norte",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 141,
@@ -24106,11 +23676,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "S N",
       "N S S N",
-      "N S"
+      "N S",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 141,
@@ -24131,9 +23703,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFOP-MG - problema 852",
     "text": "Como sabemos, uma agulha magnética (bússola) se orienta numa direção preferencial sobre a superfície da Terra. Na tentativa de explicar tal fenômeno, o cientista inglês W. Gilbert apresentou a seguinte idéia:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24157,9 +23727,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Esam-RN - problema 853",
     "text": "Um estudante possui dois objetos\nsemelhantes, sendo que um deles é um ímã permanente e o outro é constituído de material nãoimantável. Desejando descobrir qual é o ímã, pensou em proceder de três maneiras:\nI. Pendurar os dois objetos por fios e verificar qual\ndeles assume a direção norte-sul.\nII. Aproximar os dois objetos e verificar qual deles\natrai o outro.\nIII. Aproximar os dois objetos e verificar qual deles\nrepele o outro.\nO estudante poderá determinar qual dos dois objetos é um ímã permanente com os métodos:\n1) somente com I e II 4) somente com II\n2) somente com I e III 5) somente com I\n3) somente com III",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24183,9 +23751,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFAL - problema 854",
     "text": "O esquema representa as posições relativas de dois ímãs idênticos, com pólos nas extremidades, e os pontos P , P e P nas proximidades dos ímãs.\n1 2 3\nP\nP 1",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24212,11 +23778,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "N S S N S N C B",
       "N S N S S N S N S N S N C B C B A A",
-      "N S N S S N S N S N S N C B C B A"
+      "N S N S S N S N S N S N C B C B A",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 142,
@@ -24237,9 +23805,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL-PR - problema 856",
     "text": "A agulha de uma bússola assume a posição indicada no esquema quando colocada numa\nregião onde existe, além do campo magnético terrestre, um campo magnético uniforme e horizontal.\nN\nS\nConsiderando a posição das linhas de campo uniforme, desenhadas no esquema, o vetor campo magnético terrestre na região pode ser indicado pelo vetor:",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24263,9 +23829,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unesp-SP - problema 857",
     "text": "Num laboratório de biofísica, um\npesquisador realiza uma experiência com “bactérias\nmagnéticas”, bactérias que têm pequenos ímãs no\nseu interior. Com o auxílio desses ímãs, essas bactérias se orientam para atingir o fundo dos lagos, onde\nhá maior quantidade de alimento. Dessa forma,",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24289,9 +23853,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Cesgranrio-RJ - problema 858",
     "text": "Um bloco de ferro é mantido\nem repouso sob o tampo de uma mesa, sustentado\nexclusivamente pela força magnética de um ímã,\napoiado sobre o tampo dessa mesa. As forças relevantes que atuam sobre o ímã e sobre o bloco de\nferro correspondem, em módulo, a:\nP : peso do ímã",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24346,11 +23908,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFES - problema 860",
     "text": "A figura mostra a agulha de uma bússola colocada sobre uma placa horizontal e a distância\nr de um fio reto vertical. Com a chave ch desligada,\na agulha toma a orientação indicada. Fechando-se\na chave, obtém-se, no ponto onde ela se encontra,\num campo magnético muito maior do que o campo\nmagnético terrestre.\nNestas condições, a alternativa que melhor representa a orientação final da agulha é:",
     "options": [
-      "N S S i i N"
+      "N S S i i N",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 143,
@@ -24371,9 +23937,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UEL - problema 861",
     "text": "O esquema representa os vetores v , v ,\n1 2\nv e v no plano horizontal. Pelo ponto F passa um\n3 4\nfio condutor retilíneo bem longo e vertical. Uma\ncorrente elétrica I percorre esse fio no sentido de\ncima para baixo e gera um campo magnético no\nponto P.\nfio\ni\nv\n2\nv 1 P\nF v 3\nv",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24396,10 +23960,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "FEI-SP - problema 862",
-    "text": "Um fio de cobre, reto e extenso, é\npercorrido por uma corrente i = 1,5 A. Qual é a\nintensidade do vetor campo magnético originado\nem um ponto à distância r = 0,25 m do fio? (Dado:\nT x m\nmu = 4 x pi x 10-7 )",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "Um fio de cobre, reto e extenso, é\npercorrido por uma corrente i = 1,5 A. Qual é a\nintensidade do vetor campo magnético originado\nem um ponto à distância r = 0,25 m do fio? (Dado:\nT x m\nµ = 4 x pi x 10-7 )",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24423,9 +23985,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "EFEI-MG - problema 863",
     "text": "Dois fios condutores, dispostos paralelamente, estão separados um do outro pela distância b = 10,0 cm. Por eles passam as correntes I\n1\ne I que valem, respectivamente, 0,50 e 1,00 A, em\n2\nsentidos opostos, conforme a figura.\nA\nb\ni\n1\nb",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24452,11 +24012,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "B",
       "5",
-      "3B 3 2 2"
+      "3B 3 2 2",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 144,
@@ -24477,9 +24039,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 865",
     "text": "Três fios verticais e muito longos atravessam uma superfície plana e horizontal, nos vértices de um triângulo isósceles, como na figura desenhada no plano.\nC\nB D\nA ADelta\nDDelta\nCDelta\nBDelta",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24510,9 +24070,9 @@ export const simuladaoQuestions: Question[] = [
       "II e III",
       "II e IV"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 144,
@@ -24532,10 +24092,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UEL-PR - problema 867",
-    "text": "O módulo do vetor indução magnética, gerado nas proximidades de um condutor longo\nmu x I\ne retilíneo, é dado por 0 , onde:\n2pid\nT x m\nmu = 4 x pi x 10-7 (permeabilidade magnéti0 A\nca do vácuo)\nI = corrente elétrica no condutor\nd = distância do ponto considerado ao condutor\nPor dois condutores retilíneos muito longos, perpendiculares entre si e situados num plano paralelo ao\nplano desta folha de prova, existem\ncorrentes elétricas de intensidade I = 10 A e sentido\nindicado no esquema.\n10 cm\nP\n10 cm\ni\ni",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "text": "O módulo do vetor indução magnética, gerado nas proximidades de um condutor longo\nmu x I\ne retilíneo, é dado por 0 , onde:\n2pid\nT x m\nµ = 4 x pi x 10-7 (permeabilidade magnéti0 A\nca do vácuo)\nI = corrente elétrica no condutor\nd = distância do ponto considerado ao condutor\nPor dois condutores retilíneos muito longos, perpendiculares entre si e situados num plano paralelo ao\nplano desta folha de prova, existem\ncorrentes elétricas de intensidade I = 10 A e sentido\nindicado no esquema.\n10 cm\nP\n10 cm\ni\ni",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24618,11 +24176,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFG - problema 870",
-    "text": "Duas espiras circulares concêntricas de raios r e 2r são percorridas pelas correntes i e 2i, respectivamente. A espira 1 está no plano xz e a espira\n2 no plano yz e o centro comum das espiras está\nlocalizado no ponto O, conforme a figura:\nCom base nas informações anteriores:",
-    "options": [
-      "Determine o vetor campo magnético resultante no ponto O (módulo, direção e sentido)",
-      "Qual é a intensidade do campo magnético no ponto O, se as duas espiras estiverem no mesmo plano e as correntes circulando em sentidos opostos? Justifique"
-    ],
+    "text": "Duas espiras circulares concêntricas de raios r e 2r são percorridas pelas correntes i e 2i, respectivamente. A espira 1 está no plano xz e a espira\n2 no plano yz e o centro comum das espiras está\nlocalizado no ponto O, conforme a figura:\nCom base nas informações anteriores:\na) Determine o vetor campo magnético resultante no ponto O (módulo, direção e sentido)\nb) Qual é a intensidade do campo magnético no ponto O, se as duas espiras estiverem no mesmo plano e as correntes circulando em sentidos opostos? Justifique",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24646,9 +24201,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ITA-SP - problema 871",
     "text": "Uma espira circular de raio R é percorrida\npor uma corrente i. A uma distância 2R de seu centro\nencontra-se um condutor retilíneo muito longo, que é\npercorrido por uma corrente i (conforme a figura).\n1\ni\n1",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24673,11 +24226,15 @@ export const simuladaoQuestions: Question[] = [
     "title": "UEPG-PR - problema 872",
     "text": "Uma bobina é obtida enrolando-se um\nfio na forma helicoidal, como ilustrado na figura.\ni\nA configuração correta do campo magnético no interior da bobina, se ela é percorrida por uma corrente elétrica contínua no sentido indicado, é:",
     "options": [
-      "O campo magnético no interior da bobina é nulo"
+      "O campo magnético no interior da bobina é nulo",
+      "Alternativa B conforme a figura/página original.",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 146,
@@ -24705,9 +24262,9 @@ export const simuladaoQuestions: Question[] = [
       "do número de espiras por unidade de comprimento e da intensidade da corrente",
       "do comprimento do solenóide"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 146,
@@ -24728,9 +24285,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fafeod-MG - problema 874",
     "text": "A figura representa uma bússola\nalinhada com o campo magnético da Terra e no eixo\nde um solenóide em que não passa corrente. Uma\nbateria será ligada aos pontos ab, com seu terminal\npositivo conectado ao ponto a.\nN\na b",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24753,12 +24308,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFG - problema 875",
-    "text": "Um fio fino, encapado ou esmaltado, é\nenrolado em uma haste de ferro. O fio é ligado aos\npólos de uma pilha, como mostrado na figura.\nA B\n+",
-    "options": [
-      "Por que a haste passa a atrair pequenos objetos de ferro ou aço (alfinetes, clipes, pequenos pregos etc.)?",
-      "Aproximando-se uma bússola dessa haste, qual extremidade ela indicará, como sendo o pólo norte?",
-      "Qual a mudança que ocorre ao se inverter a pilha (inverter os pólos)?"
-    ],
+    "text": "Um fio fino, encapado ou esmaltado, é\nenrolado em uma haste de ferro. O fio é ligado aos\npólos de uma pilha, como mostrado na figura.\nA B\n+\na) Por que a haste passa a atrair pequenos objetos de ferro ou aço (alfinetes, clipes, pequenos pregos etc.)?\nb) Aproximando-se uma bússola dessa haste, qual extremidade ela indicará, como sendo o pólo norte?\nc) Qual a mudança que ocorre ao se inverter a pilha (inverter os pólos)?",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24786,11 +24337,12 @@ export const simuladaoQuestions: Question[] = [
       "trajetória R: elétron, trajetória S: nêutron, trajetória T: próton",
       "trajetória R: nêutron, trajetória S: elétron, trajetória T: próton",
       "trajetória R: próton, trajetória S: elétron, trajetória T: nêutron",
-      "trajetória R: próton, trajetória S: nêutron, trajetória T: elétron"
+      "trajetória R: próton, trajetória S: nêutron, trajetória T: elétron",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 146,
@@ -24871,9 +24423,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "MACK-SP - problema 879",
     "text": "Num plano horizontal encontramse dois fios longos e retilíneos, dispostos paralelamente um ao outro. Esses fios são percorridos\npor correntes elétricas de intensidade i = 5,0 A,\ncujos sentidos convencionais estão indicados nas\nfiguras.\nA d = 1,0 mm\nd = 1,0 mm",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -24934,9 +24484,9 @@ export const simuladaoQuestions: Question[] = [
       "numa direção no plano yz",
       "numa direção no plano xy"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 147,
@@ -25020,11 +24570,13 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "aumento do módulo do campo B",
       "diminuição da massa m do corpúsculo",
-      "aumento da carga q"
+      "aumento da carga q",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 148,
@@ -25075,9 +24627,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "ITA-SP - problema 886",
     "text": "A figura mostra duas regiões nas quais\natuam campos magnéticos orientados em sentidos\nopostos e de magnitudes B e B , respectivamente.\n1 2\nB",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25101,9 +24651,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFPE-UFRPE - problema 887",
     "text": "Uma partícula carregada entra\nem uma região de campo magnético uniforme, B,\ncom a trajetória perpendicular ao campo. Quando a energia cinética da partícula é\n$4,0 \\times 10^{-12}$ J, o raio v\nde sua órbita circular vale 60 cm.\nQual seria o valor, em centímetros, do raio de sua\nórbita circular, se esta mesma partícula tivesse uma\nenergia cinética igual a $2,56 \\times 10^{-12}$ J?\n ←\nB",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25126,11 +24674,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFMG - problema 888",
-    "text": "A figura mostra um elétron que entra\nem uma região onde duas forças atuam sobre ele:\numa deve-se à presença de um campo magnético;\na outra resulta de interações do elétron com outras\npartículas e atua como\numa força de atrito.\nNessa situação, o elétron descreve a trajetória plana e em espiral\nS\nrepresentada na figura. eDespreze o peso do elétron.",
-    "options": [
-      "Represente e identifique, nessa figura, as forças que atuam sobre o elétron no ponto S",
-      "Determine a direção e o sentido do campo magnético existente na região sombreada. Explique seu raciocínio"
-    ],
+    "text": "A figura mostra um elétron que entra\nem uma região onde duas forças atuam sobre ele:\numa deve-se à presença de um campo magnético;\na outra resulta de interações do elétron com outras\npartículas e atua como\numa força de atrito.\nNessa situação, o elétron descreve a trajetória plana e em espiral\nS\nrepresentada na figura. eDespreze o peso do elétron.\na) Represente e identifique, nessa figura, as forças que atuam sobre o elétron no ponto S\nb) Determine a direção e o sentido do campo magnético existente na região sombreada. Explique seu raciocínio",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25154,9 +24699,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 889",
     "text": "Um próton de massa M - $1,6 \\times 10^{-27}$ kg,\ncom carga elétrica Q = $1,6 \\times 10^{-19}$ C, é lançado em\nA, com velocidade v , em uma região onde atua um\n0\ncampo magnético uniforme B, na direção x. A velocidade v , que forma um ângulo q com o eixo x, tem\n0\ncomponentes v = $4,0 \\times 10^{6}$ m/s e v = $3,0 \\times 10^{6}$ m/s.\n0x 0y\nO próton descreve um movimento em forma de hélice,\nvoltando a cruzar o eixo x, em P, com a mesma velocidade inicial, a uma distância L = 12 m do ponto A.\n0\ny\nB\nV",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25187,9 +24730,9 @@ export const simuladaoQuestions: Question[] = [
       "x 2 4",
       "x 1 3 5"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Discursiva",
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 149,
@@ -25214,11 +24757,12 @@ export const simuladaoQuestions: Question[] = [
       "A barra permanece em repouso",
       "A barra desliza perpendicularmente aos trilhos",
       "A barra rola para a direita",
-      "A barra rola para a esquerda"
+      "A barra rola para a esquerda",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 149,
@@ -25268,11 +24812,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFG - problema 893",
-    "text": "No gráfico, representa-se a força por unidade de comprimento em função da corrente que\num campo magnético uniforme exerce sobre um\nfio retilíneo de comprimento - percorrido por uma\ncorrente I.\nF/I x 10-2(N/m)\n4\n0 2 I (",
-    "options": [
-      "Fisicamente o que significa a inclinação da reta representada nesse gráfico?",
-      "Calcule a intensidade do campo magnético responsável pelo surgimento dessa força, se o ângulo formado entre o fio e a direção desse campo for de 30°"
-    ],
+    "text": "No gráfico, representa-se a força por unidade de comprimento em função da corrente que\num campo magnético uniforme exerce sobre um\nfio retilíneo de comprimento - percorrido por uma\ncorrente I.\nF/I x 10-2(N/m)\n4\n0 2 I (\na) Fisicamente o que significa a inclinação da reta representada nesse gráfico?\nb) Calcule a intensidade do campo magnético responsável pelo surgimento dessa força, se o ângulo formado entre o fio e a direção desse campo for de 30°",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25326,9 +24867,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Unicamp-SP - problema 895",
     "text": "Um fio condutor rígido de 200 g\ne 20 cm de comprimento é ligado ao restante do\ncircuito através de contatos deslizantes sem atrito, como mostra a figura a seguir. O plano da figura é vertical. Inicialmente a chave está aberta.\nO fio condutor é preso a um dinamômetro e se\nencontra em uma região com campo magnético\nde 1,0 T, entrando perpendicularmente no plano\nda figura.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25354,11 +24893,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Na figura, observa-se uma barra\nmetálica horizontal, de comprimento - = 40 cm e\npeso P = 2 N. A barra, suspensa por duas molas\nmetálicas iguais, de constante elástica k = 5 N/m,\nse encontra em uma região onde existe um campo\nmagnético uniforme B, horizontal e perpendicular à\nbarra.\n ←\nbateria\nbateria\nC\nK K\nB",
     "options": [
       "Com a chave C desligada, encontre a deformação das molas",
-      "Ligando-se a chave C, a barra é percorrida por uma corrente elétrica i = 5,0 A. Determine o módulo de B e o sentido da corrente elétrica, para que as molas sejam comprimidas de 10 cm"
+      "Ligando-se a chave C, a barra é percorrida por uma corrente elétrica i = 5,0 A. Determine o módulo de B e o sentido da corrente elétrica, para que as molas sejam comprimidas de 10 cm",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 150,
@@ -25379,9 +24921,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRGS - problema 897",
     "text": "Dois fios condutores, longos, retos e paralelos, são representados pela figura. Ao serem percorridos por correntes\nelétricas contínuas, de\nmesmo sentido e de ini i\n1 2\ntensidades i e i , os fios\n1 2 F 1\ninteragem através das\nforças F e F , confor1 2\nme indica a figura.\n ←\nF 2\n ←\na b",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25405,9 +24945,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFSC - problema 898",
     "text": "Considere um fio retilíneo infinito, no\nqual passa uma corrente i. Marque como resposta\na soma dos valores associados às proposições verdadeiras.\n01. Se dobrarmos a corrente i, o campo magnético\ngerado pelo fio dobra.\n02. Se invertermos o sentido da corrente, inverte-se\no sentido do campo magnético gerado pelo fio.\n1\n04. O campo magnético gerado pelo fio cai com ,\nr2\nonde r é a distância ao fio.\n08. Se colocarmos um segundo fio, também infinito, paralelo ao primeiro e pelo qual passa uma corrente no mesmo sentido de i, não haverá força resultante entre fios.\n16. Se colocarmos um segundo fio, também infinito, paralelo ao primeiro e pelo qual passa uma corrente no sentido inverso a i, haverá uma força repulsiva entre os fios.\n32. Caso exista uma partícula carregada, próxima\nao fio, será sempre diferente de zero a força que\no campo magnético gerado pelo fio fará sobre a\npartícula.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25431,9 +24969,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 899",
     "text": "No anel do Lab. Nac. de Luz\nSincrotron em Campinas, SP, representado\nsimplificadamente na figura, elétrons (e) se movem\ncom velocidade v - c - $3 \\times 10^{8}$ m/s formando um\nfeixe de pequeno diâmetro, numa órbita circular de\nraio R = 32 m.\ntubo com vácuo\nr = 32 m\ned = 1 cm\np+\nO valor da corrente elétrica, devido ao fluxo de elétrons através de uma secção transversal qualquer do\nfeixe, vale 0,12 A.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25464,8 +25000,8 @@ export const simuladaoQuestions: Question[] = [
       "$1,6 \\times 10^{-3} T$",
       "$1,6 \\times 10^{-3} Wb$"
     ],
-    "answer": 3,
-    "answerLabel": "D",
+    "answer": 4,
+    "answerLabel": "E",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -25519,11 +25055,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Um ímã permanente cai por ação da gravidade através de uma espira condutora circular fixa,\nmantida na posição horizontal, como mostra a figura. O pólo norte do ímã está dirigido para baixo e a\ntrajetória do ímã é vertical e passa pelo centro da\nespira.\nUse a lei de Faraday e mostre, por meio de diagramas:",
     "options": [
       "o sentido da corrente induzida na espira no momento ilustrado na figura",
-      "a direção e o sentido da força resultante exercida sobre o ímã Justifique suas respostas"
+      "a direção e o sentido da força resultante exercida sobre o ímã Justifique suas respostas",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 152,
@@ -25546,11 +25085,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Com uma bobina, fios condutores,\numa lâmpada e um ímã, é possível elaborar uma\nmontagem para acender a lâmpada.\nN S\nfios condutores\nPede-se:",
     "options": [
       "Traçar o esquema da montagem",
-      "Explicar seu princípio de funcionamento"
+      "Explicar seu princípio de funcionamento",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 152,
@@ -25571,9 +25113,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "Fuvest-SP - problema 904",
     "text": "Um ímã é colocado próximo a um\narranjo, composto por um fio longo enrolado em\num carretel e ligado a uma pequena lâmpada, conforme a figura. O ímã é movimentado para a direita\ne para a esquerda, de tal forma que a posição x de\nseu ponto médio descreve o movimento indicado\npelo gráfico, entre -x e +x . Durante o movimen0 0\nto do ímã, a lâmpada apresenta luminosidade variável, acendendo e apagando.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25627,9 +25167,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFRN - problema 906",
     "text": "Um certo detetor de metais manual usado em aeroportos consiste de uma bobina e de um\nmedidor de campo magnético. Na bobina circula\numa corrente elétrica que gera um campo magnéti-",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25682,11 +25220,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFG - problema 908",
-    "text": "Considere uma região do espaço em que\na intensidade do campo magnético esteja variando\nem função do tempo, como mostrado no gráfico.\nUma espira de área A = 8,0 cm2 e resistência R =\n5,0 mΩ é colocada nessa região, de tal maneira que\nas linhas de campo sejam normais ao plano dessa\nespira.\nB (T)\n3\n2\n1\n0 10 20 30 t(s)",
-    "options": [
-      "Determine o fluxo magnético através da espira, em função do tempo",
-      "Calcule a corrente induzida na espira"
-    ],
+    "text": "Considere uma região do espaço em que\na intensidade do campo magnético esteja variando\nem função do tempo, como mostrado no gráfico.\nUma espira de área A = 8,0 cm2 e resistência R =\n5,0 mΩ é colocada nessa região, de tal maneira que\nas linhas de campo sejam normais ao plano dessa\nespira.\nB (T)\n3\n2\n1\n0 10 20 30 t(s)\na) Determine o fluxo magnético através da espira, em função do tempo\nb) Calcule a corrente induzida na espira",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25740,9 +25275,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "PUCC-SP - problema 910",
     "text": "Uma espira ABCD está totalmente\nimersa em um campo magnético B, uniforme, de\nintensidade 0,50 T e direção perpendicular ao plano\nda espira, como mostra a figura.\nD A\nR B\nC B\n ←\nV\n ←",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25766,9 +25299,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFJF-MG - problema 911",
     "text": "Uma lâmpada, ligada a um condutor em forma de retângulo, é colocada numa região\nonde há um campo magnético uniforme, de módulo\nB, orientado conforme mostra a figura.\ny\nB\nx\n ←\nD C\nlâmpada\nA B\nO circuito pode ser girado em torno do eixo x, apoiando-se sobre o lado AB, ou pode ser girado em torno do eixo y, apoiando-se sobre o lado AD, ou ainda\nem torno do eixo z, apoiando-se sobre o ponto A.\nEm torno de qual dos eixos o circuito deverá girar\npara acender a lâmpada? Justifique sua resposta.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25794,11 +25325,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma espira gira, com velocidade angular constante, em torno do eixo AB, numa região\nonde há um campo magnético uniforme como indicado na figura.\nB\nA B\nlambda\nR\n ←\nPode-se dizer que:",
     "options": [
       "Surge na espira uma corrente elétrica alternada",
-      "Surge na espira uma corrente elétrica contínua"
+      "Surge na espira uma corrente elétrica contínua",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 154,
@@ -25818,12 +25352,8 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFPel-RS - problema 913",
-    "text": "A figura representa, esquematicamente, um motor elétrico elementar, ligado a uma\nbateria B, através de um reostato R (resistor variável).\nR\n+ B",
-    "options": [
-      "Represente, na figura, o vetor campo magnético",
-      "Qual o sentido de rotação do motor?",
-      "Qual deve ser o procedimento para aumentar o binário produzido pelo motor? Justifique"
-    ],
+    "text": "A figura representa, esquematicamente, um motor elétrico elementar, ligado a uma\nbateria B, através de um reostato R (resistor variável).\nR\n+ B\na) Represente, na figura, o vetor campo magnético\nb) Qual o sentido de rotação do motor?\nc) Qual deve ser o procedimento para aumentar o binário produzido pelo motor? Justifique",
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
@@ -25849,11 +25379,14 @@ export const simuladaoQuestions: Question[] = [
     "text": "A figura representa uma das experiências de Faraday que ilustram a indução eletromagnética, em que $\\varepsilon$ é uma bateria de tensão constante, K é uma chave, B e B são duas bobinas en1 2\nroladas num núcleo de ferro doce e G é um\ngalvanômetro ligado aos terminais de B que, com\n2\no ponteiro na posição central, indica corrente elétrica de intensidade nula.\n$\\varepsilon$ B B G\n1 2\nK\nQuando a chave K é ligada, o ponteiro do\ngalvanômetro se desloca para a direita e:",
     "options": [
       "assim se mantém até a chave ser desligada, quando o ponteiro se desloca para a esquerda por alguns instantes e volta à posição central",
-      "logo em seguida volta à posição central e assim se mantém até a chave ser desligada, quando o ponteiro se desloca para a esquerda por alguns instantes e volta à posição central"
+      "logo em seguida volta à posição central e assim se mantém até a chave ser desligada, quando o ponteiro se desloca para a esquerda por alguns instantes e volta à posição central",
+      "Alternativa C conforme a figura/página original.",
+      "Alternativa D conforme a figura/página original.",
+      "Alternativa E conforme a figura/página original."
     ],
     "answer": null,
     "answerLabel": null,
-    "status": "Discursiva",
+    "status": "Objetiva incompleta",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 154,
@@ -25994,9 +25527,7 @@ export const simuladaoQuestions: Question[] = [
     "level": "Médio",
     "title": "UFBA - problema 919",
     "text": "Numa usina hidrelétrica, a energia da\nqueda-d’água é transformada em energia cinética\nde rotação numa turbina, em seguida em energia\nelétrica, num alternador, e finalmente é distribuída\natravés de cabos de alta-tensão.\nOs princípios físicos envolvidos na produção e distribuição de energia permitem afirmar:\n01. A queda-d’água provoca uma perda de energia\npotencial gravitacional e um ganho de energia\ncinética de translação.\n02. A energia cinética de rotação da turbina é parcialmente transformada em energia elétrica, usandose, para essa transformação, o fenômeno de indução\neletromagnética.\n04. A resistência elétrica de um cabo de transmissão\né diretamente proporcional ao seu comprimento e\ninversamente proporcional à sua área de secção\ntransversal.\n08. Os transformadores situados na usina têm, para\nefeito da distribuição de energia em cabos de altatensão, menor número de espiras na bobina primária do que na bobina secundária.\n16. Os transformadores convertem corrente alternada em corrente contínua e vice-versa.\n32. A perda de energia elétrica, num cabo de transmissão, é diretamente proporcional à sua resistência e inversamente proporcional à corrente elétrica\nque o percorre.\nDê como resposta a soma dos valores associados às\nproposições verdadeiras.",
-    "options": [
-      "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
-    ],
+    "options": [],
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
