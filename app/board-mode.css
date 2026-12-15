@@ -1,0 +1,109 @@
+/* Modo quadro: fórmulas como desenho de giz no quadro da sala.
+   Ligado/desligado pelo botão "Modo quadro" (classe .board-mode no <main>).
+   Desligado, nada aqui se aplica e o KaTeX volta ao tipográfico. */
+
+.board-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: #53626b;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.board-toggle:hover {
+  border-color: #1e4d3a;
+  color: #1e4d3a;
+}
+.board-toggle:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+.board-toggle[aria-pressed='true'] {
+  background: linear-gradient(160deg, #1e4d3a, #173d2e);
+  border-color: #173d2e;
+  color: #f5f2e8;
+}
+.board-toggle .board-toggle-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c9d1d5;
+}
+.board-toggle[aria-pressed='true'] .board-toggle-dot {
+  background: #ffe9a8;
+}
+
+/* Fórmula manuscrita: giz claro sobre fundo verde de quadro,
+   só atrás da fórmula, sem escurecer a página. */
+.board-mode .katex {
+  font-size: 1.32em;
+  color: #f5f2e8;
+  background: linear-gradient(160deg, #1e4d3a, #173d2e);
+  border-radius: 6px;
+  padding: 0.02em 0.22em;
+  margin: 0 0.05em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.25);
+}
+.board-mode .katex * {
+  font-family: 'Caveat', 'Segoe Print', cursive !important;
+  font-weight: 600;
+}
+/* Linhas de fração e raiz acompanham a cor do giz. */
+.board-mode .katex .frac-line,
+.board-mode .katex .overline .overline-line,
+.board-mode .katex .underline .underline-line,
+.board-mode .katex .hline {
+  border-color: #f5f2e8;
+}
+.board-mode .katex svg {
+  fill: #f5f2e8;
+}
+
+/* A prova para impressão fica fora do modo quadro. */
+.board-mode .paper .katex {
+  font-size: 1.21em;
+  color: inherit;
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+.board-mode .paper .katex * {
+  font-family: KaTeX_Main, 'Times New Roman', serif !important;
+  font-weight: normal;
+}
+
+@media (max-width: 720px) {
+  .board-toggle {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+}
+
+@media print {
+  .board-toggle {
+    display: none !important;
+  }
+  .board-mode .katex {
+    font-size: 1.21em;
+    color: inherit;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+  .board-mode .katex * {
+    font-family: KaTeX_Main, 'Times New Roman', serif !important;
+    font-weight: normal;
+  }
+}

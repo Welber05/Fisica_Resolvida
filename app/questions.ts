@@ -47,13 +47,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Corrente em um feixe de elétrons",
-    "text": "Em um microscópio eletrônico de varredura (MEV), um feixe de elétrons apresenta área transversal A, densidade de carga ρ e velocidade dos elétrons v. Sabendo que a corrente I do feixe é determinada pelo fluxo de carga através da seção reta e que C é uma constante adimensional, assinale a alternativa que representa a relação correta entre I, A, ρ e v.",
+    "text": "Em um microscópio eletrônico de varredura (MEV), um feixe de elétrons apresenta área transversal A, densidade de carga $\\rho$ e velocidade dos elétrons v. Sabendo que a corrente I do feixe é determinada pelo fluxo de carga através da seção reta e que C é uma constante adimensional, assinale a alternativa que representa a relação correta entre I, A, $\\rho$ e v.",
     "options": [
-      "I = CρA²v.",
-      "I = CρAv.",
-      "I = CρAv².",
-      "I = Cρv/A.",
-      "I = CρA/v."
+      "$I = C\\rho A^{2}v$.",
+      "$I = C\\rho Av$.",
+      "$I = C\\rho Av^{2}$.",
+      "$I = C\\rho \\frac{v}{A}$.",
+      "$I = C\\rho \\frac{A}{v}$."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -77,7 +77,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Encontro entre projétil e esfera",
-    "text": "Uma pequena esfera é abandonada do repouso a partir de uma altura H, em relação ao solo, e cai verticalmente em queda livre. No mesmo instante em que a esfera inicia seu movimento, um canhão, situado a uma distância horizontal D da trajetória da esfera e a uma altura h relativamente ao solo, dispara um projétil com velocidade v, formando um ângulo θ em relação à horizontal. As condições são tais que o projétil atinge a esfera exatamente no instante em que ela toca o solo. Desprezando a resistência do ar e assumindo que a aceleração gravitacional é igual a g, assinale a alternativa que corresponde à magnitude da velocidade de lançamento v.",
+    "text": "Uma pequena esfera é abandonada do repouso a partir de uma altura H, em relação ao solo, e cai verticalmente em queda livre. No mesmo instante em que a esfera inicia seu movimento, um canhão, situado a uma distância horizontal D da trajetória da esfera e a uma altura h relativamente ao solo, dispara um projétil com velocidade v, formando um ângulo $\\theta$ em relação à horizontal. As condições são tais que o projétil atinge a esfera exatamente no instante em que ela toca o solo. Desprezando a resistência do ar e assumindo que a aceleração gravitacional é igual a g, assinale a alternativa que corresponde à magnitude da velocidade de lançamento v.",
     "options": [
       "v = √{[g/(2H)] [(H − h)² + D²]}.",
       "v = √{(g/H) [(H − h)² + D²]}.",
@@ -107,7 +107,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Lançamento vertical com dissipação",
-    "text": "Um objeto de massa m = 1,00 kg é lançado verticalmente para cima a partir do solo com velocidade inicial v₀ = 30,0 m/s. A força de resistência do ar tem módulo constante f_d = 2,00 N durante toda a trajetória. Ao retornar ao nível do solo, ele colide com uma plataforma de massa desprezível, presa a uma mola ideal vertical de constante elástica k = 800 N/m. Após o impacto, o sistema plataforma-massa desliza sobre apoios verticais, sofrendo uma força dissipativa total constante igual a 410 N. Assinale a alternativa que corresponde, respectivamente, à altura máxima atingida pelo objeto e ao valor que mais se aproxima da energia total dissipada até a mola atingir sua máxima compressão.",
+    "text": "Um objeto de massa m = 1,00 kg é lançado verticalmente para cima a partir do solo com velocidade inicial $v_{0}$ = 30,0 m/s. A força de resistência do ar tem módulo constante $f_d$ = 2,00 N durante toda a trajetória. Ao retornar ao nível do solo, ele colide com uma plataforma de massa desprezível, presa a uma mola ideal vertical de constante elástica k = 800 N/m. Após o impacto, o sistema plataforma-massa desliza sobre apoios verticais, sofrendo uma força dissipativa total constante igual a 410 N. Assinale a alternativa que corresponde, respectivamente, à altura máxima atingida pelo objeto e ao valor que mais se aproxima da energia total dissipada até a mola atingir sua máxima compressão.",
     "options": [
       "45,0 m; 180 J.",
       "45,0 m; 376 J.",
@@ -167,13 +167,13 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Pêndulo e sistema massa-mola",
-    "text": "Considere um pêndulo simples, com um fio ideal de comprimento ℓ sob ação da gravidade de aceleração g, e um sistema massa-mola na horizontal, com uma mola de comprimento natural x₀ e uma massa que desliza sobre uma superfície lisa, conforme a figura. Ambos os corpos, o do pêndulo e o do sistema massa-mola, possuem a mesma massa. No instante inicial, o pêndulo é solto do repouso a partir de um pequeno ângulo θ com a vertical, enquanto a massa do sistema massa-mola é solta também do repouso a partir de uma posição x₁, em que a mola se encontra comprimida. As duas massas colidem quando a mola atinge seu comprimento natural e quando o pêndulo está na vertical. Nesse instante, elas possuem a mesma velocidade. Assinale a alternativa que corresponde a relação entre o ângulo θ, de lançamento do pêndulo, e os outros parâmetros físicos relevantes.",
+    "text": "Considere um pêndulo simples, com um fio ideal de comprimento $\\ell$ sob ação da gravidade de aceleração g, e um sistema massa-mola na horizontal, com uma mola de comprimento natural $x_{0}$ e uma massa que desliza sobre uma superfície lisa, conforme a figura. Ambos os corpos, o do pêndulo e o do sistema massa-mola, possuem a mesma massa. No instante inicial, o pêndulo é solto do repouso a partir de um pequeno ângulo $\\theta$ com a vertical, enquanto a massa do sistema massa-mola é solta também do repouso a partir de uma posição $x_{1}$, em que a mola se encontra comprimida. As duas massas colidem quando a mola atinge seu comprimento natural e quando o pêndulo está na vertical. Nesse instante, elas possuem a mesma velocidade. Assinale a alternativa que corresponde a relação entre o ângulo $\\theta$, de lançamento do pêndulo, e os outros parâmetros físicos relevantes.",
     "options": [
-      "cos θ = 1 − (x₁ − x₀)²/(2ℓ²).",
-      "sen θ = 1 − (x₁ − x₀)²/(2ℓ²).",
-      "cos θ = 1 − (x₁ − x₀)²/ℓ².",
-      "sen θ = 1 − 2ℓ²/(x₁ − x₀)².",
-      "cos θ = 1 − ℓ²/(x₁ − x₀)²."
+      "$\\cos \\theta = 1 - \\frac{(x_{1} - x_{0})^{2}}{2\\ell^{2}}$.",
+      "$\\operatorname{sen} \\theta = 1 - \\frac{(x_{1} - x_{0})^{2}}{2\\ell^{2}}$.",
+      "$\\cos \\theta = 1 - (x_{1} - x_{0})^{2}/\\ell^{2}$.",
+      "$\\operatorname{sen} \\theta = 1 - 2\\ell^{2}/(x_{1} - x_{0})^{2}$.",
+      "$\\cos \\theta = 1 - \\ell^{2}/(x_{1} - x_{0})^{2}$."
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -197,7 +197,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Equilíbrio em vaso comunicante",
-    "text": "Um vaso comunicante contém um volume V₀ = 2,00 L de água e possui duas colunas verticais conectadas por um tubo de conexão de comprimento L₀ = 10,0 cm e área de seção transversal A_c = 100 cm², conforme a figura. Sobre cada uma das colunas verticais, colocam-se duas massas distintas: m₁ = 200 g sobre a coluna de área A₁ = 100 cm² e m₂ = 100 g sobre a coluna de área A₂ = 400 cm². Admita que o sistema atinge o equilíbrio estático, que a água é incompressível e despreze o atrito. Dado o exposto, assinale a alternativa que corresponde à altura da coluna de água sob a massa m₁.",
+    "text": "Um vaso comunicante contém um volume $V_{0}$ = 2,00 L de água e possui duas colunas verticais conectadas por um tubo de conexão de comprimento $L_{0}$ = 10,0 cm e área de seção transversal $A_c$ = 100 $cm^{2}$, conforme a figura. Sobre cada uma das colunas verticais, colocam-se duas massas distintas: $m_{1}$ = 200 g sobre a coluna de área $A_{1}$ = 100 $cm^{2}$ e $m_{2}$ = 100 g sobre a coluna de área $A_{2}$ = 400 $cm^{2}$. Admita que o sistema atinge o equilíbrio estático, que a água é incompressível e despreze o atrito. Dado o exposto, assinale a alternativa que corresponde à altura da coluna de água sob a massa $m_{1}$.",
     "options": [
       "6,00 cm.",
       "2,35 cm.",
@@ -347,7 +347,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Ultrassom e pressão sanguínea",
-    "text": "Uma das aplicações dos equipamentos de ultrassom na medicina é o auxílio no diagnóstico de doenças cardíacas. Com eles, é possível avaliar o fluxo sanguíneo que parte do coração e alcança artérias importantes do corpo. O aparelho opera em repouso, posicionado próximo a uma artéria específica, emitindo uma onda sonora de frequência f e velocidade v, que incide sobre o sangue da artéria. A onda incidente se propaga em sentido oposto ao fluxo de sangue, sendo refletida por ele e, posteriormente, captada pelo próprio equipamento. O dispositivo mede a diferença Δf entre a frequência registrada e a frequência de emissão. Considere que a artéria e o coração estão na mesma altura, que v_c é a velocidade do sangue no coração, que ρ é sua densidade e que a velocidade do sangue na artéria é muito menor que v. Assinale a alternativa que corresponde à expressão da variação da pressão sanguínea entre a artéria e o coração.",
+    "text": "Uma das aplicações dos equipamentos de ultrassom na medicina é o auxílio no diagnóstico de doenças cardíacas. Com eles, é possível avaliar o fluxo sanguíneo que parte do coração e alcança artérias importantes do corpo. O aparelho opera em repouso, posicionado próximo a uma artéria específica, emitindo uma onda sonora de frequência f e velocidade v, que incide sobre o sangue da artéria. A onda incidente se propaga em sentido oposto ao fluxo de sangue, sendo refletida por ele e, posteriormente, captada pelo próprio equipamento. O dispositivo mede a diferença Δf entre a frequência registrada e a frequência de emissão. Considere que a artéria e o coração estão na mesma altura, que $v_c$ é a velocidade do sangue no coração, que $\\rho$ é sua densidade e que a velocidade do sangue na artéria é muito menor que v. Assinale a alternativa que corresponde à expressão da variação da pressão sanguínea entre a artéria e o coração.",
     "options": [
       "(1/2)ρ[v_c² − (2vΔf/f)²].",
       "ρ[v_c² − (vΔf/2f)²].",
@@ -377,13 +377,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Dupla fenda e resposta fotoelétrica",
-    "text": "A figura a seguir ilustra um dispositivo D(λ,A), que emite radiação eletromagnética monocromática de comprimento de onda λ e intensidade A e que chega a um anteparo opaco S₁ com duas fendas. A radiação é detectada por um dispositivo de medição M fixado em um segundo anteparo S₂. Esse dispositivo M, ao ser submetido à radiação, gera uma resposta de corrente I em função da diferença de potencial V aplicada nos seus terminais. A figura também apresenta 4 gráficos I × V, todos na mesma escala, obtidos a partir de medições com diferentes valores de λ e A. É falsa a afirmação de que é possível passar da situação",
+    "text": "A figura a seguir ilustra um dispositivo D($\\lambda$,A), que emite radiação eletromagnética monocromática de comprimento de onda $\\lambda$ e intensidade A e que chega a um anteparo opaco $S_{1}$ com duas fendas. A radiação é detectada por um dispositivo de medição M fixado em um segundo anteparo $S_{2}$. Esse dispositivo M, ao ser submetido à radiação, gera uma resposta de corrente I em função da diferença de potencial V aplicada nos seus terminais. A figura também apresenta 4 gráficos I × V, todos na mesma escala, obtidos a partir de medições com diferentes valores de $\\lambda$ e A. É falsa a afirmação de que é possível passar da situação",
     "options": [
       "(2) para (1), apenas diminuindo A.",
-      "(2) para (4), mudando λ e aumentando A.",
-      "(2) para (3), aumentando apenas λ.",
-      "(4) para (3), mudando apenas λ.",
-      "(3) para (1), aumentando λ e diminuindo A."
+      "(2) para (4), mudando $\\lambda$ e aumentando A.",
+      "(2) para (3), aumentando apenas $\\lambda$.",
+      "(4) para (3), mudando apenas $\\lambda$.",
+      "(3) para (1), aumentando $\\lambda$ e diminuindo A."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -469,11 +469,11 @@ export const importedQuestions: Question[] = [
     "title": "Máquinas de Carnot acopladas",
     "text": "Considere duas máquinas térmicas onde a potência de acionamento de um ciclo de refrigeração é obtida integralmente através da potência disponibilizada por um ciclo motor. Dados: • temperatura de fonte quente do ciclo motor: 727 °C; • temperatura de fonte fria do ciclo motor: 27 °C; • temperatura de fonte quente do ciclo de refrigeração: 27 °C; • taxa de calor rejeitado da fonte quente no ciclo motor: 800 kJ/min; • taxa de calor rejeitado do ciclo de refrigeração para a fonte quente: 5040 kJ/min. Observação: • admita que os dois ciclos são compostos por processos termodinamicamente reversíveis. No contexto das informações acima, a temperatura da fonte fria do ciclo de refrigeração, em °C, é:",
     "options": [
-      "–1/3",
-      "9/2",
-      "22/3",
-      "–19/3",
-      "–5/2"
+      "$-\\frac{1}{3}$",
+      "$\\frac{9}{2}$",
+      "$\\frac{22}{3}$",
+      "$-\\frac{19}{3}$",
+      "$-\\frac{5}{2}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -499,11 +499,11 @@ export const importedQuestions: Question[] = [
     "title": "Compressão de haste por forças elétricas",
     "text": "Três partículas puntiformes de mesmas cargas positivas são fixadas, todas sobre o eixo x, no interior do círculo tracejado centrado em uma delas. Uma quarta partícula de carga negativa é fixada por uma haste isolante sobre o eixo y, seguindo a geometria indicada. Dados: • cargas das partículas positivas: +Q; • carga da partícula negativa: −Q; • constante eletrostática do meio: k. Observação: • despreze as forças gravitacionais. A força de compressão na haste é:",
     "options": [
-      "(1/12² + 24/13³)(kQ²/a²)",
-      "(1/12² + 2/13²)(kQ²/a²)",
-      "(1/12² + 5/13³)(kQ²/a²)",
-      "(1/12² + 10/13³)(kQ²/a²)",
-      "(1/12² + 12/13³)(kQ²/a²)"
+      "$(\\frac{1}{12^{2}} + \\frac{24}{13^{3}})(\\frac{kQ^{2}}{a^{2}})$",
+      "$(\\frac{1}{12^{2}} + \\frac{2}{13^{2}})(\\frac{kQ^{2}}{a^{2}})$",
+      "$(\\frac{1}{12^{2}} + \\frac{5}{13^{3}})(\\frac{kQ^{2}}{a^{2}})$",
+      "$(\\frac{1}{12^{2}} + \\frac{10}{13^{3}})(\\frac{kQ^{2}}{a^{2}})$",
+      "$(\\frac{1}{12^{2}} + \\frac{12}{13^{3}})(\\frac{kQ^{2}}{a^{2}})$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -527,13 +527,13 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Velocidade de asteroide em órbita parabólica",
-    "text": "Devido à interação gravitacional com uma estrela, localizada no ponto (0,0), um asteroide deslocase ao longo da seguinte trajetória, indicada na figura: y = x²/(2b) − b/2 Dados: • constante universal da gravitação: G; • massa da estrela: M; • massa do asteroide: m. Observações: • M ≫ m para que se possa considerar a estrela fixa em (0,0); • a circunferência de raio b tem o mesmo raio de curvatura da parábola em seu vértice; • a velocidade do asteroide para y ≫ b é desprezível. A velocidade escalar do asteroide quando ele passa pelo ponto mais próximo da estrela é:",
+    "text": "Devido à interação gravitacional com uma estrela, localizada no ponto (0,0), um asteroide deslocase ao longo da seguinte trajetória, indicada na figura: y = $x^{2}$/(2b) − b/2 Dados: • constante universal da gravitação: G; • massa da estrela: M; • massa do asteroide: m. Observações: • M ≫ m para que se possa considerar a estrela fixa em (0,0); • a circunferência de raio b tem o mesmo raio de curvatura da parábola em seu vértice; • a velocidade do asteroide para y ≫ b é desprezível. A velocidade escalar do asteroide quando ele passa pelo ponto mais próximo da estrela é:",
     "options": [
-      "√(2GM/b)",
-      "2√(GM/b)",
-      "(1/2)√(GM/b)",
-      "√(GM/(2b))",
-      "√(GM/b)"
+      "$\\sqrt{\\frac{2GM}{b}}$",
+      "$2\\sqrt{\\frac{GM}{b}}$",
+      "$(\\frac{1}{2})\\sqrt{\\frac{GM}{b}}$",
+      "$\\sqrt{\\frac{GM}{2b}}$",
+      "$\\sqrt{\\frac{GM}{b}}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -587,7 +587,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Flutuação de veículo blindado",
-    "text": "Vista lateral do veículo blindado de 6 rodas Vista isométrica do veículo Um engenheiro militar precisa estimar o número de cunhetes de munição que podem ser levados para uma operação anfíbia com um veículo blindado de 6 rodas. Na operação, serão empregados 11 militares e as dimensões externas do veículo são apresentadas nas figuras acima. Dados: • massa média dos militares (com equipamento individual de combate): 100 kg; • massa total do veículo blindado: 15000 kg; • massa de um cunhete de munição: 5 kg; • massa específica da água: 1000 kg/m³; • aceleração da gravidade (vertical): g = 10 m/s²; • π × 0,62 × 0,4 ≈ 0,45; • 0,8 × 6,6 × 2,7 ≈ 14,3. Observações: • desconsidere os movimentos do veículo com relação à água e as restrições volumétricas para o acondicionamento dos cunhetes de munição; • o centro de massa do conjunto é tal que a linha limite indicada na figura esteja na horizontal e o ponto de aplicação do empuxo esteja na mesma vertical e acima do ponto de aplicação do peso. Para que o veículo flutue sem que a água atinja a linha limite indicada em sua vista lateral, o número máximo de cunhetes de munição a serem acondicionados no veículo deverá ser de, aproximadamente:",
+    "text": "Vista lateral do veículo blindado de 6 rodas Vista isométrica do veículo Um engenheiro militar precisa estimar o número de cunhetes de munição que podem ser levados para uma operação anfíbia com um veículo blindado de 6 rodas. Na operação, serão empregados 11 militares e as dimensões externas do veículo são apresentadas nas figuras acima. Dados: • massa média dos militares (com equipamento individual de combate): 100 kg; • massa total do veículo blindado: 15000 kg; • massa de um cunhete de munição: 5 kg; • massa específica da água: 1000 kg/$m^{3}$; • aceleração da gravidade (vertical): g = 10 m/$s^{2}$; • $\\pi$ × 0,62 × 0,4 ≈ 0,45; • 0,8 × 6,6 × 2,7 ≈ 14,3. Observações: • desconsidere os movimentos do veículo com relação à água e as restrições volumétricas para o acondicionamento dos cunhetes de munição; • o centro de massa do conjunto é tal que a linha limite indicada na figura esteja na horizontal e o ponto de aplicação do empuxo esteja na mesma vertical e acima do ponto de aplicação do peso. Para que o veículo flutue sem que a água atinja a linha limite indicada em sua vista lateral, o número máximo de cunhetes de munição a serem acondicionados no veículo deverá ser de, aproximadamente:",
     "options": [
       "160",
       "180",
@@ -621,9 +621,9 @@ export const importedQuestions: Question[] = [
     "options": [
       "2 k",
       "4 k",
-      "9/2 k",
+      "$\\frac{9}{2} k$",
       "9 k",
-      "3/2 k"
+      "$\\frac{3}{2} k$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -679,11 +679,11 @@ export const importedQuestions: Question[] = [
     "title": "Aceleração em sistema de roldanas e gangorra",
     "text": "A figura mostra duas roldanas presas ao teto por hastes verticais, duas partículas de massa m e uma barra horizontal funcionando como uma “gangorra”. O sistema está inicialmente em repouso. Dado: • aceleração da gravidade: g. Observações: • as hastes, roldanas e barra possuem massas desprezíveis; • o fio que passa pelas roldanas é ideal e inextensível; • os segmentos de fio desenhados na figura estão na vertical. De acordo com os dados listados, geometria apresentada e pelo princípio da conservação da energia, o sistema, ao ser liberado, provoca uma aceleração inicial instantânea para baixo na partícula da direita de aproximadamente:",
     "options": [
-      "30/29 g",
-      "5/7 g",
-      "15/29 g",
-      "5/21 g",
-      "1/5 g"
+      "$\\frac{30}{29} g$",
+      "$\\frac{5}{7} g$",
+      "$\\frac{15}{29} g$",
+      "$\\frac{5}{21} g$",
+      "$\\frac{1}{5} g$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -707,7 +707,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Velocidade angular dos propulsores de um drone",
-    "text": "Um drone quadricóptero de massa m é controlado por seu operador, de forma a executar uma trajetória vertical com aceleração constante para cima. De repente, seus quatro motores falham ao mesmo tempo e param bruscamente. Por conta de sua velocidade vertical já adquirida, o quadricóptero ainda continua sua trajetória para cima após a falha, atingindo ao final uma altura máxima h após Δt desde a partida do chão. Sabe-se que a força vertical F gerada por cada motor do drone é diretamente proporcional ao quadrado da velocidade angular ω do mesmo propulsor. Dados: • massa do drone: m = 190 g; • altura máxima atingida pelo drone, incluindo aceleração e desaceleração: h = 9 m; • tempo de voo total do drone desde a saída do chão até atingir a altura máxima: Δt = 6 s; • força vertical gerada por cada motor do drone: F = CT ω2; • constante de proporcionalidade: CT = 5 × 10−7N·s²/rad²; • aceleração da gravidade: g = 10 m/s². Observação: • considere que os propulsores atinjam suas velocidades angulares instantaneamente assim que comandados. A velocidade angular dos propulsores imediatamente antes da falha, em rad/s, é",
+    "text": "Um drone quadricóptero de massa m é controlado por seu operador, de forma a executar uma trajetória vertical com aceleração constante para cima. De repente, seus quatro motores falham ao mesmo tempo e param bruscamente. Por conta de sua velocidade vertical já adquirida, o quadricóptero ainda continua sua trajetória para cima após a falha, atingindo ao final uma altura máxima h após Δt desde a partida do chão. Sabe-se que a força vertical F gerada por cada motor do drone é diretamente proporcional ao quadrado da velocidade angular $\\omega$ do mesmo propulsor. Dados: • massa do drone: m = 190 g; • altura máxima atingida pelo drone, incluindo aceleração e desaceleração: h = 9 m; • tempo de voo total do drone desde a saída do chão até atingir a altura máxima: Δt = 6 s; • força vertical gerada por cada motor do drone: F = CT ω2; • constante de proporcionalidade: CT = 5 × 10−7N·$s^{2}$/$rad^{2}$; • aceleração da gravidade: g = 10 m/$s^{2}$. Observação: • considere que os propulsores atinjam suas velocidades angulares instantaneamente assim que comandados. A velocidade angular dos propulsores imediatamente antes da falha, em rad/s, é",
     "options": [
       "4 × 103",
       "1 × 106",
@@ -737,7 +737,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Movimento de bloco sobre cunha móvel",
-    "text": "A figura ilustra uma cunha de massa M, cujo ângulo de inclinação em relação à horizontal é α, que repousa sobre a superfície do solo. Um bloco de massa m é colocado sobre a cunha a uma altura arbitrária acima do solo. O sistema é liberado a partir do repouso. Dado: • aceleração da gravidade: g. Observação: • despreze os atritos entre o bloco e a cunha e entre a cunha e o solo. A tangente do ângulo entre o vetor velocidade do bloco e o eixo x é:",
+    "text": "A figura ilustra uma cunha de massa M, cujo ângulo de inclinação em relação à horizontal é $\\alpha$, que repousa sobre a superfície do solo. Um bloco de massa m é colocado sobre a cunha a uma altura arbitrária acima do solo. O sistema é liberado a partir do repouso. Dado: • aceleração da gravidade: g. Observação: • despreze os atritos entre o bloco e a cunha e entre a cunha e o solo. A tangente do ângulo entre o vetor velocidade do bloco e o eixo x é:",
     "options": [
       "[M/(m + M)] tan α",
       "(1 + m/M) tan α",
@@ -767,7 +767,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência em revestimento antirreflexo",
-    "text": "Uma placa de vidro é revestida com uma camada de plástico transparente de índice de refração n para que o reflexo no vidro de uma onda incidente quase ortogonalmente de comprimento de onda λ no ar seja eliminado por interferência. Dados: • índice de refração da camada de plástico: n = 1,2; • máxima espessura permitida para a camada de plástico: D = 1 μm; • comprimento de onda no ar da onda incidente: λ = 500 nm. Se a espessura d da camada de plástico não pode ser maior que D, o número de valores possíveis para d que eliminem o reflexo é:",
+    "text": "Uma placa de vidro é revestida com uma camada de plástico transparente de índice de refração n para que o reflexo no vidro de uma onda incidente quase ortogonalmente de comprimento de onda $\\lambda$ no ar seja eliminado por interferência. Dados: • índice de refração da camada de plástico: n = 1,2; • máxima espessura permitida para a camada de plástico: D = 1 μm; • comprimento de onda no ar da onda incidente: $\\lambda$ = 500 nm. Se a espessura d da camada de plástico não pode ser maior que D, o número de valores possíveis para d que eliminem o reflexo é:",
     "options": [
       "1",
       "2",
@@ -857,13 +857,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Distância percorrida e velocidade média",
-    "text": "Considere uma partícula cuja posição é dada pela função horária x(t) = √(D² + (Vt − D)²), em que V e D são constantes positivas, com unidades adequadas. Seja v̄(t) a velocidade média do móvel entre o instante inicial t₀ = 0 s e um instante arbitrário t. Assinale a alternativa que contém a distância percorrida pela partícula desde o início do movimento até o instante no qual v̄(t) = 0 m/s.",
+    "text": "Considere uma partícula cuja posição é dada pela função horária x(t) = $\\sqrt{D^{2} + (Vt - D)^{2}}$, em que V e D são constantes positivas, com unidades adequadas. Seja v̄(t) a velocidade média do móvel entre o instante inicial $t_{0}$ = 0 s e um instante arbitrário t. Assinale a alternativa que contém a distância percorrida pela partícula desde o início do movimento até o instante no qual v̄(t) = 0 m/s.",
     "options": [
-      "(√2 − 1)D",
-      "2(√2 − 1)D",
-      "√2D",
+      "$(\\sqrt{2} - 1)D$",
+      "$2(\\sqrt{2} - 1)D$",
+      "$\\sqrt{2}D$",
       "2D",
-      "2√2D"
+      "$2\\sqrt{2}D$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -887,9 +887,9 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Carrinho em trilho e colisão",
-    "text": "Um carrinho realiza um percurso sobre um trilho em um plano vertical, como mostra a figura ao lado. Partindo do repouso no ponto A, ele percorre uma distância ℓ até o ponto B com aceleração constante a₀. Ao chegar ao ponto B, segue uma trajetória circular de raio R sob a ação da aceleração gravitacional até o ponto C. Então, passa a executar um movimento retilíneo uniforme. Ao chegar ao ponto D, realiza uma colisão perfeitamente inelástica com um outro carrinho de mesma massa. Desconsiderando efeitos de forças de atrito, assinale a alternativa que corresponde ao módulo da velocidade do carrinho após o choque.",
+    "text": "Um carrinho realiza um percurso sobre um trilho em um plano vertical, como mostra a figura ao lado. Partindo do repouso no ponto A, ele percorre uma distância $\\ell$ até o ponto B com aceleração constante $a_{0}$. Ao chegar ao ponto B, segue uma trajetória circular de raio R sob a ação da aceleração gravitacional até o ponto C. Então, passa a executar um movimento retilíneo uniforme. Ao chegar ao ponto D, realiza uma colisão perfeitamente inelástica com um outro carrinho de mesma massa. Desconsiderando efeitos de forças de atrito, assinale a alternativa que corresponde ao módulo da velocidade do carrinho após o choque.",
     "options": [
-      "½√(2a₀ℓ + 4gR)",
+      "$\\frac{1}{2}\\sqrt{2a_{0}\\ell + 4gR}$",
       "√[½(a₀ℓ + gR)]",
       "√(a₀ℓ + 2gR)",
       "½√(a₀ℓ + 2gR)",
@@ -919,11 +919,11 @@ export const importedQuestions: Question[] = [
     "title": "Órbita de um satélite natural",
     "text": "Um explorador em um planeta exótico, circundado por um satélite natural, observa que o intervalo de tempo entre as fases cheia e nova de seu satélite é de 58 dias terrestres. Sabe-se que a massa desse planeta é igual à massa da Terra e muito maior que a massa de seu satélite. Assinale a alternativa que contém a estimativa correta da distância entre o planeta exótico e seu satélite.",
     "options": [
-      "8 × 10⁸ m",
-      "1 × 10⁹ m",
-      "2 × 10⁹ m",
-      "4 × 10⁹ m",
-      "6 × 10⁹ m"
+      "$8 \\times 10^{8} m$",
+      "$1 \\times 10^{9} m$",
+      "$2 \\times 10^{9} m$",
+      "$4 \\times 10^{9} m$",
+      "$6 \\times 10^{9} m$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -947,7 +947,7 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Molas acopladas em série",
-    "text": "Considere três osciladores massa-mola independentes (1, 2 e 3) de massa m e constantes elásticas k₁, k₂ e k₃, respectivamente. O tempo que o sistema massa-mola 1 leva para completar uma oscilação é igual ao tempo que o sistema massa-mola 2 leva para completar duas oscilações e ao tempo que o sistema massa-mola 3 leva para completar três oscilações. Agora considere um sistema composto por essas mesmas três molas acopladas em série e colocadas para oscilar junto a um objeto de massa 4m. Assinale a alternativa que contém o valor numérico mais próximo da razão entre a frequência do sistema massa-mola 1 e a frequência do sistema massa-mola em série.",
+    "text": "Considere três osciladores massa-mola independentes (1, 2 e 3) de massa m e constantes elásticas $k_{1}$, $k_{2}$ e $k_{3}$, respectivamente. O tempo que o sistema massa-mola 1 leva para completar uma oscilação é igual ao tempo que o sistema massa-mola 2 leva para completar duas oscilações e ao tempo que o sistema massa-mola 3 leva para completar três oscilações. Agora considere um sistema composto por essas mesmas três molas acopladas em série e colocadas para oscilar junto a um objeto de massa 4m. Assinale a alternativa que contém o valor numérico mais próximo da razão entre a frequência do sistema massa-mola 1 e a frequência do sistema massa-mola em série.",
     "options": [
       "7,5",
       "3,8",
@@ -979,11 +979,11 @@ export const importedQuestions: Question[] = [
     "title": "Barra parcialmente submersa",
     "text": "Uma barra homogênea e fina de seção reta circular A e comprimento L tem uma de suas extremidades fixas a uma articulação, podendo girar sem atrito. As figuras abaixo mostram duas situações nas quais a barra se encontra em equilíbrio estático. No primeiro caso, a barra está parcialmente mergulhada em uma cuba preenchida com um líquido, de forma que 25% de seu comprimento ficam submersos, conforme a figura (a). No segundo caso, um objeto pontual, com 50% da massa da barra, está fixado em sua extremidade livre, como ilustra a figura (b). Assinale a alternativa correspondente ao novo comprimento submerso da barra na situação exposta na figura (b).",
     "options": [
-      "L(1 − √2/2)",
-      "L(1 − √2/4)",
-      "L/2",
-      "3L/8",
-      "3L/4"
+      "$L(1 - \\sqrt{2}/2)$",
+      "$L(1 - \\sqrt{2}/4)$",
+      "$\\frac{L}{2}$",
+      "$\\frac{3L}{8}$",
+      "$\\frac{3L}{4}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1007,11 +1007,11 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Gás ideal, êmbolo e mola",
-    "text": "Um recipiente de paredes diatérmicas é dividido ao meio por um êmbolo de área A. O lado esquerdo do êmbolo é conectado ao recipiente por uma mola ideal de constante elástica k, em uma região onde há vácuo. No lado direito do êmbolo, há um gás ideal a uma pressão inicial P₀. Então, uma quantidade Q de calor é transferida a esse gás por um processo reversível e isotérmico. Assinale a alternativa que fornece a diferença entre o comprimento natural da mola e o seu comprimento ao final do processo descrito.",
+    "text": "Um recipiente de paredes diatérmicas é dividido ao meio por um êmbolo de área A. O lado esquerdo do êmbolo é conectado ao recipiente por uma mola ideal de constante elástica k, em uma região onde há vácuo. No lado direito do êmbolo, há um gás ideal a uma pressão inicial $P_{0}$. Então, uma quantidade Q de calor é transferida a esse gás por um processo reversível e isotérmico. Assinale a alternativa que fornece a diferença entre o comprimento natural da mola e o seu comprimento ao final do processo descrito.",
     "options": [
-      "√(2Q/k)",
-      "√(2Q/k) + P₀A/k",
-      "√(Q/(2k)) + P₀A/k",
+      "$\\sqrt{\\frac{2Q}{k}}$",
+      "$\\sqrt{\\frac{2Q}{k}} + P_{0}\\frac{A}{k}$",
+      "$\\sqrt{\\frac{Q}{2k}} + P_{0}\\frac{A}{k}$",
       "√[Q/k + (P₀A/k)²]",
       "√[2Q/k + (P₀A/k)²]"
     ],
@@ -1037,13 +1037,13 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Amplificação em estetoscópio",
-    "text": "O estetoscópio é um instrumento amplamente utilizado por profissionais de saúde para auscultar sons internos do corpo humano, como batimentos cardíacos e fluxo sanguíneo. Considere o modelo simplificado de um estetoscópio, ilustrado na figura, composto de um cone truncado de bases circulares, cuja base maior possui raio R₁, e a base menor, raio R₂. Nos cilindros, perfeitamente conectados em cada base, há pistões finos e rígidos de massa desprezível, que podem se mover para cima e para baixo sem atrito. Considere que a onda sonora atinge toda a superfície do pistão maior e que sua energia é transferida integralmente para o pistão menor. Assinale a alternativa que corresponde à amplificação, em dB, em função dos raios das extremidades do estetoscópio.",
+    "text": "O estetoscópio é um instrumento amplamente utilizado por profissionais de saúde para auscultar sons internos do corpo humano, como batimentos cardíacos e fluxo sanguíneo. Considere o modelo simplificado de um estetoscópio, ilustrado na figura, composto de um cone truncado de bases circulares, cuja base maior possui raio $R_{1}$, e a base menor, raio $R_{2}$. Nos cilindros, perfeitamente conectados em cada base, há pistões finos e rígidos de massa desprezível, que podem se mover para cima e para baixo sem atrito. Considere que a onda sonora atinge toda a superfície do pistão maior e que sua energia é transferida integralmente para o pistão menor. Assinale a alternativa que corresponde à amplificação, em dB, em função dos raios das extremidades do estetoscópio.",
     "options": [
-      "2 log(R₁/R₂)",
-      "4 log(R₁/R₂)",
-      "20 log(R₁/R₂)",
-      "40 log(R₁/R₂)",
-      "80 log(R₁/R₂)"
+      "$2 \\log(\\frac{R_{1}}{R_{2}})$",
+      "$4 \\log(\\frac{R_{1}}{R_{2}})$",
+      "$20 \\log(\\frac{R_{1}}{R_{2}})$",
+      "$40 \\log(\\frac{R_{1}}{R_{2}})$",
+      "$80 \\log(\\frac{R_{1}}{R_{2}})$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1097,13 +1097,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Capacitor com água e óleo",
-    "text": "Considere um tanque cúbico metálico de lado L + a (L ≫ a), aberto no topo, preenchido com água e óleo. O tanque contém, no seu interior, um cubo metálico de lado L, com 5 de seus lados totalmente submersos e o outro emerso na superfície, centralizado com a face aberta do tanque. Uma diferença de potencial de V é estabelecida entre o cubo e o tanque, de forma que o sistema atue como um capacitor. A vista frontal do sistema encontra-se ilustrada na figura ao lado. Sabe-se que o óleo possui uma densidade de dₒ = 0,90 g/cm³ e constante dielétrica κₒ, que a água tem uma densidade igual a dₐ = 1,0 g/cm³ e constante dielétrica κₐ e que a densidade do cubo é d_c = 0,92 g/cm³. Desconsiderando efeitos de borda, assinale a alternativa que fornece a capacitância do sistema.",
+    "text": "Considere um tanque cúbico metálico de lado L + a (L ≫ a), aberto no topo, preenchido com água e óleo. O tanque contém, no seu interior, um cubo metálico de lado L, com 5 de seus lados totalmente submersos e o outro emerso na superfície, centralizado com a face aberta do tanque. Uma diferença de potencial de V é estabelecida entre o cubo e o tanque, de forma que o sistema atue como um capacitor. A vista frontal do sistema encontra-se ilustrada na figura ao lado. Sabe-se que o óleo possui uma densidade de dₒ = 0,90 g/$cm^{3}$ e constante dielétrica κₒ, que a água tem uma densidade igual a dₐ = 1,0 g/$cm^{3}$ e constante dielétrica κₐ e que a densidade do cubo é $d_c$ = 0,92 g/$cm^{3}$. Desconsiderando efeitos de borda, assinale a alternativa que fornece a capacitância do sistema.",
     "options": [
-      "(ε₀L²/a)(6,4κₒ + 2,6κₐ)",
-      "(ε₀L²/a)(6,4κₒ + 1,6κₐ)",
-      "(ε₀L²/a)(3,2κₒ + 0,8κₐ)",
-      "(ε₀L²/a)(3,2κₒ + 1,8κₐ)",
-      "(ε₀L²/a)(1,6κₒ + 6,4κₐ)"
+      "$(\\varepsilon_{0}\\frac{L^{2}}{a})(6,4κₒ + 2,6κₐ)$",
+      "$(\\varepsilon_{0}\\frac{L^{2}}{a})(6,4κₒ + 1,6κₐ)$",
+      "$(\\varepsilon_{0}\\frac{L^{2}}{a})(3,2κₒ + 0,8κₐ)$",
+      "$(\\varepsilon_{0}\\frac{L^{2}}{a})(3,2κₒ + 1,8κₐ)$",
+      "$(\\varepsilon_{0}\\frac{L^{2}}{a})(1,6κₒ + 6,4κₐ)$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -1127,13 +1127,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Ponte resistiva e reostato",
-    "text": "Com o intuito de medir a resistência elétrica de um resistor Rₓ, foi montado o circuito mostrado na figura. Nesse circuito, sabe-se que os resistores R₁ e R₃ possuem resistências de 20 Ω e 30 Ω, respectivamente, e que R₂ é um reostato cuja resistência pode variar de 0 a 100 Ω. Foi feito um experimento em que, à medida que a resistência R₂ era variada, a voltagem entre os pontos C e B era medida por um voltímetro V. Os resultados das medições estão apresentados no gráfico. Sabendo que a tensão da fonte é contínua e possui um valor de 12,0 V, assinale a alternativa que corresponde ao valor aproximado da resistência elétrica Rₓ.",
+    "text": "Com o intuito de medir a resistência elétrica de um resistor Rₓ, foi montado o circuito mostrado na figura. Nesse circuito, sabe-se que os resistores $R_{1}$ e $R_{3}$ possuem resistências de 20 $\\Omega$ e 30 $\\Omega$, respectivamente, e que $R_{2}$ é um reostato cuja resistência pode variar de 0 a 100 $\\Omega$. Foi feito um experimento em que, à medida que a resistência $R_{2}$ era variada, a voltagem entre os pontos C e B era medida por um voltímetro V. Os resultados das medições estão apresentados no gráfico. Sabendo que a tensão da fonte é contínua e possui um valor de 12,0 V, assinale a alternativa que corresponde ao valor aproximado da resistência elétrica Rₓ.",
     "options": [
-      "4 Ω",
-      "10 Ω",
-      "12 Ω",
-      "20 Ω",
-      "50 Ω"
+      "$4 \\Omega$",
+      "$10 \\Omega$",
+      "$12 \\Omega$",
+      "$20 \\Omega$",
+      "$50 \\Omega$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1249,11 +1249,11 @@ export const importedQuestions: Question[] = [
     "title": "Equilíbrio eletrostático em quadrado",
     "text": "Na figura, são mostradas três partículas fixadas e uma quarta partícula pendurada por um fio inextensível. As quatro partículas estão carregadas eletricamente e em equilíbrio nos vértices de um quadrado de lado L. Dado: • constante elétrica do meio: k. Observação: • as cargas de cada partícula estão indicadas na figura. A tração no fio é:",
     "options": [
-      "2kq²/L²",
-      "(9/4)kq²/L²",
-      "(3/2)kq²/L²",
-      "(1/4)(kq²/L²)(4 + √2)",
-      "(1/4)(kq²/L²)(2 + √2)"
+      "$\\frac{2kq^{2}}{L^{2}}$",
+      "$(\\frac{9}{4})\\frac{kq^{2}}{L^{2}}$",
+      "$(\\frac{3}{2})\\frac{kq^{2}}{L^{2}}$",
+      "$(\\frac{1}{4})(\\frac{kq^{2}}{L^{2}})(4 + \\sqrt{2})$",
+      "$(\\frac{1}{4})(\\frac{kq^{2}}{L^{2}})(2 + \\sqrt{2})$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1337,7 +1337,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Flutuação de protótipo naval",
-    "text": "Para simular o protótipo de um navio, um engenheiro constrói um prisma reto, com seção reta no formato de um triângulo equilátero, a partir de quatro chapas metálicas (duas triangulares de lado L, duas retangulares 6L × L) e uma chapa retangular superior de massa desprezível e dimensões 6L × L. A estrutura encontra-se bem vedada e contém ar em seu interior. Uma carga cúbica de aresta 0,5L é fixada simetricamente sobre o prisma e em conformidade com as figuras. Em seguida, a estrutura (prisma + carga) é colocada numa piscina, afundando h. Dados: • massa específica superficial das chapas metálicas: 8 kg/m²; • massa específica volumétrica da carga cúbica: 240 kg/m³; • massa específica da água: 1000 kg/m³; • L = 20 cm; • √3 ≃ 1,7; • 6/(5√3) = 2√3/5 ≈ 0,68. Supondo que a estrutura flutue de forma equilibrada, o valor de h, em centímetros, pode ser arredondado para:",
+    "text": "Para simular o protótipo de um navio, um engenheiro constrói um prisma reto, com seção reta no formato de um triângulo equilátero, a partir de quatro chapas metálicas (duas triangulares de lado L, duas retangulares 6L × L) e uma chapa retangular superior de massa desprezível e dimensões 6L × L. A estrutura encontra-se bem vedada e contém ar em seu interior. Uma carga cúbica de aresta 0,5L é fixada simetricamente sobre o prisma e em conformidade com as figuras. Em seguida, a estrutura (prisma + carga) é colocada numa piscina, afundando h. Dados: • massa específica superficial das chapas metálicas: 8 kg/$m^{2}$; • massa específica volumétrica da carga cúbica: 240 kg/$m^{3}$; • massa específica da água: 1000 kg/$m^{3}$; • L = 20 cm; • $\\sqrt{3}$ ≃ 1,7; • 6/(5$\\sqrt{3}$) = 2$\\sqrt{3}$/5 ≈ 0,68. Supondo que a estrutura flutue de forma equilibrada, o valor de h, em centímetros, pode ser arredondado para:",
     "options": [
       "8",
       "10",
@@ -1369,11 +1369,11 @@ export const importedQuestions: Question[] = [
     "title": "Efeito Doppler em trajetória balística",
     "text": "Uma fonte sonora é lançada do ponto 1 indicado na figura e segue uma trajetória balística parabólica emitindo um tom de frequência constante ff. Sejam f1 a f5 as frequências percebidas pelo observador “o\" quando a fonte passa pelos pontos de 1 a 5, respectivamente, indicados na figura. Observações: • os pontos 1 e 5 estão no mesmo plano horizontal; • os pontos 2 e 4 estão na mesma altitude; • o ponto 3 é o de maior altitude na trajetória; • o ponto 1 é aquele imediatamente depois do lançamento; • o ponto 5 é aquele imediatamente antes do choque com o plano horizontal; • o observador “o\" está na mesma vertical do ponto 3; • a fonte emite em todas as direções; • considere a velocidade da fonte muito menor que a do som. Desta forma, podemos afirmar que:",
     "options": [
-      "f1 ≥ f2 ≥ f3 = ff ≥ f4 ≥ f5",
-      "f1 = f5 ≥ f2 = f4 ≥ f3 = ff",
-      "f1 = f5 ≤ f2 = f4 ≤ f3 = ff",
-      "f1 ≥ f2 ≥ f3 ≥ f4 ≥ f5 ≥ ff",
-      "f1 = f5 ≤ f3 = ff ≤ f2 = f4"
+      "$f1 \\ge f2 \\ge f3 = ff \\ge f4 \\ge f5$",
+      "$f1 = f5 \\ge f2 = f4 \\ge f3 = ff$",
+      "$f1 = f5 \\le f2 = f4 \\le f3 = ff$",
+      "$f1 \\ge f2 \\ge f3 \\ge f4 \\ge f5 \\ge ff$",
+      "$f1 = f5 \\le f3 = ff \\le f2 = f4$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -1399,11 +1399,11 @@ export const importedQuestions: Question[] = [
     "title": "Elétrons emitidos por canhão oscilante",
     "text": "Na figura, é apresentado um canhão oscilando preso ao teto por duas molas e disparando continuamente elétrons numa região sujeita a um campo magnético constante. Dados: • constante elástica de cada mola: k; • amplitude de oscilação do canhão / par de molas: A; • direção de oscilação do canhão / par de molas: y; • vetor campo magnético: (−B,0,0); • velocidade relativa de disparo dos elétrons em relação ao canhão: (−v,0,0); • massa do elétron: m; • massa do canhão: M; • carga do elétron: −e. Observações: • o canhão oscila no plano xy; • a velocidade inicial de um elétron disparado é obtida ao se somarem vetorialmente os efeitos da oscilação e do canhão parado; • despreze o efeito gravitacional no movimento dos elétrons; • m << M; • despreze as interações elétricas entre os elétrons. Nas condições acima, a maior coordenada z que algum elétron pode alcançar é:",
     "options": [
-      "(mA/eB)√(2kA²/M + v²)",
-      "(m/eB)√(kA²/M + v²)",
-      "(mA/eB)√(2k/M)",
-      "(mA/eB)√(k/M)",
-      "(2mA/eB)√(2k/M)"
+      "$(\\frac{mA}{eB})\\sqrt{\\frac{2kA^{2}}{M} + v^{2}}$",
+      "$(\\frac{m}{eB})\\sqrt{\\frac{kA^{2}}{M} + v^{2}}$",
+      "$(\\frac{mA}{eB})\\sqrt{\\frac{2k}{M}}$",
+      "$(\\frac{mA}{eB})\\sqrt{\\frac{k}{M}}$",
+      "$(\\frac{2mA}{eB})\\sqrt{\\frac{2k}{M}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -1427,13 +1427,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Reações de apoio em rampa",
-    "text": "A figura mostra uma rampa inclinada, de massa desprezível, apoiada por dois suportes fixados nos pontos A e B. O apoio em A admite forças horizontais e verticais e o apoio em B apenas forças verticais. Um objeto de dimensões desprezíveis é liberado do ponto B a partir do repouso e se desloca sem atrito em direção a A. Dados: • aceleração da gravidade: g; • massa do objeto: m; • ângulo da rampa com a horizontal: α; • comprimento horizontal da rampa: L. O módulo da reação de apoio em A quando o objeto estiver passando pelo meio da rampa é igual a:",
+    "text": "A figura mostra uma rampa inclinada, de massa desprezível, apoiada por dois suportes fixados nos pontos A e B. O apoio em A admite forças horizontais e verticais e o apoio em B apenas forças verticais. Um objeto de dimensões desprezíveis é liberado do ponto B a partir do repouso e se desloca sem atrito em direção a A. Dados: • aceleração da gravidade: g; • massa do objeto: m; • ângulo da rampa com a horizontal: $\\alpha$; • comprimento horizontal da rampa: L. O módulo da reação de apoio em A quando o objeto estiver passando pelo meio da rampa é igual a:",
     "options": [
-      "(1/2)mg(cos α + sen α)",
-      "(1/2)mg",
-      "(1/2)mg cos α √(cos²α + (1/2)sen²α)",
-      "(1/2)mg cos α √(cos²α + (1/4)sen²α)",
-      "(1/2)mg cos α"
+      "$(\\frac{1}{2})mg(\\cos \\alpha + \\operatorname{sen} \\alpha)$",
+      "$(\\frac{1}{2})mg$",
+      "$(\\frac{1}{2})mg \\cos \\alpha \\sqrt{\\\\cos^{2}\\alpha + (\\frac{1}{2})\\operatorname{\\operatorname{sen}}^{2}\\alpha}$",
+      "$(\\frac{1}{2})mg \\cos \\alpha \\sqrt{\\\\cos^{2}\\alpha + (\\frac{1}{4})\\operatorname{\\operatorname{sen}}^{2}\\alpha}$",
+      "$(\\frac{1}{2})mg \\cos \\alpha$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1457,7 +1457,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência com índice de refração variável",
-    "text": "Dois feixes de luz em fase se propagam no vácuo para a direita paralelamente ao eixo x desenhado na figura. Um dos feixes atravessa um bloco com a forma de um paralelepípedo, em cujo meio o índice de refração é variável, provocando uma diminuição de velocidade e consequente atraso no tempo de viagem. Dados: • comprimento de onda do feixe de luz no vácuo: λ; • comprimento do paralelepípedo: L; • índice de refração no interior do paralelepípedo: n(x) = √[2L/(L + x)]; 0 ≤ x ≤ L O menor valor de L, para que a interferência entre os feixes, em um anteparo à direita do bloco, seja destrutiva, é:",
+    "text": "Dois feixes de luz em fase se propagam no vácuo para a direita paralelamente ao eixo x desenhado na figura. Um dos feixes atravessa um bloco com a forma de um paralelepípedo, em cujo meio o índice de refração é variável, provocando uma diminuição de velocidade e consequente atraso no tempo de viagem. Dados: • comprimento de onda do feixe de luz no vácuo: $\\lambda$; • comprimento do paralelepípedo: L; • índice de refração no interior do paralelepípedo: n(x) = √[2L/(L + x)]; 0 ≤ x ≤ L O menor valor de L, para que a interferência entre os feixes, em um anteparo à direita do bloco, seja destrutiva, é:",
     "options": [
       "λ/[2(2 + 3√2)]",
       "λ/[3(2√2 − 2)]",
@@ -1517,13 +1517,13 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Energia potencial em órbita elíptica",
-    "text": "Para simular a órbita (x(t),y(t)) do satélite de um planeta, no referencial do planeta, utilizou-se um modelo unidimensional com as seguintes equações: x(t) = A cos(ωt); y(t) = B sen(ωt) onde A, B e ω são constantes e t é o instante de tempo. Dados: • massa do planeta: M; • massa do satélite: m, onde m << M; • constante universal de gravitação: G; • C = √(A² − B²); • localização do centro do planeta: (C,0). A diferença entre a maior e a menor energia potencial gravitacional do satélite é:",
+    "text": "Para simular a órbita (x(t),y(t)) do satélite de um planeta, no referencial do planeta, utilizou-se um modelo unidimensional com as seguintes equações: x(t) = A cos(ωt); y(t) = B sen(ωt) onde A, B e $\\omega$ são constantes e t é o instante de tempo. Dados: • massa do planeta: M; • massa do satélite: m, onde m << M; • constante universal de gravitação: G; • C = $\\sqrt{A^{2} - B^{2}}$; • localização do centro do planeta: (C,0). A diferença entre a maior e a menor energia potencial gravitacional do satélite é:",
     "options": [
-      "2AGmM/B²",
-      "CGmM/B²",
-      "2CGmM/A²",
-      "2CGmM/B²",
-      "AGmM/C²"
+      "2AGmM/$B^{2}$",
+      "CGmM/$B^{2}$",
+      "2CGmM/$A^{2}$",
+      "2CGmM/$B^{2}$",
+      "AGmM/$C^{2}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -1547,7 +1547,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Movimento relativo entre objeto e trapézio",
-    "text": "Um trapézio retângulo desloca-se para a direita à velocidade escalar constante u. No instante inicial, um de seus vértices está à distância h do ponto P. Ainda nesse instante, um objeto parte do ponto P à velocidade constante v, indicada na figura juntamente com outras grandezas. O valor mínimo de v para que o objeto não seja atingido pelo trapézio, onde 0 < α < β < π 2, é:",
+    "text": "Um trapézio retângulo desloca-se para a direita à velocidade escalar constante u. No instante inicial, um de seus vértices está à distância h do ponto P. Ainda nesse instante, um objeto parte do ponto P à velocidade constante v, indicada na figura juntamente com outras grandezas. O valor mínimo de v para que o objeto não seja atingido pelo trapézio, onde 0 < $\\alpha$ < $\\beta$ < $\\pi$ 2, é:",
     "options": [
       "u/[sen(β − α)/sen β + h sen α/L]",
       "u cos β/[cos(α + β) + h sen α/L]",
@@ -1579,11 +1579,11 @@ export const importedQuestions: Question[] = [
     "title": "Variação focal por índice de refração",
     "text": "Uma lente convergente é construída usando um material de índice de refração n, podendo a sua distância focal f ser calculada usando a equação dos fabricantes de lentes. Um objeto é posicionado no eixo da lente e muito distante da mesma. Observações: • f é proporcional a (n − 1)−1; • n > 1; • seja x tal que |x| << 1, então (1 − x)−1 ≃ 1 + x. Caso haja uma ínfima variação na constituição do índice de refração do material ( n → n + Δn), a variação Δi na posição final da imagem do objeto (i → i + Δi) é, aproximadamente:",
     "options": [
-      "f∆n/n",
-      "f∆n/(n − 1)",
-      "−f∆n/(n − 1)",
-      "−f∆n/(n2 − 1)",
-      "f∆n/(n2 − 1)"
+      "$f∆\\frac{n}{n}$",
+      "$f∆\\frac{n}{n - 1}$",
+      "$-f∆\\frac{n}{n - 1}$",
+      "$-f∆\\frac{n}{n2 - 1}$",
+      "$f∆\\frac{n}{n2 - 1}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1637,7 +1637,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Campo elétrico em distribuição esférica",
-    "text": "Em uma determinada região esférica do espaço, a distribuição volumétrica de cargas é tal que o campo elétrico em seu interior é o vetor E(r) û_r, onde û_r é o vetor unitário na direção radial e E(r), em V/m, é igual a: E(r) = { A cos(3rπ/(2R)) + (2 − r)²/R − 1, para 0 ≤ r ≤ R; 0, para r > R }, em que A é uma constante, r é a distância até o centro da esfera e R é o raio da esfera, em metros. Observação: • R < 3 m. Com as condições impostas acima, a constante A, em V/m, necessariamente é:",
+    "text": "Em uma determinada região esférica do espaço, a distribuição volumétrica de cargas é tal que o campo elétrico em seu interior é o vetor E(r) û_r, onde û_r é o vetor unitário na direção radial e E(r), em V/m, é igual a: E(r) = { A cos(3rπ/(2R)) + (2 − r$)^{2}$/R − 1, para 0 ≤ r ≤ R; 0, para r > R }, em que A é uma constante, r é a distância até o centro da esfera e R é o raio da esfera, em metros. Observação: • R < 3 m. Com as condições impostas acima, a constante A, em V/m, necessariamente é:",
     "options": [
       "−2",
       "2",
@@ -1671,9 +1671,9 @@ export const importedQuestions: Question[] = [
     "options": [
       "20 J",
       "10 J",
-      "2,0 μJ",
-      "1,0 μJ",
-      "0,75 μJ"
+      "$2,0 \\mu J$",
+      "$1,0 \\mu J$",
+      "$0,75 \\mu J$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -1817,7 +1817,7 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Defasagem térmica entre pêndulos",
-    "text": "Um professor montou um experimento com dois pêndulos simples, com fios de mesmo comprimento. Os pêndulos se mantiveram perfeitamente síncronos, cada qual com período de 2 s, em um dia cuja temperatura local era de 10 °C. Num outro dia, passados alguns minutos, notou-se que os pêndulos perdiam a sincronicidade. O professor associou tal fenômeno à variação de temperatura local, já que o termômetro do laboratório marcava 30 °C naquele dia e que o coeficiente de dilatação térmica dos fios era de α₁ = 2 × 10⁻⁵ °C⁻¹ e α₂ = 7 × 10⁻⁵ °C⁻¹. Assinale a alternativa que contém a melhor estimativa do intervalo de tempo entre o início do movimento e o instante em que os pêndulos apresentaram uma defasagem de meio ciclo pela primeira vez.",
+    "text": "Um professor montou um experimento com dois pêndulos simples, com fios de mesmo comprimento. Os pêndulos se mantiveram perfeitamente síncronos, cada qual com período de 2 s, em um dia cuja temperatura local era de 10 °C. Num outro dia, passados alguns minutos, notou-se que os pêndulos perdiam a sincronicidade. O professor associou tal fenômeno à variação de temperatura local, já que o termômetro do laboratório marcava 30 °C naquele dia e que o coeficiente de dilatação térmica dos fios era de α₁ = 2 × $10^{-5}$ °$C^{-1}$ e α₂ = 7 × $10^{-5}$ °$C^{-1}$. Assinale a alternativa que contém a melhor estimativa do intervalo de tempo entre o início do movimento e o instante em que os pêndulos apresentaram uma defasagem de meio ciclo pela primeira vez.",
     "options": [
       "17 min",
       "33 min",
@@ -1877,13 +1877,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Dupla fenda com lente semicircular",
-    "text": "Considere que no experimento de Young da dupla fenda, uma lente, composta de um material com índice de refração n (1 < n < 2), no formato de um semicírculo de raio R, é colocada na saída de uma das fendas, conforme mostra a figura. Sabendo que o comprimento de onda λ é maior que R e que a distância entre o anteparo e as fendas, L, é muito maior do que λ, assinale a alternativa que corresponde à expressão da posição xₘ do m-ésimo pico do padrão de interferência acima do máximo central.",
+    "text": "Considere que no experimento de Young da dupla fenda, uma lente, composta de um material com índice de refração n (1 < n < 2), no formato de um semicírculo de raio R, é colocada na saída de uma das fendas, conforme mostra a figura. Sabendo que o comprimento de onda $\\lambda$ é maior que R e que a distância entre o anteparo e as fendas, L, é muito maior do que $\\lambda$, assinale a alternativa que corresponde à expressão da posição xₘ do m-ésimo pico do padrão de interferência acima do máximo central.",
     "options": [
-      "(λm + (n − 1)R)L/a",
-      "(λm − nR)L/a",
-      "λmL/a + (n − 1)R",
-      "(λm + nR)L/a",
-      "(λm − nR)L/(2a)"
+      "$(\\lambda m + (n - 1)R)\\frac{L}{a}$",
+      "$(\\lambda m - nR)\\frac{L}{a}$",
+      "$\\lambda \\frac{mL}{a} + (n - 1)R$",
+      "$(\\lambda m + nR)\\frac{L}{a}$",
+      "$(\\lambda m - nR)\\frac{L}{2a}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -1937,13 +1937,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Trajetória de próton em campo magnético",
-    "text": "Um próton com posição inicial x = R e velocidade inicial v⃗₀ na direção y (v₀ ≪ c) adentra uma região (x > 0 e y > 0) onde atua um campo magnético perpendicular ao plano xy, conforme mostra a figura. Considere que logo após acessar esta região a trajetória do próton apresenta um raio de curvatura R (L/2 < R < L) e que um detetor suficientemente estreito é posicionado para sua contagem em y = L/2. Determine a posição em x que o detetor deve estar para a contagem deste próton.",
+    "text": "Um próton com posição inicial x = R e velocidade inicial v⃗₀ na direção y ($v_{0}$ ≪ c) adentra uma região (x > 0 e y > 0) onde atua um campo magnético perpendicular ao plano xy, conforme mostra a figura. Considere que logo após acessar esta região a trajetória do próton apresenta um raio de curvatura R (L/2 < R < L) e que um detetor suficientemente estreito é posicionado para sua contagem em y = L/2. Determine a posição em x que o detetor deve estar para a contagem deste próton.",
     "options": [
-      "R cos(arcsen(L/R))",
+      "$R \\cos(\\operatorname{arcsen}(\\frac{L}{R}))$",
       "0",
-      "R sen(arccos(L/(2R)))",
-      "R cos(arcsen(L/(2R)))",
-      "R sen(arccos(L/R))"
+      "$R \\operatorname{sen}(\\arccos(\\frac{L}{2R}))$",
+      "$R \\cos(\\operatorname{arcsen}(\\frac{L}{2R}))$",
+      "$R \\operatorname{sen}(\\arccos(\\frac{L}{R}))$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -1967,13 +1967,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Tensão induzida em sonda dentro de solenoide",
-    "text": "Uma sonda composta por um conjunto de m espiras de raio r é colocada no interior de um solenoide de n espiras circulares e comprimento L. O solenoide é conectado a um circuito C composto por uma fonte de tensão variável U e um resistor de resistência elétrica R. A tensão da fonte cresce linearmente com o tempo t, conforme a relação U = (U₀/t₀)t, (U₀/t₀) > 0. A sonda é conectada a um voltímetro e orientada de modo que o eixo axial de suas espiras seja paralelo ao campo magnético. Considere que R é muito maior do que a resistência/impedância proporcionada pelo solenoide e que a permeabilidade magnética do interior do solenoide é μ₀. A magnitude da tensão medida pelo voltímetro é:",
+    "text": "Uma sonda composta por um conjunto de m espiras de raio r é colocada no interior de um solenoide de n espiras circulares e comprimento L. O solenoide é conectado a um circuito C composto por uma fonte de tensão variável U e um resistor de resistência elétrica R. A tensão da fonte cresce linearmente com o tempo t, conforme a relação U = ($U_{0}$/$t_{0}$)t, ($U_{0}$/$t_{0}$) > 0. A sonda é conectada a um voltímetro e orientada de modo que o eixo axial de suas espiras seja paralelo ao campo magnético. Considere que R é muito maior do que a resistência/impedância proporcionada pelo solenoide e que a permeabilidade magnética do interior do solenoide é μ₀. A magnitude da tensão medida pelo voltímetro é:",
     "options": [
-      "(mnμ₀/(2L))(πr²/R)(U₀/t₀)",
-      "(3mnμ₀/(2L))(πr²/R)(U₀/t₀)",
-      "(mnμ₀/L)(πr²/R)(U₀/t₀)",
-      "(2mnμ₀/L)(πr²/R)(U₀/t₀)",
-      "(2nμ₀/L)(πr²/R)(U₀/t₀)"
+      "$(mn\\mu_{0}/(2L))(\\pi \\frac{r^{2}}{R})(\\frac{U_{0}}{t_{0}})$",
+      "$(3mn\\mu_{0}/(2L))(\\pi \\frac{r^{2}}{R})(\\frac{U_{0}}{t_{0}})$",
+      "$(mn\\mu_{0}/L)(\\pi \\frac{r^{2}}{R})(\\frac{U_{0}}{t_{0}})$",
+      "$(2mn\\mu_{0}/L)(\\pi \\frac{r^{2}}{R})(\\frac{U_{0}}{t_{0}})$",
+      "$(2n\\mu_{0}/L)(\\pi \\frac{r^{2}}{R})(\\frac{U_{0}}{t_{0}})$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1997,13 +1997,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Simultaneidade em um foguete em movimento",
-    "text": "Um foguete de 700 m de comprimento se afasta de uma estação espacial a uma velocidade de 3 × 10³ km/s. Em cada extremo do foguete há um emissor de ondas de rádio que, para um observador no foguete, emitem pulsos simultâneos. Determine o intervalo temporal entre as emissões dos sinais observado por um astronauta na estação espacial.",
+    "text": "Um foguete de 700 m de comprimento se afasta de uma estação espacial a uma velocidade de 3 × $10^{3}$ km/s. Em cada extremo do foguete há um emissor de ondas de rádio que, para um observador no foguete, emitem pulsos simultâneos. Determine o intervalo temporal entre as emissões dos sinais observado por um astronauta na estação espacial.",
     "options": [
       "1 ns",
       "4 ns",
       "20 ns",
-      "1 μs",
-      "2 μs"
+      "$1 \\mu s$",
+      "$2 \\mu s$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -2057,10 +2057,10 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Equilíbrio de recipiente flutuante",
-    "text": "Um recipiente vazio de formato cônico está parcialmente imerso na água e em equilíbrio, como geometria apresentada na figura. Insere-se no interior do recipiente uma partícula de massa m = Kρπh³, onde K é uma constante, ρ é a massa específica da água e h está indicado na figura. Após essa inserção, o recipiente sofre um pequeno deslocamento, afundando uma altura Δh. Dado: • aceleração da gravidade: g. Observações: • a espessura do recipiente é muito pequena; • Δh≪h; • para |α| ≪ 1, (1 + α)ⁿ ≈ 1 + nα. A altura Δh que o recipiente irá afundar até o novo ponto de equilíbrio é:",
+    "text": "Um recipiente vazio de formato cônico está parcialmente imerso na água e em equilíbrio, como geometria apresentada na figura. Insere-se no interior do recipiente uma partícula de massa m = Kρπh³, onde K é uma constante, $\\rho$ é a massa específica da água e h está indicado na figura. Após essa inserção, o recipiente sofre um pequeno deslocamento, afundando uma altura Δh. Dado: • aceleração da gravidade: g. Observações: • a espessura do recipiente é muito pequena; • Δh≪h; • para |α| ≪ 1, (1 + $\\alpha$)ⁿ ≈ 1 + nα. A altura Δh que o recipiente irá afundar até o novo ponto de equilíbrio é:",
     "options": [
-      "Kh/3",
-      "Kh/6",
+      "$\\frac{Kh}{3}$",
+      "$\\frac{Kh}{6}$",
       "Kh",
       "3Kh",
       "2Kh"
@@ -2117,13 +2117,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Corrente induzida em espira girante",
-    "text": "O sistema da figura é montado com o objetivo de determinar a resistência elétrica de uma espira condutora de área A. O centro dessa espira descreve uma trajetória circular de raio R e período t, à velocidade angular constante, ao redor de um fio também condutor com uma corrente elétrica contínua I. A corrente elétrica na espira é medida e seu valor oscila harmonicamente entre +i e −i. Dados: • área da espira: A = 1 cm²; • raio da trajetória do centro da espira: R = 10 cm; • período da trajetória circular do centro da espira: t = 2 s; • corrente elétrica contínua do fio condutor: I = 50 A; • amplitude da corrente elétrica induzida medida na espira: i = 1 mA; • permeabilidade magnética no vácuo: μ₀= 4π.10−7 T.m/A. Observações: • o sistema segue a orientação dos eixos xyz desenhados na figura; • o fio condutor é paralelo ao eixo z; • o eixo da espira está sempre paralelo ao eixo y; • o plano da espira é sempre paralelo ao plano xz; • o plano da trajetória do centro da espira é paralelo ao plano xy; • considere que as linhas de campo magnético que atravessam a espira estejam paralelas; • para toda frequência f, considere Δsen(2πft ) Δt = 2πf cos(2πft ). A resistência da espira, em μΩ, é:",
+    "text": "O sistema da figura é montado com o objetivo de determinar a resistência elétrica de uma espira condutora de área A. O centro dessa espira descreve uma trajetória circular de raio R e período t, à velocidade angular constante, ao redor de um fio também condutor com uma corrente elétrica contínua I. A corrente elétrica na espira é medida e seu valor oscila harmonicamente entre +i e −i. Dados: • área da espira: A = 1 $cm^{2}$; • raio da trajetória do centro da espira: R = 10 cm; • período da trajetória circular do centro da espira: t = 2 s; • corrente elétrica contínua do fio condutor: I = 50 A; • amplitude da corrente elétrica induzida medida na espira: i = 1 mA; • permeabilidade magnética no vácuo: μ₀= 4π.10−7 T.m/A. Observações: • o sistema segue a orientação dos eixos xyz desenhados na figura; • o fio condutor é paralelo ao eixo z; • o eixo da espira está sempre paralelo ao eixo y; • o plano da espira é sempre paralelo ao plano xz; • o plano da trajetória do centro da espira é paralelo ao plano xy; • considere que as linhas de campo magnético que atravessam a espira estejam paralelas; • para toda frequência f, considere Δsen(2πft ) Δt = 2πf cos(2πft ). A resistência da espira, em μΩ, é:",
     "options": [
-      "20π",
-      "2,5π",
-      "4π",
-      "5π",
-      "10π"
+      "$20\\pi$",
+      "$2,5\\pi$",
+      "$4\\pi$",
+      "$5\\pi$",
+      "$10\\pi$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -2147,13 +2147,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Expansão adiabática entre dois gases",
-    "text": "Dois gases perfeitos, G₁ e G₂, estão contidos em recipientes rígidos, separados por um êmbolo que se move sem atrito por um tubo longo de área de seção transversal S, conforme a figura. Cada um dos gases possui volume inicial V, a uma temperatura de 27 °C. Considere a seguinte transformação isobárica do conjunto: a temperatura de G₁ aumenta 100 °C e a de G₂ diminui 100 °C. A expressão que representa o deslocamento x do êmbolo até o novo ponto de equilíbrio é:",
+    "text": "Dois gases perfeitos, $G_{1}$ e $G_{2}$, estão contidos em recipientes rígidos, separados por um êmbolo que se move sem atrito por um tubo longo de área de seção transversal S, conforme a figura. Cada um dos gases possui volume inicial V, a uma temperatura de 27 °C. Considere a seguinte transformação isobárica do conjunto: a temperatura de $G_{1}$ aumenta 100 °C e a de $G_{2}$ diminui 100 °C. A expressão que representa o deslocamento x do êmbolo até o novo ponto de equilíbrio é:",
     "options": [
-      "2V/(3S)",
-      "3V/ (2S)",
-      "V/(2S)",
-      "V/(3S)",
-      "V/(6S)"
+      "$\\frac{2V}{3S}$",
+      "$\\frac{3V}{2S}$",
+      "$\\frac{V}{2S}$",
+      "$\\frac{V}{3S}$",
+      "$\\frac{V}{6S}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2177,13 +2177,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Dilatação térmica de poste em L",
-    "text": "Inicialmente, um poste, fabricado com material de coeficiente de dilatação volumétrica γ, tem as dimensões indicadas na figura, estando o ponto A fixo. Ao ser submetido a um aumento de temperatura T, o ponto B é deslocado de:",
+    "text": "Inicialmente, um poste, fabricado com material de coeficiente de dilatação volumétrica $\\gamma$, tem as dimensões indicadas na figura, estando o ponto A fixo. Ao ser submetido a um aumento de temperatura T, o ponto B é deslocado de:",
     "options": [
-      "(√17 γTL)/4",
-      "5γTL/12",
-      "(√17 γTL)/21",
-      "(√17 γTL)/12",
-      "γTL/4"
+      "$\\frac{\\sqrt{17} \\gamma TL}{4}$",
+      "$5\\gamma \\frac{TL}{12}$",
+      "$\\frac{\\sqrt{17} \\gamma TL}{21}$",
+      "$\\frac{\\sqrt{17} \\gamma TL}{12}$",
+      "$\\gamma \\frac{TL}{4}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2207,11 +2207,11 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Força magnética entre cabos paralelos",
-    "text": "Um sistema de distribuição em corrente contínua contém um circuito com 2 cabos condutores rígidos idênticos ligados em paralelo, fixados por isoladores de borracha e posicionados conforme mostra a figura. Dados: • distância entre os centros dos cabos: 5 cm; • permeabilidade magnética do meio: 8π × 10⁻⁷ T·m/A; • força máxima admissível nos isoladores por unidade de área: 625 × 10⁴ N/m²; • comprimento de cada cabo: 10 m; • área da seção transversal dos isoladores: 10 mm². Observação: • use a aproximação de fios infinitos para o cálculo dos campos magnéticos. A máxima corrente do circuito I, em A, que pode circular simultaneamente em cada um dos cabos, sem o rompimento dos isoladores, é:",
+    "text": "Um sistema de distribuição em corrente contínua contém um circuito com 2 cabos condutores rígidos idênticos ligados em paralelo, fixados por isoladores de borracha e posicionados conforme mostra a figura. Dados: • distância entre os centros dos cabos: 5 cm; • permeabilidade magnética do meio: 8π × $10^{-7}$ T·m/A; • força máxima admissível nos isoladores por unidade de área: 625 × $10^{4}$ N/$m^{2}$; • comprimento de cada cabo: 10 m; • área da seção transversal dos isoladores: 10 $mm^{2}$. Observação: • use a aproximação de fios infinitos para o cálculo dos campos magnéticos. A máxima corrente do circuito I, em A, que pode circular simultaneamente em cada um dos cabos, sem o rompimento dos isoladores, é:",
     "options": [
-      "625/√2",
+      "$625/\\sqrt{2}$",
       "625",
-      "625√3",
+      "$625\\sqrt{3}$",
       "1250",
       "2500"
     ],
@@ -2237,7 +2237,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de estrutura com partícula carregada",
-    "text": "A figura apresenta uma estrutura formada pelas barras AB, BC e CA. Essa estrutura está apoiada na parede vertical nos pontos A e B. O apoio A permite reações apenas na direção do eixo x, enquanto o apoio B permite reações nas direções dos eixos x e y. Na extremidade C da estrutura está posicionada uma partícula de carga Q e massa M. A estrutura está em uma região do espaço submetida a um campo elétrico vertical de módulo E e sentido de cima para baixo. Dados: • comprimento da barra BC: 4 m; • comprimento da barra AB: 3 m; • massa da barra BC: 2,5 kg; • massa da partícula: M = 0,3 kg; • carga da partícula: Q = −5 C; • intensidade do campo elétrico: 4,6 N/C; • aceleração da gravidade: g = 10 m/s². Observações: • os apoios não admitem torque; • as massas das barras AB e AC são desprezíveis; • a distribuição de massa da barra BC é uniforme. O módulo da reação no apoio A, em N, é aproximadamente:",
+    "text": "A figura apresenta uma estrutura formada pelas barras AB, BC e CA. Essa estrutura está apoiada na parede vertical nos pontos A e B. O apoio A permite reações apenas na direção do eixo x, enquanto o apoio B permite reações nas direções dos eixos x e y. Na extremidade C da estrutura está posicionada uma partícula de carga Q e massa M. A estrutura está em uma região do espaço submetida a um campo elétrico vertical de módulo E e sentido de cima para baixo. Dados: • comprimento da barra BC: 4 m; • comprimento da barra AB: 3 m; • massa da barra BC: 2,5 kg; • massa da partícula: M = 0,3 kg; • carga da partícula: Q = −5 C; • intensidade do campo elétrico: 4,6 N/C; • aceleração da gravidade: g = 10 m/$s^{2}$. Observações: • os apoios não admitem torque; • as massas das barras AB e AC são desprezíveis; • a distribuição de massa da barra BC é uniforme. O módulo da reação no apoio A, em N, é aproximadamente:",
     "options": [
       "10",
       "17",
@@ -2267,7 +2267,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Potência em circuito resistivo",
-    "text": "No circuito da figura, os valores de resistência apresentados encontram-se em Ω. A potência, em W, fornecida pela fonte é:",
+    "text": "No circuito da figura, os valores de resistência apresentados encontram-se em $\\Omega$. A potência, em W, fornecida pela fonte é:",
     "options": [
       "18",
       "36",
@@ -2297,13 +2297,13 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Velocidades orbital e de escape",
-    "text": "Um satélite artificial move-se por uma órbita aproximadamente circular estável em torno de um planeta. Posteriormente, o satélite acelera até a velocidade de escape do campo gravitacional em que se encontra devido ao impulso recebido pela ejeção de gases. Dados: • constante universal da gravitação: G; • raio da órbita circular estável original do satélite: r; • massa do planeta: M; • √2 ≈ 1,41. A diferença entre o módulo da velocidade de escape do satélite e o módulo da sua velocidade na órbita estável original é de aproximadamente:",
+    "text": "Um satélite artificial move-se por uma órbita aproximadamente circular estável em torno de um planeta. Posteriormente, o satélite acelera até a velocidade de escape do campo gravitacional em que se encontra devido ao impulso recebido pela ejeção de gases. Dados: • constante universal da gravitação: G; • raio da órbita circular estável original do satélite: r; • massa do planeta: M; • $\\sqrt{2}$ ≈ 1,41. A diferença entre o módulo da velocidade de escape do satélite e o módulo da sua velocidade na órbita estável original é de aproximadamente:",
     "options": [
-      "0,59 √ GM/r",
-      "1,41 √ GM/r",
-      "0,41 √ GM/r",
-      "2,41 √ GM/r",
-      "2,82 √ GM/r"
+      "$0,59 √ \\frac{GM}{r}$",
+      "$1,41 √ \\frac{GM}{r}$",
+      "$0,41 √ \\frac{GM}{r}$",
+      "$2,41 √ \\frac{GM}{r}$",
+      "$2,82 √ \\frac{GM}{r}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -2357,13 +2357,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Ascensão de carga submersa",
-    "text": "Um navio de guerra encontra-se parado com um marinheiro de vigia em um posto de observação 9 m acima do nível do mar. Em um determinado instante, esse marinheiro avista um submarino aproximando-se na direção do eixo x, à velocidade constante e a 4 m de profundidade, conforme ilustra a figura. No instante em que o submarino é avistado, uma carga de profundidade é liberada do navio e, depois de um certo tempo, o submarino é destruído ao ser atingido pela carga de profundidade. Dados: • velocidade inicial da carga de profundidade: 0 m/s; • aceleração da gravidade: 10 m/s²; • volume da carga de profundidade: 0,001 m³; • massa específica da água: 1000 kg/m³; • massa da carga de profundidade: 1,8 kg; • índice de refração do ar: 1; • índice de refração da água: 4/3. Observação: • considere constante o empuxo sobre a carga de profundidade. Diante do exposto, a velocidade do submarino, em m/s, era de:",
+    "text": "Um navio de guerra encontra-se parado com um marinheiro de vigia em um posto de observação 9 m acima do nível do mar. Em um determinado instante, esse marinheiro avista um submarino aproximando-se na direção do eixo x, à velocidade constante e a 4 m de profundidade, conforme ilustra a figura. No instante em que o submarino é avistado, uma carga de profundidade é liberada do navio e, depois de um certo tempo, o submarino é destruído ao ser atingido pela carga de profundidade. Dados: • velocidade inicial da carga de profundidade: 0 m/s; • aceleração da gravidade: 10 m/$s^{2}$; • volume da carga de profundidade: 0,001 $m^{3}$; • massa específica da água: 1000 kg/$m^{3}$; • massa da carga de profundidade: 1,8 kg; • índice de refração do ar: 1; • índice de refração da água: 4/3. Observação: • considere constante o empuxo sobre a carga de profundidade. Diante do exposto, a velocidade do submarino, em m/s, era de:",
     "options": [
-      "5 √ 5",
-      "5 √ 3",
-      "6 √ 5",
-      "6 √ 3",
-      "4 √ 3"
+      "$5 \\sqrt{5}$",
+      "$5 \\sqrt{3}$",
+      "$6 \\sqrt{5}$",
+      "$6 \\sqrt{3}$",
+      "$4 \\sqrt{3}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -2387,13 +2387,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Velocidade relativa de imagem em espelho móvel",
-    "text": "Na figura, uma partícula S e os pontos extremos A e B de um espelho plano movem-se no plano xy de acordo com as seguintes equações paramétricas para as coordenadas (em metros) em função do instante t > 0 (em segundos): x_A(t)=5+t, y_A(t)=−5−2t; x_B(t)=10+t, y_B(t)=−5−2t; x_S(t)=sen(t), y_S(t)=cos(t) Observação: • o plano do espelho é ortogonal ao plano xy. A maior velocidade escalar atingida pela imagem da partícula no espelho, em m/s, é:",
+    "text": "Na figura, uma partícula S e os pontos extremos A e B de um espelho plano movem-se no plano xy de acordo com as seguintes equações paramétricas para as coordenadas (em metros) em função do instante t > 0 (em segundos): $x_A$(t)=5+t, $y_A$(t)=−5−2t; $x_B$(t)=10+t, $y_B$(t)=−5−2t; $x_S$(t)=sen(t), $y_S$(t)=cos(t) Observação: • o plano do espelho é ortogonal ao plano xy. A maior velocidade escalar atingida pela imagem da partícula no espelho, em m/s, é:",
     "options": [
       "3",
-      "√ 17",
-      "2(1 +√ 5)",
+      "$\\sqrt{17}$",
+      "$2(1 +\\sqrt{5})$",
       "5",
-      "2 √ 5"
+      "$2 \\sqrt{5}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2449,11 +2449,11 @@ export const importedQuestions: Question[] = [
     "title": "Relatividade da simultaneidade",
     "text": "A espaçonave CEOS passa pelo corpo celeste Al-Quds com velocidade relativa de 0,6c, onde c é a velocidade da luz no vácuo. No instante em que CEOS e Al-Quds estão alinhados, os relógios do comandante da espaçonave (tCEOS) e de um observador situado em Al-Quds (tQUDS) são sincronizados e zerados. A espaçonave emite uma luz muito intensa no instante em que o comandante da espaçonave marca tCEOS = 4 s após sua passagem por Al-Quds. Dado: • c = 3× 10 8 m/s. Observação: • admita o corpo celeste Al-Quds como sendo um referencial inercial e que a espaçonave se movimente sempre em linha reta. Tomando como referencial o observador em Al-Quds, o instante tQUDS do início da emissão da luz pela CEOS e a distância percorrida pela CEOS desde a passagem por Al-Quds até esse instante são, respectivamente:",
     "options": [
-      "3,2 s e 7,2 × 10⁸ m",
-      "3,2 s e 12,0 × 10⁸ m",
-      "5,0 s e 11,25 × 10⁸ m",
-      "5,0 s e 7,2 × 10⁸ m",
-      "5,0 s e 9,0 × 10⁸ m"
+      "$3,2 s e 7,2 \\times 10^{8} m$",
+      "$3,2 s e 12,0 \\times 10^{8} m$",
+      "$5,0 s e 11,25 \\times 10^{8} m$",
+      "$5,0 s e 7,2 \\times 10^{8} m$",
+      "$5,0 s e 9,0 \\times 10^{8} m$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -2539,7 +2539,7 @@ export const importedQuestions: Question[] = [
     "title": "Êmbolo em transformação isentrópica acelerada",
     "text": "Considere um recipiente, sobre uma plataforma, sujeito à pressão atmosférica Pₐₜₘ. Esse recipiente contém um volume inicial Vᵢ de um gás monoatômico ideal em equilíbrio e tem um êmbolo de seção transversal de área A e de massa m. Para monitorar a aceleração do sistema, a plataforma foi suspensa por um dinamômetro, como ilustrado na figura. Por causa de uma ação de uma força externa vertical, o êmbolo atinge uma nova posição de equilíbrio. Nessa posição a leitura do dinamômetro indica que a aceleração do sistema é de 1/10 de g para cima. Determine o módulo do deslocamento Δx do êmbolo, com relação ao fundo do recipiente, considerando que a transformação do gás é isentrópica.",
     "options": [
-      "Δx = (3Vᵢ/(2A))(11mg/(50PₐₜₘA + 55mg))",
+      "$\\Delta x = (3Vᵢ/(2A))(\\frac{11mg}{50PₐₜₘA + 55mg})$",
       "Δx = (Vᵢ/A)[1 − ((APₐₜₘ + mg)/(APₐₜₘ + 1,1mg))^(5/3)]",
       "Δx = (3Vᵢ/A)(11mg/(50PₐₜₘA + 55mg))",
       "Δx = (Vᵢ/A)(0,1mg/(APₐₜₘ + 1,1mg))",
@@ -2569,11 +2569,11 @@ export const importedQuestions: Question[] = [
     "title": "Movimento em tubo circular e fluido viscoso",
     "text": "Um corpo de massa m é lançado em um plano horizontal sem atrito, sob ação da gravidade g, e, ao entrar em um tubo, executa uma trajetória circular de raio R. A força exercida no corpo pelo tubo logo após o início do movimento circular tem intensidade F. Após meia volta, o corpo percorre uma trajetória retilínea em movimento uniforme até certa distância e depois sobe até certa altura h. O corpo sai do tubo em movimento vertical e imediatamente passa a se mover dentro de um fluido viscoso até atingir altura máxima H, conforme mostra a figura. Considere que o corpo se desloca pelo tubo sem atrito; que o diâmetro do tubo é desprezível em relação a R, h e H; e que o módulo do trabalho realizado pela força de atrito viscoso até a massa atingir H é equivalente a um terço da energia cinética da partícula, quando esta adentra o fluido. Assinale a alternativa que expressa H em função das variáveis fornecidas.",
     "options": [
-      "(1/3)(h − 4R + FR/(mg))",
-      "(1/6)(4h − 5R + FR/(mg))",
-      "(1/3)(h − 5R + FR/(mg))",
-      "(1/6)(2h − 3R + FR/(mg))",
-      "(1/6)(h − 2R + FR/(mg))"
+      "$(\\frac{1}{3})(h - 4R + \\frac{FR}{mg})$",
+      "$(\\frac{1}{6})(4h - 5R + \\frac{FR}{mg})$",
+      "$(\\frac{1}{3})(h - 5R + \\frac{FR}{mg})$",
+      "$(\\frac{1}{6})(2h - 3R + \\frac{FR}{mg})$",
+      "$(\\frac{1}{6})(h - 2R + \\frac{FR}{mg})$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -2627,7 +2627,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Rendimento de ciclo termodinâmico",
-    "text": "Considere uma máquina térmica que opera com um ciclo termodinâmico composto de quatro etapas: (i) expansão isotérmica, à temperatura Tq, saindo do volume inicial V₀ até o volume final Vf; (ii) resfriamento isocórico de Tq até Tf; (iii) compressão isotérmica, à temperatura Tf, de Vf até V₀; e (iv) aquecimento isocórico de Tf até Tq. A máquina é inicialmente preparada para operar com o ar atmosférico como fluido de trabalho. Sobre esse sistema, são feitas as seguintes afirmações: I. Aumentando-se a razão de expansão, r = Vf/Vi, é possível aumentar o rendimento da máquina mantendo os demais parâmetros fixos. II. Se o fluido de trabalho fosse substituído por um gás nobre, então o rendimento dessa máquina seria aumentado. III. Considerando os parâmetros r = 10, Tf = 300 K e Tq = 900 K, o valor do rendimento da máquina é superior a 50%. Sobre as afirmações I, II e III pode-se afirmar que",
+    "text": "Considere uma máquina térmica que opera com um ciclo termodinâmico composto de quatro etapas: (i) expansão isotérmica, à temperatura Tq, saindo do volume inicial $V_{0}$ até o volume final Vf; (ii) resfriamento isocórico de Tq até Tf; (iii) compressão isotérmica, à temperatura Tf, de Vf até $V_{0}$; e (iv) aquecimento isocórico de Tf até Tq. A máquina é inicialmente preparada para operar com o ar atmosférico como fluido de trabalho. Sobre esse sistema, são feitas as seguintes afirmações: I. Aumentando-se a razão de expansão, r = Vf/Vi, é possível aumentar o rendimento da máquina mantendo os demais parâmetros fixos. II. Se o fluido de trabalho fosse substituído por um gás nobre, então o rendimento dessa máquina seria aumentado. III. Considerando os parâmetros r = 10, Tf = 300 K e Tq = 900 K, o valor do rendimento da máquina é superior a 50%. Sobre as afirmações I, II e III pode-se afirmar que",
     "options": [
       "todas estão corretas",
       "apenas I está incorreta",
@@ -2657,7 +2657,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Ola de estádio e intensidade sonora",
-    "text": "Em eventos esportivos, é comum que os espectadores realizem a coreografia da “ola”. Os participantes erguem seus braços e os abaixam logo em seguida, em fileiras sucessivas, criando o efeito visual de uma onda. Os espectadores gritam juntos “ola” seguindo a propagação da onda. Assuma que a distância D entre as cadeiras e o tempo τ de deslocamento de braço são constantes. Assuma que um participante só inicia o movimento da “ola” quando o participante na fileira ao lado o encerra. A respeito da situação física descrita, são feitas as seguintes afirmações: I. Se um estádio com 30.000 pessoas gritando resulta em um ruído sonoro de 90 dB, o ruído de 60.000 pessoas gritando é de aproximadamente 93 dB. II. A onda resultante da coreografia é longitudinal. III. A velocidade da onda é diretamente proporcional a τ e inversamente proporcional a D. Sobre as afirmações I, II e III pode-se afirmar que",
+    "text": "Em eventos esportivos, é comum que os espectadores realizem a coreografia da “ola”. Os participantes erguem seus braços e os abaixam logo em seguida, em fileiras sucessivas, criando o efeito visual de uma onda. Os espectadores gritam juntos “ola” seguindo a propagação da onda. Assuma que a distância D entre as cadeiras e o tempo $\\tau$ de deslocamento de braço são constantes. Assuma que um participante só inicia o movimento da “ola” quando o participante na fileira ao lado o encerra. A respeito da situação física descrita, são feitas as seguintes afirmações: I. Se um estádio com 30.000 pessoas gritando resulta em um ruído sonoro de 90 dB, o ruído de 60.000 pessoas gritando é de aproximadamente 93 dB. II. A onda resultante da coreografia é longitudinal. III. A velocidade da onda é diretamente proporcional a $\\tau$ e inversamente proporcional a D. Sobre as afirmações I, II e III pode-se afirmar que",
     "options": [
       "apenas I e II estão corretas",
       "apenas I está correta",
@@ -2747,13 +2747,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Energia cinética em campos gravitacional e magnético",
-    "text": "Considere um sistema de coordenadas x, y, z com respectivos vetores de base {î, ĵ, k̂}, sendo z a coordenada vertical. Uma partícula de massa m e carga elétrica de módulo q é colocada em movimento no vácuo, com velocidade v⃗ = v senθ î − v cosθ k̂, em um espaço tridimensional. Nesse espaço, existem um campo magnético uniforme, B⃗ = Bî, e um campo gravitacional constante, g⃗ = −gk̂. O ângulo θ é escolhido de tal forma que a energia cinética da partícula seja conservada. Dadas essas informações, é possível inferir que a energia cinética da partícula é igual a",
+    "text": "Considere um sistema de coordenadas x, y, z com respectivos vetores de base {î, ĵ, k̂}, sendo z a coordenada vertical. Uma partícula de massa m e carga elétrica de módulo q é colocada em movimento no vácuo, com velocidade v⃗ = v senθ î − v cosθ k̂, em um espaço tridimensional. Nesse espaço, existem um campo magnético uniforme, B⃗ = Bî, e um campo gravitacional constante, g⃗ = −gk̂. O ângulo $\\theta$ é escolhido de tal forma que a energia cinética da partícula seja conservada. Dadas essas informações, é possível inferir que a energia cinética da partícula é igual a",
     "options": [
-      "m³g²/(q²B²)",
-      "(2/3)m³g²/(q²B²)",
-      "2m³g²/(q²B²)",
-      "(1/4)m³g²/(q²B²)",
-      "(1/2)m³g²/(q²B²)"
+      "$m^{3}\\frac{g^{2}}{q^{2}B^{2}}$",
+      "$(\\frac{2}{3})m^{3}\\frac{g^{2}}{q^{2}B^{2}}$",
+      "$2m^{3}\\frac{g^{2}}{q^{2}B^{2}}$",
+      "$(\\frac{1}{4})m^{3}\\frac{g^{2}}{q^{2}B^{2}}$",
+      "$(\\frac{1}{2})m^{3}\\frac{g^{2}}{q^{2}B^{2}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -2837,7 +2837,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Flutuação de cubo com óleo e ar",
-    "text": "Um cubo de arestas de comprimento L é fabricado a partir de uma chapa metálica fina de densidade superficial de massa S. O cubo encontra-se bem vedado e possui 20% de seu volume interior preenchido com óleo e o restante preenchido com ar. Em certo momento, o cubo é colocado dentro de um reservatório de água e permanece em equilíbrio na posição ilustrada na figura. Dados: • massa específica da água: 1 g/cm³; • massa específica do óleo: 0,8 g/cm³. Observações: • a massa do ar no interior do cubo é desprezível; • a espessura da chapa é desprezível em relação ao comprimento L das arestas; • a unidade de L é cm; • a unidade de S é g/cm². A relação L/S, em cm³/g, é:",
+    "text": "Um cubo de arestas de comprimento L é fabricado a partir de uma chapa metálica fina de densidade superficial de massa S. O cubo encontra-se bem vedado e possui 20% de seu volume interior preenchido com óleo e o restante preenchido com ar. Em certo momento, o cubo é colocado dentro de um reservatório de água e permanece em equilíbrio na posição ilustrada na figura. Dados: • massa específica da água: 1 g/$cm^{3}$; • massa específica do óleo: 0,8 g/$cm^{3}$. Observações: • a massa do ar no interior do cubo é desprezível; • a espessura da chapa é desprezível em relação ao comprimento L das arestas; • a unidade de L é cm; • a unidade de S é g/$cm^{2}$. A relação L/S, em $cm^{3}$/g, é:",
     "options": [
       "6",
       "7",
@@ -2867,7 +2867,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Aquecimento contínuo de tanque",
-    "text": "Na figura mostra-se um tanque sendo alimentado por uma bomba d’água, um agitador e um sistema de aquecimento. Dados: • massa específica da água: 1 g/cm³; • calor específico da água: 1 cal/(g.°C); • vazão de água da bomba: 10 L/min; • 1 cal = 4,2 J. Observações: • não há perdas de calor pelo tanque; • toda energia dissipada pela resistência aquece a água; • o agitador mistura toda a água do tanque, mantendo-a numa mesma temperatura. A água do tanque e a fornecida pela bomba encontram-se a 20 °C. Em determinado instante, o tanque contém 220 L de água e a chave S do sistema de aquecimento é fechada. O tempo, em minutos, para que a água do tanque atinja 60 °C será:",
+    "text": "Na figura mostra-se um tanque sendo alimentado por uma bomba d’água, um agitador e um sistema de aquecimento. Dados: • massa específica da água: 1 g/$cm^{3}$; • calor específico da água: 1 cal/(g.°C); • vazão de água da bomba: 10 L/min; • 1 cal = 4,2 J. Observações: • não há perdas de calor pelo tanque; • toda energia dissipada pela resistência aquece a água; • o agitador mistura toda a água do tanque, mantendo-a numa mesma temperatura. A água do tanque e a fornecida pela bomba encontram-se a 20 °C. Em determinado instante, o tanque contém 220 L de água e a chave S do sistema de aquecimento é fechada. O tempo, em minutos, para que a água do tanque atinja 60 °C será:",
     "options": [
       "8",
       "11",
@@ -2927,13 +2927,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Explosão eletrostática de partículas",
-    "text": "Em dois experimentos, A e B, uma partícula foi fixada à esquerda e outra partícula à direita foi solta com velocidade nula, conforme geometrias apresentadas nas figuras acima. Em cada experimento, mediu-se a velocidade final que a partícula da direita alcançou muito tempo após ser solta. Observação: • os movimentos das partículas nos experimentos ocorrem sempre na horizontal e sem a influência da gravidade. Definindo v_A como a velocidade escalar final da partícula solta no experimento A e v_B como a velocidade escalar final da partícula solta no experimento B, a razão v_A/v_B é",
+    "text": "Em dois experimentos, A e B, uma partícula foi fixada à esquerda e outra partícula à direita foi solta com velocidade nula, conforme geometrias apresentadas nas figuras acima. Em cada experimento, mediu-se a velocidade final que a partícula da direita alcançou muito tempo após ser solta. Observação: • os movimentos das partículas nos experimentos ocorrem sempre na horizontal e sem a influência da gravidade. Definindo $v_A$ como a velocidade escalar final da partícula solta no experimento A e $v_B$ como a velocidade escalar final da partícula solta no experimento B, a razão $v_A$/$v_B$ é",
     "options": [
-      "16/9",
-      "√ 2",
+      "$\\frac{16}{9}$",
+      "$\\sqrt{2}$",
       "2",
       "4",
-      "2 √ 3/3"
+      "$2 \\sqrt{3}/3$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -3017,7 +3017,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Isolamento térmico de parede",
-    "text": "Figura 1 Figura 2 Considere uma parede plana que apresenta temperaturas conhecidas e distintas em suas superfícies A e B (Figura 1), respectivamente iguais a T_A1 e T_B1. De modo a minimizar a taxa de transferência de calor, decide-se recobrir a superfície B com uma película isolante. Dados: • espessura da parede: 10 cm; • espessura da película isolante: 6 mm; • razão entre a taxa de transferência de calor da parede recoberta com a película isolante e a taxa de transferência de calor na situação não isolada: 0,4. Observações: • com o recobrimento da superfície B (Figura 2), suponha as temperaturas externas iguais a T_P (lado da película) e a T_A2; • a taxa de transferência de calor é constante ao longo das paredes nas duas situações. Para garantir-se T_B1 − T_A1 = T_P − T_A2, a razão entre as condutividades térmicas da película isolante e do material da parede é:",
+    "text": "Figura 1 Figura 2 Considere uma parede plana que apresenta temperaturas conhecidas e distintas em suas superfícies A e B (Figura 1), respectivamente iguais a T_A1 e T_B1. De modo a minimizar a taxa de transferência de calor, decide-se recobrir a superfície B com uma película isolante. Dados: • espessura da parede: 10 cm; • espessura da película isolante: 6 mm; • razão entre a taxa de transferência de calor da parede recoberta com a película isolante e a taxa de transferência de calor na situação não isolada: 0,4. Observações: • com o recobrimento da superfície B (Figura 2), suponha as temperaturas externas iguais a $T_P$ (lado da película) e a T_A2; • a taxa de transferência de calor é constante ao longo das paredes nas duas situações. Para garantir-se T_B1 − T_A1 = $T_P$ − T_A2, a razão entre as condutividades térmicas da película isolante e do material da parede é:",
     "options": [
       "0,04",
       "0,06",
@@ -3047,13 +3047,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Velocidade relativa de partículas",
-    "text": "Duas partículas A e B de massas iguais se deslocam no plano XY. As coordenadas de suas posições, em função do instante de tempo t, em que 0 ≤ t ≤ tchoque, são, respectivamente, S_A=(t²−9t+13, t−2) e S_B=(−2t+3, t²−7t+13). No instante t = tchoque, as partículas chocam-se elasticamente. Imediatamente após o choque, o módulo da soma de seus vetores de velocidade é:",
+    "text": "Duas partículas A e B de massas iguais se deslocam no plano XY. As coordenadas de suas posições, em função do instante de tempo t, em que 0 ≤ t ≤ tchoque, são, respectivamente, $S_A$=($t^{2}$−9t+13, t−2) e $S_B$=(−2t+3, $t^{2}$−7t+13). No instante t = tchoque, as partículas chocam-se elasticamente. Imediatamente após o choque, o módulo da soma de seus vetores de velocidade é:",
     "options": [
-      "√ 5",
-      "√ 10",
-      "√ 13",
-      "√ 17",
-      "√ 53"
+      "$\\sqrt{5}$",
+      "$\\sqrt{10}$",
+      "$\\sqrt{13}$",
+      "$\\sqrt{17}$",
+      "$\\sqrt{53}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -3079,11 +3079,11 @@ export const importedQuestions: Question[] = [
     "title": "Aceleração em roldanas com campo elétrico",
     "text": "Uma partícula de carga negativa, inicialmente em repouso, está sujeita ao seu peso e ao campo elétrico − →E vertical constante provocado por um plano infinito eletrizado. Como mostrado na figura, a partícula está presa por um fio ideal não condutor enrolado a uma roldana em forma de anel. Essa roldana pode girar de forma solidária a uma outra roldana com o dobro da massa e o dobro do raio. Ao girar, o fio é desenrolado à mesma velocidade escalar dos pontos do perímetro da roldana menor. Dados: • aceleração da gravidade: g; • módulo do campo elétrico vertical: E; • massa da partícula: m; • massa da roldana menor: m; • massa da roldana maior: 2m; • carga da partícula: −Q; • raio da roldana menor: r; • raio da roldana maior: 2r. Observações: • as roldanas estão sustentadas por hastes presas do teto aos respectivos centros; • as roldanas giram sempre em torno de seus centros e sem atrito; • todos os pontos do anel de cada roldana sempre estão à mesma velocidade escalar; • toda a massa de cada roldana está igualmente distribuída em seu respectivo perímetro. Pelo princípio da conservação da energia, conclui-se que a aceleração da partícula eletrizada, ao iniciar seu movimento, é:",
     "options": [
-      "(mg + EQ)/(2m)",
-      "(mg + EQ)/(4m)",
-      "3(mg + EQ)/(4m)",
-      "9(mg + EQ)/(4m)",
-      "(mg + EQ)/(8m)"
+      "$\\frac{mg + EQ}{2m}$",
+      "$\\frac{mg + EQ}{4m}$",
+      "$3\\frac{mg + EQ}{4m}$",
+      "$9\\frac{mg + EQ}{4m}$",
+      "$\\frac{mg + EQ}{8m}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3109,11 +3109,11 @@ export const importedQuestions: Question[] = [
     "title": "Imagens em espelhos oscilantes",
     "text": "A figura mostra um esquema com dois espelhos planos verticais presos a blocos que oscilam na mesma direção sobre uma superfície horizontal sem atrito. Observa-se também a presença de uma partícula em repouso. Dados: • amplitude da oscilação de cada bloco: A; • massa de cada conjunto (bloco e espelho): m; • constante elástica de cada mola: k. Observações: • cada espelho chega a encostar com velocidade nula na partícula em repouso, porém em instantes diferentes; • quando o espelho da esquerda encosta na partícula em repouso, o espelho da direita está voltando, com a mola se comprimindo, e à sua maior velocidade escalar. A maior distância relativa entre as imagens da partícula nos espelhos e a maior velocidade escalar relativa entre elas são, respectivamente:",
     "options": [
-      "6A e √ 2A √ k/m",
-      "6A e 4 √ 2A √ k/m",
-      "6A e 2 √ 2A √ k/m",
-      "2(2 + √ 2)A e √ 2A √ k/m",
-      "2(2 + √ 2)A e 2 √ 2A √ k/m"
+      "$6A e \\sqrt{2}A √ \\frac{k}{m}$",
+      "$6A e 4 \\sqrt{2}A √ \\frac{k}{m}$",
+      "$6A e 2 \\sqrt{2}A √ \\frac{k}{m}$",
+      "$2(2 + \\sqrt{2})A e \\sqrt{2}A √ \\frac{k}{m}$",
+      "$2(2 + \\sqrt{2})A e 2 \\sqrt{2}A √ \\frac{k}{m}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -3137,13 +3137,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Dilatação térmica e energia elástica",
-    "text": "A figura acima mostra um aparato com uma barra de aço vertical, tendo sua extremidade superior presa ao teto e sua extremidade inferior encostada na ponta de uma gangorra em forma de “L ”. Por sua vez, a gangorra também encosta em um apoio elástico, que é preso na parede indicada. Após a montagem do aparato, a barra de aço é aquecida por igual. Dados: • aceleração da gravidade: g; • massa da barra de aço: m; • comprimento da barra de aço: c; • coeficiente de dilatação linear da barra de aço: α; • coeficiente elástico do apoio: k; • comprimento horizontal da gangorra: 2L; • comprimento vertical da gangorra: L; • variação de temperatura após o aquecimento: T. Observações: • a deformação da barra de aço após a dilatação é muito menor que L; • o pino indicado na figura mantém-se fixo; • antes do aquecimento, o apoio elástico está encostado na gangorra e sem energia potencial armazenada. Ao final do processo de aquecimento, o trabalho realizado pela força peso da barra de aço e a energia potencial armazenada no apoio elástico são, respectivamente:",
+    "text": "A figura acima mostra um aparato com uma barra de aço vertical, tendo sua extremidade superior presa ao teto e sua extremidade inferior encostada na ponta de uma gangorra em forma de “L ”. Por sua vez, a gangorra também encosta em um apoio elástico, que é preso na parede indicada. Após a montagem do aparato, a barra de aço é aquecida por igual. Dados: • aceleração da gravidade: g; • massa da barra de aço: m; • comprimento da barra de aço: c; • coeficiente de dilatação linear da barra de aço: $\\alpha$; • coeficiente elástico do apoio: k; • comprimento horizontal da gangorra: 2L; • comprimento vertical da gangorra: L; • variação de temperatura após o aquecimento: T. Observações: • a deformação da barra de aço após a dilatação é muito menor que L; • o pino indicado na figura mantém-se fixo; • antes do aquecimento, o apoio elástico está encostado na gangorra e sem energia potencial armazenada. Ao final do processo de aquecimento, o trabalho realizado pela força peso da barra de aço e a energia potencial armazenada no apoio elástico são, respectivamente:",
     "options": [
-      "mgαcT e k(αcT)²/8",
-      "mgαcT/2 e k(αcT)²/8",
-      "mgαcT e k(αTL)²/16",
-      "mgαcT/2 e k(αTL)²/16",
-      "mgαcT e k(αTL)²/8"
+      "$mg\\alpha cT e k\\frac{(\\alpha cT)^{2}}{8}$",
+      "$mg\\alpha \\frac{cT}{2} e k\\frac{(\\alpha cT)^{2}}{8}$",
+      "$mg\\alpha cT e k\\frac{(\\alpha TL)^{2}}{16}$",
+      "$mg\\alpha \\frac{cT}{2} e k\\frac{(\\alpha TL)^{2}}{16}$",
+      "$mg\\alpha cT e k\\frac{(\\alpha TL)^{2}}{8}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3167,7 +3167,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Potência em circuito resistivo",
-    "text": "O circuito acima é alimentado por uma fonte de 12 V. Todas os valores de resistências apresentados encontram-se em Ω. A potência, em W, fornecida pela fonte é:",
+    "text": "O circuito acima é alimentado por uma fonte de 12 V. Todas os valores de resistências apresentados encontram-se em $\\Omega$. A potência, em W, fornecida pela fonte é:",
     "options": [
       "18",
       "36",
@@ -3197,7 +3197,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Difração por rede",
-    "text": "Um feixe de luz propaga-se na horizontal e atravessa uma rede de difração disposta na vertical. Observações: • comprimento de onda da luz: λ = 5,5 × 10⁻⁷ m; • número de fendas por centímetro da rede de difração: 4000. Os valores mais próximos para os senos dos ângulos θ, indicados na figura, para θ > 0, correspondentes aos dois primeiros pontos brilhantes projetados numa parede vertical são:",
+    "text": "Um feixe de luz propaga-se na horizontal e atravessa uma rede de difração disposta na vertical. Observações: • comprimento de onda da luz: $\\lambda$ = 5,5 × $10^{-7}$ m; • número de fendas por centímetro da rede de difração: 4000. Os valores mais próximos para os senos dos ângulos $\\theta$, indicados na figura, para $\\theta$ > 0, correspondentes aos dois primeiros pontos brilhantes projetados numa parede vertical são:",
     "options": [
       "0,26 e 0,72",
       "0,09 e 0,44",
@@ -3229,11 +3229,11 @@ export const importedQuestions: Question[] = [
     "title": "Colisões de cargas em campo magnético",
     "text": "Três partículas carregadas, inicialmente em repouso no plano da página, estão posicionadas sobre uma região do espaço submetida a uma densidade de fluxo magnético uniforme − →B, que aponta para dentro do plano da página. No instante t = 0, a partícula localizada no ponto 1 é submetida a um impulso − →I e descreve a trajetória indicada pela linha tracejada na figura, até ocorrer um choque perfeitamente inelástico com a partícula localizada no ponto 2. Pouco depois, outro choque perfeitamente inelástico ocorrerá com a partícula localizada na posição 3. Dados: • massa de cada partícula: m; • carga da partícula inicialmente na posição 1: Q; • carga da partícula inicialmente na posição 2: 2Q; • carga da partícula inicialmente na posição 3: 3Q; • módulo da densidade de fluxo magnético: B; • intensidade do impulso: I. Observações: • não há efeito gravitacional; • o sinal de Q está em conformidade com a geometria da figura; • todas as forças de repulsão entre as partículas são desprezíveis; • a trajetória tracejada na figura é composta pela união de três arcos de 1/4 de circunferência. A distância total percorrida pela partícula impulsionada desde a posição 1 até o ponto identificado como final é:",
     "options": [
-      "(1/2)(Iπ/QB)",
-      "(1/4)(Iπ/QB)",
-      "(7/8)(Iπ/QB)",
-      "(3/4)(Iπ/QB)",
-      "(7/12)(Iπ/QB)"
+      "$(\\frac{1}{2})(I\\pi /QB)$",
+      "$(\\frac{1}{4})(I\\pi /QB)$",
+      "$(\\frac{7}{8})(I\\pi /QB)$",
+      "$(\\frac{3}{4})(I\\pi /QB)$",
+      "$(\\frac{7}{12})(I\\pi /QB)$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -3257,7 +3257,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Ajuste focal de luneta",
-    "text": "A figura mostra uma luneta, com foco ajustável, que possui em sua extremidade uma lente planoconvexa de raio de curvatura R. O índice de refração da lente varia com o comprimento de onda λ da luz incidente de acordo com a expressão: n(λ) = A + B/λ² A distância do plano da lente até o fundo da luneta é L + ΔL, com L de valor fixo e ΔL que pode ser ajustado, de forma a coincidir o ponto focal da lente sempre com o fundo, ou seja, onde se encontra o observador. A luneta deve possibilitar que se foquem as luzes de comprimento de onda no intervalo 0,4 μm ≤ λ ≤ 0,7 μm. Dados: • raio de curvatura da superfície convexa da lente: R = 7 cm; • constante A da expressão: 1,5; • constante B da expressão: 0,00784 μm²; • índice de refração à esquerda e à direita da lente: 1. Observação: • a lente é plana à esquerda e convexa à direita; Sabendo que ΔL pode ser nulo, o seu maior valor possível é, em cm, aproximadamente:",
+    "text": "A figura mostra uma luneta, com foco ajustável, que possui em sua extremidade uma lente planoconvexa de raio de curvatura R. O índice de refração da lente varia com o comprimento de onda $\\lambda$ da luz incidente de acordo com a expressão: n($\\lambda$) = A + B/λ² A distância do plano da lente até o fundo da luneta é L + ΔL, com L de valor fixo e ΔL que pode ser ajustado, de forma a coincidir o ponto focal da lente sempre com o fundo, ou seja, onde se encontra o observador. A luneta deve possibilitar que se foquem as luzes de comprimento de onda no intervalo 0,4 μm ≤ $\\lambda$ ≤ 0,7 μm. Dados: • raio de curvatura da superfície convexa da lente: R = 7 cm; • constante A da expressão: 1,5; • constante B da expressão: 0,00784 μm²; • índice de refração à esquerda e à direita da lente: 1. Observação: • a lente é plana à esquerda e convexa à direita; Sabendo que ΔL pode ser nulo, o seu maior valor possível é, em cm, aproximadamente:",
     "options": [
       "0,35",
       "0,70",
@@ -3349,11 +3349,11 @@ export const importedQuestions: Question[] = [
     "title": "Rompimento da corda de uma ponte levadiça",
     "text": "Uma ponte levadiça uniforme com peso P e comprimento L é sustentada por uma corda vertical na sua extremidade B, que pode sustentar uma tensão máxima de 1,5P. A ponte é articulada no ponto fixo A. Um homem de peso Ph começa a subir a ponte a partir do ponto A até causar o rompimento da corda. Assinale a alternativa que contém a distância percorrida pelo homem ao longo da ponte.",
     "options": [
-      "PL/Ph",
+      "$\\frac{PL}{Ph}$",
       "PhL/P",
-      "PL/Ph",
-      "2PL/Ph",
-      "3PL/Ph"
+      "$\\frac{PL}{Ph}$",
+      "$\\frac{2PL}{Ph}$",
+      "$\\frac{3PL}{Ph}$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -3379,11 +3379,11 @@ export const importedQuestions: Question[] = [
     "title": "Força normal em escorregador circular",
     "text": "Um garoto de massa m desliza sobre um escorregador de superfície lisa e com raio de curvatura constante dado por R. O platô superior de onde o menino inicia a sua descida encontra-se à altura H do chão. Calcule a reação normal de contato que a rampa exerce sobre o garoto no instante imediatamente anterior à chegada aproximadamente horizontal dele ao chão.",
     "options": [
-      "mg(1 + 2H/R)",
-      "mg(1 + H/R)",
+      "$mg(1 + \\frac{2H}{R})$",
+      "$mg(1 + \\frac{H}{R})$",
       "mg",
-      "mg(1 − H/R)",
-      "mg(1 − 2H/R)"
+      "$mg(1 - \\frac{H}{R})$",
+      "$mg(1 - \\frac{2H}{R})$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -3407,11 +3407,11 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Estimativa de G com balança de torção",
-    "text": "Em seu experimento para medir a constante gravitacional G, Henry Cavendish utilizou uma balança de torção composta por uma haste leve e longa, de comprimento L, com duas massas m em suas extremidades, suspensa por um fio fixado ao seu centro. Dois objetos de massa M foram aproximados às extremidades da haste, conforme mostra a figura abaixo, de tal forma que a haste sofreu um pequeno ângulo de deflexão Δφ a partir da posição inicial de repouso, e foi medida a distância b entre os centros das massas m e M mais próximos. Quando torcido de um ângulo φ, o fio gera um torque restaurador τ = −kφ. Determine a expressão aproximada de G, em termos dos parâmetros do sistema.",
+    "text": "Em seu experimento para medir a constante gravitacional G, Henry Cavendish utilizou uma balança de torção composta por uma haste leve e longa, de comprimento L, com duas massas m em suas extremidades, suspensa por um fio fixado ao seu centro. Dois objetos de massa M foram aproximados às extremidades da haste, conforme mostra a figura abaixo, de tal forma que a haste sofreu um pequeno ângulo de deflexão Δφ a partir da posição inicial de repouso, e foi medida a distância b entre os centros das massas m e M mais próximos. Quando torcido de um ângulo $\\phi$, o fio gera um torque restaurador $\\tau$ = −kφ. Determine a expressão aproximada de G, em termos dos parâmetros do sistema.",
     "options": [
-      "b²kΔφ/(4LMm)",
-      "b²kΔφ/(2LMm)",
-      "b²kΔφ/(LMm)",
+      "$b^{2}$kΔφ/(4LMm)",
+      "$b^{2}$kΔφ/(2LMm)",
+      "$b^{2}$kΔφ/(LMm)",
       "2b²kΔφ/(LMm)",
       "4b²kΔφ/(LMm)"
     ],
@@ -3437,13 +3437,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Diferença de pressão em tubo com estreitamento",
-    "text": "Um fluido de densidade ρ, incompressível e homogêneo, move-se por um tubo horizontal com duas seções transversais de áreas A₁ e A₂ = kA₁, em que k é uma constante real positiva menor que 1. Um elemento de volume de fluido entra no tubo com velocidade v₁ na região onde a seção transversal de área é A₁ e sai através da outra extremidade. O estreitamento do tubo acontece em um curto intervalo de comprimento, muito menor do que o seu comprimento total. Assinale a alternativa que contém a diferença de pressão do fluido entre os pontos de entrada e saída do tubo.",
+    "text": "Um fluido de densidade $\\rho$, incompressível e homogêneo, move-se por um tubo horizontal com duas seções transversais de áreas $A_{1}$ e $A_{2}$ = $kA_{1}$, em que k é uma constante real positiva menor que 1. Um elemento de volume de fluido entra no tubo com velocidade $v_{1}$ na região onde a seção transversal de área é $A_{1}$ e sai através da outra extremidade. O estreitamento do tubo acontece em um curto intervalo de comprimento, muito menor do que o seu comprimento total. Assinale a alternativa que contém a diferença de pressão do fluido entre os pontos de entrada e saída do tubo.",
     "options": [
       "0",
-      "ρv₁²/2",
-      "(ρv₁²/2)((1 − k²)/k²)",
-      "(ρv₁²/2)((1 − k)/k)",
-      "(ρv₁²/2)((1 − k²)/k)"
+      "$\\rho v_{1}^{2}/2$",
+      "$(\\rho v_{1}^{2}/2)(\\frac{1 - k^{2}}{k^{2}})$",
+      "$(\\rho v_{1}^{2}/2)(\\frac{1 - k}{k})$",
+      "$(\\rho v_{1}^{2}/2)(\\frac{1 - k^{2}}{k})$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -3470,10 +3470,10 @@ export const importedQuestions: Question[] = [
     "text": "No laboratório de mecânica, carrinhos de massas M e 2M são unidos por uma mola elástica ideal e oscilam livremente em um plano liso com período T. A seguir, o sistema é comprimido contra uma parede por uma força F atuando sobre a massa M, conforme ilustra a figura abaixo. Nessa situação, a mola é sujeita a uma compressão l com respeito ao seu comprimento natural. Em um determinado instante, a massa M é liberada e o sistema entra em movimento. Assinale a alternativa que contém a máxima velocidade atingida pelo centro de massa no movimento subsequente.",
     "options": [
       "0",
-      "2πl/T",
-      "2πl/(3T)",
-      "√(8/3)·πl/T",
-      "√(8/27)·πl/T"
+      "$2\\pi \\frac{l}{T}$",
+      "$2\\pi \\frac{l}{3T}$",
+      "$\\sqrt{\\frac{8}{3}}\\cdot \\pi \\frac{l}{T}$",
+      "$\\sqrt{\\frac{8}{27}}\\cdot \\pi \\frac{l}{T}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -3497,13 +3497,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Termometria com lâmina bimetálica e laser",
-    "text": "Um pesquisador mergulha uma lâmina bimetálica de latão e ferro de 5 cm de comprimento, 0,3 mm de espessura e perfeitamente plana a 20 °C em um fluido para estimar a sua temperatura. Um feixe de laser incide sobre a extremidade superior da lâmina, como mostra a figura abaixo. A extremidade inferior é mantida fixa e sempre vertical. A lâmina bimetálica encontra-se à distância d = 20,0 cm de uma das paredes do recipiente, atravessada pelo feixe no ponto P₁. O laser reflete na extremidade da lâmina bimetálica e volta a incidir sobre a mesma parede no ponto P₂, distante L = 11,4 cm do ponto P₁. As lâminas superpostas têm a mesma espessura, o coeficiente de dilatação linear do latão é igual a α₁ = 18 × 10⁻⁶ K⁻¹ e o do ferro igual a α₂ = 2 × 10⁻⁶ K⁻¹. Assinale a alternativa que apresenta o intervalo contendo a melhor estimativa da temperatura do fluido.",
+    "text": "Um pesquisador mergulha uma lâmina bimetálica de latão e ferro de 5 cm de comprimento, 0,3 mm de espessura e perfeitamente plana a 20 °C em um fluido para estimar a sua temperatura. Um feixe de laser incide sobre a extremidade superior da lâmina, como mostra a figura abaixo. A extremidade inferior é mantida fixa e sempre vertical. A lâmina bimetálica encontra-se à distância d = 20,0 cm de uma das paredes do recipiente, atravessada pelo feixe no ponto $P_{1}$. O laser reflete na extremidade da lâmina bimetálica e volta a incidir sobre a mesma parede no ponto $P_{2}$, distante L = 11,4 cm do ponto $P_{1}$. As lâminas superpostas têm a mesma espessura, o coeficiente de dilatação linear do latão é igual a α₁ = 18 × $10^{-6}$ $K^{-1}$ e o do ferro igual a α₂ = 2 × $10^{-6}$ $K^{-1}$. Assinale a alternativa que apresenta o intervalo contendo a melhor estimativa da temperatura do fluido.",
     "options": [
-      "30 °C ≤ T ≤ 80 °C",
-      "80 °C ≤ T ≤ 130 °C",
-      "130 °C ≤ T ≤ 180 °C",
-      "180 °C ≤ T ≤ 230 °C",
-      "230 °C ≤ T ≤ 280 °C"
+      "$30^{\\circ}C \\le T \\le 80^{\\circ}C$",
+      "$80^{\\circ}C \\le T \\le 130^{\\circ}C$",
+      "$130^{\\circ}C \\le T \\le 180^{\\circ}C$",
+      "$180^{\\circ}C \\le T \\le 230^{\\circ}C$",
+      "$230^{\\circ}C \\le T \\le 280^{\\circ}C$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -3559,11 +3559,11 @@ export const importedQuestions: Question[] = [
     "title": "Objeto entre lente convergente e espelho côncavo",
     "text": "Uma lente delgada convergente, com distância focal de 5 cm, é alinhada à frente de um espelho côncavo, de distância focal de 2 cm, de forma a compartilhar o mesmo eixo óptico. Seja x = 0 a posição do vértice do espelho e x = 8 cm a posição da lente. Quais as posições entre os elementos ópticos em que se pode colocar um objeto de forma que nenhuma imagem seja formada na região x > 8 cm?",
     "options": [
-      "0 cm ≤ x ≤ 2,67 cm",
-      "3 cm ≤ x ≤ 6 cm",
-      "3 cm ≤ x ≤ 8 cm",
-      "5 cm ≤ x ≤ 8 cm",
-      "6 cm ≤ x ≤ 8 cm"
+      "$0 cm \\le x \\le 2,67 cm$",
+      "$3 cm \\le x \\le 6 cm$",
+      "$3 cm \\le x \\le 8 cm$",
+      "$5 cm \\le x \\le 8 cm$",
+      "$6 cm \\le x \\le 8 cm$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3587,7 +3587,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Franja verde em dupla fenda iluminada por duas cores",
-    "text": "Considere uma montagem de um experimento de dupla fenda de Young, na qual as fendas estão afastadas de d = 2,0 mm e são iluminadas por luz azul (λ = 480 nm) e amarela (λ′ = 600 nm) de mesma intensidade. O padrão de difração resultante é projetado sobre um anteparo localizado a 5,0 m das fendas. A que distância, contada a partir da região brilhante central, uma franja verde pode ser observada no anteparo?",
+    "text": "Considere uma montagem de um experimento de dupla fenda de Young, na qual as fendas estão afastadas de d = 2,0 mm e são iluminadas por luz azul ($\\lambda$ = 480 nm) e amarela (λ′ = 600 nm) de mesma intensidade. O padrão de difração resultante é projetado sobre um anteparo localizado a 5,0 m das fendas. A que distância, contada a partir da região brilhante central, uma franja verde pode ser observada no anteparo?",
     "options": [
       "1,2 mm",
       "1,5 mm",
@@ -3652,7 +3652,7 @@ export const importedQuestions: Question[] = [
       "C",
       "2C",
       "3C",
-      "8C/3",
+      "$\\frac{8C}{3}$",
       "8C"
     ],
     "answer": 2,
@@ -3677,7 +3677,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Corrente induzida entre solenoides concêntricos",
-    "text": "Considere um solenoide muito longo com n₁ voltas por unidade de comprimento e raio a. Situado no lado externo do solenoide, há outro solenoide de comprimento L, com n₂ voltas por unidade de comprimento e raio b (b > a). Metade do solenoide externo possui resistividade ρ₁ e a outra metade ρ₂. Os fios que compõem o solenoide possuem uma área transversal A e seus terminais estão ligados em curto. A corrente que passa pelo solenoide interno varia linearmente com o tempo, I = I₀t. Desprezando a auto-indutância dos solenoides, a corrente induzida no solenoide externo pode ser escrita por",
+    "text": "Considere um solenoide muito longo com $n_{1}$ voltas por unidade de comprimento e raio a. Situado no lado externo do solenoide, há outro solenoide de comprimento L, com $n_{2}$ voltas por unidade de comprimento e raio b (b > a). Metade do solenoide externo possui resistividade ρ₁ e a outra metade ρ₂. Os fios que compõem o solenoide possuem uma área transversal A e seus terminais estão ligados em curto. A corrente que passa pelo solenoide interno varia linearmente com o tempo, I = $I_{0}$t. Desprezando a auto-indutância dos solenoides, a corrente induzida no solenoide externo pode ser escrita por",
     "options": [
       "n₁μ₀I₀a²A/[b(ρ₁ + ρ₂)]",
       "n₁μ₀I₀bA/(ρ₁ + ρ₂)",
@@ -3709,11 +3709,11 @@ export const importedQuestions: Question[] = [
     "title": "Área de painéis solares para suprir o Brasil",
     "text": "A energia produzida pelo Sol é resultante de reações de fusão nuclear de conversão de hidrogênio em hélio. São convertidas em radiação eletromagnética a cada segundo 4,3 milhões de toneladas. Essa energia pode ser parcialmente convertida em energia elétrica em painéis solares na superfície da Terra com rendimento da ordem de 25%. Sabendo que a potência elétrica média consumida no Brasil é de 54 GW, estime a área que precisaria ser coberta por painéis solares para atender a demanda energética nacional. Despreze perdas de armazenamento e transmissão de energia, assim como efeitos da interação entre a luz e a atmosfera.",
     "options": [
-      "21 km²",
-      "320 km²",
-      "4.800 km²",
-      "52.000 km²",
-      "680.000 km²"
+      "$21 km^{2}$",
+      "$320 km^{2}$",
+      "$4.800 km^{2}$",
+      "$52.000 km^{2}$",
+      "$680.000 km^{2}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3737,7 +3737,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Pêndulo cônico em campo elétrico",
-    "text": "A figura mostra uma pequena esfera carregada, interligada por um cabo de comprimento L, inextensível e de massa desprezível, que gira em torno de um eixo vertical com velocidade angular ω. O movimento da esfera ocorre numa região submetida a um campo elétrico uniforme ⃗E, conforme indicado na figura. Dados: • massa da esfera: m = 50 g; • carga elétrica da esfera: q = −10 C; • intensidade do campo elétrico: |⃗E| = 0,07 N/C; • velocidade angular do eixo: ω = 120 rpm; • comprimento do cabo: L = 30 cm; • aceleração da gravidade: g = 10 m/s²; e • π² ≈ 10. Observação: • a espessura do eixo vertical é desprezível. O ângulo θ formado entre o cabo e o eixo é aproximadamente:",
+    "text": "A figura mostra uma pequena esfera carregada, interligada por um cabo de comprimento L, inextensível e de massa desprezível, que gira em torno de um eixo vertical com velocidade angular $\\omega$. O movimento da esfera ocorre numa região submetida a um campo elétrico uniforme ⃗E, conforme indicado na figura. Dados: • massa da esfera: m = 50 g; • carga elétrica da esfera: q = −10 C; • intensidade do campo elétrico: |⃗E| = 0,07 N/C; • velocidade angular do eixo: $\\omega$ = 120 rpm; • comprimento do cabo: L = 30 cm; • aceleração da gravidade: g = 10 m/$s^{2}$; e • π² ≈ 10. Observação: • a espessura do eixo vertical é desprezível. O ângulo $\\theta$ formado entre o cabo e o eixo é aproximadamente:",
     "options": [
       "75°",
       "60°",
@@ -3770,10 +3770,10 @@ export const importedQuestions: Question[] = [
     "text": "Conforme ilustrado na figura, uma fonte localizada na extremidade de um anteparo, que é reflexivo e tem a forma de uma semi-circunferência, emite raios luminosos de comprimento de onda constante, em fase, em todas as direções. Observações: • para cada ponto da semi-circunferência, considere apenas o efeito da interferência de uma única reflexão, como exemplificado na figura; e • considere que, na reflexão, o raio luminoso sofra uma inversão de fase. Sabendo que a razão entre o raio da semi-circunferência e o comprimento de onda é 30, o número N de máximos locais de interferência que serão observados no anteparo é tal que:",
     "options": [
       "N <5",
-      "5 ≤N <12",
-      "12 ≤N <21",
-      "21 ≤N <27",
-      "27 ≤N"
+      "$5 \\le N <12$",
+      "$12 \\le N <21$",
+      "$21 \\le N <27$",
+      "$27 \\le N$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -3800,10 +3800,10 @@ export const importedQuestions: Question[] = [
     "text": "Uma fonte sonora A, que emite um som de frequência constante, e um observador B estão próximos um do outro e movem-se lentamente de acordo com as equações temporais no Plano XY mostradas abaixo: XA = cos(t) + log(1 +t) YA = 2t + 3 XB = log(1 +t)− sen(t) YB = 2t− 1 Considerando que a fonte sonora emita um som de frequência constante, a frequência percebida pelo observador, dentre as opções, é desprovida de efeito Doppler quando o instante t for:",
     "options": [
       "0",
-      "π/6",
-      "π/2",
-      "3 π/4",
-      "π"
+      "$\\pi /6$",
+      "$\\pi /2$",
+      "$3 \\pi /4$",
+      "$\\pi$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -3827,13 +3827,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Dispersão em prisma",
-    "text": "Um prisma possui um ângulo agudo α e índice de refração variável de acordo com a expressão: n(λ) = A + B/λ² em que A e B são constantes e λ é o comprimento de onda. Uma luz branca vinda do ar ( n₀ = 1) incide sobre a face vertical do prisma e sofre dispersão cromática no seu interior, voltando para o ar ao sair do prisma. Tal luz, possui componentes espectrais no intervalo:λ₁ ≤ λ ≤ λ₂. Consideração: • os ângulos θ₀ eα são tão pequenos que a aproximação sen(x)∼= x é válida, para x = θ₀ oux =α. Diante do exposto, a maior abertura angular Δθ entre as componentes espectrais é aproximadamente:",
+    "text": "Um prisma possui um ângulo agudo $\\alpha$ e índice de refração variável de acordo com a expressão: n($\\lambda$) = A + B/λ² em que A e B são constantes e $\\lambda$ é o comprimento de onda. Uma luz branca vinda do ar ( $n_{0}$ = 1) incide sobre a face vertical do prisma e sofre dispersão cromática no seu interior, voltando para o ar ao sair do prisma. Tal luz, possui componentes espectrais no intervalo:λ₁ ≤ $\\lambda$ ≤ λ₂. Consideração: • os ângulos θ₀ eα são tão pequenos que a aproximação sen(x)∼= x é válida, para x = θ₀ oux =α. Diante do exposto, a maior abertura angular Δθ entre as componentes espectrais é aproximadamente:",
     "options": [
-      "αA(λ₂² − λ₁²)/(λ₁λ₂)",
-      "θ₀A(λ₂² − λ₁²)/(λ₁λ₂)",
-      "αB(λ₂² + λ₁²)/(λ₁λ₂)²",
-      "θ₀B(λ₂² − λ₁²)/(λ₁λ₂)²",
-      "αB(λ₂² − λ₁²)/(λ₁λ₂)²"
+      "$\\alpha A\\frac{\\lambda_{2}^{2} - \\lambda_{1}^{2}}{\\lambda_{1}\\lambda_{2}}$",
+      "$\\theta_{0}A\\frac{\\lambda_{2}^{2} - \\lambda_{1}^{2}}{\\lambda_{1}\\lambda_{2}}$",
+      "$\\alpha B\\frac{\\lambda_{2}^{2} + \\lambda_{1}^{2}}{(\\lambda_{1}\\lambda_{2})^{2}}$",
+      "$\\theta_{0}B\\frac{\\lambda_{2}^{2} - \\lambda_{1}^{2}}{(\\lambda_{1}\\lambda_{2})^{2}}$",
+      "$\\alpha B\\frac{\\lambda_{2}^{2} - \\lambda_{1}^{2}}{(\\lambda_{1}\\lambda_{2})^{2}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -3887,13 +3887,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Reflexão luminosa em movimento relativístico",
-    "text": "Um aluno está em uma nave (referencial S) que viaja a uma velocidade v relativa ao professor (referencialS′). Emt =t′ = 0 (tempo em cada um dos referenciais), a nave passa pelo professor e o aluno inicia uma prova de física. Emt =τ, um pulso de luz é emitido pelo aluno até o professor e é refletido de volta à nave, quando então a prova é encerrada. Sabendo que a velocidade da luz é c e que γ = 1/√(1 − v²/c²), a duração da prova no referencial do professor é:",
+    "text": "Um aluno está em uma nave (referencial S) que viaja a uma velocidade v relativa ao professor (referencialS′). Emt =t′ = 0 (tempo em cada um dos referenciais), a nave passa pelo professor e o aluno inicia uma prova de física. Emt =τ, um pulso de luz é emitido pelo aluno até o professor e é refletido de volta à nave, quando então a prova é encerrada. Sabendo que a velocidade da luz é c e que $\\gamma$ = 1/$\\sqrt{1 - \\frac{v^{2}}{c^{2}}}$, a duração da prova no referencial do professor é:",
     "options": [
-      "γτ/(1 − v/c)",
-      "(1 + v/c)γτ",
-      "γτ/(1 + v/c)",
-      "γτ(1 − v/c)/(1 + v/c)",
-      "γτ(1 + v/c)/(1 − v/c)"
+      "$\\gamma \\tau /(1 - \\frac{v}{c})$",
+      "$(1 + \\frac{v}{c})\\gamma \\tau$",
+      "$\\gamma \\tau /(1 + \\frac{v}{c})$",
+      "$\\gamma \\tau \\frac{1 - \\frac{v}{c}}{1 + \\frac{v}{c}}$",
+      "$\\gamma \\tau \\frac{1 + \\frac{v}{c}}{1 - \\frac{v}{c}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -3917,13 +3917,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Bloco deslizando sobre superfície rugosa",
-    "text": "Um bloco cúbico homogêneo de aresta L parte do repouso em uma rampa de altura h. O bloco desliza sem atrito até que seu vértice P alcance a coordenada x = 0 em uma superfície plana. Sabendo que o coeficiente de atrito cinético é μ para x ≥ 0, a coordenada x_P do vértice P em que o bloco estaciona, considerando que x_P ≥ L, é:",
+    "text": "Um bloco cúbico homogêneo de aresta L parte do repouso em uma rampa de altura h. O bloco desliza sem atrito até que seu vértice P alcance a coordenada x = 0 em uma superfície plana. Sabendo que o coeficiente de atrito cinético é $\\mu$ para x ≥ 0, a coordenada $x_P$ do vértice P em que o bloco estaciona, considerando que $x_P$ ≥ L, é:",
     "options": [
-      "h/μ + L/2",
-      "h/μ − L/2",
-      "√(hL/μ) + L/2",
-      "√(2hL/μ)",
-      "h/μ"
+      "$h/\\mu + \\frac{L}{2}$",
+      "$h/\\mu - \\frac{L}{2}$",
+      "$\\sqrt{hL/\\mu} + \\frac{L}{2}$",
+      "$\\sqrt{2hL/\\mu}$",
+      "$h/\\mu$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -3947,7 +3947,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de barras com cargas elétricas",
-    "text": "O sistema da figura acima é composto por duas barras articuladas B 1 e B 2, uma roldana R e um fio inextensível, todos de massa desprezível, e dois objetos carregados eletricamente O1 e O2. O 1 e O2 estão fixados cada um a uma extremidade livre do fio e também à extremidade livre de B 1 e B2, respectivamente. O sistema encontra-se em equilíbrio e está estático na posição mostrada na figura. Dados: • comprimento total do fio = 31 m; • massa de O 1 = 4 kg; • massa de O 2 = 12 kg; e • aceleração da gravidade: g = 10 m/s². Considerações: • os objetos O 1 e O2 estão carregados eletricamente com cargas opostas; • as dimensões de O 1, O2 e da roldana são desprezíveis; e • B 1 e B2 estão paralelas ao eixo horizontal. Diante do exposto, o módulo da força elétrica entre os objetos O1 e O2, em N, é aproximadamente:",
+    "text": "O sistema da figura acima é composto por duas barras articuladas B 1 e B 2, uma roldana R e um fio inextensível, todos de massa desprezível, e dois objetos carregados eletricamente O1 e O2. O 1 e O2 estão fixados cada um a uma extremidade livre do fio e também à extremidade livre de B 1 e B2, respectivamente. O sistema encontra-se em equilíbrio e está estático na posição mostrada na figura. Dados: • comprimento total do fio = 31 m; • massa de O 1 = 4 kg; • massa de O 2 = 12 kg; e • aceleração da gravidade: g = 10 m/$s^{2}$. Considerações: • os objetos O 1 e O2 estão carregados eletricamente com cargas opostas; • as dimensões de O 1, O2 e da roldana são desprezíveis; e • B 1 e B2 estão paralelas ao eixo horizontal. Diante do exposto, o módulo da força elétrica entre os objetos O1 e O2, em N, é aproximadamente:",
     "options": [
       "18",
       "20",
@@ -3977,7 +3977,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Autonomia energética de carrinho",
-    "text": "Você está desenvolvendo um sistema embarcado autônomo para desinfecção de ambientes. O sistema é composto por um carrinho elétrico com uma lâmpada e uma bateria. Para que o processo de desinfecção funcione apropriadamente, o sistema deverá deslocar-se com velocidade constante por um piso rugoso. Dados: • massa do carrinho: 6 kg; • massa da bateria: 4 kg; • tensão da bateria: 24 V; • massa da lâmpada: 2 kg; • coeficiente de atrito cinético: 0,2; • aceleração da gravidade: 10 m/s²; • velocidade do sistema: 0,5 m/s; e • potência da lâmpada: 96 W. Considerações: • as perdas do motor do carrinho são desprezíveis; e • a energia da bateria necessária para fazer o carrinho chegar a velocidade de funcionamento do sistema é desprezível. Sabendo que a bateria fornece energia para o carrinho e para a lâmpada e que, para a perfeita desinfecção da sala, o sistema deve trabalhar durante 90 minutos, a mínima capacidade da bateria do sistema, em mAh, é:",
+    "text": "Você está desenvolvendo um sistema embarcado autônomo para desinfecção de ambientes. O sistema é composto por um carrinho elétrico com uma lâmpada e uma bateria. Para que o processo de desinfecção funcione apropriadamente, o sistema deverá deslocar-se com velocidade constante por um piso rugoso. Dados: • massa do carrinho: 6 kg; • massa da bateria: 4 kg; • tensão da bateria: 24 V; • massa da lâmpada: 2 kg; • coeficiente de atrito cinético: 0,2; • aceleração da gravidade: 10 m/$s^{2}$; • velocidade do sistema: 0,5 m/s; e • potência da lâmpada: 96 W. Considerações: • as perdas do motor do carrinho são desprezíveis; e • a energia da bateria necessária para fazer o carrinho chegar a velocidade de funcionamento do sistema é desprezível. Sabendo que a bateria fornece energia para o carrinho e para a lâmpada e que, para a perfeita desinfecção da sala, o sistema deve trabalhar durante 90 minutos, a mínima capacidade da bateria do sistema, em mAh, é:",
     "options": [
       "6370",
       "6375",
@@ -4037,7 +4037,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Içamento subaquático com balão",
-    "text": "Um objeto de formato cúbico, com aresta de comprimento L e de massa específica μ_obj, encontra-se apoiado no fundo do mar, devendo ser içado por meio de um balão de borracha de massa m_b, que apresenta volume interno V de ar ajustável. A figura ilustra a situação descrita, com o centro do balão posicionado a 10 m de profundidade. O volume V do balão, em m³, relaciona-se com a diferença de pressão Δp, em atm, entre a pressão interna e a externa do balão pela seguinte equação: Δp = 1,4V² − 1,2V + 1,8 para 1 ≤ V ≤ 3. Dados: • massa do balão: m_b = 50 kg; • massa do cabo: m_c = 100 kg; • comprimento da aresta do objeto cúbico: L = 1 m; • aceleração da gravidade: g = 10 m/s²; • massa específica do objeto: μ_obj = 2850 kg/m³; • massa específica da água: μ_água = 1000 kg/m³; e • 1 atm = 10⁵ Pa. Observações: • o ar acima da superfície da água encontra-se a 1 atm de pressão; • desconsidere o volume do cabo e a massa do ar internamente ao balão; e • para efeito do cálculo da pressão hidrostática sobre o balão, considere que todo o volume V esteja posicionado na mesma profundidade de seu centro. A pressão interna mínima do balão, em atm, a partir da qual será iniciado o movimento do objeto é:",
+    "text": "Um objeto de formato cúbico, com aresta de comprimento L e de massa específica μ_obj, encontra-se apoiado no fundo do mar, devendo ser içado por meio de um balão de borracha de massa $m_b$, que apresenta volume interno V de ar ajustável. A figura ilustra a situação descrita, com o centro do balão posicionado a 10 m de profundidade. O volume V do balão, em $m^{3}$, relaciona-se com a diferença de pressão Δp, em atm, entre a pressão interna e a externa do balão pela seguinte equação: Δp = 1,4V² − 1,2V + 1,8 para 1 ≤ V ≤ 3. Dados: • massa do balão: $m_b$ = 50 kg; • massa do cabo: $m_c$ = 100 kg; • comprimento da aresta do objeto cúbico: L = 1 m; • aceleração da gravidade: g = 10 m/$s^{2}$; • massa específica do objeto: μ_obj = 2850 kg/$m^{3}$; • massa específica da água: μ_água = 1000 kg/$m^{3}$; e • 1 atm = $10^{5}$ Pa. Observações: • o ar acima da superfície da água encontra-se a 1 atm de pressão; • desconsidere o volume do cabo e a massa do ar internamente ao balão; e • para efeito do cálculo da pressão hidrostática sobre o balão, considere que todo o volume V esteja posicionado na mesma profundidade de seu centro. A pressão interna mínima do balão, em atm, a partir da qual será iniciado o movimento do objeto é:",
     "options": [
       "3,0",
       "4,2",
@@ -4069,11 +4069,11 @@ export const importedQuestions: Question[] = [
     "title": "Colisão inelástica com gráficos de velocidade",
     "text": "Em um experimento, dois objetos de massas m1 em2 partem, respectivamente, das posições 0 e 30 m do mesmo eixo horizontal. Suas velocidades são programadas de acordo com os gráficos lineares mostrados nas Figuras 1 e 2, até que, na iminência de colisão perfeitamente inelástica entre elas, o sistema de controle das velocidades é desativado, mantendo-se a inércia de seus movimentos. A razãom2/m1 para que, após a colisão, os objetos retornem unidos à posição 0 e com velocidade constante de módulo 2 é:",
     "options": [
-      "1/7",
-      "1/5",
-      "1/3",
-      "3/7",
-      "3/5"
+      "$\\frac{1}{7}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{3}{5}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -4127,7 +4127,7 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Colisão entre planetas",
-    "text": "Um planeta P₁ foi arremessado de sua órbita original O₁ ao redor de sua estrela S₁ no Sistema Solar 1 e desde então vaga pelo Universo com velocidade constante v₁. Em um determinado momento, ao passar pelo Sistema Solar 2, P₁ se choca frontalmente com um planeta P₂, que se encontra no afélio de sua órbita O₂ em torno de sua única estrela, S 2. O choque entre os dois planetas é perfeitamente inelástico e resulta na criação de um novo planeta P₃. Dados: • módulo da velocidade tangencial de P₂ no afélio de O₂:v₂; • módulo da velocidade de P₁:v₁ = 3v₂; • massa de P₁ = 10⁻⁸ × massa da estrela S₂; e • massa de P₂ = massa de P₁. Sobre a órbita O₃ de P₃ em torno de S₂, é verdadeiro afirmar que:",
+    "text": "Um planeta $P_{1}$ foi arremessado de sua órbita original $O_{1}$ ao redor de sua estrela $S_{1}$ no Sistema Solar 1 e desde então vaga pelo Universo com velocidade constante $v_{1}$. Em um determinado momento, ao passar pelo Sistema Solar 2, $P_{1}$ se choca frontalmente com um planeta $P_{2}$, que se encontra no afélio de sua órbita $O_{2}$ em torno de sua única estrela, S 2. O choque entre os dois planetas é perfeitamente inelástico e resulta na criação de um novo planeta $P_{3}$. Dados: • módulo da velocidade tangencial de $P_{2}$ no afélio de $O_{2}$:$v_{2}$; • módulo da velocidade de $P_{1}$:$v_{1}$ = 3v₂; • massa de $P_{1}$ = $10^{-8}$ × massa da estrela $S_{2}$; e • massa de $P_{2}$ = massa de $P_{1}$. Sobre a órbita $O_{3}$ de $P_{3}$ em torno de $S_{2}$, é verdadeiro afirmar que:",
     "options": [
       "o período de sua órbita O 3 é igual ao da órbita O2 de P2.",
       "o período de sua órbita O 3 é maior que o da órbita O2 de P2.",
@@ -4187,13 +4187,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Velocidade da luz em unidades atômicas",
-    "text": "O sistema de unidades atômicas de Hartree é bastante útil para a descrição de sistemas quânticos microscópicos. Nele, faz-se com que a carga fundamental e, a massa do elétron m₀, a constante eletrostática do vácuo K₀ e a constante de Planck reduzida ℏ sejam todas numericamente iguais à unidade. Assinale a alternativa que contém a ordem de grandeza do valor numérico da velocidade da luz no vácuo c, nesse sistema de unidades.",
+    "text": "O sistema de unidades atômicas de Hartree é bastante útil para a descrição de sistemas quânticos microscópicos. Nele, faz-se com que a carga fundamental e, a massa do elétron $m_{0}$, a constante eletrostática do vácuo $K_{0}$ e a constante de Planck reduzida ℏ sejam todas numericamente iguais à unidade. Assinale a alternativa que contém a ordem de grandeza do valor numérico da velocidade da luz no vácuo c, nesse sistema de unidades.",
     "options": [
-      "10⁰",
-      "10²",
-      "10⁴",
-      "10⁶",
-      "10⁸"
+      "$10^{0}$",
+      "$10^{2}$",
+      "$10^{4}$",
+      "$10^{6}$",
+      "$10^{8}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -4217,13 +4217,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Esforço médio de uma locomotiva",
-    "text": "Um trem parte do repouso sobre uma linha horizontal e deve alcançar a velocidade de 72 km/h. Até atingir essa velocidade, o movimento do trem tem aceleração constante de 0,50 m/s², sendo que resistências passivas absorvem 5,0% da energia fornecida pela locomotiva. O esforço médio, em N, fornecido pela locomotiva para transportar uma carga de 1,0 ton é",
+    "text": "Um trem parte do repouso sobre uma linha horizontal e deve alcançar a velocidade de 72 km/h. Até atingir essa velocidade, o movimento do trem tem aceleração constante de 0,50 m/$s^{2}$, sendo que resistências passivas absorvem 5,0% da energia fornecida pela locomotiva. O esforço médio, em N, fornecido pela locomotiva para transportar uma carga de 1,0 ton é",
     "options": [
-      "2,5 × 10²",
-      "4,8 × 10²",
-      "5,0 × 10²",
-      "5,3 × 10²",
-      "1,0 × 10³"
+      "$2,5 \\times 10^{2}$",
+      "$4,8 \\times 10^{2}$",
+      "$5,0 \\times 10^{2}$",
+      "$5,3 \\times 10^{2}$",
+      "$1,0 \\times 10^{3}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -4279,11 +4279,11 @@ export const importedQuestions: Question[] = [
     "title": "Órbita de três satélites em triângulo equilátero",
     "text": "Considere um sistema de três satélites idênticos de massa m dispostos nos vértices de um triângulo equilátero de lado d. Considerando somente o efeito gravitacional que cada um exerce sobre os demais, calcule a velocidade orbital dos satélites com respeito ao centro de massa do sistema para que a distância entre eles permaneça inalterada.",
     "options": [
-      "√(3Gm/(2d))",
-      "√(Gm/d)",
-      "√(Gm/(2d))",
-      "√(Gm/(3d))",
-      "√(3Gm/d)"
+      "$\\sqrt{\\frac{3Gm}{2d}}$",
+      "$\\sqrt{\\frac{Gm}{d}}$",
+      "$\\sqrt{\\frac{Gm}{2d}}$",
+      "$\\sqrt{\\frac{Gm}{3d}}$",
+      "$\\sqrt{\\frac{3Gm}{d}}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -4307,7 +4307,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Alcance de jato sob pistão móvel",
-    "text": "Um recipiente, de seção de área constante e igual a A, é preenchido por uma coluna de líquido de densidade ρ e altura H. Sobre o líquido encontra-se um pistão de massa M, que pode se deslocar verticalmente livre de atrito. Um furo no recipiente é feito a uma altura h, de tal forma que um filete de água é expelido conforme mostra a figura. Assinale a alternativa que contém o alcance horizontal D do jato de água.",
+    "text": "Um recipiente, de seção de área constante e igual a A, é preenchido por uma coluna de líquido de densidade $\\rho$ e altura H. Sobre o líquido encontra-se um pistão de massa M, que pode se deslocar verticalmente livre de atrito. Um furo no recipiente é feito a uma altura h, de tal forma que um filete de água é expelido conforme mostra a figura. Assinale a alternativa que contém o alcance horizontal D do jato de água.",
     "options": [
       "2√[(H − h)(h + m/(ρA))]",
       "√[2h(H − h + m/(ρA))]",
@@ -4339,8 +4339,8 @@ export const importedQuestions: Question[] = [
     "title": "Expansão livre de gás ideal",
     "text": "Um recipiente isolado é dividido em duas partes. A região A, com volume VA, contém um gás ideal a uma temperatura TA. Na região B, com volume VB = 2VA, faz-se vácuo. Ao abrir um pequeno orifício entre as regiões, o gás da região A começa a ocupar a região B. Considerando que não há troca de calor entre o gás e o recipiente, a temperatura de equilíbrio final do sistema é",
     "options": [
-      "TA/3",
-      "TA/2",
+      "$\\frac{TA}{3}$",
+      "$\\frac{TA}{2}$",
       "TA",
       "2TA",
       "3TA"
@@ -4369,11 +4369,11 @@ export const importedQuestions: Question[] = [
     "title": "Redução da frequência de oscilador massa-mola",
     "text": "Um objeto de massa M, preso a uma mola ideal, realiza uma oscilação livre de frequência f. Em um determinado instante, um segundo objeto de massa m é fixado ao primeiro. Verifica-se que o sistema tem sua frequência de oscilação reduzida de Δf, muito menor que f. Sabendo que (1 + x)ⁿ ≈ 1 + nx, para |x| ≪ 1, pode-se afirmar que f é dada por",
     "options": [
-      "MΔf/(2m)",
-      "√2·MΔf/(2m)",
-      "MΔf/m",
-      "√2·MΔf/m",
-      "2MΔf/m"
+      "$M\\Delta \\frac{f}{2m}$",
+      "$\\sqrt{2}\\cdot M\\Delta \\frac{f}{2m}$",
+      "$M\\Delta \\frac{f}{m}$",
+      "$\\sqrt{2}\\cdot M\\Delta \\frac{f}{m}$",
+      "$2M\\Delta \\frac{f}{m}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -4457,7 +4457,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Número de máximos em dupla fenda",
-    "text": "No experimento de dupla fenda de Young, suponha que a separação entre as fendas seja de 16 μm. Um feixe de luz de comprimento de onda 500 nm atinge as fendas e produz um padrão de interferência. Quantos máximos haverá na faixa angular dada por −30° ≤ θ ≤ 30°?",
+    "text": "No experimento de dupla fenda de Young, suponha que a separação entre as fendas seja de 16 μm. Um feixe de luz de comprimento de onda 500 nm atinge as fendas e produz um padrão de interferência. Quantos máximos haverá na faixa angular dada por −30° ≤ $\\theta$ ≤ 30°?",
     "options": [
       "8",
       "16",
@@ -4487,7 +4487,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Distribuição de carga entre três esferas",
-    "text": "Três esferas metálicas maciças E₁, E₂ e E₃, feitas de um mesmo material e de raios R₁, R₂ e R₃, respectivamente, podem trocar cargas elétricas entre si a partir do acionamento de contatos elétricos. Inicialmente apenas E₁ encontra-se eletricamente carregada. Em um primeiro momento estabelece-se contato elétrico entre E₁ e E₂, que é cortado quando o sistema atinge o equilíbrio elétrico. A seguir, estabelece-se contato entre E₂ e E₃. Ao final do processo, observa-se que a carga elétrica líquida das três esferas é igual. Desprezando a capacitância mútua entre as esferas, assinale a proporção entre as massas de E₁, E₂ e E₃, respectivamente.",
+    "text": "Três esferas metálicas maciças $E_{1}$, $E_{2}$ e $E_{3}$, feitas de um mesmo material e de raios $R_{1}$, $R_{2}$ e $R_{3}$, respectivamente, podem trocar cargas elétricas entre si a partir do acionamento de contatos elétricos. Inicialmente apenas $E_{1}$ encontra-se eletricamente carregada. Em um primeiro momento estabelece-se contato elétrico entre $E_{1}$ e $E_{2}$, que é cortado quando o sistema atinge o equilíbrio elétrico. A seguir, estabelece-se contato entre $E_{2}$ e $E_{3}$. Ao final do processo, observa-se que a carga elétrica líquida das três esferas é igual. Desprezando a capacitância mútua entre as esferas, assinale a proporção entre as massas de $E_{1}$, $E_{2}$ e $E_{3}$, respectivamente.",
     "options": [
       "1:1:1",
       "1:2:2",
@@ -4519,11 +4519,11 @@ export const importedQuestions: Question[] = [
     "title": "Associação de resistores por curvas características",
     "text": "Considere os resistores A, B, C e D, cujas resistências elétricas são dadas respectivamente por RA, RB, RC e RD e cujas curvas características são apresentadas na figura ao lado. Denotando a resistência equivalente de associações em série e em paralelo, respectivamente, por AS e A∥, assinale a alternativa que contém uma relação correta entre RA, RB, RC e RD.",
     "options": [
-      "RB = A∥ de (RC e RD)",
-      "RD = AS de (RA e RB)",
-      "RA = A∥ de (RC e RD)",
-      "RA = AS de (RB e RC)",
-      "RD = AS de (RA e RC)"
+      "$RB = A∥ de (RC e RD)$",
+      "$RD = AS de (RA e RB)$",
+      "$RA = A∥ de (RC e RD)$",
+      "$RA = AS de (RB e RC)$",
+      "$RD = AS de (RA e RC)$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -4547,13 +4547,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Capacitor para flash fotográfico",
-    "text": "Deseja-se capturar uma foto que ilustre um projétil, viajando a 500 m/s, atravessando uma maçã. Para isso, é necessário usar um flash de luz com duração compatível com o intervalo de tempo necessário para que o projétil atravesse a fruta. A intensidade do flash de luz está associada à descarga de um capacitor eletricamente carregado, de capacitância C, através de um tubo de resistência elétrica dada por 10 Ω. Assinale a alternativa com o valor de capacitância mais adequado para a aplicação descrita.",
+    "text": "Deseja-se capturar uma foto que ilustre um projétil, viajando a 500 m/s, atravessando uma maçã. Para isso, é necessário usar um flash de luz com duração compatível com o intervalo de tempo necessário para que o projétil atravesse a fruta. A intensidade do flash de luz está associada à descarga de um capacitor eletricamente carregado, de capacitância C, através de um tubo de resistência elétrica dada por 10 $\\Omega$. Assinale a alternativa com o valor de capacitância mais adequado para a aplicação descrita.",
     "options": [
       "800 pF",
       "15 nF",
       "800 nF",
-      "15 μF",
-      "800 μF"
+      "$15 \\mu F$",
+      "$800 \\mu F$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -4637,7 +4637,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Flutuação de cubo de resina com cavidades",
-    "text": "Figura 1 Figura 2 Durante a fabricação de cubos de resina com arestas de 4,5 cm, formaram-se cavidades com 50,0 cm³ de ar no interior de cada um deles. Um artesão agrupa oito cubos, gerando um cubo maior. Em seguida, envolve essa peça com uma camada de liga metálica, formando um cubo metálico com arestas de 10,0 cm, conforme mostra o corte da Figura 1. Dados: massa específica da água: 1,0 g/cm³; • resina: 0,8 g/cm³; e • liga metálica: 2,0 g/cm³. Se esse cubo metálico for colocado na água e estiver em equilíbrio, conforme mostra a Figura 2, o valor do comprimento L, em cm, que este ficará submerso será, aproximadamente:",
+    "text": "Figura 1 Figura 2 Durante a fabricação de cubos de resina com arestas de 4,5 cm, formaram-se cavidades com 50,0 $cm^{3}$ de ar no interior de cada um deles. Um artesão agrupa oito cubos, gerando um cubo maior. Em seguida, envolve essa peça com uma camada de liga metálica, formando um cubo metálico com arestas de 10,0 cm, conforme mostra o corte da Figura 1. Dados: massa específica da água: 1,0 g/$cm^{3}$; • resina: 0,8 g/$cm^{3}$; e • liga metálica: 2,0 g/$cm^{3}$. Se esse cubo metálico for colocado na água e estiver em equilíbrio, conforme mostra a Figura 2, o valor do comprimento L, em cm, que este ficará submerso será, aproximadamente:",
     "options": [
       "7,3",
       "7,7",
@@ -4667,7 +4667,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência de Young",
-    "text": "Na experiência de Thomas Young, também conhecida como experiência da fenda dupla, uma luz é difratada por uma fenda F₀ no anteparo A₁. Em seguida, o feixe difratado é novamente difratado pelas fendas F₁ e F₂ no anteparo A₂, formando no anteparo A₃ um padrão de interferência, conforme a figura. A distância y que separa as franjas do ponto central O pode ser definida em função da distância D entre os anteparos A₂ e A₃ e da distância d entre as fendas F₁ e F₂: y = [n/(2d)]Dvˣfᶻ, em que n é o número de ordem da interferência e f é a frequência da luz que se propaga com velocidade v nos percursos ópticos a e b. Para que a equação seja dimensionalmente correta e para que os raios que partem de F₁ e F₂ atinjam o ponto P, os valores de n, x e z são, respectivamente:",
+    "text": "Na experiência de Thomas Young, também conhecida como experiência da fenda dupla, uma luz é difratada por uma fenda $F_{0}$ no anteparo $A_{1}$. Em seguida, o feixe difratado é novamente difratado pelas fendas $F_{1}$ e $F_{2}$ no anteparo $A_{2}$, formando no anteparo $A_{3}$ um padrão de interferência, conforme a figura. A distância y que separa as franjas do ponto central O pode ser definida em função da distância D entre os anteparos $A_{2}$ e $A_{3}$ e da distância d entre as fendas $F_{1}$ e $F_{2}$: y = [n/(2d)]Dvˣfᶻ, em que n é o número de ordem da interferência e f é a frequência da luz que se propaga com velocidade v nos percursos ópticos a e b. Para que a equação seja dimensionalmente correta e para que os raios que partem de $F_{1}$ e $F_{2}$ atinjam o ponto P, os valores de n, x e z são, respectivamente:",
     "options": [
       "1, 1 e -1",
       "1, 1 e 1",
@@ -4699,11 +4699,11 @@ export const importedQuestions: Question[] = [
     "title": "Curva de perseguição entre partículas",
     "text": "Quatro partículas, denominadas A, B, C e D, partem simultaneamente dos vértices de um quadrado de lado unitário. Todas as partículas apresentam velocidades escalares iguais durante suas trajetórias. A partícula A persegue a partícula B, de tal forma que o seu vetor velocidade está sempre na direção e sentido de A para B. O mesmo ocorre entre as partículas B e C, C e D e, finalmente, entre D e A. Tomando o centro do quadrado como origem do sistema de coordenadas, a tangente do ângulo entre vetor unitário do sentido positivo do eixo x e o vetor que une o ponto A ao ponto B, quando A se encontra em um ponto arbitrário (x,y) da sua trajetória, é dada por:",
     "options": [
-      "(x − y)/(2x − 2y + 1)",
-      "(−1 + x + y)/(x + y)",
-      "(−x − y)/(x + y)",
-      "x/y − y/x",
-      "(1 + x + y)/(1 − x + y)"
+      "$\\frac{x - y}{2x - 2y + 1}$",
+      "$\\frac{-1 + x + y}{x + y}$",
+      "$\\frac{-x - y}{x + y}$",
+      "$\\frac{x}{y} - \\frac{y}{x}$",
+      "$\\frac{1 + x + y}{1 - x + y}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -4727,7 +4727,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Queda de tensão em fios condutores",
-    "text": "O circuito mostrado acima, emprega um fio de 2 mm² de seção transversal e resistividade de 0,4 Ω mm²/m. A diferença de potencial (ddp) entre os pontos A e B, em volts, é:",
+    "text": "O circuito mostrado acima, emprega um fio de 2 $mm^{2}$ de seção transversal e resistividade de 0,4 $\\Omega$ $mm^{2}$/m. A diferença de potencial (ddp) entre os pontos A e B, em volts, é:",
     "options": [
       "2,0",
       "2,5",
@@ -4787,13 +4787,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Fusão de gelo sobre gangorra",
-    "text": "Um corpo de gelo está disposto na extremidade de uma gangorra que possui uma barra de comprimento C, cuja massa é uniformemente distribuída. Inicialmente, o sistema está em repouso, conforme mostra a figura acima. Em t = 0, o gelo é aquecido por um resistor de resistência R, percorrido por uma corrente elétrica contínua i. Dados: • calor latente de fusão do gelo = L_f; • massa da barra da gangorra: m; e • massa inicial do bloco de gelo: 4m. Considerando que a água proveniente do gelo não se acumula na gangorra e que todo o calor proveniente do aquecimento da resistência é empregado para aquecer o gelo, o instante de tempo t em que a barra iniciará seu movimento será:",
+    "text": "Um corpo de gelo está disposto na extremidade de uma gangorra que possui uma barra de comprimento C, cuja massa é uniformemente distribuída. Inicialmente, o sistema está em repouso, conforme mostra a figura acima. Em t = 0, o gelo é aquecido por um resistor de resistência R, percorrido por uma corrente elétrica contínua i. Dados: • calor latente de fusão do gelo = $L_f$; • massa da barra da gangorra: m; e • massa inicial do bloco de gelo: 4m. Considerando que a água proveniente do gelo não se acumula na gangorra e que todo o calor proveniente do aquecimento da resistência é empregado para aquecer o gelo, o instante de tempo t em que a barra iniciará seu movimento será:",
     "options": [
-      "mL_f/(2Ri²)",
-      "3mL_f/(Ri²)",
-      "5mL_f/(2Ri²)",
-      "11mL_f/(2Ri²)",
-      "2mL_f/(Ri²)"
+      "$mL_\\frac{f}{2Ri^{2}}$",
+      "$3mL_\\frac{f}{Ri^{2}}$",
+      "$5mL_\\frac{f}{2Ri^{2}}$",
+      "$11mL_\\frac{f}{2Ri^{2}}$",
+      "$2mL_\\frac{f}{Ri^{2}}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -4817,13 +4817,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Colisão de projétil com blocos",
-    "text": "Um projétil de massa m é disparado com velocidade v contra dois blocos A e B, de massas M_A = 800m e M_B = 199m, que estão inicialmente em repouso, um sobre o outro, conforme mostra a figura. O projétil atinge o bloco A, fazendo o conjunto se movimentar de uma distância d, da posição O até a posição D. Considerando g a aceleração da gravidade local, o coeficiente de atrito estático mínimo μ_e entre os blocos, de modo que o bloco B não deslize sobre o bloco A, é:",
+    "text": "Um projétil de massa m é disparado com velocidade v contra dois blocos A e B, de massas $M_A$ = 800m e $M_B$ = 199m, que estão inicialmente em repouso, um sobre o outro, conforme mostra a figura. O projétil atinge o bloco A, fazendo o conjunto se movimentar de uma distância d, da posição O até a posição D. Considerando g a aceleração da gravidade local, o coeficiente de atrito estático mínimo μ_e entre os blocos, de modo que o bloco B não deslize sobre o bloco A, é:",
     "options": [
-      "v²/(2 × 10⁶gd)",
-      "v/(2 × 10⁶gd)",
-      "v²/(10⁶gd)",
-      "v/(3 × 10⁶gd)",
-      "v²/(3 × 10⁶gd)"
+      "$\\frac{v^{2}}{2 \\times 10^{6}gd}$",
+      "$\\frac{v}{2 \\times 10^{6}gd}$",
+      "$\\frac{v^{2}}{10^{6}gd}$",
+      "$\\frac{v}{3 \\times 10^{6}gd}$",
+      "$\\frac{v^{2}}{3 \\times 10^{6}gd}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -4847,7 +4847,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Lançamento de carga em campo magnético",
-    "text": "Uma partícula de massa m e carga q positiva é lançada obliquamente com velocidade v₀ e ângulo α com a horizontal, conforme a figura. Em certo instante t₁, antes de alcançar a altura máxima de sua trajetória, quando está a uma distância horizontal x₁ do ponto de lançamento, a partícula é submetida a um campo magnético de intensidade B, na direção vertical. Considerando g a aceleração da gravidade local, a menor intensidade B do campo magnético para que a partícula atinja o solo na posição (x₁, 0) é:",
+    "text": "Uma partícula de massa m e carga q positiva é lançada obliquamente com velocidade $v_{0}$ e ângulo $\\alpha$ com a horizontal, conforme a figura. Em certo instante $t_{1}$, antes de alcançar a altura máxima de sua trajetória, quando está a uma distância horizontal $x_{1}$ do ponto de lançamento, a partícula é submetida a um campo magnético de intensidade B, na direção vertical. Considerando g a aceleração da gravidade local, a menor intensidade B do campo magnético para que a partícula atinja o solo na posição ($x_{1}$, 0) é:",
     "options": [
       "2πm/[q(2v₀ sen α/g − t₁)]",
       "πm/[q(2v₀ sen α/g − t₁)]",
@@ -4877,13 +4877,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Capacitância determinada por difração",
-    "text": "Na figura, ilustra-se um anteparo e um capacitor de placas paralelas cujo dielétrico é o ar. A luz de um laser incide no capacitor, paralelamente às placas. A figura de difração resultante é observada em um anteparo distante. Dados: • permissividade elétrica do ar: ε₀; • área das placas: A; e • comprimento de onda da luz do laser: λ. Se o primeiro mínimo da figura de difração é verificado para um ângulo θ, a capacitância do capacitor é:",
+    "text": "Na figura, ilustra-se um anteparo e um capacitor de placas paralelas cujo dielétrico é o ar. A luz de um laser incide no capacitor, paralelamente às placas. A figura de difração resultante é observada em um anteparo distante. Dados: • permissividade elétrica do ar: ε₀; • área das placas: A; e • comprimento de onda da luz do laser: $\\lambda$. Se o primeiro mínimo da figura de difração é verificado para um ângulo $\\theta$, a capacitância do capacitor é:",
     "options": [
-      "ε₀A sen θ/(2λ)",
-      "ε₀A sen θ/λ",
-      "ε₀A cos θ/(2λ)",
-      "ε₀A cos θ/λ",
-      "ε₀A sen(2θ)/(2λ)"
+      "$\\varepsilon_{0}A \\operatorname{sen} \\theta /(2\\lambda)$",
+      "$\\varepsilon_{0}A \\operatorname{sen} \\theta /\\lambda$",
+      "$\\varepsilon_{0}A \\cos \\theta /(2\\lambda)$",
+      "$\\varepsilon_{0}A \\cos \\theta /\\lambda$",
+      "$\\varepsilon_{0}A \\operatorname{sen}\\frac{2\\theta}{2\\lambda}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -4907,7 +4907,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Pulsos em tecido balístico",
-    "text": "Figura 1 - Vista superior imediatamente antes do impacto. Figura 2 - Vista superior após o impacto. Um projétil atinge um colete balístico sem perfurá-lo. A ação da fibra do tecido balístico no projétil está representada na figura acima. A deformação da fibra é transmitida pela propagação de pulsos longitudinais e transversais que se afastam radialmente do ponto de impacto, em que o projétil produz uma deformação em forma de cone no tecido. O pulso longitudinal, que se propaga ao longo da fibra, faz com que ela se deforme, afinando na direção radial. O pulso transversal, que se propaga com velocidade menor que a velocidade longitudinal, está associado à depressão. À medida que o projétil penetra no tecido, o raio r da depressão aumenta fazendo com que o material do colete se mova na mesma direção do projétil, mantendo o ângulo θ. Sabe-se que a velocidade do projétil logo após atingir o colete é dada pela função horária v(t) = 250 − 5 × 10⁶t [m/s]. Dados: • velocidade do projétil antes do impacto: 250 m/s; • velocidade do pulso longitudinal na fibra: 2000 m/s; e • ângulo θ = 60°. No instante em que a velocidade do projétil for nula, os raios aproximados das regiões deformadas pelo pulso transversal (r) e pelo longitudinal (R), são, respectivamente:",
+    "text": "Figura 1 - Vista superior imediatamente antes do impacto. Figura 2 - Vista superior após o impacto. Um projétil atinge um colete balístico sem perfurá-lo. A ação da fibra do tecido balístico no projétil está representada na figura acima. A deformação da fibra é transmitida pela propagação de pulsos longitudinais e transversais que se afastam radialmente do ponto de impacto, em que o projétil produz uma deformação em forma de cone no tecido. O pulso longitudinal, que se propaga ao longo da fibra, faz com que ela se deforme, afinando na direção radial. O pulso transversal, que se propaga com velocidade menor que a velocidade longitudinal, está associado à depressão. À medida que o projétil penetra no tecido, o raio r da depressão aumenta fazendo com que o material do colete se mova na mesma direção do projétil, mantendo o ângulo $\\theta$. Sabe-se que a velocidade do projétil logo após atingir o colete é dada pela função horária v(t) = 250 − 5 × $10^{6}$t [m/s]. Dados: • velocidade do projétil antes do impacto: 250 m/s; • velocidade do pulso longitudinal na fibra: 2000 m/s; e • ângulo $\\theta$ = 60°. No instante em que a velocidade do projétil for nula, os raios aproximados das regiões deformadas pelo pulso transversal (r) e pelo longitudinal (R), são, respectivamente:",
     "options": [
       "0,1 e 0,01",
       "0,01 e 0,01",
@@ -4937,7 +4937,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de barras triangulares",
-    "text": "Três barras rígidas de aço AB, BC e CA são montadas de modo a formar um triângulo pitagórico, conforme apresentado na figura. O sistema está apoiado em um pino no ponto A e o lado BC encontra-se alinhado com a direção horizontal. A densidade linear de massa das barras é μ e a aceleração da gravidade é g. A força horizontal aplicada para manter o sistema em equilíbrio deverá ter: Módulo Ponto de Aplicação Sentido",
+    "text": "Três barras rígidas de aço AB, BC e CA são montadas de modo a formar um triângulo pitagórico, conforme apresentado na figura. O sistema está apoiado em um pino no ponto A e o lado BC encontra-se alinhado com a direção horizontal. A densidade linear de massa das barras é $\\mu$ e a aceleração da gravidade é g. A força horizontal aplicada para manter o sistema em equilíbrio deverá ter: Módulo Ponto de Aplicação Sentido",
     "options": [
       "6μg; ponto de aplicação B; sentido para a direita",
       "3μg; ponto de aplicação B; sentido para a esquerda",
@@ -5027,7 +5027,7 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Densidade e velocidade de escape planetária",
-    "text": "Considere um planeta hipotético X com massa 4M_T, onde M_T é a massa da Terra. Considerando os planetas esféricos, se a velocidade de escape do planeta X for o dobro da velocidade de escape da Terra, a razão entre a densidade do planeta X e a densidade da Terra é, aproximadamente:",
+    "text": "Considere um planeta hipotético X com massa 4M_T, onde $M_T$ é a massa da Terra. Considerando os planetas esféricos, se a velocidade de escape do planeta X for o dobro da velocidade de escape da Terra, a razão entre a densidade do planeta X e a densidade da Terra é, aproximadamente:",
     "options": [
       "0,25",
       "0,64",
@@ -5057,13 +5057,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Identificação de circuito RLC",
-    "text": "A caixa preta acima possui a associação de um indutor, um capacitor e um resistor. Inicialmente, a chave S está aberta e não há energia armazenada nos componentes. Em t = 0, a chave S é fechada. Em t → ∞, a corrente I_A = 10 A e a tensão V₁ = 80 V. Sabendo que a energia total armazenada nos campos magnético e eletrostático do circuito é 370 J, a alternativa correta que apresenta a topologia e os valores dos componentes na caixa preta é:",
+    "text": "A caixa preta acima possui a associação de um indutor, um capacitor e um resistor. Inicialmente, a chave S está aberta e não há energia armazenada nos componentes. Em t = 0, a chave S é fechada. Em t → $\\infty$, a corrente $I_A$ = 10 A e a tensão $V_{1}$ = 80 V. Sabendo que a energia total armazenada nos campos magnético e eletrostático do circuito é 370 J, a alternativa correta que apresenta a topologia e os valores dos componentes na caixa preta é:",
     "options": [
-      "Entre X e Y: capacitor de 0,1 F em série com indutor de 1 H; resistor de 2 Ω ligado do nó intermediário ao ramo Z-W.",
-      "Entre X e Y: capacitor de 0,1 F em série com resistor de 2 Ω; indutor de 1 H ligado do nó intermediário ao ramo Z-W.",
-      "Entre X e Y: indutor de 2,4 H em série com resistor de 4 Ω; capacitor de 0,05 F ligado do nó intermediário ao ramo Z-W.",
-      "Entre X e Y: resistor de 2 Ω em série com indutor de 1 H; capacitor de 0,1 F ligado do nó intermediário ao ramo Z-W.",
-      "Entre X e Y: indutor de 1 H em série com resistor de 2 Ω; capacitor de 0,1 F ligado do nó intermediário ao ramo Z-W."
+      "Entre X e Y: capacitor de 0,1 F em série com indutor de 1 H; resistor de 2 $\\Omega$ ligado do nó intermediário ao ramo Z-W.",
+      "Entre X e Y: capacitor de 0,1 F em série com resistor de 2 $\\Omega$; indutor de 1 H ligado do nó intermediário ao ramo Z-W.",
+      "Entre X e Y: indutor de 2,4 H em série com resistor de 4 $\\Omega$; capacitor de 0,05 F ligado do nó intermediário ao ramo Z-W.",
+      "Entre X e Y: resistor de 2 $\\Omega$ em série com indutor de 1 H; capacitor de 0,1 F ligado do nó intermediário ao ramo Z-W.",
+      "Entre X e Y: indutor de 1 H em série com resistor de 2 $\\Omega$; capacitor de 0,1 F ligado do nó intermediário ao ramo Z-W."
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -5087,13 +5087,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Análise dimensional de interações generalizadas",
-    "text": "Considere uma teoria na qual a força de interação entre duas “cargas generalizadas” q₁ e q₂ em universos N-dimensionais é expressa por Fₑ = q₁q₂/(κrᴺ⁻¹), em que κ é uma constante característica do meio. A teoria também prevê uma força entre dois “polos generalizados” p₁ e p₂ expressa por Fₘ = p₁p₂/(μrᴺ⁻¹), na qual μ é outra constante característica do meio. Sabe-se ainda que um polo p pode interagir com uma corrente de carga, i, gerando uma força F = ip/rᴺ⁻². Em todos os casos, r representa a distância entre os entes interagentes. Considerando as grandezas fundamentais massa, comprimento, tempo e corrente de carga, assinale a alternativa que corresponde à fórmula dimensional de κμ.",
+    "text": "Considere uma teoria na qual a força de interação entre duas “cargas generalizadas” $q_{1}$ e $q_{2}$ em universos N-dimensionais é expressa por Fₑ = $q_{1}$q₂/(κrᴺ⁻¹), em que κ é uma constante característica do meio. A teoria também prevê uma força entre dois “polos generalizados” $p_{1}$ e $p_{2}$ expressa por Fₘ = $p_{1}$p₂/(μrᴺ⁻¹), na qual $\\mu$ é outra constante característica do meio. Sabe-se ainda que um polo p pode interagir com uma corrente de carga, i, gerando uma força F = ip/$r^{N-2}$. Em todos os casos, r representa a distância entre os entes interagentes. Considerando as grandezas fundamentais massa, comprimento, tempo e corrente de carga, assinale a alternativa que corresponde à fórmula dimensional de κμ.",
     "options": [
-      "L²T⁻²",
-      "L⁻²T²",
-      "L⁻²T⁻²",
-      "L¹⁻ᴺT²",
-      "L⁻²Tᴺ⁻¹"
+      "$L^{2}T^{-2}$",
+      "$L^{-2}T^{2}$",
+      "$L^{-2}T^{-2}$",
+      "$L^{1-N}T^{2}$",
+      "$L^{-2}T^{N-1}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5177,13 +5177,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Diâmetro de mangueiras para alcance máximo",
-    "text": "Por uma mangueira de diâmetro D₁ flui água a uma velocidade de 360 m/min, conectando-se na sua extremidade a 30 outras mangueiras iguais entre si, de diâmetro D₂ < D₁. Assinale a relação D₂/D₁ para que os jatos de água na saída das mangueiras tenham alcance horizontal máximo de 40 m.",
+    "text": "Por uma mangueira de diâmetro $D_{1}$ flui água a uma velocidade de 360 m/min, conectando-se na sua extremidade a 30 outras mangueiras iguais entre si, de diâmetro $D_{2}$ < $D_{1}$. Assinale a relação $D_{2}$/$D_{1}$ para que os jatos de água na saída das mangueiras tenham alcance horizontal máximo de 40 m.",
     "options": [
-      "1/10",
-      "√3/10",
-      "4/5",
-      "1/2",
-      "√(2/3)"
+      "$\\frac{1}{10}$",
+      "$\\sqrt{3}/10$",
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{\\frac{2}{3}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -5209,11 +5209,11 @@ export const importedQuestions: Question[] = [
     "title": "Mudança de órbita parabólica para elíptica",
     "text": "Um satélite artificial viaja em direção a um planeta ao longo de uma trajetória parabólica. A uma distância d desse corpo celeste, propulsores são acionados de modo a, a partir daquele instante, mudar o módulo da velocidade do satélite de vp para ve e também a sua trajetória, que passa a ser elíptica em torno do planeta, com semieixo maior a. Sendo a massa do satélite desproporcionalmente menor que a do planeta, a razão ve/vp é dada por",
     "options": [
-      "√(d/a − 1/2)",
-      "√(d/(2a))",
-      "√(1 − d/(2a))",
-      "√(1 + d/(2a))",
-      "√(1 − d/a)"
+      "$\\sqrt{\\frac{d}{a} - \\frac{1}{2}}$",
+      "$\\sqrt{\\frac{d}{2a}}$",
+      "$\\sqrt{1 - \\frac{d}{2a}}$",
+      "$\\sqrt{1 + \\frac{d}{2a}}$",
+      "$\\sqrt{1 - \\frac{d}{a}}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -5237,13 +5237,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Distância total após ressaltos com resistência do ar",
-    "text": "Uma pequena esfera com peso de módulo P é arremessada verticalmente para cima com velocidade de módulo V₀ a partir do solo. Durante todo o percurso, atua sobre a esfera uma força de resistência do ar de módulo F constante. A distância total percorrida pela esfera após muitas reflexões elásticas com o solo é dada aproximadamente por",
+    "text": "Uma pequena esfera com peso de módulo P é arremessada verticalmente para cima com velocidade de módulo $V_{0}$ a partir do solo. Durante todo o percurso, atua sobre a esfera uma força de resistência do ar de módulo F constante. A distância total percorrida pela esfera após muitas reflexões elásticas com o solo é dada aproximadamente por",
     "options": [
-      "V₀²(P − F)/(2gF)",
-      "V₀²(P + F)/(2gF)",
-      "2V₀²P/(gF)",
-      "V₀²P/(2gF)",
-      "V₀²P/(gF)"
+      "$V_{0}^{2}\\frac{P - F}{2gF}$",
+      "$V_{0}^{2}\\frac{P + F}{2gF}$",
+      "$2V_{0}^{2}\\frac{P}{gF}$",
+      "$V_{0}^{2}\\frac{P}{2gF}$",
+      "$V_{0}^{2}\\frac{P}{gF}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -5267,13 +5267,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Efeito fotoelétrico em plataforma relativística",
-    "text": "A figura ilustra um experimento numa plataforma que, no referencial de um observador externo, se move com velocidade v⃗ constante de módulo comparável ao da velocidade da luz. No instante t₀, a fonte F emite um pulso de luz de comprimento de onda λ que incide sobre a placa metálica A, sendo por ela absorvido e, em consequência, emitindo elétrons, que são desacelerados pela diferença de potencial VAB. Considerando que os elétrons atingem a placa B a partir do instante t, assinale a alternativa que referencia apenas variações independentes que diminuem o intervalo de tempo Δt = t − t₀ medido pelo observador.",
+    "text": "A figura ilustra um experimento numa plataforma que, no referencial de um observador externo, se move com velocidade v⃗ constante de módulo comparável ao da velocidade da luz. No instante $t_{0}$, a fonte F emite um pulso de luz de comprimento de onda $\\lambda$ que incide sobre a placa metálica A, sendo por ela absorvido e, em consequência, emitindo elétrons, que são desacelerados pela diferença de potencial VAB. Considerando que os elétrons atingem a placa B a partir do instante t, assinale a alternativa que referencia apenas variações independentes que diminuem o intervalo de tempo Δt = t − $t_{0}$ medido pelo observador.",
     "options": [
-      "Aumento de λ, aumento de VAB, diminuição de v",
-      "Diminuição de λ, diminuição de VAB, diminuição de v",
-      "Diminuição de λ, aumento de VAB, diminuição de v",
-      "Diminuição de λ, diminuição de VAB, aumento de v",
-      "Aumento de λ, aumento de VAB, aumento de v"
+      "Aumento de $\\lambda$, aumento de VAB, diminuição de v",
+      "Diminuição de $\\lambda$, diminuição de VAB, diminuição de v",
+      "Diminuição de $\\lambda$, aumento de VAB, diminuição de v",
+      "Diminuição de $\\lambda$, diminuição de VAB, aumento de v",
+      "Aumento de $\\lambda$, aumento de VAB, aumento de v"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5297,7 +5297,7 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Dilatação térmica e período de pêndulo",
-    "text": "Num ambiente controlado, o período de um pêndulo simples é medido a uma temperatura T. Sendo α = 2 × 10⁻⁴ °C⁻¹ o coeficiente de dilatação linear do fio do pêndulo, e considerando a aproximação binomial (1 + x)ⁿ ≈ 1 + nx, para |x| ≪ 1, pode-se dizer que, com aumento de 10 °C, o período do pêndulo",
+    "text": "Num ambiente controlado, o período de um pêndulo simples é medido a uma temperatura T. Sendo $\\alpha$ = 2 × $10^{-4}$ °$C^{-1}$ o coeficiente de dilatação linear do fio do pêndulo, e considerando a aproximação binomial (1 + x)ⁿ ≈ 1 + nx, para |x| ≪ 1, pode-se dizer que, com aumento de 10 °C, o período do pêndulo",
     "options": [
       "aumenta de 0,1%",
       "aumenta de 0,05%",
@@ -5327,13 +5327,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Razão entre capacidades térmicas de um gás",
-    "text": "Uma certa quantidade de gás com temperatura inicial T₀, pressão P₀ e volume V₀, é aquecida por uma corrente elétrica que flui por um fio de platina num intervalo de tempo Δt. Esse procedimento é feito duas vezes: primeiro, com volume constante V₀ e pressão variando de P₀ para P₁ e, a seguir, com pressão constante P₀ e volume variando de V₀ para V₁. Assinale a alternativa que explicita a relação CP/CV do gás.",
+    "text": "Uma certa quantidade de gás com temperatura inicial $T_{0}$, pressão $P_{0}$ e volume $V_{0}$, é aquecida por uma corrente elétrica que flui por um fio de platina num intervalo de tempo Δt. Esse procedimento é feito duas vezes: primeiro, com volume constante $V_{0}$ e pressão variando de $P_{0}$ para $P_{1}$ e, a seguir, com pressão constante $P_{0}$ e volume variando de $V_{0}$ para $V_{1}$. Assinale a alternativa que explicita a relação CP/CV do gás.",
     "options": [
-      "(P₀/P₁ − 1)/(V₀/V₁ − 1)",
-      "(P₁/P₀ − 1)/(V₁/V₀ − 1)",
-      "(2P₀/P₁ − 1)/(V₁/V₀ − 1)",
-      "(2P₁/P₀ − 1)/(V₁/V₀ − 1)",
-      "(P₁/P₀ − 1)/(2V₁/V₀ − 1)"
+      "$\\frac{\\frac{P_{0}}{P_{1}} - 1}{\\frac{V_{0}}{V_{1}} - 1}$",
+      "$\\frac{\\frac{P_{1}}{P_{0}} - 1}{\\frac{V_{1}}{V_{0}} - 1}$",
+      "$\\frac{\\frac{2P_{0}}{P_{1}} - 1}{\\frac{V_{1}}{V_{0}} - 1}$",
+      "$\\frac{\\frac{2P_{1}}{P_{0}} - 1}{\\frac{V_{1}}{V_{0}} - 1}$",
+      "$\\frac{\\frac{P_{1}}{P_{0}} - 1}{\\frac{2V_{1}}{V_{0}} - 1}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5359,7 +5359,7 @@ export const importedQuestions: Question[] = [
     "title": "Equilíbrio magnético de cilindro com espiras",
     "text": "Ao redor de um cilindro de massa m, raio a e comprimento b, são enroladas simétrica e longitudinalmente N espiras. Estas são dispostas paralelamente a um plano inclinado onde se encontra um cilindro, que não desliza devido ao atrito com a superfície do plano. Considerando a existência de um campo magnético uniforme e vertical B⃗ na região, assinale a intensidade da corrente i que deve circular nas espiras para que o conjunto permaneça em repouso na posição indicada pela figura.",
     "options": [
-      "mg/(2bB)",
+      "$\\frac{mg}{2bB}$",
       "Nmg/(2aB)",
       "Nmg/(bB)",
       "mg/(2aBN)",
@@ -5389,11 +5389,11 @@ export const importedQuestions: Question[] = [
     "title": "Velocidade do som em tubo de interferência",
     "text": "O som produzido pelo alto-falante F (fonte) ilustrado na figura tem frequência de 10 kHz e chega a um microfone M através de dois caminhos diferentes. As ondas sonoras viajam simultaneamente pelo tubo esquerdo FXM, de comprimento fixo, e pelo tubo direito FYM, cujo comprimento pode ser alterado movendo-se a seção deslizante (tal qual um trombone). As ondas sonoras que viajam pelos dois caminhos interferem-se em M. Quando a seção deslizante do caminho FYM é puxada para fora por 0,025 m, a intensidade sonora detectada pelo microfone passa de um máximo para um mínimo. Assinale o módulo da velocidade do som no interior do tubo.",
     "options": [
-      "5,0 × 10² m/s",
-      "2,5 × 10² m/s",
-      "1,0 × 10³ m/s",
-      "2,0 × 10³ m/s",
-      "3,4 × 10² m/s"
+      "$5,0 \\times 10^{2} \\frac{m}{s}$",
+      "$2,5 \\times 10^{2} \\frac{m}{s}$",
+      "$1,0 \\times 10^{3} \\frac{m}{s}$",
+      "$2,0 \\times 10^{3} \\frac{m}{s}$",
+      "$3,4 \\times 10^{2} \\frac{m}{s}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -5420,10 +5420,10 @@ export const importedQuestions: Question[] = [
     "text": "Considere o circuito da figura no qual há uma chave elétrica, um reostato linear de comprimento total de 20 cm, uma fonte de tensão V = 1,5 V e um capacitor de capacitância C = 10 μF conectado a um ponto intermediário do reostato, de modo a manter contato elétrico e permitir seu carregamento. A resistência R entre uma das extremidades do reostato e o ponto de contato elétrico, a uma distância x, varia segundo o gráfico ao lado. Com a chave fechada e no regime estacionário, a carga no capacitor é igual a",
     "options": [
       "1,5 mC",
-      "75 μC",
-      "75x μC/cm",
-      "15x μC/cm",
-      "7,5 μC"
+      "$75 \\mu C$",
+      "$75x \\mu \\frac{C}{cm}$",
+      "$15x \\mu \\frac{C}{cm}$",
+      "$7,5 \\mu C$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -5447,13 +5447,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Equilíbrio eletrostático de três esferas",
-    "text": "Três esferas idênticas de massa m, carga elétrica Q e dimensões desprezíveis, são presas a extremidades de fios isolantes e inextensíveis de comprimento l. As demais pontas dos fios são fixadas a um ponto P, que sustenta as massas. Na condição de equilíbrio do sistema, verifica-se que o ângulo entre um dos fios e a direção vertical é θ, conforme mostra a figura. Sendo ε₀ a permissividade elétrica do meio, o valor da carga elétrica Q é dada por",
+    "text": "Três esferas idênticas de massa m, carga elétrica Q e dimensões desprezíveis, são presas a extremidades de fios isolantes e inextensíveis de comprimento l. As demais pontas dos fios são fixadas a um ponto P, que sustenta as massas. Na condição de equilíbrio do sistema, verifica-se que o ângulo entre um dos fios e a direção vertical é $\\theta$, conforme mostra a figura. Sendo ε₀ a permissividade elétrica do meio, o valor da carga elétrica Q é dada por",
     "options": [
-      "l√(12πε₀mg senθ cosθ)",
-      "l√(4πε₀mg tgθ√3)",
-      "l senθ√(4πε₀mg tgθ√3)",
-      "l senθ√(4πε₀mg tgθ/√3)",
-      "l senθ√(4πε₀mg tgθ)"
+      "$l\\sqrt{12\\pi \\varepsilon_{0}mg \\operatorname{sen}\\theta \\cos\\theta}$",
+      "$l\\sqrt{4\\pi \\varepsilon_{0}mg \\operatorname{tg}\\theta \\sqrt{3}}$",
+      "$l sen\\theta \\sqrt{4\\pi \\varepsilon_{0}mg \\operatorname{tg}\\theta \\sqrt{3}}$",
+      "$l sen\\theta \\sqrt{4\\pi \\varepsilon_{0}mg \\operatorname{tg}\\theta /\\sqrt{3}}$",
+      "$l sen\\theta \\sqrt{4\\pi \\varepsilon_{0}mg \\operatorname{tg}\\theta}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -5477,13 +5477,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Foco de lente no interior de bloco transparente",
-    "text": "Dois raios luminosos paralelos e simétricos em relação ao eixo óptico, interdistantes de 2 mm, devem ser focados em um ponto P no interior de um bloco transparente, a 1 mm de sua superfície, conforme mostra a figura. Para tal, utiliza-se uma lente delgada convergente com distância focal de 1 mm. Considerando que o bloco tem índice de refração n = √2, a distância L entre o vértice V da lente e a superfície do bloco deve ser ajustada para",
+    "text": "Dois raios luminosos paralelos e simétricos em relação ao eixo óptico, interdistantes de 2 mm, devem ser focados em um ponto P no interior de um bloco transparente, a 1 mm de sua superfície, conforme mostra a figura. Para tal, utiliza-se uma lente delgada convergente com distância focal de 1 mm. Considerando que o bloco tem índice de refração n = $\\sqrt{2}$, a distância L entre o vértice V da lente e a superfície do bloco deve ser ajustada para",
     "options": [
       "1 mm",
-      "√2/2 mm",
-      "(1 − √2/2) mm",
-      "√3/3 mm",
-      "(1 − √3/3) mm"
+      "$\\sqrt{2}/2 mm$",
+      "$(1 - \\sqrt{2}/2) mm$",
+      "$\\sqrt{3}/3 mm$",
+      "$(1 - \\sqrt{3}/3) mm$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -5507,7 +5507,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Rendimento de três máquinas térmicas acopladas",
-    "text": "Considere um sistema de três máquinas térmicas M₁, M₂ e M₃ acopladas, tal que o rejeito energético de uma é aproveitado pela seguinte. Sabe-se que a cada ciclo, M₁ recebe 800 kJ de calor de uma fonte quente a 300 K e rejeita 600 kJ, dos quais 150 kJ são aproveitados por M₂ para realização de trabalho. Por fim, M₃ aproveita o rejeito de M₂ e descarta 360 kJ em uma fonte fria a 6 K. São feitas as seguintes afirmações: I. É inferior a 225 K a temperatura da fonte fria de M₁. II. O rendimento do sistema é de 55%. III. O rendimento do sistema corresponde a 80% do rendimento de uma máquina de Carnot operando entre as mesmas temperaturas. Conclui-se então que",
+    "text": "Considere um sistema de três máquinas térmicas $M_{1}$, $M_{2}$ e $M_{3}$ acopladas, tal que o rejeito energético de uma é aproveitado pela seguinte. Sabe-se que a cada ciclo, $M_{1}$ recebe 800 kJ de calor de uma fonte quente a 300 K e rejeita 600 kJ, dos quais 150 kJ são aproveitados por $M_{2}$ para realização de trabalho. Por fim, $M_{3}$ aproveita o rejeito de $M_{2}$ e descarta 360 kJ em uma fonte fria a 6 K. São feitas as seguintes afirmações: I. É inferior a 225 K a temperatura da fonte fria de $M_{1}$. II. O rendimento do sistema é de 55%. III. O rendimento do sistema corresponde a 80% do rendimento de uma máquina de Carnot operando entre as mesmas temperaturas. Conclui-se então que",
     "options": [
       "somente a afirmação I está incorreta",
       "somente a afirmação II está incorreta",
@@ -5537,12 +5537,12 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Frequência percebida de uma fonte lançada",
-    "text": "Uma fonte sonora de frequência f0 é arremessada verticalmente para cima, com velocidade inicial v0, de um ponto da superfície terrestre no qual a aceleração da gravidade é g. Dados: • aceleração da gravidade: g = 9,8 m/s²; e • velocidade inicial da fonte sonora: v0 = 98 m/s. Nota: despreze a resistência do ar e a variação da aceleração da gravidade com a altitude. A frequência f percebida 10 segundos mais tarde por um observador estático situado no local do arremesso é tal que",
+    "text": "Uma fonte sonora de frequência f0 é arremessada verticalmente para cima, com velocidade inicial v0, de um ponto da superfície terrestre no qual a aceleração da gravidade é g. Dados: • aceleração da gravidade: g = 9,8 m/$s^{2}$; e • velocidade inicial da fonte sonora: v0 = 98 m/s. Nota: despreze a resistência do ar e a variação da aceleração da gravidade com a altitude. A frequência f percebida 10 segundos mais tarde por um observador estático situado no local do arremesso é tal que",
     "options": [
       "0 < f < f0",
-      "f = f0",
+      "$f = f0$",
       "f0 < f < 2 f0",
-      "f = 2 f0",
+      "$f = 2 f0$",
       "f > 2 f0"
     ],
     "answer": 0,
@@ -5597,10 +5597,10 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Intensidade de luz linearmente polarizada",
-    "text": "Um indivíduo instalou na roda do carro uma fonte monocromática linearmente polarizada, irradiando em direção ortogonal à roda e paralela ao solo. O veículo está em movimento retilíneo uniforme. Um detector linearmente polarizado acompanha o eixo da roda com a mesma velocidade e no mesmo sentido do carro. O gráfico da intensidade luminosa Iₗ captada pelo detector em função do ângulo θ entre os planos de polarização da luz e do detector é:",
+    "text": "Um indivíduo instalou na roda do carro uma fonte monocromática linearmente polarizada, irradiando em direção ortogonal à roda e paralela ao solo. O veículo está em movimento retilíneo uniforme. Um detector linearmente polarizado acompanha o eixo da roda com a mesma velocidade e no mesmo sentido do carro. O gráfico da intensidade luminosa Iₗ captada pelo detector em função do ângulo $\\theta$ entre os planos de polarização da luz e do detector é:",
     "options": [
       "Gráfico A da página original: máximos em 0°, 180° e 360°, com mínimos angulosos em 90° e 270°.",
-      "Gráfico B da página original: Iₗ(θ) proporcional a cos²θ, com máximos em 0°, 180° e 360°.",
+      "Gráfico B da página original: Iₗ($\\theta$) proporcional a $\\cos^{2}$θ, com máximos em 0°, 180° e 360°.",
       "Gráfico C da página original: mínimos em 0°, 180° e 360° e máximos em 90° e 270°.",
       "Gráfico D da página original: onda triangular com máximos em 90° e 270°.",
       "Gráfico E da página original: curva suave com máximos em 90° e 270°."
@@ -5627,7 +5627,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Pulso laser entre espelhos em rotação",
-    "text": "Em um experimento, uma fonte laser emite um pulso luminoso instantâneo, que é refletido por um espelho plano Mᴿ, girando em velocidade angular constante ω. Um outro espelho fixo, côncavo e circular Mᶠ, encontra-se acima da fonte laser, ambos localizados a uma distância L = 3 km de Mᴿ, conforme mostra a figura. O centro de curvatura C de Mᶠ localiza-se no ponto onde a luz do laser encontra Mᴿ e coincide com seu centro de rotação. Dado: velocidade da luz c = 3 × 10⁸ m/s. Observações: a posição de Mᴿ e Mᶠ é tal que o feixe consegue chegar a Mᶠ pelo menos duas vezes; despreze o comprimento da fonte laser. Para que o pulso luminoso seja refletido em Mᶠ pela segunda vez, a um comprimento de arco Δs = 30 cm do primeiro ponto de reflexão, o valor de ω, em rad/s, é:",
+    "text": "Em um experimento, uma fonte laser emite um pulso luminoso instantâneo, que é refletido por um espelho plano Mᴿ, girando em velocidade angular constante $\\omega$. Um outro espelho fixo, côncavo e circular Mᶠ, encontra-se acima da fonte laser, ambos localizados a uma distância L = 3 km de Mᴿ, conforme mostra a figura. O centro de curvatura C de Mᶠ localiza-se no ponto onde a luz do laser encontra Mᴿ e coincide com seu centro de rotação. Dado: velocidade da luz c = 3 × $10^{8}$ m/s. Observações: a posição de Mᴿ e Mᶠ é tal que o feixe consegue chegar a Mᶠ pelo menos duas vezes; despreze o comprimento da fonte laser. Para que o pulso luminoso seja refletido em Mᶠ pela segunda vez, a um comprimento de arco Δs = 30 cm do primeiro ponto de reflexão, o valor de $\\omega$, em rad/s, é:",
     "options": [
       "1,25",
       "2,50",
@@ -5657,13 +5657,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Tração em barra parcialmente submersa",
-    "text": "Uma barra de metal de massa M uniformemente distribuída e seção reta quadrada de lado L encontra-se totalmente submersa e sustentada pela estrutura na figura, composta por uma haste e por fios inextensíveis com massas desprezíveis. Em determinado instante, a haste começa a ser puxada lentamente pelo fio central em D, de modo que a barra começa a emergir. Esse movimento durou até que apenas 25% da barra estivesse imersa, momento em que ocorreu o rompimento do fio AB. Dados: • comprimento da barra: h; • aceleração da gravidade: g; e • massa específica da água: μ. A força de tração que leva à ruptura do fio AB é:",
+    "text": "Uma barra de metal de massa M uniformemente distribuída e seção reta quadrada de lado L encontra-se totalmente submersa e sustentada pela estrutura na figura, composta por uma haste e por fios inextensíveis com massas desprezíveis. Em determinado instante, a haste começa a ser puxada lentamente pelo fio central em D, de modo que a barra começa a emergir. Esse movimento durou até que apenas 25% da barra estivesse imersa, momento em que ocorreu o rompimento do fio AB. Dados: • comprimento da barra: h; • aceleração da gravidade: g; e • massa específica da água: $\\mu$. A força de tração que leva à ruptura do fio AB é:",
     "options": [
-      "√3(2M − μhL²)g/6",
-      "√3(4M − μhL²)g/12",
-      "√3(4M − μhL²)g/6",
-      "√3(2M − μhL²)g/3",
-      "√3(8M − μhL²)g/6"
+      "$\\sqrt{3}(2M - \\mu hL^{2})\\frac{g}{6}$",
+      "$\\sqrt{3}(4M - \\mu hL^{2})\\frac{g}{12}$",
+      "$\\sqrt{3}(4M - \\mu hL^{2})\\frac{g}{6}$",
+      "$\\sqrt{3}(2M - \\mu hL^{2})\\frac{g}{3}$",
+      "$\\sqrt{3}(8M - \\mu hL^{2})\\frac{g}{6}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5747,7 +5747,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência em películas e espelhos",
-    "text": "Uma fonte luminosa A emite no vácuo luz de comprimento de onda λ = 500 nm em direção a um anteparo em C. Em frente ao espelho B há uma película P₁ de índice n₁ = 1,25 e, em frente ao espelho D, uma película P₂ de índice n₂. Os espelhos equidistam do centro do anteparo C. Após sair de A, um feixe reflete em direção a B e outro refrata em direção a D; após refletir em B, o feixe refrata diretamente para E; após refletir em D, o outro feixe sofre reflexão total em C e segue para E. O menor índice n₂ para ocorrer interferência totalmente destrutiva para um observador em E é:",
+    "text": "Uma fonte luminosa A emite no vácuo luz de comprimento de onda $\\lambda$ = 500 nm em direção a um anteparo em C. Em frente ao espelho B há uma película $P_{1}$ de índice $n_{1}$ = 1,25 e, em frente ao espelho D, uma película $P_{2}$ de índice $n_{2}$. Os espelhos equidistam do centro do anteparo C. Após sair de A, um feixe reflete em direção a B e outro refrata em direção a D; após refletir em B, o feixe refrata diretamente para E; após refletir em D, o outro feixe sofre reflexão total em C e segue para E. O menor índice $n_{2}$ para ocorrer interferência totalmente destrutiva para um observador em E é:",
     "options": [
       "1,00",
       "1,05",
@@ -5777,13 +5777,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Impulso elétrico entre cargas em movimento",
-    "text": "Duas partículas com cargas elétricas q₁ e q₂ movem-se no plano xy e suas posições em função do tempo t são dadas por p₁(t) = [x₁(t), y₁(t)] e p₂(t) = [x₂(t), y₂(t)], respectivamente. Dados: constante de Coulomb k = 9,0 × 10⁹; q₁ = 2,0 × 10⁻⁶; q₂ = 2,5 × 10⁻⁶; p₁(t) = (5/√t, 1/√t − 1); p₂(t) = (1/√t, 4/√t − 1). Considerando todas as grandezas no Sistema Internacional de Unidades, o módulo da componente y do impulso da força que uma partícula exerce sobre a outra no intervalo de tempo de 1,0 a 6,0 é:",
+    "text": "Duas partículas com cargas elétricas $q_{1}$ e $q_{2}$ movem-se no plano xy e suas posições em função do tempo t são dadas por $p_{1}$(t) = [$x_{1}$(t), $y_{1}$(t)] e $p_{2}$(t) = [$x_{2}$(t), $y_{2}$(t)], respectivamente. Dados: constante de Coulomb k = 9,0 × $10^{9}$; $q_{1}$ = 2,0 × $10^{-6}$; $q_{2}$ = 2,5 × $10^{-6}$; $p_{1}$(t) = (5/$√t$, 1/$√t$ − 1); $p_{2}$(t) = (1/$√t$, 4/$√t$ − 1). Considerando todas as grandezas no Sistema Internacional de Unidades, o módulo da componente y do impulso da força que uma partícula exerce sobre a outra no intervalo de tempo de 1,0 a 6,0 é:",
     "options": [
-      "13,5 × 10⁻³",
-      "18,9 × 10⁻³",
-      "25,2 × 10⁻³",
-      "31,5 × 10⁻³",
-      "37,8 × 10⁻³"
+      "$13,5 \\times 10^{-3}$",
+      "$18,9 \\times 10^{-3}$",
+      "$25,2 \\times 10^{-3}$",
+      "$31,5 \\times 10^{-3}$",
+      "$37,8 \\times 10^{-3}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5837,7 +5837,7 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Pêndulo em foguete acelerado",
-    "text": "Um foguete desloca-se com aceleração constante a, que forma um ângulo α com a vertical, como mostra a figura, em uma região cujo campo gravitacional local é g. No interior do foguete há um pêndulo simples de comprimento L. Na condição de equilíbrio, o período τ do pêndulo para oscilações de pequenas amplitudes é dado por uma das expressões abaixo. Observação: as dimensões do corpo preso ao pêndulo são desprezíveis em relação ao seu comprimento.",
+    "text": "Um foguete desloca-se com aceleração constante a, que forma um ângulo $\\alpha$ com a vertical, como mostra a figura, em uma região cujo campo gravitacional local é g. No interior do foguete há um pêndulo simples de comprimento L. Na condição de equilíbrio, o período $\\tau$ do pêndulo para oscilações de pequenas amplitudes é dado por uma das expressões abaixo. Observação: as dimensões do corpo preso ao pêndulo são desprezíveis em relação ao seu comprimento.",
     "options": [
       "2π√[L/√(g²+a²+2ag senα)]",
       "2π√[L/√(g²+a²−2ag cosα)]",
@@ -5867,13 +5867,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Feixe em meio com índice de refração variável",
-    "text": "Um feixe de luz hipotético propaga-se no plano xy em um meio não homogêneo cujo índice de refração depende de y, n = n(y). O feixe tangencia o eixo x no ponto (0, 0), onde n(0) = n₀. Sabendo que a velocidade da luz no vácuo é c, o maior valor absoluto possível da componente y da velocidade do feixe é:",
+    "text": "Um feixe de luz hipotético propaga-se no plano xy em um meio não homogêneo cujo índice de refração depende de y, n = n(y). O feixe tangencia o eixo x no ponto (0, 0), onde n(0) = $n_{0}$. Sabendo que a velocidade da luz no vácuo é c, o maior valor absoluto possível da componente y da velocidade do feixe é:",
     "options": [
-      "c/(2n₀²)",
-      "c/(2n₀)",
-      "c/(4n₀²)",
-      "c/n₀",
-      "c/(4n₀)"
+      "$\\frac{c}{2n_{0}^{2}}$",
+      "$\\frac{c}{2n_{0}}$",
+      "$\\frac{c}{4n_{0}^{2}}$",
+      "$\\frac{c}{n_{0}}$",
+      "$\\frac{c}{4n_{0}}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5897,7 +5897,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Variação de tensão em capacitor",
-    "text": "Um capacitor previamente carregado com energia de 4,5 J foi inserido no circuito mostrado na figura. No instante t = 0, a chave S é fechada e passa a circular a corrente i(t), com i(0) > 2 A. Quando o regime permanente é alcançado, isto é, i(t → ∞) = 0, o módulo da variação de tensão entre os terminais do capacitor desde t = 0, em volts, é:",
+    "text": "Um capacitor previamente carregado com energia de 4,5 J foi inserido no circuito mostrado na figura. No instante t = 0, a chave S é fechada e passa a circular a corrente i(t), com i(0) > 2 A. Quando o regime permanente é alcançado, isto é, i(t → $\\infty$) = 0, o módulo da variação de tensão entre os terminais do capacitor desde t = 0, em volts, é:",
     "options": [
       "0",
       "2",
@@ -5929,7 +5929,7 @@ export const importedQuestions: Question[] = [
     "title": "Carga em campo magnético uniforme",
     "text": "Uma partícula de massa m e carga elétrica + q percorre a trajetória tracejada na figura em velocidade constante v. No instante em que a partícula alcança o ponto A, surge um campo magnético uniforme com intensidade constante B, emergindo do plano do papel. A intensidade do campo magnético B para que a partícula alcance o ponto D na continuação de sua trajetória é:",
     "options": [
-      "(x²+y²)mv/(2xq)",
+      "$(x^{2}+y^{2})\\frac{mv}{2xq}$",
       "2ymv/[(x²+y²)q]",
       "2xmv/[(x²+y²)q]",
       "2xq/[(x²+y²)mv]",
@@ -5959,11 +5959,11 @@ export const importedQuestions: Question[] = [
     "title": "Feixe laser e lente em movimento",
     "text": "Uma partícula emite um feixe laser horizontal de encontro a uma lente convergente de distância focal f. Após ser desviado, o feixe atinge um anteparo localizado depois do foco da lente. Sabendo que a partícula, a lente e o anteparo estão em movimento em velocidade escalar v nos respectivos sentidos indicados na figura, a aceleração do ponto de impacto do feixe, no referencial do anteparo, é:",
     "options": [
-      "v²/(4f)",
-      "v²/(3f)",
-      "v²/(2f)",
-      "2v²/f",
-      "4v²/f"
+      "$\\frac{v^{2}}{4f}$",
+      "$\\frac{v^{2}}{3f}$",
+      "$\\frac{v^{2}}{2f}$",
+      "$\\frac{2v^{2}}{f}$",
+      "$\\frac{4v^{2}}{f}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -6017,7 +6017,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Partículas ligadas por corda e mola",
-    "text": "Considere duas partículas de massa m, cada qual presa numa das pontas de uma corda, de comprimento ℓ e massa desprezível, que atravessa um orifício de uma mesa horizontal lisa. Conforme mostra a figura, a partícula sobre a mesa descreve um movimento circular uniforme de raio r e velocidade angular ω₁. A partícula suspensa também descreve esse mesmo tipo de movimento, mas com velocidade angular ω₂, estando presa a uma mola de constante elástica k e comprimento natural desprezível, mantida na horizontal. Sendo g o módulo da aceleração da gravidade e θ o ângulo do trecho suspenso da corda com a vertical, a razão (ω₂/ω₁)² é dada por",
+    "text": "Considere duas partículas de massa m, cada qual presa numa das pontas de uma corda, de comprimento $\\ell$ e massa desprezível, que atravessa um orifício de uma mesa horizontal lisa. Conforme mostra a figura, a partícula sobre a mesa descreve um movimento circular uniforme de raio r e velocidade angular ω₁. A partícula suspensa também descreve esse mesmo tipo de movimento, mas com velocidade angular ω₂, estando presa a uma mola de constante elástica k e comprimento natural desprezível, mantida na horizontal. Sendo g o módulo da aceleração da gravidade e $\\theta$ o ângulo do trecho suspenso da corda com a vertical, a razão (ω₂/ω₁$)^{2}$ é dada por",
     "options": [
       "r[mg + k(ℓ - r)cos θ]/[mg(ℓ - r)]",
       "(ℓ - r)(mg + kr cos θ)/(mgr sen θ)",
@@ -6049,11 +6049,11 @@ export const importedQuestions: Question[] = [
     "title": "Queda através de túnel planetário",
     "text": "Considere um corpo celeste esférico e homogêneo de massa M e raio R atravessado de polo a polo por um túnel cilíndrico retilíneo de diâmetro desprezível. Em um desses polos um objeto pontual é solto a partir do repouso no instante t = 0. Sendo G a constante universal de gravitação, esse objeto vai alcançar o outro polo após o intervalo de tempo dado por",
     "options": [
-      "√(R³/GM)",
-      "π√(R³/GM)",
-      "√(4R³/3GM)",
-      "2π√(R³/GM)",
-      "2π√(4R³/3GM)"
+      "$\\sqrt{\\frac{R^{3}}{GM}}$",
+      "$\\pi \\sqrt{\\frac{R^{3}}{GM}}$",
+      "$\\sqrt{\\frac{4R^{3}}{3GM}}$",
+      "$2\\pi \\sqrt{\\frac{R^{3}}{GM}}$",
+      "$2\\pi \\sqrt{\\frac{4R^{3}}{3GM}}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -6107,13 +6107,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Carregamento de bateria de células",
-    "text": "Uma bateria composta por 50 células voltaicas em série é carregada por uma fonte de corrente contínua ideal de 220 V. Cada célula tem uma força eletromotriz de 2,30 V e resistência interna de 0,100 Ω. Sendo a corrente de carregamento de 6,00 A, indique o valor da resistência extra que deve ser inserida em série com a fonte.",
+    "text": "Uma bateria composta por 50 células voltaicas em série é carregada por uma fonte de corrente contínua ideal de 220 V. Cada célula tem uma força eletromotriz de 2,30 V e resistência interna de 0,100 $\\Omega$. Sendo a corrente de carregamento de 6,00 A, indique o valor da resistência extra que deve ser inserida em série com a fonte.",
     "options": [
-      "23,0 Ω",
-      "36,6 Ω",
-      "12,5 Ω",
-      "5,00 Ω",
-      "19,2 Ω"
+      "$23,0 \\Omega$",
+      "$36,6 \\Omega$",
+      "$12,5 \\Omega$",
+      "$5,00 \\Omega$",
+      "$19,2 \\Omega$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -6137,13 +6137,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de barra apoiada",
-    "text": "Uma barra rígida, homogênea, fina e de comprimento ℓ, é presa a uma corda horizontal sem massa e toca a quina de uma superfície horizontal livre de atrito, fazendo um ângulo θ como mostra a figura. Considerando a barra em equilíbrio, assinale a opção correta para o valor da razão d/ℓ, em que d é a distância da quina ao centro de gravidade (CG) da barra.",
+    "text": "Uma barra rígida, homogênea, fina e de comprimento $\\ell$, é presa a uma corda horizontal sem massa e toca a quina de uma superfície horizontal livre de atrito, fazendo um ângulo $\\theta$ como mostra a figura. Considerando a barra em equilíbrio, assinale a opção correta para o valor da razão d/ℓ, em que d é a distância da quina ao centro de gravidade (CG) da barra.",
     "options": [
-      "tg²θ/2",
-      "cos²θ/4",
-      "sen²θ/4",
-      "cos²θ/2",
-      "sen²θ/2"
+      "$\\operatorname{tg}^{2}\\theta /2$",
+      "$\\cos^{2}\\theta /4$",
+      "$\\operatorname{sen}^{2}\\theta /4$",
+      "$\\cos^{2}\\theta /2$",
+      "$\\operatorname{sen}^{2}\\theta /2$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -6167,7 +6167,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Efeito Magnus na queda de uma bola",
-    "text": "Uma bola é deixada cair conforme mostra a figura. Inicialmente, ela gira com velocidade angular ω no sentido anti-horário para quem a observa do leste, sendo nula a velocidade do seu centro de massa. Durante a queda, o eixo de rotação da bola permanece sempre paralelo à direção oeste-leste. Considerando o efeito do ar sobre o movimento de queda da bola, são feitas as seguintes afirmações:\nI. A bola está sujeita apenas a forças verticais e, portanto, cairá verticalmente.\nII. A bola adquire quantidade de movimento para o norte (N) ou para o oeste (O).\nIII. A bola adquire quantidade de movimento para o leste (L) ou para o sul (S).\nIV. Quanto maior for a velocidade angular ω da bola, mais ela se afastará do ponto C.\nEstá(ão) correta(s) apenas",
+    "text": "Uma bola é deixada cair conforme mostra a figura. Inicialmente, ela gira com velocidade angular $\\omega$ no sentido anti-horário para quem a observa do leste, sendo nula a velocidade do seu centro de massa. Durante a queda, o eixo de rotação da bola permanece sempre paralelo à direção oeste-leste. Considerando o efeito do ar sobre o movimento de queda da bola, são feitas as seguintes afirmações:\nI. A bola está sujeita apenas a forças verticais e, portanto, cairá verticalmente.\nII. A bola adquire quantidade de movimento para o norte (N) ou para o oeste (O).\nIII. A bola adquire quantidade de movimento para o leste (L) ou para o sul (S).\nIV. Quanto maior for a velocidade angular $\\omega$ da bola, mais ela se afastará do ponto C.\nEstá(ão) correta(s) apenas",
     "options": [
       "I.",
       "II e IV.",
@@ -6229,11 +6229,11 @@ export const importedQuestions: Question[] = [
     "title": "Campo elétrico a partir do potencial",
     "text": "Na figura mostra-se o valor do potencial elétrico para diferentes pontos P (50 V), Q (60 V), R (130 V) e S (120 V) situados no plano xy. Considere o campo elétrico uniforme nessa região e o comprimento dos segmentos OP, OQ, OR e OS igual a 5,0 m. Pode-se afirmar que a magnitude do campo elétrico é igual a",
     "options": [
-      "12,0 V/m",
-      "8,0 V/m",
-      "6,0 V/m",
-      "10,0 V/m",
-      "16,0 V/m"
+      "$12,0 \\frac{V}{m}$",
+      "$8,0 \\frac{V}{m}$",
+      "$6,0 \\frac{V}{m}$",
+      "$10,0 \\frac{V}{m}$",
+      "$16,0 \\frac{V}{m}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -6257,13 +6257,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Carga em campo magnético uniforme",
-    "text": "Seja uma partícula de massa m e carga positiva q, imersa em um campo magnético uniforme B, com velocidade inicial v no instante de tempo t = 0. Sabe-se que θ é o ângulo entre v e B, cujos respectivos módulos são v e B. Pode-se afirmar que a distância mínima percorrida pela partícula até que sua velocidade readquira a mesma direção e sentido iniciais é dada por",
+    "text": "Seja uma partícula de massa m e carga positiva q, imersa em um campo magnético uniforme B, com velocidade inicial v no instante de tempo t = 0. Sabe-se que $\\theta$ é o ângulo entre v e B, cujos respectivos módulos são v e B. Pode-se afirmar que a distância mínima percorrida pela partícula até que sua velocidade readquira a mesma direção e sentido iniciais é dada por",
     "options": [
-      "πmv cos θ/(qB)",
-      "2πmv cos θ/(qB)",
-      "2πmv sen θ/(qB)",
-      "πmv/(qB)",
-      "2πmv/(qB)"
+      "$\\pi mv \\cos \\theta /(qB)$",
+      "$2\\pi mv \\cos \\theta /(qB)$",
+      "$2\\pi mv \\operatorname{sen} \\theta /(qB)$",
+      "$\\pi \\frac{mv}{qB}$",
+      "$2\\pi \\frac{mv}{qB}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -6287,7 +6287,7 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Emissão termiônica em válvula",
-    "text": "Dentro de uma câmara de vácuo encontra-se um filamento F aquecido por meio de uma fonte elétrica externa de d.d.p. V₁. A radiação emitida por F atinge o eletrodo metálico E₁, que passa a emitir elétrons que podem ser coletados no eletrodo E₂, acarretando a corrente I medida num amperímetro. Uma segunda fonte externa, de d.d.p. V₂, é conectada ao circuito conforme ilustrado na figura. Um obstáculo O impede que E₂ receba radiação do filamento F. Analise as seguintes afirmações:\nI. A corrente I aumenta sempre que V₂ aumenta e tende a um valor assintótico Imax.\nII. Toda a radiação que incide em E₁ pode causar ejeção de elétrons.\nIII. Para certo valor V₂ < 0, é possível obter uma corrente I invertida em relação ao sentido mostrado na figura.\nIV. É possível ter I ≠ 0 para V₂ = 0 com I dependente de V₁.\nEstão corretas",
+    "text": "Dentro de uma câmara de vácuo encontra-se um filamento F aquecido por meio de uma fonte elétrica externa de d.d.p. $V_{1}$. A radiação emitida por F atinge o eletrodo metálico $E_{1}$, que passa a emitir elétrons que podem ser coletados no eletrodo $E_{2}$, acarretando a corrente I medida num amperímetro. Uma segunda fonte externa, de d.d.p. $V_{2}$, é conectada ao circuito conforme ilustrado na figura. Um obstáculo O impede que $E_{2}$ receba radiação do filamento F. Analise as seguintes afirmações:\nI. A corrente I aumenta sempre que $V_{2}$ aumenta e tende a um valor assintótico Imax.\nII. Toda a radiação que incide em $E_{1}$ pode causar ejeção de elétrons.\nIII. Para certo valor $V_{2}$ < 0, é possível obter uma corrente I invertida em relação ao sentido mostrado na figura.\nIV. É possível ter I ≠ 0 para $V_{2}$ = 0 com I dependente de $V_{1}$.\nEstão corretas",
     "options": [
       "todas as afirmações.",
       "apenas I, II e III.",
@@ -6317,12 +6317,12 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Espira oscilante em solenoide",
-    "text": "A figura mostra uma espira circular de raio a e resistência R, com centro situado sobre o eixo de um solenoide muito longo, com n voltas por unidade de comprimento e raio b (b < a). No instante inicial, t = 0, o eixo do solenoide encontra-se perpendicular ao plano da espira, que oscila segundo θ = θmax sen(ωt), em que ω é a frequência angular do movimento. Se a corrente que passa pelo solenoide cresce linearmente com o tempo, conforme I = Kt, e sendo μ₀ a permeabilidade magnética do vácuo, então a intensidade da corrente elétrica induzida na espira é",
+    "text": "A figura mostra uma espira circular de raio a e resistência R, com centro situado sobre o eixo de um solenoide muito longo, com n voltas por unidade de comprimento e raio b (b < a). No instante inicial, t = 0, o eixo do solenoide encontra-se perpendicular ao plano da espira, que oscila segundo $\\theta$ = θmax sen(ωt), em que $\\omega$ é a frequência angular do movimento. Se a corrente que passa pelo solenoide cresce linearmente com o tempo, conforme I = Kt, e sendo μ₀ a permeabilidade magnética do vácuo, então a intensidade da corrente elétrica induzida na espira é",
     "options": [
-      "μ₀nKπa²/R",
-      "μ₀nKπb²/R",
-      "(μ₀nKωt θmax πb²/R)|sen(ωt)|",
-      "(μ₀nKωt θmax πb²/R)|cos(ωt)|",
+      "$\\mu_{0}nK\\pi \\frac{a^{2}}{R}$",
+      "$\\mu_{0}nK\\pi \\frac{b^{2}}{R}$",
+      "$(\\mu_{0}nK\\omega t \\theta max \\pi \\frac{b^{2}}{R})|\\operatorname{sen}(\\omega t)|$",
+      "$(\\mu_{0}nK\\omega t \\theta max \\pi \\frac{b^{2}}{R})|\\cos(\\omega t)|$",
       "0"
     ],
     "answer": 1,
@@ -6377,13 +6377,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Projeção de lanterna com lente divergente",
-    "text": "Uma lanterna cilíndrica muito potente possui uma lente divergente em sua extremidade e projeta luz sobre um anteparo vertical. O eixo central da lanterna e o eixo principal da lente estão alinhados e formam um ângulo de 45° com a horizontal. A lâmpada gera raios paralelos que encontram a lente divergente, formando um feixe cônico na saída. O centro óptico O da lente está aproximadamente alinhado com as bordas frontais da lanterna. A distância horizontal entre o foco F da lente e o anteparo é 1 m. Dados: lente plano-côncava, com a face côncava na parte externa; diâmetro da lanterna d = 10 cm; índice de refração do ar = 1; índice de refração da lente = 1,5; raio de curvatura da face côncava = 2,5√3 cm. O comprimento do semieixo maior do contorno da seção cônica projetada no anteparo, em metros, é:",
+    "text": "Uma lanterna cilíndrica muito potente possui uma lente divergente em sua extremidade e projeta luz sobre um anteparo vertical. O eixo central da lanterna e o eixo principal da lente estão alinhados e formam um ângulo de 45° com a horizontal. A lâmpada gera raios paralelos que encontram a lente divergente, formando um feixe cônico na saída. O centro óptico O da lente está aproximadamente alinhado com as bordas frontais da lanterna. A distância horizontal entre o foco F da lente e o anteparo é 1 m. Dados: lente plano-côncava, com a face côncava na parte externa; diâmetro da lanterna d = 10 cm; índice de refração do ar = 1; índice de refração da lente = 1,5; raio de curvatura da face côncava = 2,5$\\sqrt{3}$ cm. O comprimento do semieixo maior do contorno da seção cônica projetada no anteparo, em metros, é:",
     "options": [
-      "3√2",
-      "(√3−1)",
-      "(√3+1)",
-      "√3",
-      "2√3"
+      "$3\\sqrt{2}$",
+      "$(\\sqrt{3}-1)$",
+      "$(\\sqrt{3}+1)$",
+      "$\\sqrt{3}$",
+      "$2\\sqrt{3}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -6407,10 +6407,10 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Equilíbrio entre empuxo, mola e campo elétrico",
-    "text": "Um corpo encontra-se com 2/3 de seu volume submerso. Uma extremidade está presa por uma corda a um conjunto de roldanas que suspende uma carga puntiforme submetida a um campo elétrico uniforme; a outra está presa a uma mola distendida, fixa no fundo do recipiente. O sistema está em equilíbrio conforme a figura. Dados: corda e roldanas ideais; aceleração da gravidade g; massa específica do fluido ρ; massa específica do corpo 2ρ; constante elástica da mola k; volume do corpo V; intensidade do campo elétrico E; massa da carga elétrica m; carga elétrica +q. Desprezando os efeitos de borda no campo elétrico, a deformação da mola no equilíbrio é:",
+    "text": "Um corpo encontra-se com 2/3 de seu volume submerso. Uma extremidade está presa por uma corda a um conjunto de roldanas que suspende uma carga puntiforme submetida a um campo elétrico uniforme; a outra está presa a uma mola distendida, fixa no fundo do recipiente. O sistema está em equilíbrio conforme a figura. Dados: corda e roldanas ideais; aceleração da gravidade g; massa específica do fluido $\\rho$; massa específica do corpo 2ρ; constante elástica da mola k; volume do corpo V; intensidade do campo elétrico E; massa da carga elétrica m; carga elétrica +q. Desprezando os efeitos de borda no campo elétrico, a deformação da mola no equilíbrio é:",
     "options": [
-      "(g/k)(m/2 − 4ρV/3) + qE/(2k)",
-      "(g/k)(3m/2 − 4ρV/3) + 3qE/(2k)",
+      "$(\\frac{g}{k})(\\frac{m}{2} - 4\\rho \\frac{V}{3}) + \\frac{qE}{2k}$",
+      "$(\\frac{g}{k})(\\frac{3m}{2} - 4\\rho \\frac{V}{3}) + \\frac{3qE}{2k}$",
       "[g/(3k)](m − 4ρV + qE) + qE/k",
       "(g/k)(mg/2 − 4ρV/3) + qE/(2k)",
       "(mg/k)(qE/d − 2ρV/3)"
@@ -6437,12 +6437,12 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Aceleração em movimento circular não uniforme",
-    "text": "Uma partícula desloca-se solidária a um trilho circular de raio 0,5 m. O ângulo θ indicado na figura segue a equação θ = t², em que t é dado em segundos e θ em radianos. O módulo do vetor aceleração da partícula em t = 1 s é:",
+    "text": "Uma partícula desloca-se solidária a um trilho circular de raio 0,5 m. O ângulo $\\theta$ indicado na figura segue a equação $\\theta$ = $t^{2}$, em que t é dado em segundos e $\\theta$ em radianos. O módulo do vetor aceleração da partícula em t = 1 s é:",
     "options": [
-      "√5",
-      "√2",
+      "$\\sqrt{5}$",
+      "$\\sqrt{2}$",
       "1",
-      "2√5",
+      "$2\\sqrt{5}$",
       "2"
     ],
     "answer": 0,
@@ -6467,13 +6467,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Refração em três meios",
-    "text": "A figura mostra três meios transparentes, de índices de refração n₁, n₂ e n₃, e o percurso de um raio luminoso. Observando a figura, é possível concluir que:",
+    "text": "A figura mostra três meios transparentes, de índices de refração $n_{1}$, $n_{2}$ e $n_{3}$, e o percurso de um raio luminoso. Observando a figura, é possível concluir que:",
     "options": [
-      "n₂ < n₃ < n₁",
-      "n₁ < n₂ < n₃",
-      "n₃ < n₁ < n₂",
-      "n₁ < n₃ < n₂",
-      "n₂ < n₁ < n₃"
+      "$n_{2} < n_{3} < n_{1}$",
+      "$n_{1} < n_{2} < n_{3}$",
+      "$n_{3} < n_{1} < n_{2}$",
+      "$n_{1} < n_{3} < n_{2}$",
+      "$n_{2} < n_{1} < n_{3}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -6499,11 +6499,11 @@ export const importedQuestions: Question[] = [
     "title": "Choque de cargas em campo magnético",
     "text": "Duas partículas A e B, ambas com carga positiva +Q e massas 2m e m, respectivamente, viajam com velocidades constantes v e 2v nas direções e sentidos mostrados na Figura 1. Elas se chocam e ficam grudadas no instante em que penetram em uma região sujeita a um campo magnético constante (0, 0, B), sendo B positivo. Despreze o efeito gravitacional e a interação elétrica entre as partículas. Antes do choque, B viaja tangenciando a região sujeita ao campo magnético. O comprimento da trajetória percorrida pelo conjunto A+B dentro da região é:",
     "options": [
-      "3√2πmv/(2QB)",
-      "√2πmv/(QB)",
-      "3√2πmv/(QB)",
-      "3πmv/(2QB)",
-      "√2πmv/(2QB)"
+      "$3\\sqrt{2}\\pi \\frac{mv}{2QB}$",
+      "$\\sqrt{2}\\pi \\frac{mv}{QB}$",
+      "$3\\sqrt{2}\\pi \\frac{mv}{QB}$",
+      "$3\\pi \\frac{mv}{2QB}$",
+      "$\\sqrt{2}\\pi \\frac{mv}{2QB}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -6527,7 +6527,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Dissipação elétrica em plano inclinado",
-    "text": "A figura mostra um circuito montado sobre um plano inclinado de material condutor ideal e sem atrito, de ângulo α com a horizontal. Um corpo é liberado do ponto A e, à medida que passa pelos sensores 1, 2, 3 e 4, as chaves Ch₁, Ch₂, Ch₃ e Ch₄ são fechadas instantaneamente. Dados: R₁ = 10 Ω; R₂ = 10 Ω; R₃ = 5 Ω; R₄ = 2,5 Ω; E = 10 V; α = 30°; g = 10 m/s². A energia elétrica dissipada durante a descida do corpo até B, em joules, é:",
+    "text": "A figura mostra um circuito montado sobre um plano inclinado de material condutor ideal e sem atrito, de ângulo $\\alpha$ com a horizontal. Um corpo é liberado do ponto A e, à medida que passa pelos sensores 1, 2, 3 e 4, as chaves $Ch_{1}$, $Ch_{2}$, $Ch_{3}$ e $Ch_{4}$ são fechadas instantaneamente. Dados: $R_{1}$ = 10 $\\Omega$; $R_{2}$ = 10 $\\Omega$; $R_{3}$ = 5 $\\Omega$; $R_{4}$ = 2,5 $\\Omega$; E = 10 V; $\\alpha$ = 30°; g = 10 m/$s^{2}$. A energia elétrica dissipada durante a descida do corpo até B, em joules, é:",
     "options": [
       "6",
       "16",
@@ -6587,7 +6587,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Lançamento por mola em haste articulada",
-    "text": "A figura mostra uma haste de massa desprezível, com um apoio articulado em uma extremidade. Na outra há um recipiente apoiado em uma mola e amarrado ao solo por um fio. A haste é mantida horizontal e a mola comprimida. Uma bola é colocada no recipiente e, após o corte do fio, o sistema é liberado com distensão instantânea da mola. Dados: comprimento da prancha = 1 m; distância do apoio ao cesto = 5 m; massa da bola = 200 g; deformação inicial da mola = 10 cm; g = 10 m/s². Despreze as dimensões da bola. A constante elástica da mola, em N/m, para que, quando a prancha estiver perpendicular ao solo, a bola seja lançada e acerte o cesto é:",
+    "text": "A figura mostra uma haste de massa desprezível, com um apoio articulado em uma extremidade. Na outra há um recipiente apoiado em uma mola e amarrado ao solo por um fio. A haste é mantida horizontal e a mola comprimida. Uma bola é colocada no recipiente e, após o corte do fio, o sistema é liberado com distensão instantânea da mola. Dados: comprimento da prancha = 1 m; distância do apoio ao cesto = 5 m; massa da bola = 200 g; deformação inicial da mola = 10 cm; g = 10 m/$s^{2}$. Despreze as dimensões da bola. A constante elástica da mola, em N/m, para que, quando a prancha estiver perpendicular ao solo, a bola seja lançada e acerte o cesto é:",
     "options": [
       "400",
       "500",
@@ -6647,13 +6647,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Rolamento de cilindro em rampa",
-    "text": "Um cilindro de raio R rola sem deslizar, com velocidade angular ω, sobre uma superfície plana horizontal até atingir uma rampa. O rolamento na rampa também ocorre sem deslizamento. Chamando de g a aceleração da gravidade, a altura máxima h que o eixo do cilindro alcança na rampa em relação à superfície plana é:",
+    "text": "Um cilindro de raio R rola sem deslizar, com velocidade angular $\\omega$, sobre uma superfície plana horizontal até atingir uma rampa. O rolamento na rampa também ocorre sem deslizamento. Chamando de g a aceleração da gravidade, a altura máxima h que o eixo do cilindro alcança na rampa em relação à superfície plana é:",
     "options": [
-      "R + ω²R²/g",
-      "R + ω²R²/(2g)",
-      "2R + ω²R²/g",
-      "ω²R²/g",
-      "ω²R²/(2g)"
+      "$R + \\omega^{2}\\frac{R^{2}}{g}$",
+      "$R + \\omega^{2}\\frac{R^{2}}{2g}$",
+      "$2R + \\omega^{2}\\frac{R^{2}}{g}$",
+      "$\\omega^{2}\\frac{R^{2}}{g}$",
+      "$\\omega^{2}\\frac{R^{2}}{2g}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -6707,7 +6707,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Energia dissipada antes da abertura de fusível",
-    "text": "Uma fonte de tensão com força eletromotriz E e resistência interna Rᵢₙₜ = 0,05 Ω, protegida por um fusível, alimenta uma carga por meio de dois cabos com resistência linear de 1 Ω/km, como mostra a Figura 1. A Figura 2 mostra a aproximação da reta característica de operação do fusível. Inicialmente, a carga consome 10 kW e opera com tensão terminal Vₜ = 100 V; subitamente, um curto-circuito entre os cabos faz o fusível abrir o circuito. Sabendo que o tempo de abertura foi 1,25 ms, a energia total dissipada nos cabos, em joules, durante o curto-circuito é aproximadamente:",
+    "text": "Uma fonte de tensão com força eletromotriz E e resistência interna Rᵢₙₜ = 0,05 $\\Omega$, protegida por um fusível, alimenta uma carga por meio de dois cabos com resistência linear de 1 Ω/km, como mostra a Figura 1. A Figura 2 mostra a aproximação da reta característica de operação do fusível. Inicialmente, a carga consome 10 kW e opera com tensão terminal Vₜ = 100 V; subitamente, um curto-circuito entre os cabos faz o fusível abrir o circuito. Sabendo que o tempo de abertura foi 1,25 ms, a energia total dissipada nos cabos, em joules, durante o curto-circuito é aproximadamente:",
     "options": [
       "41",
       "55",
@@ -6739,11 +6739,11 @@ export const importedQuestions: Question[] = [
     "title": "Equilíbrio estrutural com interação elétrica",
     "text": "A figura mostra uma estrutura composta pelas barras AB, AC, AD, CD e BD, articuladas nas extremidades. O apoio em A impede deslocamentos nas direções x e y; o apoio em C impede apenas o deslocamento em x. No ponto D há uma partícula de carga positiva q, e uma partícula de carga positiva Q está na posição indicada. Uma força de 10 N é aplicada em B. As barras e partículas têm massa desprezível e as distâncias da figura estão em metros. Dada a constante eletrostática k, para que a força de reação em C seja zero, o produto qQ deve ser:",
     "options": [
-      "1250/(7k)",
-      "125/(70k)",
-      "7/(1250k)",
-      "1250/k",
-      "k/1250"
+      "$\\frac{1250}{7k}$",
+      "$\\frac{125}{70k}$",
+      "$\\frac{7}{1250k}$",
+      "$\\frac{1250}{k}$",
+      "$\\frac{k}{1250}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -6767,7 +6767,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Ressonância em tubo sonoro dividido",
-    "text": "Um tubo sonoro de comprimento total L = 1 m, aberto nas duas extremidades, possui uma parede móvel refletora em seu interior. A parede pode ser transladada, dividindo o tubo em duas câmaras de comprimentos L₁ e L₂. Duas ondas sonoras distintas entram no tubo: uma pela esquerda, com f₁ = 2,89 kHz, e outra pela direita, com f₂ = 850 Hz. O ar no interior do tubo transmite o som a 340 m/s. Os valores de L₁ e L₂, em cm, que possibilitam a formação de ondas ressonantes em ambas as cavidades são, respectivamente:",
+    "text": "Um tubo sonoro de comprimento total L = 1 m, aberto nas duas extremidades, possui uma parede móvel refletora em seu interior. A parede pode ser transladada, dividindo o tubo em duas câmaras de comprimentos $L_{1}$ e $L_{2}$. Duas ondas sonoras distintas entram no tubo: uma pela esquerda, com $f_{1}$ = 2,89 kHz, e outra pela direita, com $f_{2}$ = 850 Hz. O ar no interior do tubo transmite o som a 340 m/s. Os valores de $L_{1}$ e $L_{2}$, em cm, que possibilitam a formação de ondas ressonantes em ambas as cavidades são, respectivamente:",
     "options": [
       "14,7 e 85,3",
       "44,1 e 55,9",
@@ -6799,11 +6799,11 @@ export const importedQuestions: Question[] = [
     "title": "Vibração de estrela de nêutrons",
     "text": "Considere uma estrela de neutrons com densidade média de 5 1014 g/cm3, sendo que sua × frequência de vibração radial ν é função do seu raio R, de sua massa m e da constante da gravitação universal G. Sabe-se que ν é dada por uma expressão monomial, em que a constante adimensional de proporcionalidade vale aproximadamente 1. Então o valor de ν é da ordem de",
     "options": [
-      "10⁻² Hz",
-      "10⁻¹ Hz",
-      "10⁰ Hz",
-      "10² Hz",
-      "10⁴ Hz"
+      "$10^{-2} Hz$",
+      "$10^{-1}$ Hz",
+      "$10^{0}$ Hz",
+      "$10^{2} Hz$",
+      "$10^{4} Hz$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -6827,7 +6827,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Saque de vôlei",
-    "text": "Numa quadra de volei de 18 m de comprimento, com rede de 2,24 m de altura, uma atleta solitária faz um saque com a bola bem em cima da linha de fundo, a 3,0 m de altura, num ângulo θ de 15o com a horizontal, conforme a figura, com trajetória num plano perpendicular à rede. Desprezando o atrito, pode-se dizer que, com 12 m/s de velocidade inicial, a bola",
+    "text": "Numa quadra de volei de 18 m de comprimento, com rede de 2,24 m de altura, uma atleta solitária faz um saque com a bola bem em cima da linha de fundo, a 3,0 m de altura, num ângulo $\\theta$ de 15o com a horizontal, conforme a figura, com trajetória num plano perpendicular à rede. Desprezando o atrito, pode-se dizer que, com 12 m/s de velocidade inicial, a bola",
     "options": [
       "bate na rede",
       "passa tangenciando a rede",
@@ -6860,8 +6860,8 @@ export const importedQuestions: Question[] = [
     "text": "Sobre uma prancha horizontal de massa desprezível e apoiada no centro, dois discos de massas mA e mB rolam, respectivamente, com velocidades constantes vA e vB em direção ao centro, do qual distam LA e LB, conforme a figura. Com o sistema em equilíbrio antes que os discos colidam, a razão vA/vB é dada por",
     "options": [
       "1",
-      "mA/mB",
-      "mB/mA",
+      "$\\frac{mA}{mB}$",
+      "$\\frac{mB}{mA}$",
       "LAmA/(LBmB)",
       "LBmB/(LAmA)"
     ],
@@ -6889,7 +6889,7 @@ export const importedQuestions: Question[] = [
     "title": "Haste, massa e bloco",
     "text": "Uma haste vertical de comprimento L, sem peso, é presa a uma articulação T e dispõe em sua extremidade de uma pequena massa m que, conforme a figura, toca levemente a quina de um bloco de massa M. Após uma pequena perturbação, o sistema movimenta-se para a direita. A massa m perde o contato com M no momento em que a haste perfaz um ângulo de π/6 rad com a horizontal. Desconsiderando atritos, assinale a velocidade final do bloco.",
     "options": [
-      "√(mgL/M)",
+      "$\\sqrt{\\frac{mgL}{M}}$",
       "√[mgL/(M + 4m)]",
       "√[mgL/(M + 4m/3)]",
       "√(2mgL/M)",
@@ -6977,13 +6977,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Lançamentos horizontais com vento",
-    "text": "A partir de um mesmo ponto a uma certa altura do solo, uma partícula é lançada sequencialmente em três condições diferentes, sempre com a mesma velocidade inicial horizontal v₀. O primeiro lançamento é feito no vácuo; o segundo, na atmosfera com ar em repouso; e o terceiro, na atmosfera com ar em movimento cuja velocidade em relação ao solo é igual em módulo, direção e sentido a v₀. Designando por t₁, t₂ e t₃ os tempos de queda e por v₁, v₂ e v₃ os módulos das velocidades ao atingir o solo, assinale a alternativa correta.",
+    "text": "A partir de um mesmo ponto a uma certa altura do solo, uma partícula é lançada sequencialmente em três condições diferentes, sempre com a mesma velocidade inicial horizontal $v_{0}$. O primeiro lançamento é feito no vácuo; o segundo, na atmosfera com ar em repouso; e o terceiro, na atmosfera com ar em movimento cuja velocidade em relação ao solo é igual em módulo, direção e sentido a $v_{0}$. Designando por $t_{1}$, $t_{2}$ e $t_{3}$ os tempos de queda e por $v_{1}$, $v_{2}$ e $v_{3}$ os módulos das velocidades ao atingir o solo, assinale a alternativa correta.",
     "options": [
-      "t₁ < t₃ < t₂; v₁ > v₃ > v₂",
-      "t₁ < t₂ = t₃; v₁ > v₃ > v₂",
-      "t₁ = t₃ < t₂; v₁ = v₃ > v₂",
-      "t₁ < t₂ < t₃; v₁ = v₃ > v₂",
-      "t₁ < t₂ = t₃; v₁ > v₂ = v₃"
+      "$t_{1} < t_{3} < t_{2}; v_{1} > v_{3} > v_{2}$",
+      "$t_{1} < t_{2} = t_{3}; v_{1} > v_{3} > v_{2}$",
+      "$t_{1} = t_{3} < t_{2}; v_{1} = v_{3} > v_{2}$",
+      "$t_{1} < t_{2} < t_{3}; v_{1} = v_{3} > v_{2}$",
+      "$t_{1} < t_{2} = t_{3}; v_{1} > v_{2} = v_{3}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -7037,9 +7037,9 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Carga em órbita de dipolo magnético",
-    "text": "Uma massa m de carga q gira emórbita circular de raio R e período T no plano equatorial de umímã. Nesse plano, a uma distância r do ímã, a intensidade do campo magnéticoé B(r) = µ/r3, em que µ é uma constante. Se fosse de 4R o raio dessaórbita, o período seria de",
+    "text": "Uma massa m de carga q gira emórbita circular de raio R e período T no plano equatorial de umímã. Nesse plano, a uma distância r do ímã, a intensidade do campo magnéticoé B(r) = µ/r3, em que $\\mu$ é uma constante. Se fosse de 4R o raio dessaórbita, o período seria de",
     "options": [
-      "T/2.",
+      "$\\frac{T}{2}$.",
       "2T.",
       "8T.",
       "32T.",
@@ -7100,10 +7100,10 @@ export const importedQuestions: Question[] = [
     "text": "Num plano horizontal liso, presas cada qual a uma corda de massa desprezível, as massas m e m giram emórbitas circulares de mesma frequência angular uniforme, respectivamente com raios r 1 2 1 e r = r /2. Em certo instante essas massas colidem-se frontal e elasticamente e cada qual volta a perfazer 2 1 um movimento circular uniforme. Sendo iguais os módulos das velocidades de m e m após o choque, 1 2 assinale a relação m /m. 2 1",
     "options": [
       "1",
-      "3/2",
-      "4/3",
-      "5/4",
-      "7/5"
+      "$\\frac{3}{2}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{7}{5}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -7127,13 +7127,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Interação entre dipolos elétricos",
-    "text": "Considere quatro cargas fixadas sobre o eixo x orientado para a direita. Duas delas, -q₁ e +q₁, separadas por uma distância a₁, formam o sistema 1; as outras, -q₂ e +q₂, separadas por uma distância a₂, formam o sistema 2. Os sistemas estão separados por uma distância r muito maior que a₁ e a₂, conforme a figura. Considerando (1 + z)⁻² ≈ 1 - 2z + 3z² para z ≪ 1, a força exercida pelo sistema 1 sobre o sistema 2 é",
+    "text": "Considere quatro cargas fixadas sobre o eixo x orientado para a direita. Duas delas, -$q_{1}$ e +$q_{1}$, separadas por uma distância $a_{1}$, formam o sistema 1; as outras, -$q_{2}$ e +$q_{2}$, separadas por uma distância $a_{2}$, formam o sistema 2. Os sistemas estão separados por uma distância r muito maior que $a_{1}$ e $a_{2}$, conforme a figura. Considerando (1 + z$)^{-2}$ ≈ 1 - 2z + 3z² para z ≪ 1, a força exercida pelo sistema 1 sobre o sistema 2 é",
     "options": [
-      "(1/(4πɛ₀))q₁q₂/r²",
-      "-(2/(4πɛ₀))q₁q₂/r²",
-      "-(2/(4πɛ₀))q₁q₂a₁a₂/r⁴",
-      "-(6/(4πɛ₀))q₁q₂a₁a₂/r⁴",
-      "(8/(4πɛ₀))q₁q₂a₁a₂/r⁴"
+      "$(\\frac{1}{4\\pi ɛ_{0}})q_{1}\\frac{q_{2}}{r^{2}}$",
+      "$-(\\frac{2}{4\\pi ɛ_{0}})q_{1}\\frac{q_{2}}{r^{2}}$",
+      "$-(\\frac{2}{4\\pi ɛ_{0}})q_{1}q_{2}a_{1}\\frac{a_{2}}{r^{4}}$",
+      "$-(\\frac{6}{4\\pi ɛ_{0}})q_{1}q_{2}a_{1}\\frac{a_{2}}{r^{4}}$",
+      "$(\\frac{8}{4\\pi ɛ_{0}})q_{1}q_{2}a_{1}\\frac{a_{2}}{r^{4}}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -7187,7 +7187,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Imagens em espelhos coaxiais",
-    "text": "Dois espelhos esféricos interdistantes de 50 cm, um côncavo E₁ e outro convexo E₂, são dispostos coaxialmente tendo a mesma distância focal de 16 cm. Uma vela é colocada diante dos espelhos, perpendicularmente ao eixo principal, de modo que suas primeiras imagens conjugadas por E₁ e E₂ tenham o mesmo tamanho. Assinale as respectivas distâncias, em cm, da vela aos espelhos E₁ e E₂.",
+    "text": "Dois espelhos esféricos interdistantes de 50 cm, um côncavo $E_{1}$ e outro convexo $E_{2}$, são dispostos coaxialmente tendo a mesma distância focal de 16 cm. Uma vela é colocada diante dos espelhos, perpendicularmente ao eixo principal, de modo que suas primeiras imagens conjugadas por $E_{1}$ e $E_{2}$ tenham o mesmo tamanho. Assinale as respectivas distâncias, em cm, da vela aos espelhos $E_{1}$ e $E_{2}$.",
     "options": [
       "25 e 25",
       "41 e 9",
@@ -7217,7 +7217,7 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Difração de raios X e elétrons",
-    "text": "Com um certo material, cujas camadas atômicas interdistam de uma distância d, interage um feixe de radiação queé detectado em um ângulo θ conforme a figura. Tal experimentoé realizado em duas situações: (I) o feixeé de raios X monocromáticos, com sua intensidade de radiação medida por um detector, resultando numa distribuição de intensidade em função de θ, com valor máximo para θ = α, e (II) o feixeé composto por elétrons monoenergéticos, com a contagem do número de elétrons por segundo para cadaângulo medido, resultando no seu valor máximo para θ = β. Assinale a opção com possíveis mudanças que implicam a alteração simultânea dosângulos α e β medidos.",
+    "text": "Com um certo material, cujas camadas atômicas interdistam de uma distância d, interage um feixe de radiação queé detectado em um ângulo $\\theta$ conforme a figura. Tal experimentoé realizado em duas situações: (I) o feixeé de raios X monocromáticos, com sua intensidade de radiação medida por um detector, resultando numa distribuição de intensidade em função de $\\theta$, com valor máximo para $\\theta$ = $\\alpha$, e (II) o feixeé composto por elétrons monoenergéticos, com a contagem do número de elétrons por segundo para cadaângulo medido, resultando no seu valor máximo para $\\theta$ = $\\beta$. Assinale a opção com possíveis mudanças que implicam a alteração simultânea dosângulos $\\alpha$ e $\\beta$ medidos.",
     "options": [
       "Aumenta-se a intensidade do feixe de raios X e diminui-se a velocidade dos elétrons.",
       "Aumenta-se a frequência dos raios X e triplica-se o número de elétrons no feixe.",
@@ -7247,13 +7247,13 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Molas verticais acopladas",
-    "text": "Três molas idênticas, de massas desprezíveis e comprimentos naturais ℓ, são dispostas verticalmente entre o solo e o teto a 3ℓ de altura. Conforme a figura, entre tais molas são fixadas duas massas pontuais iguais. Na situação inicial de equilíbrio, retira-se a mola inferior (ligada ao solo) resultando no deslocamento da massa superior de uma distância d para baixo, e da inferior, de uma distância d 1 2 também para baixo, alcançando-se nova posição de equilíbrio. Assinale a razão d /d.",
+    "text": "Três molas idênticas, de massas desprezíveis e comprimentos naturais $\\ell$, são dispostas verticalmente entre o solo e o teto a 3ℓ de altura. Conforme a figura, entre tais molas são fixadas duas massas pontuais iguais. Na situação inicial de equilíbrio, retira-se a mola inferior (ligada ao solo) resultando no deslocamento da massa superior de uma distância d para baixo, e da inferior, de uma distância d 1 2 também para baixo, alcançando-se nova posição de equilíbrio. Assinale a razão d /d.",
     "options": [
       "2",
-      "3/2",
-      "5/3",
-      "4/3",
-      "5/4"
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{5}{4}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -7337,7 +7337,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Pêndulo acoplado a tubo sonoro",
-    "text": "Um pêndulo simples de massa m e haste rígida de comprimento hé articulado em torno de um ponto e solto de uma posição vertical, conforme a Figura 1. Devido àgravidade, o pêndulo gira atingindo uma membrana ligada a um tubo aberto em uma das extremidades, de comprimento L e área da seção transversal S (Figura 2). Após a colisão de reduzida duração, ∆t, o pêndulo recua atingindo um ângulo máximo θ (Figura 3). Sejam ρ a densidade de equilíbrio do ar e c a velocidade do som. Supondo que energia tenha sido transferida somente para a harmônica fundamental da onda sonora plana no tubo, assinale a opção com a amplitude da oscilação das partículas do ar.",
+    "text": "Um pêndulo simples de massa m e haste rígida de comprimento hé articulado em torno de um ponto e solto de uma posição vertical, conforme a Figura 1. Devido àgravidade, o pêndulo gira atingindo uma membrana ligada a um tubo aberto em uma das extremidades, de comprimento L e área da seção transversal S (Figura 2). Após a colisão de reduzida duração, ∆t, o pêndulo recua atingindo um ângulo máximo $\\theta$ (Figura 3). Sejam $\\rho$ a densidade de equilíbrio do ar e c a velocidade do som. Supondo que energia tenha sido transferida somente para a harmônica fundamental da onda sonora plana no tubo, assinale a opção com a amplitude da oscilação das partículas do ar.",
     "options": [
       "(2L/(πc))√[2mgh(1 + cos θ)/(ρSc∆t)]",
       "(L/c)√[2mgh(1 + cos θ)/(ρSL)]",
@@ -7367,7 +7367,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Equalização de pressões em recipientes",
-    "text": "Dois recipientes A e B, de volumes VA e VB = βVA, contêm um gás ideal e são conectados por um tubo fino com válvula. Inicialmente o gás em A está à temperatura TA sob pressão PA e em B à temperatura TB sob pressão PB. A válvula é aberta até que as pressões finais PAf e PBf alcancem a proporção PAf/PBf = α, mantendo-se as temperaturas. Assinale a expressão de PAf.",
+    "text": "Dois recipientes A e B, de volumes VA e VB = βVA, contêm um gás ideal e são conectados por um tubo fino com válvula. Inicialmente o gás em A está à temperatura TA sob pressão PA e em B à temperatura TB sob pressão PB. A válvula é aberta até que as pressões finais PAf e PBf alcancem a proporção PAf/PBf = $\\alpha$, mantendo-se as temperaturas. Assinale a expressão de PAf.",
     "options": [
       "[(PBTA/(PATB) + β)/(β + TA/(αTB))]PA",
       "[(1 + βPBTA/(PATB))/(1 - βTA/(αTB))]PA",
@@ -7397,7 +7397,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Reflexão total em fibra óptica",
-    "text": "As fibras ópticas funcionam pelo Princípio da Reflexão Total, que ocorre quando os raios de luz que seguem determinados percursos dentro da fibra são totalmente refletidos na interface núcleo-casca, permanecendo no interior do núcleo. Considerando apenas a incidência de raios meridionais e que os raios refratados para a casca são perdidos, e sabendo que os índices de refração do ar, do núcleo e da casca são dados, respectivamente, por n₀, n₁ e n₂ (n₁ > n₂ > n₀), o ângulo máximo de incidência θₐ, na interface ar-núcleo, para o qual ocorre reflexão total no interior da fibra é dado por uma das expressões abaixo. Considerações: raios meridionais são aqueles que passam pelo centro do núcleo; todas as opções correspondem a números reais.",
+    "text": "As fibras ópticas funcionam pelo Princípio da Reflexão Total, que ocorre quando os raios de luz que seguem determinados percursos dentro da fibra são totalmente refletidos na interface núcleo-casca, permanecendo no interior do núcleo. Considerando apenas a incidência de raios meridionais e que os raios refratados para a casca são perdidos, e sabendo que os índices de refração do ar, do núcleo e da casca são dados, respectivamente, por $n_{0}$, $n_{1}$ e $n_{2}$ ($n_{1}$ > $n_{2}$ > $n_{0}$), o ângulo máximo de incidência θₐ, na interface ar-núcleo, para o qual ocorre reflexão total no interior da fibra é dado por uma das expressões abaixo. Considerações: raios meridionais são aqueles que passam pelo centro do núcleo; todas as opções correspondem a números reais.",
     "options": [
       "arcsen[(n₂²−n₀²)/n₁]",
       "arcsen[(n₁²−n₂²)/n₀]",
@@ -7429,11 +7429,11 @@ export const importedQuestions: Question[] = [
     "title": "Projétil e corpo em pista circular",
     "text": "Conforme a figura, um corpo, cuja velocidade é nula no ponto A da superfície circular de raio R, é atingido por um projétil que se move verticalmente para cima e fica alojado no corpo. Ambos passam a deslizar sem atrito na superfície circular, perdendo o contato com a superfície no ponto B. A seguir, passam a descrever uma trajetória no ar até atingirem o ponto C, indicado na figura. Diante do exposto, a velocidade do projétil é dada por uma das expressões abaixo. Dados: massa do projétil m; massa do corpo 9m; aceleração da gravidade g.",
     "options": [
-      "10√(5Rg/2)",
-      "10√(3Rg/2)",
-      "10√(5Rg/3)",
-      "10√(3Rg/5)",
-      "10√(2Rg/3)"
+      "$10\\sqrt{\\frac{5Rg}{2}}$",
+      "$10\\sqrt{\\frac{3Rg}{2}}$",
+      "$10\\sqrt{\\frac{5Rg}{3}}$",
+      "$10\\sqrt{\\frac{3Rg}{5}}$",
+      "$10\\sqrt{\\frac{2Rg}{3}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -7487,10 +7487,10 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Equilíbrio com polias e empuxo",
-    "text": "Como mostra a figura, dois corpos de massa m e volume V estão em equilíbrio estático. Admita que μ é a massa específica do líquido, que não existe atrito entre o corpo e o plano inclinado e que as extremidades dos fios estão ligadas a polias, sendo que duas delas são solidárias, com raios menor e maior r e R, respectivamente. A razão R/r para que o sistema esteja em equilíbrio é:",
+    "text": "Como mostra a figura, dois corpos de massa m e volume V estão em equilíbrio estático. Admita que $\\mu$ é a massa específica do líquido, que não existe atrito entre o corpo e o plano inclinado e que as extremidades dos fios estão ligadas a polias, sendo que duas delas são solidárias, com raios menor e maior r e R, respectivamente. A razão R/r para que o sistema esteja em equilíbrio é:",
     "options": [
-      "m sen(α+β)/(m−μV)",
-      "m cos(α+β)/(m−μV)",
+      "$m \\operatorname{sen}\\frac{\\alpha +\\beta}{m-\\mu V}$",
+      "$m \\cos\\frac{\\alpha +\\beta}{m-\\mu V}$",
       "[senα/cosβ]·(1−μV/m)⁻¹",
       "[cosα/senβ]·(1−μV/m)⁻¹",
       "cos(α+β)·(1−μV/m)"
@@ -7577,7 +7577,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Tempo de propagação em corda pendurada",
-    "text": "Considere uma corda pendurada no teto de uma sala. O intervalo de tempo para um pulso ondulatório percorrer toda a corda é dado por uma das expressões abaixo. Dados: comprimento da corda L; densidade linear da corda μ; aceleração da gravidade g.",
+    "text": "Considere uma corda pendurada no teto de uma sala. O intervalo de tempo para um pulso ondulatório percorrer toda a corda é dado por uma das expressões abaixo. Dados: comprimento da corda L; densidade linear da corda $\\mu$; aceleração da gravidade g.",
     "options": [
       "√[L/(2g)]",
       "2√(2L/g)",
@@ -7637,13 +7637,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Capacitor carregado por rede resistiva",
-    "text": "A figura mostra um circuito formado por quatro resistores e duas baterias. Sabendo que a diferença de potencial entre os terminais do resistor de 1 Ω é zero, o valor da tensão U, em volts, é:",
+    "text": "A figura mostra um circuito formado por quatro resistores e duas baterias. Sabendo que a diferença de potencial entre os terminais do resistor de 1 $\\Omega$ é zero, o valor da tensão U, em volts, é:",
     "options": [
-      "154/15",
-      "30/4",
-      "70/9",
+      "$\\frac{154}{15}$",
+      "$\\frac{30}{4}$",
+      "$\\frac{70}{9}$",
       "10",
-      "154/30"
+      "$\\frac{154}{30}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -7699,11 +7699,11 @@ export const importedQuestions: Question[] = [
     "title": "Repulsão mínima entre cargas aceleradas",
     "text": "Duas partículas A e B, carregadas eletricamente com os mesmos valores de cargas positivas, partem da origem em velocidade nula no instante t = 0 e têm suas componentes de aceleração em relação aos eixos X e Y regidas pelas equações temporais: partícula A, aₓ(t) = cos(t) e aᵧ(t) = sen(t); partícula B, aₓ(t) = −cos(t) e aᵧ(t) = sen(t) − cos(t). O instante tₘᵢₙ, com 0 ≤ tₘᵢₙ < 2π, em que a força de repulsão entre as cargas é mínima é:",
     "options": [
-      "3π/2",
-      "π/4",
-      "π/2",
-      "3π/4",
-      "π"
+      "$3\\pi /2$",
+      "$\\pi /4$",
+      "$\\pi /2$",
+      "$3\\pi /4$",
+      "$\\pi$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -7727,13 +7727,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de cubos sobre alavanca",
-    "text": "O sistema mostrado na figura encontra-se em equilíbrio estático, sendo composto por seis cubos idênticos, cada um com massa específica μ uniformemente distribuída e aresta a, apoiados em uma alavanca composta por uma barra rígida de massa desprezível. O comprimento L da barra para que o sistema esteja em equilíbrio é:",
+    "text": "O sistema mostrado na figura encontra-se em equilíbrio estático, sendo composto por seis cubos idênticos, cada um com massa específica $\\mu$ uniformemente distribuída e aresta a, apoiados em uma alavanca composta por uma barra rígida de massa desprezível. O comprimento L da barra para que o sistema esteja em equilíbrio é:",
     "options": [
-      "9a/4",
-      "13a/4",
-      "7a/2",
-      "15a/4",
-      "17a/4"
+      "$\\frac{9a}{4}$",
+      "$\\frac{13a}{4}$",
+      "$\\frac{7a}{2}$",
+      "$\\frac{15a}{4}$",
+      "$\\frac{17a}{4}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -7757,7 +7757,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Cubos em superfície inclinada girante",
-    "text": "O sistema mostrado na figura gira em torno de um eixo central em velocidade angular constante ω. Dois cubos idênticos, de massa uniformemente distribuída, estão dispostos simetricamente a uma distância r do centro ao eixo, apoiados em superfícies inclinadas de ângulo θ. Admitindo que não existe movimento relativo dos cubos em relação às superfícies, a menor velocidade angular ω para que o sistema se mantenha nessas condições é dada por uma das expressões abaixo. Dados: aceleração da gravidade g; massa de cada cubo m; aresta de cada cubo a; coeficiente de atrito μ.",
+    "text": "O sistema mostrado na figura gira em torno de um eixo central em velocidade angular constante $\\omega$. Dois cubos idênticos, de massa uniformemente distribuída, estão dispostos simetricamente a uma distância r do centro ao eixo, apoiados em superfícies inclinadas de ângulo $\\theta$. Admitindo que não existe movimento relativo dos cubos em relação às superfícies, a menor velocidade angular $\\omega$ para que o sistema se mantenha nessas condições é dada por uma das expressões abaixo. Dados: aceleração da gravidade g; massa de cada cubo m; aresta de cada cubo a; coeficiente de atrito $\\mu$.",
     "options": [
       "√{(g/r)[μ cosθ/(senθ+μ cosθ)]}",
       "√{(g/r)[μ cosθ/(cosθ+μ senθ)]}",
@@ -7817,13 +7817,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Divisão de corrente entre geradores",
-    "text": "A figura mostra dois geradores de corrente contínua, G₁ e G₂, que possuem resistências internas R₁ e R₂ e a mesma tensão induzida E. Os geradores estão conectados a uma resistência R por meio de uma chave S. A resistência R₁ é um cilindro não condutor que possui um êmbolo condutor em sua parte superior e que se encontra, inicialmente, totalmente preenchido por um líquido condutor. O êmbolo desce junto com o nível do líquido, mantendo a continuidade do circuito. No instante em que a chave S é fechada, o líquido começa a escoar pelo registro cuja vazão volumétrica é Q. O instante t no qual G₁ fornece 40% da corrente demandada pela carga é: Dados: antes do fechamento da chave, R₁ = 4R₂; resistividade do líquido ρ; área da base do cilindro A.",
+    "text": "A figura mostra dois geradores de corrente contínua, $G_{1}$ e $G_{2}$, que possuem resistências internas $R_{1}$ e $R_{2}$ e a mesma tensão induzida E. Os geradores estão conectados a uma resistência R por meio de uma chave S. A resistência $R_{1}$ é um cilindro não condutor que possui um êmbolo condutor em sua parte superior e que se encontra, inicialmente, totalmente preenchido por um líquido condutor. O êmbolo desce junto com o nível do líquido, mantendo a continuidade do circuito. No instante em que a chave S é fechada, o líquido começa a escoar pelo registro cuja vazão volumétrica é Q. O instante t no qual $G_{1}$ fornece 40% da corrente demandada pela carga é: Dados: antes do fechamento da chave, $R_{1}$ = 4R₂; resistividade do líquido $\\rho$; área da base do cilindro A.",
     "options": [
-      "0,5 A²R₂/(ρQ)",
-      "1,0 A²R₂/(ρQ)",
-      "1,5 A²R₂/(ρQ)",
-      "2,0 A²R₂/(ρQ)",
-      "2,5 A²R₂/(ρQ)"
+      "$0,5 A^{2}\\frac{R_{2}}{\\rho Q}$",
+      "$1,0 A^{2}\\frac{R_{2}}{\\rho Q}$",
+      "$1,5 A^{2}\\frac{R_{2}}{\\rho Q}$",
+      "$2,0 A^{2}\\frac{R_{2}}{\\rho Q}$",
+      "$2,5 A^{2}\\frac{R_{2}}{\\rho Q}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -7847,13 +7847,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Potência de ondas gravitacionais",
-    "text": "Ondas gravitacionais foram previstas por Einstein em 1916 e diretamente detectadas pela primeira vez em 2015. Sob determinadas condições, um sistema girando com velocidade angular w irradia tais ondas com potência proporcional a Gc^βQ^γw^δ, em que G é a constante de gravitação universal, c é a velocidade da luz e Q tem unidade kg·m². Assinale a opção correta.",
+    "text": "Ondas gravitacionais foram previstas por Einstein em 1916 e diretamente detectadas pela primeira vez em 2015. Sob determinadas condições, um sistema girando com velocidade angular w irradia tais ondas com potência proporcional a Gc^βQ^γw^δ, em que G é a constante de gravitação universal, c é a velocidade da luz e Q tem unidade kg·$m^{2}$. Assinale a opção correta.",
     "options": [
-      "β = -5, γ = 2 e δ = 6",
-      "β = -3/5, γ = 4/3 e δ = 4",
-      "β = -10/3, γ = 5/3 e δ = 5",
-      "β = 0, γ = 1 e δ = 3",
-      "β = -10, γ = 3 e δ = 9"
+      "$\\beta = -5, \\gamma = 2 e \\delta = 6$",
+      "$\\beta = -\\frac{3}{5}, \\gamma = \\frac{4}{3} e \\delta = 4$",
+      "$\\beta = -\\frac{10}{3}, \\gamma = \\frac{5}{3} e \\delta = 5$",
+      "$\\beta = 0, \\gamma = 1 e \\delta = 3$",
+      "$\\beta = -10, \\gamma = 3 e \\delta = 9$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -7877,13 +7877,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de bastão entre pinos",
-    "text": "Um bastão rígido e uniforme, de comprimento L, toca os pinos P e Q fixados numa parede vertical, interdistantes de a, conforme a figura. O coeficiente de atrito entre cada pino e o bastão é µ, e o ângulo deste com a horizontal é α. Assinale a condição em que se torna possível o equilíbrio estático do bastão.",
+    "text": "Um bastão rígido e uniforme, de comprimento L, toca os pinos P e Q fixados numa parede vertical, interdistantes de a, conforme a figura. O coeficiente de atrito entre cada pino e o bastão é $\\mu$, e o ângulo deste com a horizontal é $\\alpha$. Assinale a condição em que se torna possível o equilíbrio estático do bastão.",
     "options": [
-      "L ≥ a(1 + tan α/µ)",
-      "L ≥ a(-1 + tan α/µ)",
-      "L ≥ a(1 + tan α/(2µ))",
-      "L ≥ a(-1 + tan α/(2µ))",
-      "L ≥ a(1 + tan α/µ)/2"
+      "$L \\ge a(1 + \\tan \\alpha /\\mu)$",
+      "$L \\ge a(-1 + \\tan \\alpha /\\mu)$",
+      "$L \\ge a(1 + \\tan \\alpha /(2\\mu))$",
+      "$L \\ge a(-1 + \\tan \\alpha /(2\\mu))$",
+      "$L \\ge a\\frac{1 + \\tan \\alpha /\\mu}{2}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -7907,13 +7907,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Bloco deslizando em vagão acelerado",
-    "text": "Na figura, o vagão move-se a partir do repouso sob a ação de uma aceleração a constante. Em decorrência, desliza para trás o pequeno bloco apoiado em seu piso de coeficiente de atrito µ. No instante em que o bloco percorrer a distância L, a velocidade do bloco, em relação a um referencial externo, será igual a",
+    "text": "Na figura, o vagão move-se a partir do repouso sob a ação de uma aceleração a constante. Em decorrência, desliza para trás o pequeno bloco apoiado em seu piso de coeficiente de atrito $\\mu$. No instante em que o bloco percorrer a distância L, a velocidade do bloco, em relação a um referencial externo, será igual a",
     "options": [
-      "g√L/√(a - µg)",
-      "g√L/√(a + µg)",
-      "µg√L/√(a - µg)",
-      "µg√(2L)/√(a - µg)",
-      "µg√(2L)/√(a + µg)"
+      "$g√L/\\sqrt{a - \\mu g}$",
+      "$g√L/\\sqrt{a + \\mu g}$",
+      "$\\mu g√L/\\sqrt{a - \\mu g}$",
+      "$\\mu g\\sqrt{2L}/\\sqrt{a - \\mu g}$",
+      "$\\mu g\\sqrt{2L}/\\sqrt{a + \\mu g}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -7997,13 +7997,13 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Pêndulo com tubo que perde água",
-    "text": "Na figura, um tubo fino e muito leve, de área de seção reta S e comprimento a, encontra-se inicialmente cheio de água de massa M e massa específica ρ. Graças a uma haste fina e de peso desprezível, o conjunto forma um pêndulo simples de comprimento L medido entre o ponto de suspensão e o centro de massa inicial da água. Posto a oscilar, no instante inicial começa a pingar água pela base do tubo a uma taxa constante r = -∆M/∆t. Assinale a expressão da variação temporal do período do pêndulo.",
+    "text": "Na figura, um tubo fino e muito leve, de área de seção reta S e comprimento a, encontra-se inicialmente cheio de água de massa M e massa específica $\\rho$. Graças a uma haste fina e de peso desprezível, o conjunto forma um pêndulo simples de comprimento L medido entre o ponto de suspensão e o centro de massa inicial da água. Posto a oscilar, no instante inicial começa a pingar água pela base do tubo a uma taxa constante r = -∆M/∆t. Assinale a expressão da variação temporal do período do pêndulo.",
     "options": [
-      "2π√L/√g",
-      "2π√(ρLS - rt)/√(ρSg)",
-      "2π√(ρLS + rt)/√(ρSg)",
-      "2π√(2ρLS - rt)/√(2ρSg)",
-      "2π√(2ρLS + rt)/√(2ρSg)"
+      "$2\\pi √L/√g$",
+      "$2\\pi \\sqrt{\\rho LS - rt}/\\sqrt{\\rho Sg}$",
+      "$2\\pi \\sqrt{\\rho LS + rt}/\\sqrt{\\rho Sg}$",
+      "$2\\pi \\sqrt{2\\rho LS - rt}/\\sqrt{2\\rho Sg}$",
+      "$2\\pi \\sqrt{2\\rho LS + rt}/\\sqrt{2\\rho Sg}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -8029,11 +8029,11 @@ export const importedQuestions: Question[] = [
     "title": "Haste apoiada em pêndulo",
     "text": "Na figura, a extremidade de uma haste delgada livre, de massa m uniformemente distribuída, apoia-se sem atrito sobre a massa M do pêndulo simples. Considerando o atrito entre a haste e o piso, assinale a razão M/m para que o conjunto permaneça em equilíbrio estático.",
     "options": [
-      "tan φ/(2 tan θ)",
-      "(1 - tan φ)/(4 sen θ cos φ)",
-      "(sen 2φ cot θ - 2 sen²θ)/4",
-      "(sen φ cot θ - 2 sen²2θ)/4",
-      "(sen 2φ cot θ - sen²θ)/4"
+      "$\\tan \\phi /(2 \\tan \\theta)$",
+      "$\\frac{1 - \\tan \\phi}{4 \\operatorname{sen} \\theta \\cos \\phi}$",
+      "(sen 2φ cot $\\theta$ - 2 $\\operatorname{sen}^{2}$θ)/4",
+      "(sen $\\phi$ cot $\\theta$ - 2 $\\operatorname{sen}^{2}$2θ)/4",
+      "(sen 2φ cot $\\theta$ - $\\operatorname{sen}^{2}$θ)/4"
     ],
     "answer": null,
     "answerLabel": null,
@@ -8057,7 +8057,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Cargas produzidas por pulso de laser",
-    "text": "Em um experimento no vácuo, um pulso intenso de laser incide na superfície de um alvo sólido, gerando uma nuvem de cargas positivas, elétrons e átomos neutros. Uma placa metálica, ligada ao terra por um resistor R de 50 Ω, é colocada a 10 cm do alvo e intercepta parte da nuvem, sendo observado no osciloscópio o gráfico da variação temporal da tensão sobre o resistor. Considere as afirmativas: I. A área M no gráfico é proporcional à carga coletada de elétrons, e a área N é proporcional à de cargas positivas. II. A carga total de elétrons coletados é aproximadamente igual, em módulo, à carga total de cargas positivas coletadas, e mede aproximadamente 1 nC. III. Em qualquer instante a densidade de cargas positivas que atinge a placa é igual à de elétrons. Está(ão) correta(s) apenas",
+    "text": "Em um experimento no vácuo, um pulso intenso de laser incide na superfície de um alvo sólido, gerando uma nuvem de cargas positivas, elétrons e átomos neutros. Uma placa metálica, ligada ao terra por um resistor R de 50 $\\Omega$, é colocada a 10 cm do alvo e intercepta parte da nuvem, sendo observado no osciloscópio o gráfico da variação temporal da tensão sobre o resistor. Considere as afirmativas: I. A área M no gráfico é proporcional à carga coletada de elétrons, e a área N é proporcional à de cargas positivas. II. A carga total de elétrons coletados é aproximadamente igual, em módulo, à carga total de cargas positivas coletadas, e mede aproximadamente 1 nC. III. Em qualquer instante a densidade de cargas positivas que atinge a placa é igual à de elétrons. Está(ão) correta(s) apenas",
     "options": [
       "I.",
       "II.",
@@ -8117,7 +8117,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Difração por fenda variável",
-    "text": "A figura mostra dois anteparos opacos à radiação, sendo um com fenda de tamanho variável d, com centro na posição x = 0, e o outro com dois fotodetectores de intensidade da radiação, tal que F1 se situa em x = 0 e F2, em x = L > 4d. No sistema incide radiação eletromagnética de comprimento de onda λ constante. Num primeiro experimento, a relação entre d e λ é tal que d λ, e são feitas as ≫ seguintes afirmativas: I. Só F1 detecta radiação. II. F1 e F2 detectam radiação. III. F1 não detecta e F2 detecta radiação. Num segundo experimento, d é reduzido até à ordem do comprimento de λ e, neste caso, são feitas estas afirmativas: IV. F2 detecta radiação de menor intensidade que a detectada em F1. V. Só F1 detecta radiação. VI. Só F2 detecta radiação. Assinale as afirmativas possíveis para a detecção da radiação em ambos os experimentos.",
+    "text": "A figura mostra dois anteparos opacos à radiação, sendo um com fenda de tamanho variável d, com centro na posição x = 0, e o outro com dois fotodetectores de intensidade da radiação, tal que F1 se situa em x = 0 e F2, em x = L > 4d. No sistema incide radiação eletromagnética de comprimento de onda $\\lambda$ constante. Num primeiro experimento, a relação entre d e $\\lambda$ é tal que d $\\lambda$, e são feitas as ≫ seguintes afirmativas: I. Só F1 detecta radiação. II. F1 e F2 detectam radiação. III. F1 não detecta e F2 detecta radiação. Num segundo experimento, d é reduzido até à ordem do comprimento de $\\lambda$ e, neste caso, são feitas estas afirmativas: IV. F2 detecta radiação de menor intensidade que a detectada em F1. V. Só F1 detecta radiação. VI. Só F2 detecta radiação. Assinale as afirmativas possíveis para a detecção da radiação em ambos os experimentos.",
     "options": [
       "I, II e IV",
       "I, IV e V",
@@ -8147,12 +8147,12 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Sequência vertical de molas",
-    "text": "Um sistema é constituído por uma sequência vertical de N molas ideais interligadas, de mesmo comprimento natural ℓ e constante elástica k, cada qual acoplada a uma partícula de massa m. Sendo o sistema suspenso a partir da mola 1 e estando em equilíbrio estático, pode-se afirmar que o comprimento da",
+    "text": "Um sistema é constituído por uma sequência vertical de N molas ideais interligadas, de mesmo comprimento natural $\\ell$ e constante elástica k, cada qual acoplada a uma partícula de massa m. Sendo o sistema suspenso a partir da mola 1 e estando em equilíbrio estático, pode-se afirmar que o comprimento da",
     "options": [
-      "mola 1: ℓ + (N - 1)mg/k",
-      "mola 2: ℓ + Nmg/k",
-      "mola 3: ℓ + (N - 2)mg/k",
-      "mola N - 1: ℓ + mg/k",
+      "mola 1: $\\ell$ + (N - 1)mg/k",
+      "mola 2: $\\ell$ + Nmg/k",
+      "mola 3: $\\ell$ + (N - 2)mg/k",
+      "mola N - 1: $\\ell$ + mg/k",
       "mola N: ℓ"
     ],
     "answer": 2,
@@ -8209,11 +8209,11 @@ export const importedQuestions: Question[] = [
     "title": "Carga em campos gravitacional e magnético",
     "text": "Uma carga q de massa m é solta do repouso num campo gravitacional g onde também atua um campo de indução magnética uniforme de intensidade B na horizontal. Assinale a opção que fornece a altura percorrida pela massa desde o repouso até o ponto mais baixo de sua trajetória, onde ela fica sujeita a uma aceleração igual e oposta à que tinha no início.",
     "options": [
-      "g(m/(qB))²",
-      "g(qB/m)²",
-      "2g(m/(qB))²",
-      "2g(qB/m)²",
-      "g(m/(qB))²/2"
+      "$g(\\frac{m}{qB})^{2}$",
+      "$g(\\frac{qB}{m})^{2}$",
+      "$2g(\\frac{m}{qB})^{2}$",
+      "$2g(\\frac{qB}{m})^{2}$",
+      "$g\\frac{(\\frac{m}{qB})^{2}}{2}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -8273,7 +8273,7 @@ export const importedQuestions: Question[] = [
       "Da esquerda para a direita as linhas correspondem a comprimentos de onda do violeta ao vermelho.",
       "O espaçamento entre as linhas adjacentes decresce para um limite próximo ao infravermelho.",
       "As linhas do espectro encontrado são explicadas pelo modelo de Rutherford.",
-      "Balmer obteve em 1885 a fórmula λ = R(1/2² - 1/n²), com n = 3, 4, ... e R a constante de Rydberg."
+      "Balmer obteve em 1885 a fórmula $\\lambda$ = R(1/$2^{2}$ - 1/$n^{2}$), com n = 3, 4, ... e R a constante de Rydberg."
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -8299,11 +8299,11 @@ export const importedQuestions: Question[] = [
     "title": "Densidade de planeta por período orbital",
     "text": "Com os motores desligados, uma nave executa uma trajetória circular com período de 5 400 s próxima à superfície do planeta em que orbita. Assinale a massa específica média desse planeta.",
     "options": [
-      "1,0 g/cm³",
-      "1,8 g/cm³",
-      "2,4 g/cm³",
-      "4,8 g/cm³",
-      "20,0 g/cm³"
+      "$1,0 \\frac{g}{cm^{3}}$",
+      "$1,8 \\frac{g}{cm^{3}}$",
+      "$2,4 \\frac{g}{cm^{3}}$",
+      "$4,8 \\frac{g}{cm^{3}}$",
+      "$20,0 \\frac{g}{cm^{3}}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -8327,7 +8327,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Interferência de duas fontes sonoras",
-    "text": "Um emissor E1 de ondas sonoras situa-se na origem de um sistema de coordenadas e um emissor E2, num ponto do seu eixo y, emitindo ambos o mesmo sinal de áudio senoidal de comprimento de onda λ, na frequência de 34 kHz. Mediante um receptor R situado num ponto do eixo x a 40 cm de E1, observa-se a interferência construtiva resultante da superposição das ondas produzidas por E1 e E2. É igual a λ a diferença entre as respectivas distâncias de E2 e E1 até R. Variando a posição de E2 ao longo de y, essa diferença chega a 10λ. As distâncias (em centímetros) entre E1 e E2 nos dois casos são",
+    "text": "Um emissor E1 de ondas sonoras situa-se na origem de um sistema de coordenadas e um emissor E2, num ponto do seu eixo y, emitindo ambos o mesmo sinal de áudio senoidal de comprimento de onda $\\lambda$, na frequência de 34 kHz. Mediante um receptor R situado num ponto do eixo x a 40 cm de E1, observa-se a interferência construtiva resultante da superposição das ondas produzidas por E1 e E2. É igual a $\\lambda$ a diferença entre as respectivas distâncias de E2 e E1 até R. Variando a posição de E2 ao longo de y, essa diferença chega a 10λ. As distâncias (em centímetros) entre E1 e E2 nos dois casos são",
     "options": [
       "9 e 30.",
       "1 e 10.",
@@ -8387,7 +8387,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Duas fotografias de uma onda",
-    "text": "Uma onda harmônica propaga-se para a direita com velocidade constante em uma corda de densidade linear µ = 0,4 g/cm. A figura mostra duas fotos da corda, uma num instante t = 0 s e a outra no instante t = 0,5 s. Considere as seguintes afirmativas: I. A velocidade mínima do ponto P da corda é de 3 m/s. II. O ponto P realiza um movimento oscilatório com período de 0,4 s. III. A corda está submetida a uma tensão de 0,36 N. Assinale a(s) afirmativa(s) possível(possíveis) para o movimento da onda na corda",
+    "text": "Uma onda harmônica propaga-se para a direita com velocidade constante em uma corda de densidade linear $\\mu$ = 0,4 g/cm. A figura mostra duas fotos da corda, uma num instante t = 0 s e a outra no instante t = 0,5 s. Considere as seguintes afirmativas: I. A velocidade mínima do ponto P da corda é de 3 m/s. II. O ponto P realiza um movimento oscilatório com período de 0,4 s. III. A corda está submetida a uma tensão de 0,36 N. Assinale a(s) afirmativa(s) possível(possíveis) para o movimento da onda na corda",
     "options": [
       "I",
       "II",
@@ -8417,10 +8417,10 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Torque de moinho movido por jato",
-    "text": "Água de um reservatório é usada para girar um moinho de raio R com velocidade angular w constante graças ao jato que flui do orifício de área S situado a uma profundidade h do seu nível. Com o jato incidindo perpendicularmente em cada pá, com choque totalmente inelástico, calcule o torque das forças de atrito no eixo do moinho, sendo ρ e g, respectivamente, a massa específica da água e a aceleração da gravidade.",
+    "text": "Água de um reservatório é usada para girar um moinho de raio R com velocidade angular w constante graças ao jato que flui do orifício de área S situado a uma profundidade h do seu nível. Com o jato incidindo perpendicularmente em cada pá, com choque totalmente inelástico, calcule o torque das forças de atrito no eixo do moinho, sendo $\\rho$ e g, respectivamente, a massa específica da água e a aceleração da gravidade.",
     "options": [
       "2ρghRS",
-      "ρR²Sw√(2gh)",
+      "$\\rho R^{2}Sw\\sqrt{2gh}$",
       "2ρghRS[1 - √(2gh)/(wR)]",
       "2ρghRS[1 - wR/√(2gh)]",
       "ρR²Sw√(2gh)[1 - wR/√(2gh)]"
@@ -8449,10 +8449,10 @@ export const importedQuestions: Question[] = [
     "title": "Taxas de evaporação e umidade relativa",
     "text": "Um meteorologista mediu por duas vezes em um mesmo dia a umidade relativa do ar e a temperatura do ar quando estava em um pequeno barco a remo no meio de um grande lago. Os dados encontram-se apresentados na tabela a seguir: Medida Período do dia Umidade relativa Temperatura do ar 1 Manhã 40% 300 K 2 Tarde 70% 300 K Diante do exposto, a razão entre as taxas de evaporação de água do lago calculadas na primeira e na segunda medida de umidade relativa do ar é:",
     "options": [
-      "16/13",
-      "17/14",
+      "$\\frac{16}{13}$",
+      "$\\frac{17}{14}$",
       "2",
-      "7/4",
+      "$\\frac{7}{4}$",
       "4"
     ],
     "answer": 2,
@@ -8477,7 +8477,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Aquecimento isocórico de gás monoatômico",
-    "text": "Um gás ideal e monoatômico contido em uma garrafa fechada com 0,1 m³ está inicialmente a 300 K e a 100 kPa. Em seguida, esse gás é aquecido, atingindo 600 K. Nessas condições, o calor fornecido ao gás, em kJ, foi:",
+    "text": "Um gás ideal e monoatômico contido em uma garrafa fechada com 0,1 $m^{3}$ está inicialmente a 300 K e a 100 kPa. Em seguida, esse gás é aquecido, atingindo 600 K. Nessas condições, o calor fornecido ao gás, em kJ, foi:",
     "options": [
       "5",
       "10",
@@ -8507,13 +8507,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Força elétrica ortogonal à trajetória",
-    "text": "Uma partícula A, de carga positiva +Q, está presa a um veículo em movimento, cujas coordenadas de posição Xₐ e Yₐ, em metros, são descritas em função do tempo t, em segundos, por Xₐ(t) = 3√2·t + 2√2 e Yₐ(t) = t² + t − 11. A força elétrica provocada pela interação entre a partícula A e uma partícula B, de mesma carga, fixada no ponto de coordenadas (Xᵇ, Yᵇ) = (0,1), será ortogonal à trajetória do veículo quando o instante t > 0 for igual a:",
+    "text": "Uma partícula A, de carga positiva +Q, está presa a um veículo em movimento, cujas coordenadas de posição Xₐ e Yₐ, em metros, são descritas em função do tempo t, em segundos, por Xₐ(t) = 3$\\sqrt{2}$·t + 2$\\sqrt{2}$ e Yₐ(t) = $t^{2}$ + t − 11. A força elétrica provocada pela interação entre a partícula A e uma partícula B, de mesma carga, fixada no ponto de coordenadas (Xᵇ, Yᵇ) = (0,1), será ortogonal à trajetória do veículo quando o instante t > 0 for igual a:",
     "options": [
       "1",
-      "1/2",
-      "3/4",
-      "5/8",
-      "1/8"
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{1}{8}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -8597,7 +8597,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de estrutura articulada",
-    "text": "A figura apresenta uma estrutura em equilíbrio, formada por uma barra horizontal CE e duas barras verticais AC e BD. Todas as barras são uniformes e homogêneas. As barras AC e BD têm peso desprezível, enquanto a barra CE tem densidade linear de massa μ. Na extremidade da barra CE há uma carga concentrada vertical, de cima para baixo, de 1,8 kN. Para que a força de tração na barra BD seja 8,1 kN, a densidade linear μ da barra CE, em kg/m, e o módulo da força na barra AC, em kN, devem ser, respectivamente, considerando g = 10 m/s²:",
+    "text": "A figura apresenta uma estrutura em equilíbrio, formada por uma barra horizontal CE e duas barras verticais AC e BD. Todas as barras são uniformes e homogêneas. As barras AC e BD têm peso desprezível, enquanto a barra CE tem densidade linear de massa $\\mu$. Na extremidade da barra CE há uma carga concentrada vertical, de cima para baixo, de 1,8 kN. Para que a força de tração na barra BD seja 8,1 kN, a densidade linear $\\mu$ da barra CE, em kg/m, e o módulo da força na barra AC, em kN, devem ser, respectivamente, considerando g = 10 m/$s^{2}$:",
     "options": [
       "40 e 3,6",
       "40 e 4,5",
@@ -8627,13 +8627,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Vasos comunicantes e bloco em plano inclinado",
-    "text": "A figura apresenta um bloco preso a um cabo inextensível e apoiado em um plano inclinado. O cabo passa por uma roldana de dimensões desprezíveis e sua outra extremidade está presa à estrutura de um sistema de vasos comunicantes. Os vasos estão preenchidos com um líquido e fechados por dois pistões de massas desprezíveis, equilibrados à mesma altura. O sistema é montado de forma que a força de tração no cabo seja paralela ao plano inclinado e não haja esforço de flexão na haste que prende a roldana. Dados: aceleração da gravidade g; massa do corpo m; inclinação do plano θ; áreas dos pistões A₁ e A₂. A expressão da força F que mantém o sistema em equilíbrio é:",
+    "text": "A figura apresenta um bloco preso a um cabo inextensível e apoiado em um plano inclinado. O cabo passa por uma roldana de dimensões desprezíveis e sua outra extremidade está presa à estrutura de um sistema de vasos comunicantes. Os vasos estão preenchidos com um líquido e fechados por dois pistões de massas desprezíveis, equilibrados à mesma altura. O sistema é montado de forma que a força de tração no cabo seja paralela ao plano inclinado e não haja esforço de flexão na haste que prende a roldana. Dados: aceleração da gravidade g; massa do corpo m; inclinação do plano $\\theta$; áreas dos pistões $A_{1}$ e $A_{2}$. A expressão da força F que mantém o sistema em equilíbrio é:",
     "options": [
-      "(A₁/A₂)mg sen²θ",
-      "(A₁/A₂)mg cos²θ",
-      "2(A₁/A₂)mg sen²θ",
-      "2(A₁/A₂)mg cos²θ",
-      "(A₁/A₂)mg sen(2θ)"
+      "$(\\frac{A_{1}}{A_{2}})mg \\operatorname{sen}^{2}\\theta$",
+      "$(\\frac{A_{1}}{A_{2}})mg \\cos^{2}\\theta$",
+      "$2(\\frac{A_{1}}{A_{2}})mg \\operatorname{sen}^{2}\\theta$",
+      "$2(\\frac{A_{1}}{A_{2}})mg \\cos^{2}\\theta$",
+      "$(\\frac{A_{1}}{A_{2}})mg \\operatorname{sen}(2\\theta)$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -8687,13 +8687,13 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Reflexão e transmissão em corda mista",
-    "text": "Uma corda mista sobre o eixo horizontal tem uma densidade linear para a coordenada x < 0 e outra para x ≥ 0. Uma onda harmônica, dada por A sen(ωt − k₁x), onde t é o instante de tempo, propaga-se na região x < 0 e é parcialmente refletida e parcialmente transmitida em x = 0. A onda refletida e a transmitida são dadas por B sen(ωt + k₁x) e C sen(ωt − k₂x), respectivamente, onde ω, k₁ e k₂ são constantes. A razão entre as amplitudes da onda refletida e da incidente, |B/A|, é igual a uma das expressões abaixo. Observação: considere sen(ax)/x = a para |x| próximo de zero.",
+    "text": "Uma corda mista sobre o eixo horizontal tem uma densidade linear para a coordenada x < 0 e outra para x ≥ 0. Uma onda harmônica, dada por A sen(ωt − $k_{1}$x), onde t é o instante de tempo, propaga-se na região x < 0 e é parcialmente refletida e parcialmente transmitida em x = 0. A onda refletida e a transmitida são dadas por B sen(ωt + $k_{1}$x) e C sen(ωt − $k_{2}$x), respectivamente, onde $\\omega$, $k_{1}$ e $k_{2}$ são constantes. A razão entre as amplitudes da onda refletida e da incidente, |B/A|, é igual a uma das expressões abaixo. Observação: considere sen(ax)/x = a para |x| próximo de zero.",
     "options": [
-      "|(k₁−k₂)/(k₁+2k₂)|",
-      "|(k₁−k₂)/(2k₁+k₂)|",
-      "|(k₁−k₂)/k₁|",
-      "|(k₁−k₂)/k₂|",
-      "|(k₁−k₂)/(k₁+k₂)|"
+      "$|\\frac{k_{1}-k_{2}}{k_{1}+2k_{2}}|$",
+      "$|\\frac{k_{1}-k_{2}}{2k_{1}+k_{2}}|$",
+      "$|\\frac{k_{1}-k_{2}}{k_{1}}|$",
+      "$|\\frac{k_{1}-k_{2}}{k_{2}}|$",
+      "$|\\frac{k_{1}-k_{2}}{k_{1}+k_{2}}|$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -8717,13 +8717,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Inclinação de placa fotovoltaica",
-    "text": "A figura apresenta uma placa fotovoltaica em forma de hexágono sustentada por uma estrutura em forma de cubo, que pode girar em torno do eixo de rotação assinalado. A placa tem capacidade máxima de 100 W e tensão de saída constante de 10 V. A potência máxima é atingida quando a radiação solar incide perpendicularmente na placa. Sabe-se que a radiação incide perpendicularmente à aresta AB e ao eixo de rotação (θ = 0 na figura). A maior inclinação θ que a estrutura cúbica pode sofrer, diminuindo a potência fornecida pela placa e ainda permitindo que ela alimente um resistor de 2,5 Ω, é:",
+    "text": "A figura apresenta uma placa fotovoltaica em forma de hexágono sustentada por uma estrutura em forma de cubo, que pode girar em torno do eixo de rotação assinalado. A placa tem capacidade máxima de 100 W e tensão de saída constante de 10 V. A potência máxima é atingida quando a radiação solar incide perpendicularmente na placa. Sabe-se que a radiação incide perpendicularmente à aresta AB e ao eixo de rotação ($\\theta$ = 0 na figura). A maior inclinação $\\theta$ que a estrutura cúbica pode sofrer, diminuindo a potência fornecida pela placa e ainda permitindo que ela alimente um resistor de 2,5 $\\Omega$, é:",
     "options": [
-      "arcsen(0,4) − arcsen(√3/2)",
-      "arccos(0,4) − arccos(√3/2)",
-      "arccos(0,4) − arccos(√3/3)",
-      "arccos(0,4) − arcsen(√3/3)",
-      "arcsen(0,4) − arccos(√3/3)"
+      "$\\operatorname{arcsen}(0,4) - \\operatorname{arcsen}(\\sqrt{3}/2)$",
+      "$\\arccos(0,4) - \\arccos(\\sqrt{3}/2)$",
+      "$\\arccos(0,4) - \\arccos(\\sqrt{3}/3)$",
+      "$\\arccos(0,4) - \\operatorname{arcsen}(\\sqrt{3}/3)$",
+      "$\\operatorname{arcsen}(0,4) - \\arccos(\\sqrt{3}/3)$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -8747,13 +8747,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Potência em arranjo modular de resistores",
-    "text": "A figura apresenta um arranjo de resistores composto por N módulos formados por resistores iguais a R. Esses módulos possuem os nós A, B e C, sendo que todos os nós A são conectados entre si por condutores ideais, o mesmo acontecendo com os nós B. No primeiro módulo, existem duas baterias com ddp iguais a U. A relação numérica U²/R para que a potência total dissipada pelo arranjo seja igual a N watts é:",
+    "text": "A figura apresenta um arranjo de resistores composto por N módulos formados por resistores iguais a R. Esses módulos possuem os nós A, B e C, sendo que todos os nós A são conectados entre si por condutores ideais, o mesmo acontecendo com os nós B. No primeiro módulo, existem duas baterias com ddp iguais a U. A relação numérica $U^{2}$/R para que a potência total dissipada pelo arranjo seja igual a N watts é:",
     "options": [
-      "1/3",
-      "2/3",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
       "1",
-      "4/3",
-      "3/2"
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{2}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -8777,13 +8777,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Desvio de carga em campo magnético",
-    "text": "Uma partícula de carga positiva +Q penetra numa região de comprimento d₁ sujeita a um campo magnético de baixa intensidade e ortogonal ao plano da figura. Em seguida, penetra numa região de comprimento d₂, onde não existe campo magnético. Ao longo das regiões, a partícula percorre a trajetória indicada pela linha tracejada. A distância a, indicada na figura entre a origem e o ponto de passagem da partícula pelo eixo Y, é aproximadamente: Dados: velocidade inicial ortogonal ao eixo Y e de módulo v; campo magnético B; distância entre o fim da região magnetizada e o eixo Y igual a d₂; massa m; d₂ ≫ d₁; deslocamento vertical dentro da região magnetizada ≪ d₁.",
+    "text": "Uma partícula de carga positiva +Q penetra numa região de comprimento $d_{1}$ sujeita a um campo magnético de baixa intensidade e ortogonal ao plano da figura. Em seguida, penetra numa região de comprimento $d_{2}$, onde não existe campo magnético. Ao longo das regiões, a partícula percorre a trajetória indicada pela linha tracejada. A distância a, indicada na figura entre a origem e o ponto de passagem da partícula pelo eixo Y, é aproximadamente: Dados: velocidade inicial ortogonal ao eixo Y e de módulo v; campo magnético B; distância entre o fim da região magnetizada e o eixo Y igual a $d_{2}$; massa m; $d_{2}$ ≫ $d_{1}$; deslocamento vertical dentro da região magnetizada ≪ $d_{1}$.",
     "options": [
-      "d₁d₂QB/(mv)",
-      "d₂²mv/(QBd₁)",
-      "2d₁d₂QB/(mv)",
-      "d₂mv/(2QBd₁)",
-      "d₁d₂QB/(2mv)"
+      "$d_{1}d_{2}\\frac{QB}{mv}$",
+      "$d_{2}$²mv/(QBd₁)",
+      "$2d_{1}d_{2}\\frac{QB}{mv}$",
+      "$d_{2}$mv/(2QBd₁)",
+      "$d_{1}d_{2}\\frac{QB}{2mv}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -8807,7 +8807,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Sombra sob mancha de óleo",
-    "text": "Uma mancha de óleo em forma circular, de raio inicial r₀, flutua em um lago profundo com água cujo índice de refração é n. Considere que a luz que atinge a mancha e a superfície da água seja difusa e que o raio da mancha cresça com aceleração constante a. Partindo do repouso em t = 0, o volume de água abaixo da mancha que não recebe luz, após um intervalo de tempo t, é dado por uma das expressões abaixo.",
+    "text": "Uma mancha de óleo em forma circular, de raio inicial $r_{0}$, flutua em um lago profundo com água cujo índice de refração é n. Considere que a luz que atinge a mancha e a superfície da água seja difusa e que o raio da mancha cresça com aceleração constante a. Partindo do repouso em t = 0, o volume de água abaixo da mancha que não recebe luz, após um intervalo de tempo t, é dado por uma das expressões abaixo.",
     "options": [
       "πr₀[at²/2+r₀]²/{3 tan[arcsen(1/n)]}",
       "π[at²/2+r₀]³/{2 tan[arcsen(1/n)]}",
@@ -8837,7 +8837,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Aceleração angular de projétil em canhão",
-    "text": "Um projétil é lançado obliquamente de um canhão, atingindo alcance de 1000 m no plano horizontal que contém a boca do canhão. No canhão, o projétil parte do repouso executando movimento uniformemente variado dentro do tubo até sair pela boca. Enquanto se desloca no tubo, executa também movimento uniformemente variado de rotação, coaxial ao tubo. Tendo o projétil girado 1 rad durante seu deslocamento dentro do canhão, sua aceleração angular, em rad/s², ao deixar o canhão é: Dados: ângulo do tubo com a horizontal 45°; comprimento do tubo 2 m; aceleração da gravidade g = 10 m/s². Despreze a resistência do ar.",
+    "text": "Um projétil é lançado obliquamente de um canhão, atingindo alcance de 1000 m no plano horizontal que contém a boca do canhão. No canhão, o projétil parte do repouso executando movimento uniformemente variado dentro do tubo até sair pela boca. Enquanto se desloca no tubo, executa também movimento uniformemente variado de rotação, coaxial ao tubo. Tendo o projétil girado 1 rad durante seu deslocamento dentro do canhão, sua aceleração angular, em rad/$s^{2}$, ao deixar o canhão é: Dados: ângulo do tubo com a horizontal 45°; comprimento do tubo 2 m; aceleração da gravidade g = 10 m/$s^{2}$. Despreze a resistência do ar.",
     "options": [
       "12,5",
       "25",
@@ -8867,7 +8867,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Força de feixe de projéteis sobre esfera",
-    "text": "Considere um feixe homogêneo de pequenos projéteis deslocando-se na mesma direção e na mesma velocidade constante até atingir a superfície de uma esfera que está sempre em repouso. A esfera pode ter um ou dois tipos de superfícies: totalmente refletora, com colisão perfeitamente elástica, e/ou totalmente absorvedora, com colisão perfeitamente inelástica. Em uma das superfícies, o ângulo α da figura pertence ao intervalo [0,β], enquanto na outra superfície α pertence ao intervalo (β,π/2]. Para que a força aplicada pelos projéteis sobre a esfera seja máxima, o(s) tipo(s) de superfície(s) é(são):",
+    "text": "Considere um feixe homogêneo de pequenos projéteis deslocando-se na mesma direção e na mesma velocidade constante até atingir a superfície de uma esfera que está sempre em repouso. A esfera pode ter um ou dois tipos de superfícies: totalmente refletora, com colisão perfeitamente elástica, e/ou totalmente absorvedora, com colisão perfeitamente inelástica. Em uma das superfícies, o ângulo $\\alpha$ da figura pertence ao intervalo [0,β], enquanto na outra superfície $\\alpha$ pertence ao intervalo ($\\beta$,π/2]. Para que a força aplicada pelos projéteis sobre a esfera seja máxima, o(s) tipo(s) de superfície(s) é(são):",
     "options": [
       "refletora em [0,π/3] e absorvedora em (π/3,π/2]",
       "refletora em [0,π/4] e absorvedora em (π/4,π/2]",
@@ -8897,13 +8897,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Dimensão da viscosidade",
-    "text": "Considere um corpo esférico de raio r totalmente envolvido por um fluido de viscosidade η com velocidade média v. De acordo com a lei de Stokes, para baixas velocidades, esse corpo sofreraá ação de uma força de arrasto viscoso dada por F = 6πrηv. A dimensão de η é dada por",
+    "text": "Considere um corpo esférico de raio r totalmente envolvido por um fluido de viscosidade $\\eta$ com velocidade média v. De acordo com a lei de Stokes, para baixas velocidades, esse corpo sofreraá ação de uma força de arrasto viscoso dada por F = 6πrηv. A dimensão de $\\eta$ é dada por",
     "options": [
-      "m·s⁻¹",
-      "m·s⁻²",
-      "kg·m·s⁻²",
-      "kg·m·s⁻³",
-      "kg·m⁻¹·s⁻¹"
+      "$m\\cdot s^{-1}$",
+      "$m\\cdot s^{-2}$",
+      "$kg\\cdot m\\cdot s^{-2}$",
+      "$kg\\cdot m\\cdot s^{-3}$",
+      "$kg\\cdot m^{-1}\\cdot s^{-1}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -8927,13 +8927,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Limite de carga em estrutura triangular",
-    "text": "Três barras de peso desprezível, articuladas nos pinos P, Q e R, constituem uma estrutura vertical em forma de triângulo isósceles, com 6,0 m de base e 4,0 m de altura, que sustenta uma massa M suspensa em Q em equilíbrio estático. O pino P também é articulado no apoio fixo, e o pino R apoia-se verticalmente sobre o rolete livre. Sendo 1,5 × 10⁴ N e 5,0 × 10³ N os valores máximos de tração e compressão suportáveis por qualquer barra, o máximo valor possível para M é de",
+    "text": "Três barras de peso desprezível, articuladas nos pinos P, Q e R, constituem uma estrutura vertical em forma de triângulo isósceles, com 6,0 m de base e 4,0 m de altura, que sustenta uma massa M suspensa em Q em equilíbrio estático. O pino P também é articulado no apoio fixo, e o pino R apoia-se verticalmente sobre o rolete livre. Sendo 1,5 × $10^{4}$ N e 5,0 × $10^{3}$ N os valores máximos de tração e compressão suportáveis por qualquer barra, o máximo valor possível para M é de",
     "options": [
-      "3,0 × 10² kg",
-      "4,0 × 10² kg",
-      "8,0 × 10² kg",
-      "2,4 × 10³ kg",
-      "4,0 × 10³ kg"
+      "$3,0 \\times 10^{2} kg$",
+      "$4,0 \\times 10^{2} kg$",
+      "$8,0 \\times 10^{2} kg$",
+      "$2,4 \\times 10^{3} kg$",
+      "$4,0 \\times 10^{3} kg$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -8959,9 +8959,9 @@ export const importedQuestions: Question[] = [
     "title": "Sincronização da onda verde",
     "text": "No sistema de sinalização de trânsito urbano chamado de “onda verde”, há semáforos com dispositivos eletrônicos que indicam a velocidade a ser mantida pelo motorista para alcançar o próximo sinal ainda aberto. Considere que de início o painel indique uma velocidade de 45 km/h. Alguns segundos depois ela passa para 50 km/h e, finalmente, para 60 km/h. Sabendo que a indicação de 50 km/h no painel demora 8,0 s antes de mudar para 60 km/h, então a distância entre os semáforosé de -1",
     "options": [
-      "1,0 × 10⁻¹ km",
-      "2,0 × 10⁻¹ km",
-      "4,0 × 10⁻¹ km",
+      "1,0 × $10^{-1}$ km",
+      "2,0 × $10^{-1}$ km",
+      "4,0 × $10^{-1}$ km",
       "1,0 km",
       "1,2 km"
     ],
@@ -8989,7 +8989,7 @@ export const importedQuestions: Question[] = [
     "title": "Oscilação de plataforma e choque inelástico",
     "text": "Um bloco de massa m encontra-se inicialmente em repouso sobre uma plataforma apoiada por uma mola, como visto na figura. Em seguida, uma pessoa de massa M sobe na plataforma e ergue o bloco até uma altura h da plataforma, sendo que esta se desloca para baixo uma distância d. Quando o bloco é solto, o sistema plataforma + pessoa + mola começa a oscilar e, ao fim da primeira oscilação completa, o bloco colide com a plataforma num choque totalmente inelástico. A razão entre a amplitude da primeira oscilação e a da que se segue após o choque é igual a",
     "options": [
-      "√(m + M)/√(2πM)",
+      "$\\sqrt{m + M}/\\sqrt{2\\pi M}$",
       "√[(M - m)h]/√(2dM)",
       "√[(M + m)h]/√(2dM)",
       "√[(M - m)d]/√(2hM)",
@@ -9049,11 +9049,11 @@ export const importedQuestions: Question[] = [
     "title": "Estabilidade de caminhão em curva",
     "text": "Um caminhão baúde 2,00 m de largura e centro de gravidade a 3,00 m do chão percorre um trecho de estrada em curva com 76,8 m de raio. Para manter a estabilidade do veículo neste trecho, sem derrapar, sua velocidade não deve exceder a",
     "options": [
-      "5,06 m/s.",
-      "11,3 m/s.",
-      "16,0 m/s.",
-      "19,6 m/s.",
-      "22,3 m/s."
+      "$5,06 \\frac{m}{s}$.",
+      "$11,3 \\frac{m}{s}$.",
+      "$16,0 \\frac{m}{s}$.",
+      "$19,6 \\frac{m}{s}$.",
+      "$22,3 \\frac{m}{s}$."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -9109,11 +9109,11 @@ export const importedQuestions: Question[] = [
     "title": "Cubo oco imerso em líquido",
     "text": "Um cubo de peso P1, construído com um material cuja densidadeé ρ1, dispõe de uma região vazia em seu interior e, quando inteiramente imerso em um líquido de densidade ρ2, seu peso reduz-se a P2. Assinale a expressão com o volume da região vazia deste cubo.",
     "options": [
-      "(P₁ - P₂)/(gρ₂) - P₁/(gρ₁)",
-      "(P₁ - P₂)/(gρ₁) - P₁/(gρ₂)",
-      "(P₁ - P₂)/(gρ₂) - P₂/(gρ₂)",
-      "(P₂ - P₁)/(gρ₁) - P₂/(gρ₁)",
-      "(P₂ - P₁)/(gρ₁) - P₂/(gρ₂)"
+      "$\\frac{P_{1} - P_{2}}{g\\rho_{2}} - \\frac{P_{1}}{g\\rho_{1}}$",
+      "$\\frac{P_{1} - P_{2}}{g\\rho_{1}} - \\frac{P_{1}}{g\\rho_{2}}$",
+      "$\\frac{P_{1} - P_{2}}{g\\rho_{2}} - \\frac{P_{2}}{g\\rho_{2}}$",
+      "$\\frac{P_{2} - P_{1}}{g\\rho_{1}} - \\frac{P_{2}}{g\\rho_{1}}$",
+      "$\\frac{P_{2} - P_{1}}{g\\rho_{1}} - \\frac{P_{2}}{g\\rho_{2}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -9139,11 +9139,11 @@ export const importedQuestions: Question[] = [
     "title": "Dilatação do fio de um pêndulo",
     "text": "Um pêndulo simples é composto por uma massa presa a um fio metálico de peso desprezível. A figura registra medidas do tempo T, em segundos, para 10 oscilações completas e seguidas do pêndulo, ocorridas ao longo das horas do dia t. Considerando que neste dia houve uma variação térmica total de 20 °C, assinale o coeficiente de dilatação térmica do fio.",
     "options": [
-      "2 × 10⁻⁴ °C⁻¹",
-      "4 × 10⁻⁴ °C⁻¹",
-      "6 × 10⁻⁴ °C⁻¹",
-      "8 × 10⁻⁴ °C⁻¹",
-      "10 × 10⁻⁴ °C⁻¹"
+      "$2 \\times 10^{-4} {}^\\circ\\mathrm{C}^{-1}$",
+      "$4 \\times 10^{-4} {}^\\circ\\mathrm{C}^{-1}$",
+      "$6 \\times 10^{-4} {}^\\circ\\mathrm{C}^{-1}$",
+      "$8 \\times 10^{-4} {}^\\circ\\mathrm{C}^{-1}$",
+      "$10 \\times 10^{-4} {}^\\circ\\mathrm{C}^{-1}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -9199,11 +9199,11 @@ export const importedQuestions: Question[] = [
     "title": "Escoamento de metal em campo magnético",
     "text": "Um líquido condutor, metal fundido, flui no interior de duas chapas metálicas paralelas, interdistantes de 2,0 cm, formando um capacitor plano, conforme a figura. Toda a região interna está submetida a um campo homogêneo de indução magnética de 0,01 T, paralelo aos planos das chapas e perpendicular à direção da velocidade do escoamento. Assinale o módulo dessa velocidade quando a diferença de potencial medida entre as placas for de 0,40 mV.",
     "options": [
-      "2 cm/s",
-      "3 cm/s",
-      "1 m/s",
-      "2 m/s",
-      "5 m/s"
+      "$2 \\frac{cm}{s}$",
+      "$3 \\frac{cm}{s}$",
+      "$1 \\frac{m}{s}$",
+      "$2 \\frac{m}{s}$",
+      "$5 \\frac{m}{s}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -9227,13 +9227,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Medição com tubo de Pitot",
-    "text": "Um estudante usa um tubo de Pitot esquematizado na figura para medir a velocidade do ar em um túnel de vento. A densidade do ar é 1,2 kg/m³, a densidade do líquido é 1,2 × 10⁴ kg/m³ e h = 10 cm. Nessas condições, a velocidade do ar é aproximadamente igual a",
+    "text": "Um estudante usa um tubo de Pitot esquematizado na figura para medir a velocidade do ar em um túnel de vento. A densidade do ar é 1,2 kg/$m^{3}$, a densidade do líquido é 1,2 × $10^{4}$ kg/$m^{3}$ e h = 10 cm. Nessas condições, a velocidade do ar é aproximadamente igual a",
     "options": [
-      "1,4 m/s",
-      "14 m/s",
-      "1,4 × 10² m/s",
-      "1,4 × 10³ m/s",
-      "1,4 × 10⁴ m/s"
+      "$1,4 \\frac{m}{s}$",
+      "$14 \\frac{m}{s}$",
+      "$1,4 \\times 10^{2} \\frac{m}{s}$",
+      "$1,4 \\times 10^{3} \\frac{m}{s}$",
+      "$1,4 \\times 10^{4} \\frac{m}{s}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -9289,11 +9289,11 @@ export const importedQuestions: Question[] = [
     "title": "Corpo entre dois líquidos",
     "text": "Um corpo flutua estavelmente em um tanque contendo dois líquidos imiscíveis, um com o dobro da densidade do outro, de tal forma que as interfaces líquido/líquido e líquido/ar dividem o volume do corpo exatamente em três partes iguais. Sendo completamente removido o líquido mais leve, qual proporção do volume do corpo permanece imerso no líquido restante?",
     "options": [
-      "1/2",
-      "1/4",
-      "3/4",
-      "2/5",
-      "3/5"
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -9320,10 +9320,10 @@ export const importedQuestions: Question[] = [
     "text": "A figura mostra uma placa fina de peso P dobrada em ângulo reto e disposta sobre uma esfera fixa de raio a. O coeficiente de atrito mínimo entre estes objetos para que a placa não escorregue é",
     "options": [
       "1",
-      "1/2",
-      "√2 - 1",
-      "√3 - 1",
-      "(√5 - 1)/2"
+      "$\\frac{1}{2}$",
+      "$\\sqrt{2} - 1$",
+      "$\\sqrt{3} - 1$",
+      "$\\frac{\\sqrt{5} - 1}{2}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -9380,10 +9380,10 @@ export const importedQuestions: Question[] = [
     "text": "Um tubo de fibra óptica é basicamente um cilindro longo e transparente, de diâmetro d e índice de refração n. Se o tubo é curvado, parte dos raios de luz pode escapar e não se refletir na superfície interna. Para que haja reflexão total de um feixe de luz inicialmente paralelo ao eixo do tubo, o menor raio de curvatura interno R, indicado na figura, deve ser igual a",
     "options": [
       "nd",
-      "d/n",
-      "d/(n - 1)",
-      "nd/(n - 1)",
-      "√(nd)/(√n - 1)"
+      "$\\frac{d}{n}$",
+      "$\\frac{d}{n - 1}$",
+      "$\\frac{nd}{n - 1}$",
+      "$\\sqrt{nd}/(√n - 1)$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -9409,11 +9409,11 @@ export const importedQuestions: Question[] = [
     "title": "Descarga periódica de capacitores",
     "text": "No circuito da figura há três capacitores iguais, com C = 1000 µF, inicialmente descarregados. Com as chaves (2) abertas e as chaves (1) fechadas, os capacitores são carregados. Na sequência, com as chaves (1) abertas e as chaves (2) fechadas, os capacitores são descarregados e o processo se repete. Com a tensão no resistor R variando segundo o gráfico, a carga transferida pelos capacitores em cada descarga é igual a",
     "options": [
-      "4,8 × 10⁻² C",
-      "2,4 × 10⁻² C",
-      "1,2 × 10⁻² C",
-      "0,6 × 10⁻² C",
-      "0,3 × 10⁻² C"
+      "$4,8 \\times 10^{-2} C$",
+      "$2,4 \\times 10^{-2} C$",
+      "$1,2 \\times 10^{-2} C$",
+      "$0,6 \\times 10^{-2} C$",
+      "$0,3 \\times 10^{-2} C$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -9440,10 +9440,10 @@ export const importedQuestions: Question[] = [
     "text": "Uma bobina metálica circular de raio r, com N espiras e resistência elétrica R, é atravessada por um campo de indução magnética de intensidade B. Se o raio da bobinaé aumentado de uma fração ∆r r, num intervalo de tempo ∆t, e desconsiderando as perdas, a máxima corrente induzida será de",
     "options": [
       "2πNBr∆r/(R∆t)",
-      "2πNBr∆r²/(R∆t)",
-      "2πNB²r∆r/(R∆t)",
-      "2πNBr∆r/(R²∆t)",
-      "2πNBr∆r/(R∆t²)"
+      "2πNBr∆$r^{2}$/(R∆t)",
+      "$2\\pi NB^{2}r∆\\frac{r}{R∆t}$",
+      "2πNBr∆r/($R^{2}$∆t)",
+      "2πNBr∆r/(R∆$t^{2}$)"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -9469,11 +9469,11 @@ export const importedQuestions: Question[] = [
     "title": "Efeito Doppler relativístico",
     "text": "Enquanto em repouso relativo a uma estrela, um astronauta vê a luz dela como predominantemente vermelha, de comprimento de onda próximo a 600 nm. Acelerando sua nave na direção da estrela, a luz será vista como predominantemente violeta, de comprimento de onda próximo a 400 nm, ocasião em que a razão da velocidade da nave em relaçãoà da luz será de",
     "options": [
-      "1/3",
-      "2/3",
-      "4/9",
-      "5/9",
-      "5/13"
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{5}{13}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -9497,7 +9497,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Carga impulsionada por mola em rampa",
-    "text": "Um corpo de carga positiva, inicialmente em repouso sobre uma rampa plana isolante com atrito, está apoiado em uma mola, comprimindo-a. Após ser liberado, o corpo entra em movimento e atravessa uma região do espaço com diferença de potencial V, sendo acelerado. Para que o corpo chegue ao final da rampa com velocidade nula, a distância d indicada na figura é Dados: • deformação inicial da mola comprimida: x; • massa do corpo: m; • carga do corpo: + Q; • aceleração da gravidade: g; • coeficiente de atrito dinâmico entre o corpo e a rampa: µ; • ângulo de inclinação da rampa: θ; • constante elástica da mola: K. Considerações: • despreze os efeitos de borda; • a carga do corpo permanece constante ao longo da trajetória.",
+    "text": "Um corpo de carga positiva, inicialmente em repouso sobre uma rampa plana isolante com atrito, está apoiado em uma mola, comprimindo-a. Após ser liberado, o corpo entra em movimento e atravessa uma região do espaço com diferença de potencial V, sendo acelerado. Para que o corpo chegue ao final da rampa com velocidade nula, a distância d indicada na figura é Dados: • deformação inicial da mola comprimida: x; • massa do corpo: m; • carga do corpo: + Q; • aceleração da gravidade: g; • coeficiente de atrito dinâmico entre o corpo e a rampa: $\\mu$; • ângulo de inclinação da rampa: $\\theta$; • constante elástica da mola: K. Considerações: • despreze os efeitos de borda; • a carga do corpo permanece constante ao longo da trajetória.",
     "options": [
       "(Kx²+2QV)/[2(1+μ)mg senθ]",
       "(Kx²+QV)/[2(1+μ)mg senθ]",
@@ -9529,11 +9529,11 @@ export const importedQuestions: Question[] = [
     "title": "Força normal de carga em campo magnético",
     "text": "Uma partícula de massa m e carga + Q encontra-se confinada no plano XY entre duas lâminas infinitas de vidro, movimentando-se sem atrito com vetor velocidade ( v,0,0) no instante t = 0, quando um dispositivo externo passa a gerar um campo magnético dependente do tempo, cujo vetor é (f(t),f(t),B), onde B é uma constante. Pode-se afirmar que a força normal exercida sobre as lâminas é nula quando t é Consideração: • desconsidere o efeito gravitacional.",
     "options": [
-      "(m/QB)π/8",
-      "(m/QB)π/4",
-      "(m/QB)π/2",
-      "(m/QB)π",
-      "2(m/QB)π"
+      "$(\\frac{m}{QB})\\pi /8$",
+      "$(\\frac{m}{QB})\\pi /4$",
+      "$(\\frac{m}{QB})\\pi /2$",
+      "$(\\frac{m}{QB})\\pi$",
+      "$2(\\frac{m}{QB})\\pi$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -9619,11 +9619,11 @@ export const importedQuestions: Question[] = [
     "title": "Choque após derretimento em rampa",
     "text": "Figura 1 Figura 2 Na Figura 1, o corpo A, constituído de gelo, possui massa m e é solto em uma rampa a uma altura h. Enquanto desliza pela rampa, ele derrete e alcança o plano horizontal com metade da energia mecânica e metade da massa iniciais. Após atingir o plano horizontal, o corpo A se choca, no instante 4T, com o corpo B, de massa m, que foi retirado do repouso através da aplicação da força f(t), cujo gráfico é exibido na Figura 2. Para que os corpos parem no momento do choque, F deve ser dado por Dado: • aceleração da gravidade: g. Observações: • o choque entre os corpos é perfeitamente inelástico; • o corpo não perde massa ao longo de seu movimento no plano horizontal.",
     "options": [
-      "m√(2gh)/(8T)",
-      "m√(2gh)/(6T)",
-      "m√(2gh)/(4T)",
-      "m√(2gh)/(3T)",
-      "m√(2gh)/(2T)"
+      "$m\\sqrt{2gh}/(8T)$",
+      "$m\\sqrt{2gh}/(6T)$",
+      "$m\\sqrt{2gh}/(4T)$",
+      "$m\\sqrt{2gh}/(3T)$",
+      "$m\\sqrt{2gh}/(2T)$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -9647,7 +9647,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Pressões em manômetro com dois fluidos",
-    "text": "Considerando o esquema, um pesquisador faz três afirmações. Afirmação I: se a diferença de pressão entre os reservatórios (Pₐ − Pᵦ) for equivalente a 20 mm de coluna de água, a diferença de massa específica entre os fluidos (ρ₁ − ρ₂) é igual a 0,2 kg/L. Afirmação II: se o fluido 1 for água e a diferença de pressão (Pₐ − Pᵦ) for 0,3 kPa, a massa específica do fluido 2 é igual a 0,7 kg/L. Afirmação III: caso o fluido 1 tenha massa específica igual à metade da massa específica da água, o fluido 3, que substitui o fluido 2 da configuração original, deve ser mais denso do que a água para que a diferença de pressão entre os reservatórios seja a mesma da afirmação I. Dados: massa específica da água = 1 kg/L; g = 10 m/s²; para as afirmações I e II, L₁ = 0,30 m e L₂ = 0,40 m; para a afirmação III, L₁ = 0,60 m e L₂ = 0,80 m. Os fluidos são imiscíveis. Está(ão) correta(s):",
+    "text": "Considerando o esquema, um pesquisador faz três afirmações. Afirmação I: se a diferença de pressão entre os reservatórios (Pₐ − Pᵦ) for equivalente a 20 mm de coluna de água, a diferença de massa específica entre os fluidos (ρ₁ − ρ₂) é igual a 0,2 kg/L. Afirmação II: se o fluido 1 for água e a diferença de pressão (Pₐ − Pᵦ) for 0,3 kPa, a massa específica do fluido 2 é igual a 0,7 kg/L. Afirmação III: caso o fluido 1 tenha massa específica igual à metade da massa específica da água, o fluido 3, que substitui o fluido 2 da configuração original, deve ser mais denso do que a água para que a diferença de pressão entre os reservatórios seja a mesma da afirmação I. Dados: massa específica da água = 1 kg/L; g = 10 m/$s^{2}$; para as afirmações I e II, $L_{1}$ = 0,30 m e $L_{2}$ = 0,40 m; para a afirmação III, $L_{1}$ = 0,60 m e $L_{2}$ = 0,80 m. Os fluidos são imiscíveis. Está(ão) correta(s):",
     "options": [
       "I apenas.",
       "II apenas.",
@@ -9679,11 +9679,11 @@ export const importedQuestions: Question[] = [
     "title": "Reações de apoio em corpo homogêneo",
     "text": "Um corpo rígido e homogêneo apresenta seção reta com dimensões representadas na figura acima. Considere que uma força horizontal F, paralela ao eixo x, é aplicada sobre o corpo a uma distância de 1,5 u.c. do solo e que o corpo desliza sem atrito pelo solo plano horizontal. Para que as duas reações do solo sobre a base do corpo sejam iguais, a distância y, em u.c., deverá ser Consideração: • u.c. – unidade de comprimento.",
     "options": [
-      "cos(π/3)",
-      "sen(π/3)",
-      "2cos(π/3)",
-      "2sen(π/3)",
-      "3cos(π/3)"
+      "$\\cos(\\pi /3)$",
+      "$\\operatorname{sen}(\\pi /3)$",
+      "$2cos(\\pi /3)$",
+      "$2sen(\\pi /3)$",
+      "$3cos(\\pi /3)$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -9707,12 +9707,12 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Resistência interna de wattímetro",
-    "text": "A figura apresenta o esquema de ligação de um instrumento usado para medir a potência fornecida a uma carga. Sabe-se que a leitura de potência do instrumento em regime permanente é Pᵢₙₛₜᵣᵤₘᵉₙₜₒ = C·Iₚ·Iᶜ e que o erro relativo é ε = (Pᵢₙₛₜᵣᵤₘᵉₙₜₒ − Pᵣᵉₐₗ)/Pᵣᵉₐₗ. Diante do exposto, o valor da resistência Rₚ do instrumento deve ser igual a uma das expressões abaixo. Dados: potência medida Pᵢₙₛₜᵣᵤₘᵉₙₜₒ; potência real Pᵣᵉₐₗ; constante C; tensão V; corrente da bobina de potencial Iₚ; corrente da bobina de corrente Iᶜ. Considerações: R ≪ Rₚ e R ≫ Rᶜ.",
+    "text": "A figura apresenta o esquema de ligação de um instrumento usado para medir a potência fornecida a uma carga. Sabe-se que a leitura de potência do instrumento em regime permanente é Pᵢₙₛₜᵣᵤₘᵉₙₜₒ = C·Iₚ·Iᶜ e que o erro relativo é $\\varepsilon$ = (Pᵢₙₛₜᵣᵤₘᵉₙₜₒ − Pᵣᵉₐₗ)/Pᵣᵉₐₗ. Diante do exposto, o valor da resistência Rₚ do instrumento deve ser igual a uma das expressões abaixo. Dados: potência medida Pᵢₙₛₜᵣᵤₘᵉₙₜₒ; potência real Pᵣᵉₐₗ; constante C; tensão V; corrente da bobina de potencial Iₚ; corrente da bobina de corrente Iᶜ. Considerações: R ≪ Rₚ e R ≫ Rᶜ.",
     "options": [
-      "C/ε",
-      "2C/ε",
-      "C/(1+ε)",
-      "C/(1−ε)",
+      "$C/\\varepsilon$",
+      "$2C/\\varepsilon$",
+      "$\\frac{C}{1+\\varepsilon}$",
+      "$\\frac{C}{1-\\varepsilon}$",
       "C/[2(1+ε)]"
     ],
     "answer": 2,
@@ -9739,11 +9739,11 @@ export const importedQuestions: Question[] = [
     "title": "Capacitância de malhas infinitas",
     "text": "Um circuito é composto por capacitores de mesmo valor C e organizado em três malhas infinitas. A capacitância equivalente vista pelos terminais A e B é",
     "options": [
-      "(√3+7)C/6",
-      "(√3+1)C/3",
-      "(√3+1)C/6",
-      "(√3+5)C/2",
-      "(√3+1)C/2"
+      "$(\\sqrt{3}+7)\\frac{C}{6}$",
+      "$(\\sqrt{3}+1)\\frac{C}{3}$",
+      "$(\\sqrt{3}+1)\\frac{C}{6}$",
+      "$(\\sqrt{3}+5)\\frac{C}{2}$",
+      "$(\\sqrt{3}+1)\\frac{C}{2}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -9767,9 +9767,9 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Pulso em corda girante",
-    "text": "Uma corda de comprimento L e densidade linear constante gira em um plano em torno da extremidade fixa no ponto A a uma velocidade angular constante igual a ω. Um pulso ondulatório é gerado a partir de uma das extremidades. A velocidade v do pulso, no referencial da corda, a uma distância r da extremidade fixa é dada por",
+    "text": "Uma corda de comprimento L e densidade linear constante gira em um plano em torno da extremidade fixa no ponto A a uma velocidade angular constante igual a $\\omega$. Um pulso ondulatório é gerado a partir de uma das extremidades. A velocidade v do pulso, no referencial da corda, a uma distância r da extremidade fixa é dada por",
     "options": [
-      "ω(L−r)/√2",
+      "$\\omega (L-r)/\\sqrt{2}$",
       "ω√[L(L−r)/2]",
       "[ω/(√2L)](L²−r²)",
       "ω√[(L²−r²)/2]",
@@ -9797,13 +9797,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Movimento relativo entre dois observadores",
-    "text": "Dois observadores em movimento acompanham o deslocamento de uma partícula no plano. O observador 1, considerando estar no centro de seu sistema de coordenadas, verifica que a partícula descreve um movimento dado pelas equações x₁(t) = 3cos(t) e y₁(t) = 4sen(t), sendo t a variável tempo. O observador 2, considerando estar no centro de seu sistema de coordenadas, equaciona o movimento da partícula como x₂(t) = 5cos(t) e y₂(t) = 5sen(t). O observador 1 descreveria o movimento do observador 2 por meio da equação: Observações: • os eixos x1 e x2 são paralelos e possuem o mesmo sentido; e • os eixos y1 e y2 são paralelos e possuem o mesmo sentido.",
+    "text": "Dois observadores em movimento acompanham o deslocamento de uma partícula no plano. O observador 1, considerando estar no centro de seu sistema de coordenadas, verifica que a partícula descreve um movimento dado pelas equações $x_{1}$(t) = 3cos(t) e $y_{1}$(t) = 4sen(t), sendo t a variável tempo. O observador 2, considerando estar no centro de seu sistema de coordenadas, equaciona o movimento da partícula como $x_{2}$(t) = 5cos(t) e $y_{2}$(t) = 5sen(t). O observador 1 descreveria o movimento do observador 2 por meio da equação: Observações: • os eixos x1 e x2 são paralelos e possuem o mesmo sentido; e • os eixos y1 e y2 são paralelos e possuem o mesmo sentido.",
     "options": [
-      "9x²+16y²=25",
-      "x²/9+y²/16=25",
-      "4x²+y²=1",
-      "x²/4+y²=1",
-      "4x²+y²=4"
+      "$9x^{2}+16y^{2}=25$",
+      "$\\frac{x^{2}}{9}+\\frac{y^{2}}{16}=25$",
+      "$4x^{2}+y^{2}=1$",
+      "$\\frac{x^{2}}{4}+y^{2}=1$",
+      "$4x^{2}+y^{2}=4$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -9827,13 +9827,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Energia em circuito com fusíveis sequenciais",
-    "text": "Um circuito é alimentado por uma bateria através de uma chave temporizada ch que após o seu fechamento, abrir-se-á depois de transcorrido um período de tempo igual a T. Esse circuito é formado por segmentos de condutores com a mesma seção, mesma resistividade e comprimentos indicados na figura. Também estão inseridos cinco fusíveis f₁ a f₅, que têm a função de manter a continuidade do fluxo de corrente e de manter os segmentos conectados. Sempre que um dos fusíveis queimar, o segmento imediatamente à esquerda vai girar no sentido horário, fechando o contato, através de um batente, após decorridos T/4. Sabe-se que cada fusível necessita de T/4 para se romper diante de uma corrente maior ou igual à corrente de ruptura. A partir do fechamento da chave temporizada ch até a sua abertura, a energia consumida pelo circuito é igual a Dados: • correntes de ruptura para cada fusível a partir da direita: o f1: 0,9 I; o f2: 1,1 I; o f3: 1,5 I; o f4: 1,8 I; e o f5: 2,1 I. • resistividade do segmento: ρ; • seção do fio: S; • diferença de potencial da bateria: U. Observações: • I corresponde a corrente elétrica com todos os fusíveis ligados; • desconsidere a resistência dos fusíveis, da chave, dos fios e dos engates que conectam a fonte ao circuito.",
+    "text": "Um circuito é alimentado por uma bateria através de uma chave temporizada ch que após o seu fechamento, abrir-se-á depois de transcorrido um período de tempo igual a T. Esse circuito é formado por segmentos de condutores com a mesma seção, mesma resistividade e comprimentos indicados na figura. Também estão inseridos cinco fusíveis $f_{1}$ a $f_{5}$, que têm a função de manter a continuidade do fluxo de corrente e de manter os segmentos conectados. Sempre que um dos fusíveis queimar, o segmento imediatamente à esquerda vai girar no sentido horário, fechando o contato, através de um batente, após decorridos T/4. Sabe-se que cada fusível necessita de T/4 para se romper diante de uma corrente maior ou igual à corrente de ruptura. A partir do fechamento da chave temporizada ch até a sua abertura, a energia consumida pelo circuito é igual a Dados: • correntes de ruptura para cada fusível a partir da direita: o f1: 0,9 I; o f2: 1,1 I; o f3: 1,5 I; o f4: 1,8 I; e o f5: 2,1 I. • resistividade do segmento: $\\rho$; • seção do fio: S; • diferença de potencial da bateria: U. Observações: • I corresponde a corrente elétrica com todos os fusíveis ligados; • desconsidere a resistência dos fusíveis, da chave, dos fios e dos engates que conectam a fonte ao circuito.",
     "options": [
-      "(1/24+1/20)U²ST/(ρL)",
-      "(1/34+1/24)U²ST/(ρL)",
-      "(1/42+1/34)U²ST/(ρL)",
-      "(1/62+1/44)U²ST/(ρL)",
-      "(1/62+1/22)U²ST/(ρL)"
+      "$(\\frac{1}{24}+\\frac{1}{20})U^{2}\\frac{ST}{\\rho L}$",
+      "$(\\frac{1}{34}+\\frac{1}{24})U^{2}\\frac{ST}{\\rho L}$",
+      "$(\\frac{1}{42}+\\frac{1}{34})U^{2}\\frac{ST}{\\rho L}$",
+      "$(\\frac{1}{62}+\\frac{1}{44})U^{2}\\frac{ST}{\\rho L}$",
+      "$(\\frac{1}{62}+\\frac{1}{22})U^{2}\\frac{ST}{\\rho L}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -9887,7 +9887,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Desvio angular em prisma imerso",
-    "text": "Um raio luminoso atravessa um prisma de vidro de índice de refração n, imerso em água, com índice de refração nágua. Sabendo que tanto o ângulo α como o ângulo de incidência são pequenos, a razão entre o desvio angular ∆ e o α será",
+    "text": "Um raio luminoso atravessa um prisma de vidro de índice de refração n, imerso em água, com índice de refração nágua. Sabendo que tanto o ângulo $\\alpha$ como o ângulo de incidência são pequenos, a razão entre o desvio angular ∆ e o $\\alpha$ será",
     "options": [
       "n/nágua − 1",
       "n/nágua + 1",
@@ -9917,7 +9917,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Compressão isotérmica por dilatação de haste",
-    "text": "Um êmbolo está conectado a uma haste, a qual está fixada a uma parede. A haste é aquecida, recebendo uma energia de 400 J. A haste se dilata, movimentando o êmbolo que comprime um gás ideal confinado no reservatório representado na figura. O gás é comprimido isotermicamente. Diante do exposto, o valor da expressão (Pᶠ − Pᵢ)/Pᶠ é: Dados: pressão final Pᶠ; pressão inicial Pᵢ; capacidade térmica da haste 4 J/K; coeficiente de dilatação térmica linear da haste 0,000001 K⁻¹.",
+    "text": "Um êmbolo está conectado a uma haste, a qual está fixada a uma parede. A haste é aquecida, recebendo uma energia de 400 J. A haste se dilata, movimentando o êmbolo que comprime um gás ideal confinado no reservatório representado na figura. O gás é comprimido isotermicamente. Diante do exposto, o valor da expressão (Pᶠ − Pᵢ)/Pᶠ é: Dados: pressão final Pᶠ; pressão inicial Pᵢ; capacidade térmica da haste 4 J/K; coeficiente de dilatação térmica linear da haste 0,000001 $K^{-1}$.",
     "options": [
       "0,01",
       "0,001",
@@ -9947,9 +9947,9 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Tempo de propagação em um fio",
-    "text": "Um fio de comprimento L e massa específica linear µ é mantido esticado por uma força F em suas extremidades. Assinale a opção com a expressão do tempo que um pulso demora para percorrê-lo.",
+    "text": "Um fio de comprimento L e massa específica linear $\\mu$ é mantido esticado por uma força F em suas extremidades. Assinale a opção com a expressão do tempo que um pulso demora para percorrê-lo.",
     "options": [
-      "√(2LF/µ)",
+      "$\\sqrt{2LF/\\mu}$",
       "√[F/(2πLµ)]",
       "L√(µ/F)",
       "(L/π)√(µ/F)",
@@ -9977,11 +9977,11 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Carga lançada em campos elétrico e gravitacional",
-    "text": "Uma pequena esfera metálica, de massa m e carga positiva q, é lançada verticalmente para cima com velocidade inicial v₀ em uma região onde há um campo elétrico de módulo E, apontado para baixo, e um campo gravitacional de módulo g, ambos uniformes. A máxima altura que a esfera alcança é",
+    "text": "Uma pequena esfera metálica, de massa m e carga positiva q, é lançada verticalmente para cima com velocidade inicial $v_{0}$ em uma região onde há um campo elétrico de módulo E, apontado para baixo, e um campo gravitacional de módulo g, ambos uniformes. A máxima altura que a esfera alcança é",
     "options": [
-      "v₀²/(2g)",
-      "qE/(mv₀)",
-      "v₀/(qmE)",
+      "$v_{0}^{2}/(2g)$",
+      "$\\frac{qE}{mv_{0}}$",
+      "$v_{0}$/(qmE)",
       "mv₀²/[2(qE + mg)]",
       "√(3mEqv₀/(8g))"
     ],
@@ -10007,7 +10007,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Descolamento de massa sobre hemisfério",
-    "text": "Uma massa puntiformeé abandonada com impulso inicial desprezível do topo de um hemisfério maciço em repouso sobre uma superfície horizontal. Ao descolar-se da superfície do hemisfério, a massa terá percorrido um ângulo θ em relaçãoà vertical. Este experimentoé realizado nas três condições seguintes, I, II e III, quando são medidos os respectivosângulos θ, θ e θ: I II III I. O hemisférioé mantido presoà superfície horizontal e não há atrito entre a massa e o hemisfério. II. O hemisférioé mantido presoà superfície horizontal, mas há atrito entre a massa e o hemisfério. III. O hemisfério e a massa podem deslisar livremente pelas respectivas superfícies. Nestas condições, pode-se afirmar que",
+    "text": "Uma massa puntiformeé abandonada com impulso inicial desprezível do topo de um hemisfério maciço em repouso sobre uma superfície horizontal. Ao descolar-se da superfície do hemisfério, a massa terá percorrido um ângulo $\\theta$ em relaçãoà vertical. Este experimentoé realizado nas três condições seguintes, I, II e III, quando são medidos os respectivosângulos $\\theta$, $\\theta$ e $\\theta$: I II III I. O hemisférioé mantido presoà superfície horizontal e não há atrito entre a massa e o hemisfério. II. O hemisférioé mantido presoà superfície horizontal, mas há atrito entre a massa e o hemisfério. III. O hemisfério e a massa podem deslisar livremente pelas respectivas superfícies. Nestas condições, pode-se afirmar que",
     "options": [
       "θII < θI e θIII < θI",
       "θII < θI e θIII > θI",
@@ -10037,7 +10037,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Equilíbrio de carga entre duas cargas fixas",
-    "text": "Considere um tubo horizontal cilíndrico de comprimento ℓ, no interior do qual encontram-se respectivamente fixadas em cada extremidade de sua geratriz inferior as cargas q e q, positivamente 1 2 carregadas. Nessa mesma geratriz, numa posição entre as cargas, encontra-se uma pequena esfera em condição de equilíbrio, também positivamente carregada. Assinale a opção com as respostas corretas na ordem das seguintes perguntas: I. Essa posição de equilíbrioé estável? II. Essa posição de equilíbrio seria estável se não houvesse o tubo? III. Se a esfera fosse negativamente carregada e não houvesse o tubo, ela estaria em equilíbrio estável?",
+    "text": "Considere um tubo horizontal cilíndrico de comprimento $\\ell$, no interior do qual encontram-se respectivamente fixadas em cada extremidade de sua geratriz inferior as cargas q e q, positivamente 1 2 carregadas. Nessa mesma geratriz, numa posição entre as cargas, encontra-se uma pequena esfera em condição de equilíbrio, também positivamente carregada. Assinale a opção com as respostas corretas na ordem das seguintes perguntas: I. Essa posição de equilíbrioé estável? II. Essa posição de equilíbrio seria estável se não houvesse o tubo? III. Se a esfera fosse negativamente carregada e não houvesse o tubo, ela estaria em equilíbrio estável?",
     "options": [
       "Não. Sim. Não.",
       "Não. Sim. Sim.",
@@ -10099,11 +10099,11 @@ export const importedQuestions: Question[] = [
     "title": "Centro de massa de chapa vazada",
     "text": "Uma chapa metálica homogênea quadrada de 100 cm2 deárea, situada no plano xy de um sistema de referência, com um dos lados no eixo x, tem o vértice inferior esquerdo na origem. Dela, retirase uma porção círcular de 5,00 cm de diâmetro com o centro posicionado em x = 2,50 cm e y = 5,00 cm. Determine as coordenadas do centro de massa da chapa restante.",
     "options": [
-      "(xc, yc) = (6,51; 5,00) cm",
-      "(xc, yc) = (5,61; 5,00) cm",
-      "(xc, yc) = (5,00; 5,61) cm",
-      "(xc, yc) = (5,00; 6,51) cm",
-      "(xc, yc) = (5,00; 5,00) cm"
+      "$(xc, yc) = (6,51; 5,00) cm$",
+      "$(xc, yc) = (5,61; 5,00) cm$",
+      "$(xc, yc) = (5,00; 5,61) cm$",
+      "$(xc, yc) = (5,00; 6,51) cm$",
+      "$(xc, yc) = (5,00; 5,00) cm$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -10129,10 +10129,10 @@ export const importedQuestions: Question[] = [
     "title": "Pressão de radiação sobre gelo",
     "text": "No espaço sideral, luz incide perpendicular e uniformemente numa placa de gelo inicialmente a -10 oC e em repouso, sendo 99% refletida e 1% absorvida. O gelo então derrete pelo aquecimento, permanecendo aágua aderidaà placa. Determine a velocidade desta após a fusão de 10% do gelo.",
     "options": [
-      "3 mm/s.",
-      "3 cm/s.",
-      "3 dm/s.",
-      "3 m/s.",
+      "$3 \\frac{mm}{s}$.",
+      "$3 \\frac{cm}{s}$.",
+      "$3 \\frac{dm}{s}$.",
+      "$3 \\frac{m}{s}$.",
       "3 dam/s."
     ],
     "answer": 1,
@@ -10159,11 +10159,11 @@ export const importedQuestions: Question[] = [
     "title": "Tombamento de um cone",
     "text": "Um bloco cônico de massa M apoiado pela base numa superfície horizontal tem altura h e raio da base R. Havendo atrito suficiente na superfície da base de apoio, o cone pode ser tombado por uma força horizontal aplicada no vértice. O valor mínimo F dessa força pode ser obtido pela razão h/R dada pela opção",
     "options": [
-      "Mg/F",
-      "F/(Mg)",
-      "(Mg + F)/(Mg)",
-      "(Mg + F)/F",
-      "(Mg + F)/(2Mg)"
+      "$\\frac{Mg}{F}$",
+      "$\\frac{F}{Mg}$",
+      "$\\frac{Mg + F}{Mg}$",
+      "$\\frac{Mg + F}{F}$",
+      "$\\frac{Mg + F}{2Mg}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -10187,13 +10187,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência em cunha de vidro",
-    "text": "Luz, que pode ser decomposta em componentes de comprimento de onda com 480 nm e 600 nm, incide verticalmente em uma cunha de vidro comângulo de abertura α = 3,00o eíndice de refração de 1,50, conforme a figura, formando linhas de interferência destrutivas. Qualé a distância entre essas linhas?",
+    "text": "Luz, que pode ser decomposta em componentes de comprimento de onda com 480 nm e 600 nm, incide verticalmente em uma cunha de vidro comângulo de abertura $\\alpha$ = 3,00o eíndice de refração de 1,50, conforme a figura, formando linhas de interferência destrutivas. Qualé a distância entre essas linhas?",
     "options": [
       "11,5 µm",
       "12,8 µm",
       "16,0 µm",
       "22,9 µm",
-      "32,0 µm α"
+      "$32,0 \\mu m \\alpha$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -10219,11 +10219,11 @@ export const importedQuestions: Question[] = [
     "title": "Líquido em tubo acelerado",
     "text": "Um tubo em forma de U de seção transversal uniforme, parcialmente cheio até uma altura h com um determinado líquido, é posto num veículo que viaja com aceleração horizontal, o que resulta numa diferença de altura z do líquido entre os braços do tubo interdistantes de um comprimento L. Sendo desprezível o diâmetro do tubo em relaçãoà L, a aceleração do veículoé dada por",
     "options": [
-      "2zg/L",
-      "(h - z)g/L",
-      "(h + z)g/L",
-      "2gh/L",
-      "zg/L"
+      "$\\frac{2zg}{L}$",
+      "$(h - z)\\frac{g}{L}$",
+      "$(h + z)\\frac{g}{L}$",
+      "$\\frac{2gh}{L}$",
+      "$\\frac{zg}{L}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -10249,11 +10249,11 @@ export const importedQuestions: Question[] = [
     "title": "Medição do módulo de Young",
     "text": "A figura mostra um dispositivo para medir o módulo de elasticidade (módulo de Young) de um fio metálico. Eleé definido como a razão entre o força por unidade de área da seção transversal do fio necessária para esticá-lo e o resultante alongamento deste por unidade de seu comprimento. Neste particular experimento, um fio homogêneo de 1,0 m de comprimento e 0,2 mm de diâmetro, fixado numa extremidade, é disposto horizontalmente e preso pela outra ponta ao topo de uma polia de raio r. Um outro fio preso neste mesmo ponto, envolvendo parte da polia, sustenta uma massa de 1 kg. Solidário ao eixo da polia, um ponteiro de raio R = 10r acusa uma leitura de 10 mm na escala semicircular iniciada em zero. Nestas condições, o módulo de elasticidade do fioé de",
     "options": [
-      "10¹²/π N/m²",
-      "10¹²/(2π) N/m²",
-      "10¹²/(3π) N/m²",
-      "10¹²/(4π) N/m²",
-      "10¹²/(8π) N/m²"
+      "$10^{12}/\\pi \\frac{N}{m^{2}}$",
+      "$\\frac{10^{12}}{2\\pi} \\frac{N}{m^{2}}$",
+      "$\\frac{10^{12}}{3\\pi} \\frac{N}{m^{2}}$",
+      "$\\frac{10^{12}}{4\\pi} \\frac{N}{m^{2}}$",
+      "$\\frac{10^{12}}{8\\pi} \\frac{N}{m^{2}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -10280,7 +10280,7 @@ export const importedQuestions: Question[] = [
     "text": "Assinale a alternativa incorreta dentre as seguintes proposições a respeito de campos gravitacionais de corpos homogêneos de diferentes formatos geométricos:",
     "options": [
       "Num cubo, a linha de ação do campo gravitacional num dos vértices tem a direção da diagonal principal que parte desse vértice.",
-      "Numa chapa quadrada de lado ℓ e vazada no centro por um orifício circular de raio a < ℓ/2, em qualquer ponto dos seus eixos de simetria a linha de ação do campo gravitacionalé normal ao plano da chapa.",
+      "Numa chapa quadrada de lado $\\ell$ e vazada no centro por um orifício circular de raio a < ℓ/2, em qualquer ponto dos seus eixos de simetria a linha de ação do campo gravitacionalé normal ao plano da chapa.",
       "Num corpo hemisférico, há pontos em que as linhas de ação do campo gravitacional passam pelo centro da sua base circular e outros pontos em que isto não acontece.",
       "Num toro, há pontos em que o campo gravitacionalé não nulo e normal àsua superfície.",
       "Num tetraedro regular, a linha de ação do campo gravitacional em qualquer vérticeé normal àface oposta ao mesmo."
@@ -10307,7 +10307,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Sistema giratório articulado com mola",
-    "text": "Na figura, o eixo vertical giratório z acima de O imprime uma velocidade angular ω = 10 rad/s ao sistema composto por quatro barras iguais, de comprimento L = 1 m e massa desprezível, graças a uma dupla articulação na posição fixa X. As barras de baixo são articuladas na massa M de 2 kg que, através de um furo central, pode deslizar sem atrito ao longo do eixo e esticar uma mola de constante elástica k = 100 N/m, a partir da posição O da extremidade superior da mola em repouso, a dois metros abaixo de X. O sistema completa-se com duas massas iguais de m = 1 kg cada uma, articuladas às barras. Sendo desprezíveis as dimensões das massas, a mola distender-se-á de uma altura",
+    "text": "Na figura, o eixo vertical giratório z acima de O imprime uma velocidade angular $\\omega$ = 10 rad/s ao sistema composto por quatro barras iguais, de comprimento L = 1 m e massa desprezível, graças a uma dupla articulação na posição fixa X. As barras de baixo são articuladas na massa M de 2 kg que, através de um furo central, pode deslizar sem atrito ao longo do eixo e esticar uma mola de constante elástica k = 100 N/m, a partir da posição O da extremidade superior da mola em repouso, a dois metros abaixo de X. O sistema completa-se com duas massas iguais de m = 1 kg cada uma, articuladas às barras. Sendo desprezíveis as dimensões das massas, a mola distender-se-á de uma altura",
     "options": [
       "0,2 m",
       "0,5 m",
@@ -10337,7 +10337,7 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Proposições de física moderna",
-    "text": "Considere as quatro proposições seguintes: I. Os isótopos 16O e 18O do oxigênio diferenciam-se por dois neutrons. II. Sendo de 24000 anos a meia-vida do 239Pu, sua massa de 600 g reduzir-se-á a 200 g após 72000 anos. III. Um núcleo de 27Mg se transmuta em 28Al pela emissão de uma partícula β. IV. Um fóton de luz vermelha incide sobre uma placa metálica causando a emissão de um elétron. Se esse fóton fosse de luz azul, provavelmente ocorreria a emissão de dois ou mais elétrons. Então,",
+    "text": "Considere as quatro proposições seguintes: I. Os isótopos 16O e 18O do oxigênio diferenciam-se por dois neutrons. II. Sendo de 24000 anos a meia-vida do 239Pu, sua massa de 600 g reduzir-se-á a 200 g após 72000 anos. III. Um núcleo de 27Mg se transmuta em 28Al pela emissão de uma partícula $\\beta$. IV. Um fóton de luz vermelha incide sobre uma placa metálica causando a emissão de um elétron. Se esse fóton fosse de luz azul, provavelmente ocorreria a emissão de dois ou mais elétrons. Então,",
     "options": [
       "apenas uma das proposiçõesé correta.",
       "apenas duas das proposições são corretas.",
@@ -10397,7 +10397,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Trabalho em expansão adiabática",
-    "text": "Numa expansão muito lenta, o trabalho efetuado por um gás num processo adiabático é W₁₂ = [P₁V₁^γ/(1 - γ)](V₂^(1-γ) - V₁^(1-γ)), em que P, V e T são, respectivamente, a pressão, o volume e a temperatura do gás, γ é uma constante e os subscritos 1 e 2 representam os estados inicial e final. Lembrando que PV^γ é constante no processo adiabático, esta fórmula pode ser reescrita deste modo:",
+    "text": "Numa expansão muito lenta, o trabalho efetuado por um gás num processo adiabático é $W_{12}$ = [$P_{1}$V₁^γ/(1 - $\\gamma$)]($V_{2}$^(1-γ) - $V_{1}$^(1-γ)), em que P, V e T são, respectivamente, a pressão, o volume e a temperatura do gás, $\\gamma$ é uma constante e os subscritos 1 e 2 representam os estados inicial e final. Lembrando que PV^γ é constante no processo adiabático, esta fórmula pode ser reescrita deste modo:",
     "options": [
       "P₁[V₁ - V₂(T₂/T₁)^(γ/(γ-1))]/[ln(T₂/T₁)/ln(V₁/V₂)]",
       "P₂[V₁ - V₂(T₂/T₁)^(γ/(γ-1))]/[ln(T₂/T₁)/ln(V₂/V₁)]",
@@ -10427,13 +10427,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Energia potencial de quatro cargas",
-    "text": "Assinale a alternativa que expressa o trabalho necessário para colocar quatro cargas elétricas iguais q nos vértices de um retângulo de altura a e base 2a√2, sendo k = 1/(4πɛ₀), em que ɛ₀ é a permissividade elétrica do vácuo.",
+    "text": "Assinale a alternativa que expressa o trabalho necessário para colocar quatro cargas elétricas iguais q nos vértices de um retângulo de altura a e base 2a$\\sqrt{2}$, sendo k = 1/(4πɛ₀), em que ɛ₀ é a permissividade elétrica do vácuo.",
     "options": [
-      "k(4 + √2)q²/(2a)",
-      "k(8 + 2√2)q²/(2a)",
-      "k(16 + 3√2)q²/(6a)",
-      "k(20 + 3√2)q²/(6a)",
-      "k(12 + 3√2)q²/(2a)"
+      "$k(4 + \\sqrt{2})\\frac{q^{2}}{2a}$",
+      "$k(8 + 2\\sqrt{2})\\frac{q^{2}}{2a}$",
+      "$k(16 + 3\\sqrt{2})\\frac{q^{2}}{6a}$",
+      "$k(20 + 3\\sqrt{2})\\frac{q^{2}}{6a}$",
+      "$k(12 + 3\\sqrt{2})\\frac{q^{2}}{2a}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -10457,13 +10457,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Espira em campo magnético não uniforme",
-    "text": "Uma espira quadrada, feita de material metálico homogêneo e rígido, tem resistência elétrica R e é solta numa região onde atuam o campo gravitacional g = -g e_z e o campo magnético B = (B₀/L)(-x e_x + z e_z). Inicialmente a espira encontra-se suspensa, conforme a figura, com sua aresta inferior no plano xy formando um ângulo α com o eixo y e seu plano formando um ângulo β com z. Ao ser solta, a espira tende a",
+    "text": "Uma espira quadrada, feita de material metálico homogêneo e rígido, tem resistência elétrica R e é solta numa região onde atuam o campo gravitacional g = -g $e_z$ e o campo magnético B = ($B_{0}$/L)(-x $e_x$ + z $e_z$). Inicialmente a espira encontra-se suspensa, conforme a figura, com sua aresta inferior no plano xy formando um ângulo $\\alpha$ com o eixo y e seu plano formando um ângulo $\\beta$ com z. Ao ser solta, a espira tende a",
     "options": [
-      "girar para α > 0° se α = 0° e β = 0°",
-      "girar para α < 45° se α = 45° e β = 0°",
-      "girar para β < 90° se α = 0° e β = 90°",
-      "girar para α > 0° se α = 0° e β = 45°",
-      "não girar se α = 45° e β = 90°"
+      "girar para $\\alpha$ > 0° se $\\alpha$ = 0° e $\\beta$ = 0°",
+      "girar para $\\alpha$ < 45° se $\\alpha$ = 45° e $\\beta$ = 0°",
+      "girar para $\\beta$ < 90° se $\\alpha$ = 0° e $\\beta$ = 90°",
+      "girar para $\\alpha$ > 0° se $\\alpha$ = 0° e $\\beta$ = 45°",
+      "não girar se $\\alpha$ = 45° e $\\beta$ = 90°"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -10489,11 +10489,11 @@ export const importedQuestions: Question[] = [
     "title": "Sobrevivência relativística de múon",
     "text": "Um muon de meia-vida de 1,5 µsé criado a uma altura de 1 km da superfície da Terra devidoà colisão de um raio cósmico com um núcleo e se desloca diretamente para o chão. Qual deve ser a magnitude mínima da velocidade do muon para que ele tenha 50% de probabilidade de chegar ao chão?",
     "options": [
-      "6,7 × 10⁷ m/s",
-      "1,2 × 10⁸ m/s",
-      "1,8 × 10⁸ m/s",
-      "2,0 × 10⁸ m/s",
-      "2,7 × 10⁸ m/s"
+      "$6,7 \\times 10^{7} \\frac{m}{s}$",
+      "$1,2 \\times 10^{8} \\frac{m}{s}$",
+      "$1,8 \\times 10^{8} \\frac{m}{s}$",
+      "$2,0 \\times 10^{8} \\frac{m}{s}$",
+      "$2,7 \\times 10^{8} \\frac{m}{s}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -10519,9 +10519,9 @@ export const importedQuestions: Question[] = [
     "title": "Interferência em tubos com líquido",
     "text": "Luz de uma fonte de frequência f gerada no ponto P é conduzida através do sistema mostrado na figura. Se o tubo superior transporta um líquido com índice de refração n movendo-se com velocidade u, e o tubo inferior contém o mesmo líquido em repouso, qual o valor mínimo de u para causar uma interferência destrutiva no ponto P'?",
     "options": [
-      "c²/(2nLf)",
-      "c²/(2Lfn² - cn)",
-      "c²/(2Lfn² + cn)",
+      "$c^{2}$/(2nLf)",
+      "$c^{2}$/(2Lfn² - cn)",
+      "$c^{2}$/(2Lfn² + cn)",
       "c²/[2Lf(n² - 1) - cn]",
       "c²/[2Lf(n² - 1) + cn]"
     ],
@@ -10547,13 +10547,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Choque inelástico em rampa circular",
-    "text": "Um corpo puntiforme de massa mA parte de ponto A, percorrendo a rampa circular representada na figura acima, sem atrito, colide com outro corpo puntiforme de massa mB, que se encontrava inicialmente em repouso no ponto B. Sabendo que este choque é perfeitamente inelástico e que o corpo resultante desse choque atinge o ponto C , ponto mais alto da rampa, com a menor velocidade possível mantendo o contato com a rampa, a velocidade inicial do corpo no ponto A, em m/s, é Dados: • raio da rampa circular: 2m; • aceleração da gravidade g: 10m/s²; • massa mA: 1kg; • massa mB: 1kg.",
+    "text": "Um corpo puntiforme de massa mA parte de ponto A, percorrendo a rampa circular representada na figura acima, sem atrito, colide com outro corpo puntiforme de massa mB, que se encontrava inicialmente em repouso no ponto B. Sabendo que este choque é perfeitamente inelástico e que o corpo resultante desse choque atinge o ponto C , ponto mais alto da rampa, com a menor velocidade possível mantendo o contato com a rampa, a velocidade inicial do corpo no ponto A, em m/s, é Dados: • raio da rampa circular: 2m; • aceleração da gravidade g: 10m/$s^{2}$; • massa mA: 1kg; • massa mB: 1kg.",
     "options": [
       "10",
       "20",
-      "4√15",
-      "10√5",
-      "8√5"
+      "$4\\sqrt{15}$",
+      "$10\\sqrt{5}$",
+      "$8\\sqrt{5}$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -10577,7 +10577,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Propagação de pulso em corda",
-    "text": "A figura mostra uma onda transversal na forma de um pulso ondulatório em uma corda esticada. A onda se propaga no sentido positivo do eixo x com velocidade de 0,5 m/s. Se o deslocamento y, em metros, para uma coordenada x, em metros, no instante t = 0, é dado por y(x) = 1/(x²+4), o deslocamento y, em centímetros, para x = 3 m e t = 2 s é:",
+    "text": "A figura mostra uma onda transversal na forma de um pulso ondulatório em uma corda esticada. A onda se propaga no sentido positivo do eixo x com velocidade de 0,5 m/s. Se o deslocamento y, em metros, para uma coordenada x, em metros, no instante t = 0, é dado por y(x) = 1/($x^{2}$+4), o deslocamento y, em centímetros, para x = 3 m e t = 2 s é:",
     "options": [
       "5,50",
       "6,25",
@@ -10669,11 +10669,11 @@ export const importedQuestions: Question[] = [
     "title": "Pêndulo em campo elétrico",
     "text": "A figura apresenta um pêndulo simples constituído por um corpo de massa 4 g e carga +50 μC e um fio inextensível de 1 m. O sistema se encontra sob a ação de um campo elétrico vertical para baixo de 128 kN/C, indicado na figura. Considerando que o pêndulo oscile com amplitude pequena e que o campo gravitacional seja desprezível, o período de oscilação, em segundos, é:",
     "options": [
-      "π/20",
-      "π/10",
-      "π/5",
-      "2π/5",
-      "4π/5"
+      "$\\pi /20$",
+      "$\\pi /10$",
+      "$\\pi /5$",
+      "$2\\pi /5$",
+      "$4\\pi /5$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -10697,7 +10697,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Força magnética ao longo de parábola",
-    "text": "Uma partícula eletricamente carregada está presa a um carrinho que se move com velocidade de módulo constante por uma trajetória no plano XY definida pela parábola y = x² − 9x + 3. Sabe-se que, em XY, um campo magnético uniforme paralelo ao vetor (3B, B) provoca força sobre a partícula. O ponto onde a partícula é submetida ao maior módulo de força magnética é:",
+    "text": "Uma partícula eletricamente carregada está presa a um carrinho que se move com velocidade de módulo constante por uma trajetória no plano XY definida pela parábola y = $x^{2}$ − 9x + 3. Sabe-se que, em XY, um campo magnético uniforme paralelo ao vetor (3B, B) provoca força sobre a partícula. O ponto onde a partícula é submetida ao maior módulo de força magnética é:",
     "options": [
       "(−6, 93)",
       "(−3, 39)",
@@ -10787,7 +10787,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Alongamento de mola por recipiente cônico",
-    "text": "A figura mostra um conjunto massa-mola conectado a uma roldana por meio de um cabo. Na extremidade do cabo há um recipiente na forma de um tronco de cone de dimensões 10 cm × 20 cm × 30 cm (diâmetro da base superior × diâmetro da base inferior × altura) e com peso desprezível. O cabo é inextensível e também tem peso desprezível. Não há atrito entre o cabo e a roldana. No estado inicial, o carro encontra-se em uma posição tal que o alongamento na mola é nulo e o cabo não se encontra tracionado. A partir de um instante, o recipiente começa a ser completado lentamente com um fluido de massa específica 3000 kg/m³. Sabendo que o coeficiente de rigidez da mola é 3300 N/m e a aceleração da gravidade é 10 m/s², o alongamento da mola quando o recipiente estiver totalmente cheio, em cm, é:",
+    "text": "A figura mostra um conjunto massa-mola conectado a uma roldana por meio de um cabo. Na extremidade do cabo há um recipiente na forma de um tronco de cone de dimensões 10 cm × 20 cm × 30 cm (diâmetro da base superior × diâmetro da base inferior × altura) e com peso desprezível. O cabo é inextensível e também tem peso desprezível. Não há atrito entre o cabo e a roldana. No estado inicial, o carro encontra-se em uma posição tal que o alongamento na mola é nulo e o cabo não se encontra tracionado. A partir de um instante, o recipiente começa a ser completado lentamente com um fluido de massa específica 3000 kg/$m^{3}$. Sabendo que o coeficiente de rigidez da mola é 3300 N/m e a aceleração da gravidade é 10 m/$s^{2}$, o alongamento da mola quando o recipiente estiver totalmente cheio, em cm, é:",
     "options": [
       "0,5",
       "1,5",
@@ -10817,12 +10817,12 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Gás ideal sob êmbolo e mola",
-    "text": "A figura mostra, em duas situações, um sistema no vácuo formado por um recipiente contendo um gás ideal de massa molecular M e calor específico c. O recipiente é fechado por um êmbolo preso a uma mola de constante elástica k, ambos de massa desprezível. Inicialmente, o sistema encontra-se a uma temperatura T₀, o êmbolo está a uma altura h₀ em relação à base do recipiente e a mola está comprimida de x₀ em relação ao seu comprimento relaxado. Se uma quantidade de calor Q for fornecida ao gás, fazendo com que o êmbolo se desloque para uma altura h e a mola passe a estar comprimida de x, a grandeza que varia linearmente com Q é:",
+    "text": "A figura mostra, em duas situações, um sistema no vácuo formado por um recipiente contendo um gás ideal de massa molecular M e calor específico c. O recipiente é fechado por um êmbolo preso a uma mola de constante elástica k, ambos de massa desprezível. Inicialmente, o sistema encontra-se a uma temperatura $T_{0}$, o êmbolo está a uma altura $h_{0}$ em relação à base do recipiente e a mola está comprimida de $x_{0}$ em relação ao seu comprimento relaxado. Se uma quantidade de calor Q for fornecida ao gás, fazendo com que o êmbolo se desloque para uma altura h e a mola passe a estar comprimida de x, a grandeza que varia linearmente com Q é:",
     "options": [
       "x + h",
       "x − h",
-      "(x + h)²",
-      "(x − h)²",
+      "$(x + h)^{2}$",
+      "$(x - h)^{2}$",
       "xh"
     ],
     "answer": 4,
@@ -10849,11 +10849,11 @@ export const importedQuestions: Question[] = [
     "title": "Equilíbrio de meia lâmina semicircular",
     "text": "A figura representa uma lâmina de espessura e densidade constantes na forma de um semicírculo de raio a. A lâmina está suspensa por um fio no ponto A e seu centro de massa está a uma distância 4a/(3π) da reta que contém o segmento DB. Uma das metades da lâmina é retirada após um corte feito ao longo do segmento AC. Para a metade que permanece suspensa pelo ponto A nessa nova situação de equilíbrio, a tangente do ângulo que a direção do segmento AC passa a fazer com a vertical é:",
     "options": [
-      "3/(4π−3)",
-      "4π/(3π−4)",
-      "π/(π−3)",
-      "4/(3π−4)",
-      "4/(4−π)"
+      "$\\frac{3}{4\\pi -3}$",
+      "$4\\pi /(3\\pi -4)$",
+      "$\\pi /(\\pi -3)$",
+      "$\\frac{4}{3\\pi -4}$",
+      "$\\frac{4}{4-\\pi}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -10877,7 +10877,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Corrente induzida em barra com balão",
-    "text": "A Figura 1 apresenta um sistema composto por um trilho fixo em U e uma barra móvel que se desloca na vertical com velocidade v, suspensa por um balão de massa desprezível. O trilho e a barra são condutores elétricos e permanecem sempre em contato sem atrito. O conjunto está em uma região sujeita a uma densidade de fluxo magnético B que forma com a horizontal um ângulo θ, como ilustrado na Figura 2. O valor da corrente induzida no sistema, em ampères, no estado estacionário é: Dados: massa da barra 1 kg; g = 10 m/s²; θ = 60°; massa específica do ar 1,2 kg/m³; volume constante do balão 0,5 m³; comprimento da barra entre os trilhos 0,2 m; B = 4 T. Despreze a massa do balão com hélio e o atrito entre a barra e os trilhos.",
+    "text": "A Figura 1 apresenta um sistema composto por um trilho fixo em U e uma barra móvel que se desloca na vertical com velocidade v, suspensa por um balão de massa desprezível. O trilho e a barra são condutores elétricos e permanecem sempre em contato sem atrito. O conjunto está em uma região sujeita a uma densidade de fluxo magnético B que forma com a horizontal um ângulo $\\theta$, como ilustrado na Figura 2. O valor da corrente induzida no sistema, em ampères, no estado estacionário é: Dados: massa da barra 1 kg; g = 10 m/$s^{2}$; $\\theta$ = 60°; massa específica do ar 1,2 kg/$m^{3}$; volume constante do balão 0,5 $m^{3}$; comprimento da barra entre os trilhos 0,2 m; B = 4 T. Despreze a massa do balão com hélio e o atrito entre a barra e os trilhos.",
     "options": [
       "5,7",
       "10,0",
@@ -10907,7 +10907,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Atrito em rampa determinado por manômetro",
-    "text": "Em um laboratório localizado em um planeta desconhecido, um grupo de pesquisadores observa o deslizamento de um bloco em um plano inclinado. O bloco parte do repouso e atinge o final da rampa em 10 s, com velocidade de 4 m/s. No mesmo ambiente há um manômetro do tipo tubo em U, que mede o diferencial de pressão entre dois reservatórios situados nas extremidades do tubo. O fluido manométrico é obtido pela mistura da mesma quantidade, em massa, de dois óleos miscíveis distintos. Dados: altura máxima do plano em relação à horizontal = 6 m; comprimento da rampa = 10 m; diferença entre as pressões nos reservatórios = 0,18 kPa; desnível do fluido manométrico = 30 cm; massas específicas dos óleos = 0,3 g/cm³ e 0,9 g/cm³. Considere que a massa da mistura é igual à soma das massas de cada óleo. O coeficiente de atrito dinâmico entre o bloco e o plano inclinado é:",
+    "text": "Em um laboratório localizado em um planeta desconhecido, um grupo de pesquisadores observa o deslizamento de um bloco em um plano inclinado. O bloco parte do repouso e atinge o final da rampa em 10 s, com velocidade de 4 m/s. No mesmo ambiente há um manômetro do tipo tubo em U, que mede o diferencial de pressão entre dois reservatórios situados nas extremidades do tubo. O fluido manométrico é obtido pela mistura da mesma quantidade, em massa, de dois óleos miscíveis distintos. Dados: altura máxima do plano em relação à horizontal = 6 m; comprimento da rampa = 10 m; diferença entre as pressões nos reservatórios = 0,18 kPa; desnível do fluido manométrico = 30 cm; massas específicas dos óleos = 0,3 g/$cm^{3}$ e 0,9 g/$cm^{3}$. Considere que a massa da mistura é igual à soma das massas de cada óleo. O coeficiente de atrito dinâmico entre o bloco e o plano inclinado é:",
     "options": [
       "0,25",
       "0,45",
@@ -10937,13 +10937,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Capacitor, eletroímã e balança",
-    "text": "A figura apresenta um circuito elétrico e um sistema de balança. O circuito é composto por uma fonte de tensão U, cinco resistores, um capacitor, um quadrado formado por um fio homogêneo, duas chaves e um eletroímã interligados por fios de resistência desprezível. O sistema de balança é composto por um bloco e um balde de massa desprezível, preenchido por água através de um dispositivo. Imediatamente após o carregamento do capacitor, a chave Chₐ se abrirá e a chave Chᵦ se fechará, fazendo com que o capacitor alimente o eletroímã; este aciona um dispositivo que interrompe o fluxo de água para o balde. Dados: U = 100 V; resistência total do fio = 32 kΩ; fluxo de água = 200 mL/s; massa específica da água = 1 g/cm³; massa do bloco = 0,8 kg. Despreze a massa do balde e considere o capacitor carregado em um tempo correspondente a cinco vezes a constante de tempo. O valor do capacitor para que o sistema balde-bloco fique em equilíbrio e a energia dissipada no fio, do instante em que o capacitor esteja completamente carregado até o vigésimo segundo, são, respectivamente:",
+    "text": "A figura apresenta um circuito elétrico e um sistema de balança. O circuito é composto por uma fonte de tensão U, cinco resistores, um capacitor, um quadrado formado por um fio homogêneo, duas chaves e um eletroímã interligados por fios de resistência desprezível. O sistema de balança é composto por um bloco e um balde de massa desprezível, preenchido por água através de um dispositivo. Imediatamente após o carregamento do capacitor, a chave Chₐ se abrirá e a chave Chᵦ se fechará, fazendo com que o capacitor alimente o eletroímã; este aciona um dispositivo que interrompe o fluxo de água para o balde. Dados: U = 100 V; resistência total do fio = 32 kΩ; fluxo de água = 200 mL/s; massa específica da água = 1 g/$cm^{3}$; massa do bloco = 0,8 kg. Despreze a massa do balde e considere o capacitor carregado em um tempo correspondente a cinco vezes a constante de tempo. O valor do capacitor para que o sistema balde-bloco fique em equilíbrio e a energia dissipada no fio, do instante em que o capacitor esteja completamente carregado até o vigésimo segundo, são, respectivamente:",
     "options": [
-      "6 μF e 10 J",
-      "8 μF e 10 J",
-      "8 μF e 20 J",
-      "10 μF e 10 J",
-      "10 μF e 20 J"
+      "$6 \\mu F e 10 J$",
+      "$8 \\mu F e 10 J$",
+      "$8 \\mu F e 20 J$",
+      "$10 \\mu F e 10 J$",
+      "$10 \\mu F e 20 J$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -10967,7 +10967,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Carga em capacitor girante",
-    "text": "Um capacitor de placas paralelas carregado gera um campo elétrico constante em seu interior. Num instante inicial, uma partícula de massa m e carga + Q, localizada no interior do capacitor, é liberada com velocidade nula. Neste mesmo instante, o capacitor começa a girar com velocidade angular constante ω em torno do eixo z. Enquanto estiver no interior do capacitor e antes de colidir com uma das placas, a trajetória da carga será uma Observação: • desconsidere as ações dos campos magnético e gravitacional.",
+    "text": "Um capacitor de placas paralelas carregado gera um campo elétrico constante em seu interior. Num instante inicial, uma partícula de massa m e carga + Q, localizada no interior do capacitor, é liberada com velocidade nula. Neste mesmo instante, o capacitor começa a girar com velocidade angular constante $\\omega$ em torno do eixo z. Enquanto estiver no interior do capacitor e antes de colidir com uma das placas, a trajetória da carga será uma Observação: • desconsidere as ações dos campos magnético e gravitacional.",
     "options": [
       "superposição de um movimento circular uniforme com um movimento uniforme no eixo Y",
       "superposição de um movimento circular uniforme com um movimento uniforme no eixo X",
@@ -10997,12 +10997,12 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Deflexão de uma viga pelo próprio peso",
-    "text": "O módulo de Young de um material mede sua resistência a deformações causadas por esforços externos. Numa parede vertical, encontra-se engastado um sólido maciço de massa específica ρ e módulo de Young E, em formato de paralelepípedo reto, cujas dimensões são indicadas na figura. Com base nas correlações entre grandezas físicas, assinale a alternativa que melhor expressa a deflexão vertical h sofrida pela extremidade livre do sólido pela ação do seu próprio peso.",
+    "text": "O módulo de Young de um material mede sua resistência a deformações causadas por esforços externos. Numa parede vertical, encontra-se engastado um sólido maciço de massa específica $\\rho$ e módulo de Young E, em formato de paralelepípedo reto, cujas dimensões são indicadas na figura. Com base nas correlações entre grandezas físicas, assinale a alternativa que melhor expressa a deflexão vertical h sofrida pela extremidade livre do sólido pela ação do seu próprio peso.",
     "options": [
       "3ρgab/(2E)",
-      "3ρgb²/(2E)",
-      "3Eb²h²/(2ρga⁴)",
-      "3ρga⁴/(2Eh²)",
+      "$3\\rho \\frac{gb^{2}}{2E}$",
+      "$3Eb^{2}\\frac{h^{2}}{2\\rho ga^{4}}$",
+      "$3\\rho \\frac{ga^{4}}{2Eh^{2}}$",
       "3ρgbh/(2E)"
     ],
     "answer": 3,
@@ -11057,13 +11057,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Esfera tampando um orifício submerso",
-    "text": "Uma esfera de massa m tampa um buraco circular de raio r no fundo de um recipiente cheio de água de massa específica ρ. Baixando-se lentamente o nível da água, num dado momento a esfera se desprende do fundo do recipiente. Assinale a alternativa que expressa a altura h do nível de água para que isto aconteça, sabendo que o topo da esfera, a uma altura a do fundo do recipiente, permanece sempre coberto de água.",
+    "text": "Uma esfera de massa m tampa um buraco circular de raio r no fundo de um recipiente cheio de água de massa específica $\\rho$. Baixando-se lentamente o nível da água, num dado momento a esfera se desprende do fundo do recipiente. Assinale a alternativa que expressa a altura h do nível de água para que isto aconteça, sabendo que o topo da esfera, a uma altura a do fundo do recipiente, permanece sempre coberto de água.",
     "options": [
-      "m/(ρπa²)",
-      "m/(ρπr²)",
-      "a(3r² + a²)/(6r²)",
-      "a/2 - m/(ρπr²)",
-      "a(3r² + a²)/(6r²) - m/(ρπr²)"
+      "$\\frac{m}{\\rho \\pi a^{2}}$",
+      "$\\frac{m}{\\rho \\pi r^{2}}$",
+      "$a\\frac{3r^{2} + a^{2}}{6r^{2}}$",
+      "$\\frac{a}{2} - \\frac{m}{\\rho \\pi r^{2}}$",
+      "$a\\frac{3r^{2} + a^{2}}{6r^{2}} - \\frac{m}{\\rho \\pi r^{2}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -11117,13 +11117,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Capacitor suspenso por mola",
-    "text": "Um capacitor de placas planas paralelas de área A, separadas entre si por uma distância inicial r₀ muito menor que as dimensões dessa área, tem sua placa inferior fixada numa base isolante e a superior suspensa por uma mola (figura 1). Dispondo-se uma massa m sobre a placa superior, resultam pequenas oscilações de período T do conjunto placa superior + massa m. Variando-se m, obtém-se um gráfico de T² versus m, do qual, após ajuste linear, extrai-se o coeficiente angular α. A seguir, após remover a massa m da placa superior e colocar entre as placas um meio dielétrico sem resistência ao movimento, aplica-se entre elas uma diferença de potencial V e monitora-se a separação r de equilíbrio (figuras 2 e 3). Nestas condições, a permissividade ε do meio entre as placas é",
+    "text": "Um capacitor de placas planas paralelas de área A, separadas entre si por uma distância inicial $r_{0}$ muito menor que as dimensões dessa área, tem sua placa inferior fixada numa base isolante e a superior suspensa por uma mola (figura 1). Dispondo-se uma massa m sobre a placa superior, resultam pequenas oscilações de período T do conjunto placa superior + massa m. Variando-se m, obtém-se um gráfico de $T^{2}$ versus m, do qual, após ajuste linear, extrai-se o coeficiente angular $\\alpha$. A seguir, após remover a massa m da placa superior e colocar entre as placas um meio dielétrico sem resistência ao movimento, aplica-se entre elas uma diferença de potencial V e monitora-se a separação r de equilíbrio (figuras 2 e 3). Nestas condições, a permissividade $\\varepsilon$ do meio entre as placas é",
     "options": [
       "32π²r₀³/(27αAVm²)",
       "16π²r₀³/(27αAVm²)",
       "8π²r₀³/(27αAVm²)",
       "4π²r₀³/(αAVm²)",
-      "16π²r³/(27αAV²)"
+      "$16\\pi^{2}\\frac{r^{3}}{27\\alpha AV^{2}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -11147,13 +11147,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Índice do ar no interferômetro de Michelson",
-    "text": "A figura mostra um interferômetro de Michelson adaptado para determinar o índice de refração do ar. As características do padrão de interferência dos dois feixes incidentes no anteparo dependem da diferença de fase entre eles, neste caso influenciada pela cápsula contendo ar. Reduzindo a pressão na cápsula de 1 atm até zero (vácuo), nota-se que a ordem das franjas de interferência sofre um deslocamento de N: a franja de ordem 0 passa a ocupar o lugar da de ordem N, a franja de ordem 1 ocupa o lugar da de ordem N + 1, e assim sucessivamente. Sendo d a espessura da cápsula e λ o comprimento de onda da luz no vácuo, o índice de refração do ar é igual a",
+    "text": "A figura mostra um interferômetro de Michelson adaptado para determinar o índice de refração do ar. As características do padrão de interferência dos dois feixes incidentes no anteparo dependem da diferença de fase entre eles, neste caso influenciada pela cápsula contendo ar. Reduzindo a pressão na cápsula de 1 atm até zero (vácuo), nota-se que a ordem das franjas de interferência sofre um deslocamento de N: a franja de ordem 0 passa a ocupar o lugar da de ordem N, a franja de ordem 1 ocupa o lugar da de ordem N + 1, e assim sucessivamente. Sendo d a espessura da cápsula e $\\lambda$ o comprimento de onda da luz no vácuo, o índice de refração do ar é igual a",
     "options": [
-      "Nλ/d",
-      "Nλ/(2d)",
-      "1 + Nλ/d",
-      "1 + Nλ/(2d)",
-      "1 - Nλ/d"
+      "$N\\lambda /d$",
+      "$N\\lambda /(2d)$",
+      "$1 + N\\lambda /d$",
+      "$1 + N\\lambda /(2d)$",
+      "$1 - N\\lambda /d$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -11177,13 +11177,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Impureza em cristal semicondutor",
-    "text": "É muito comum a ocorrência de impurezas em cristais semicondutores. Em primeira aproximação, a energia de ionização dessas impurezas pode ser calculada num modelo semelhante ao do átomo de hidrogênio. Considere um semicondutor com uma impureza de carga +e atraindo um elétron de carga -e. Devido a interações com os átomos da rede cristalina, o elétron, no semicondutor, possui massa igual a mᵣm₀, em que m₀ é a massa de repouso do elétron e mᵣ uma constante adimensional. O conjunto impureza/elétron está imerso no meio semicondutor de permissividade relativa εᵣ. A razão entre a energia de ionização desta impureza e a energia de ionização do átomo de hidrogênio é igual a",
+    "text": "É muito comum a ocorrência de impurezas em cristais semicondutores. Em primeira aproximação, a energia de ionização dessas impurezas pode ser calculada num modelo semelhante ao do átomo de hidrogênio. Considere um semicondutor com uma impureza de carga +e atraindo um elétron de carga -e. Devido a interações com os átomos da rede cristalina, o elétron, no semicondutor, possui massa igual a mᵣm₀, em que $m_{0}$ é a massa de repouso do elétron e mᵣ uma constante adimensional. O conjunto impureza/elétron está imerso no meio semicondutor de permissividade relativa εᵣ. A razão entre a energia de ionização desta impureza e a energia de ionização do átomo de hidrogênio é igual a",
     "options": [
       "1",
-      "mᵣ/εᵣ²",
-      "εᵣ²/mᵣ",
-      "mᵣ/εᵣ",
-      "εᵣ/mᵣ"
+      "$mᵣ/\\varepsilon ᵣ^{2}$",
+      "$\\varepsilon ᵣ^{2}/mᵣ$",
+      "$mᵣ/\\varepsilon ᵣ$",
+      "$\\varepsilon ᵣ/mᵣ$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -11207,13 +11207,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Campo elétrico em referenciais relativísticos",
-    "text": "Considere um capacitor de placas paralelas ao plano yz tendo um campo elétrico de intensidade E entre elas, medido por um referencial S em repouso em relação ao capacitor. Dois outros referenciais, S' e S'', que se movem com velocidade de módulo v constante em relação a S nas direções x e y, nesta ordem, medem as respectivas intensidades E' e E'' dos campos elétricos entre as placas do capacitor. Sendo γ = 1/√[1 - (v/c)²], pode-se dizer que E'/E e E''/E são, respectivamente, iguais a",
+    "text": "Considere um capacitor de placas paralelas ao plano yz tendo um campo elétrico de intensidade E entre elas, medido por um referencial S em repouso em relação ao capacitor. Dois outros referenciais, S' e S'', que se movem com velocidade de módulo v constante em relação a S nas direções x e y, nesta ordem, medem as respectivas intensidades E' e E'' dos campos elétricos entre as placas do capacitor. Sendo $\\gamma$ = 1/√[1 - (v/c$)^{2}$], pode-se dizer que E'/E e E''/E são, respectivamente, iguais a",
     "options": [
       "1 e 1",
-      "γ e 1",
-      "1 e γ",
-      "γ e 1/γ",
-      "1 e 1/γ"
+      "$\\gamma e 1$",
+      "$1 e \\gamma$",
+      "$\\gamma e 1/\\gamma$",
+      "$1 e 1/\\gamma$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -11267,13 +11267,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Ciclo termodinâmico LMNL",
-    "text": "Um recipiente contém um gás monoatômico ideal inicialmente no estado L, com pressão p e volume V. O gás é submetido a uma transformação cíclica LMNL, absorvendo de uma fonte quente uma quantidade de calor Q₁ e cedendo a uma fonte fria uma quantidade de calor Q₂. Pode-se afirmar que Q₁ é igual a",
+    "text": "Um recipiente contém um gás monoatômico ideal inicialmente no estado L, com pressão p e volume V. O gás é submetido a uma transformação cíclica LMNL, absorvendo de uma fonte quente uma quantidade de calor $Q_{1}$ e cedendo a uma fonte fria uma quantidade de calor $Q_{2}$. Pode-se afirmar que $Q_{1}$ é igual a",
     "options": [
       "30pV",
-      "51pV/2",
+      "$\\frac{51pV}{2}$",
       "8pV",
-      "15pV/2",
-      "9pV/2"
+      "$\\frac{15pV}{2}$",
+      "$\\frac{9pV}{2}$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -11327,7 +11327,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Matriz de impedância de um quadripolo",
-    "text": "Um circuito elétrico com dois pares de terminais é conhecido como quadripolo. Para um quadripolo passivo, as tensões medidas em cada par de terminais podem ser expressas em função das correntes mediante uma matriz de impedância Z = [[z₁₁, z₁₂], [z₂₁, z₂₂]], de tal forma que [v₁, v₂]ᵀ = Z[i₁, i₂]ᵀ. Dos quadripolos propostos nas alternativas, assinale aquele cuja matriz de impedância seja [[4 Ω, 2 Ω], [2 Ω, 3 Ω]].",
+    "text": "Um circuito elétrico com dois pares de terminais é conhecido como quadripolo. Para um quadripolo passivo, as tensões medidas em cada par de terminais podem ser expressas em função das correntes mediante uma matriz de impedância Z = [[$z_{11}$, $z_{12}$], [$z_{21}$, $z_{22}$]], de tal forma que [$v_{1}$, $v_{2}$]ᵀ = Z[$i_{1}$, $i_{2}$]ᵀ. Dos quadripolos propostos nas alternativas, assinale aquele cuja matriz de impedância seja [[4 $\\Omega$, 2 Ω], [2 $\\Omega$, 3 Ω]].",
     "options": [
       "Circuito A proposto para o quadripolo (ver página original).",
       "Circuito B proposto para o quadripolo (ver página original).",
@@ -11357,7 +11357,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Efeito Doppler em sistema binário",
-    "text": "Um sistema binário é formado por duas estrelas esféricas de respectivas massas m e M, cujos centros distam d entre si, cada qual descrevendo um movimento circular em torno do centro de massa desse sistema. Com a estrela de massa m na posição mostrada na figura, devido ao efeito Doppler, um observador T da Terra detecta uma raia do espectro do hidrogênio, emitida por essa estrela, com uma frequência f ligeiramente diferente da sua frequência natural f₀. Considere a Terra em repouso em relação ao centro de massa do sistema e que o movimento das estrelas ocorre no mesmo plano de observação. Sendo as velocidades das estrelas muito menores que c, assinale a alternativa que explicita o valor absoluto de (f - f₀)/f₀. Se necessário, utilize (1 + x)ⁿ ≈ 1 + nx para x ≪ 1.",
+    "text": "Um sistema binário é formado por duas estrelas esféricas de respectivas massas m e M, cujos centros distam d entre si, cada qual descrevendo um movimento circular em torno do centro de massa desse sistema. Com a estrela de massa m na posição mostrada na figura, devido ao efeito Doppler, um observador T da Terra detecta uma raia do espectro do hidrogênio, emitida por essa estrela, com uma frequência f ligeiramente diferente da sua frequência natural $f_{0}$. Considere a Terra em repouso em relação ao centro de massa do sistema e que o movimento das estrelas ocorre no mesmo plano de observação. Sendo as velocidades das estrelas muito menores que c, assinale a alternativa que explicita o valor absoluto de (f - $f_{0}$)/$f_{0}$. Se necessário, utilize (1 + x)ⁿ ≈ 1 + nx para x ≪ 1.",
     "options": [
       "√[GM²/(d(M + m)c²)]",
       "√[Gm²sen²α/(d(M + m)c²)]",
@@ -11389,11 +11389,11 @@ export const importedQuestions: Question[] = [
     "title": "Interferência em três orifícios",
     "text": "Uma luz monocromática incide perpendicularmente num plano com três pequenos orifícios circulares formando um triângulo equilátero, acarretando um padrão de interferência em um anteparo paralelo ao triângulo, com o máximo de intensidade num ponto P equidistante dos orifícios. Assinale as respectivas reduções da intensidade luminosa em P com um e com dois orifícios tampados.",
     "options": [
-      "4/9 e 1/9",
-      "2/3 e 1/3",
-      "8/27 e 1/27",
-      "1/2 e 1/3",
-      "1/4 e 1/9"
+      "$\\frac{4}{9} e \\frac{1}{9}$",
+      "$\\frac{2}{3} e \\frac{1}{3}$",
+      "$\\frac{8}{27} e \\frac{1}{27}$",
+      "$\\frac{1}{2} e \\frac{1}{3}$",
+      "$\\frac{1}{4} e \\frac{1}{9}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -11447,13 +11447,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Água em cilindro giratório",
-    "text": "Um cilindro de altura h e raio a, com água até uma certa altura, gira com velocidade angular ω constante. Qual o valor máximo de ω para que a água não transborde, sabendo que neste limite a altura z, indicada na figura, é igual a h/3 + ω²a²/(4g)? Dado: num referencial que gira com o cilindro, e portanto considerando a força centrífuga, todos os pontos da superfície da água têm a mesma energia potencial.",
+    "text": "Um cilindro de altura h e raio a, com água até uma certa altura, gira com velocidade angular $\\omega$ constante. Qual o valor máximo de $\\omega$ para que a água não transborde, sabendo que neste limite a altura z, indicada na figura, é igual a h/3 + ω²a²/(4g)? Dado: num referencial que gira com o cilindro, e portanto considerando a força centrífuga, todos os pontos da superfície da água têm a mesma energia potencial.",
     "options": [
-      "ω = √(2gh/(3a²))",
-      "ω = √(4ga/(9h²))",
-      "ω = √(4ga/(3h²))",
-      "ω = √(4gh/(3a²))",
-      "ω = √(4gh/(9a²))"
+      "$\\omega = \\sqrt{\\frac{2gh}{3a^{2}}}$",
+      "$\\omega = \\sqrt{\\frac{4ga}{9h^{2}}}$",
+      "$\\omega = \\sqrt{\\frac{4ga}{3h^{2}}}$",
+      "$\\omega = \\sqrt{\\frac{4gh}{3a^{2}}}$",
+      "$\\omega = \\sqrt{\\frac{4gh}{9a^{2}}}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -11477,7 +11477,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Colisão de projétil com disco articulado",
-    "text": "Um disco rígido de massa M e centro O pode oscilar sem atrito num plano vertical em torno de uma articulação P. O disco é atingido por um projétil de massa m ≪ M que se move horizontalmente com velocidade v no plano do disco. Após a colisão, o projétil se incrusta no disco e o conjunto gira em torno de P até o ângulo θ. Nestas condições, afirmam-se: I. A quantidade de movimento do conjunto projétil + disco se mantém a mesma imediatamente antes e imediatamente depois da colisão. II. A energia cinética do conjunto projétil + disco se mantém a mesma imediatamente antes e imediatamente depois da colisão. III. A energia mecânica do conjunto projétil + disco imediatamente após a colisão é igual à da posição de ângulo θ/2. É (são) verdadeira(s) apenas a(s) assertiva(s)",
+    "text": "Um disco rígido de massa M e centro O pode oscilar sem atrito num plano vertical em torno de uma articulação P. O disco é atingido por um projétil de massa m ≪ M que se move horizontalmente com velocidade v no plano do disco. Após a colisão, o projétil se incrusta no disco e o conjunto gira em torno de P até o ângulo $\\theta$. Nestas condições, afirmam-se: I. A quantidade de movimento do conjunto projétil + disco se mantém a mesma imediatamente antes e imediatamente depois da colisão. II. A energia cinética do conjunto projétil + disco se mantém a mesma imediatamente antes e imediatamente depois da colisão. III. A energia mecânica do conjunto projétil + disco imediatamente após a colisão é igual à da posição de ângulo θ/2. É (são) verdadeira(s) apenas a(s) assertiva(s)",
     "options": [
       "I.",
       "I e II.",
@@ -11509,11 +11509,11 @@ export const importedQuestions: Question[] = [
     "title": "Campos de espiras concêntricas",
     "text": "As figuras mostram três espiras circulares concêntricas e coplanares percorridas por correntes de mesma intensidade I em diferentes sentidos. Assinale a alternativa que ordena corretamente as magnitudes dos respectivos campos magnéticos nos centros B1, B2, B3 e B4.",
     "options": [
-      "B₂ > B₄ > B₃ > B₁",
-      "B₁ > B₄ > B₃ > B₂",
-      "B₂ > B₃ > B₄ > B₁",
-      "B₃ > B₂ > B₄ > B₁",
-      "B₄ > B₃ > B₂ > B₁"
+      "$B_{2} > B_{4} > B_{3} > B_{1}$",
+      "$B_{1} > B_{4} > B_{3} > B_{2}$",
+      "$B_{2} > B_{3} > B_{4} > B_{1}$",
+      "$B_{3} > B_{2} > B_{4} > B_{1}$",
+      "$B_{4} > B_{3} > B_{2} > B_{1}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -11537,7 +11537,7 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Intensidade luminosa no efeito fotoelétrico",
-    "text": "Duas placas de um mesmo metal e com a mesma área de 5,0 cm², paralelas e próximas entre si, são conectadas aos terminais de um gerador de tensão ajustável. Sobre a placa conectada ao terminal negativo, faz-se incidir radiação e, por efeito fotoelétrico, aparece uma corrente no circuito, cuja relação com a tensão aplicada é explicitada no gráfico. Sabendo que a função trabalho do metal é de 4,1 eV e assumindo que na região de saturação da corrente todo fóton incidente sobre a placa gera um fotoelétron que é coletado, a intensidade dessa radiação em µW/cm² é igual a",
+    "text": "Duas placas de um mesmo metal e com a mesma área de 5,0 $cm^{2}$, paralelas e próximas entre si, são conectadas aos terminais de um gerador de tensão ajustável. Sobre a placa conectada ao terminal negativo, faz-se incidir radiação e, por efeito fotoelétrico, aparece uma corrente no circuito, cuja relação com a tensão aplicada é explicitada no gráfico. Sabendo que a função trabalho do metal é de 4,1 eV e assumindo que na região de saturação da corrente todo fóton incidente sobre a placa gera um fotoelétron que é coletado, a intensidade dessa radiação em µW/$cm^{2}$ é igual a",
     "options": [
       "13",
       "8,2",
@@ -11567,13 +11567,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Desvio gravitacional e efeito Doppler",
-    "text": "Uma amostra I de átomos de ⁵⁷Fe, cujos núcleos excitados emitem fótons devido a uma transição nuclear, está situada a uma altura d verticalmente acima de uma amostra II de ⁵⁷Fe que recebe a radiação emitida pela amostra I. Ao chegar a II, os fótons da amostra I sofrem um aumento de frequência devido à redução de sua energia potencial gravitacional, sendo incapazes de excitar os núcleos de ⁵⁷Fe dessa amostra. Essa incapacidade pode ser anulada se a amostra I se afastar verticalmente da amostra II com velocidade v adequada. Considerando v ≪ c e que a energia potencial gravitacional do fóton de energia E pode ser obtida mediante sua massa efetiva E/c², assinale a opção que explicita v. Se necessário, utilize (1 + x)ⁿ ≈ 1 + nx para x ≪ 1.",
+    "text": "Uma amostra I de átomos de ⁵⁷Fe, cujos núcleos excitados emitem fótons devido a uma transição nuclear, está situada a uma altura d verticalmente acima de uma amostra II de ⁵⁷Fe que recebe a radiação emitida pela amostra I. Ao chegar a II, os fótons da amostra I sofrem um aumento de frequência devido à redução de sua energia potencial gravitacional, sendo incapazes de excitar os núcleos de ⁵⁷Fe dessa amostra. Essa incapacidade pode ser anulada se a amostra I se afastar verticalmente da amostra II com velocidade v adequada. Considerando v ≪ c e que a energia potencial gravitacional do fóton de energia E pode ser obtida mediante sua massa efetiva E/$c^{2}$, assinale a opção que explicita v. Se necessário, utilize (1 + x)ⁿ ≈ 1 + nx para x ≪ 1.",
     "options": [
-      "√(gd)",
-      "gd/c",
-      "2√(gd)",
-      "2gd/c",
-      "gd√(gd)/c²"
+      "$\\sqrt{gd}$",
+      "$\\frac{gd}{c}$",
+      "$2\\sqrt{gd}$",
+      "$\\frac{2gd}{c}$",
+      "$gd\\sqrt{gd}/c^{2}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -11599,9 +11599,9 @@ export const importedQuestions: Question[] = [
     "title": "Aquecimento em colisão inelástica",
     "text": "Dois corpos iguais deslizam na mesma direção e em sentidos opostos em um movimento retilíneo uniforme, ambos com a mesma velocidade em módulo e à mesma temperatura. Em seguida, os corpos colidem. A colisão é perfeitamente inelástica, sendo toda a energia liberada no choque utilizada para aumentar a temperatura dos corpos em 2 K. Dado o calor específico dos corpos igual a 2 J/(kg·K), o módulo da velocidade inicial de cada corpo, em m/s, é:",
     "options": [
-      "√2",
+      "$\\sqrt{2}$",
       "2",
-      "2√2",
+      "$2\\sqrt{2}$",
       "4",
       "6"
     ],
@@ -11627,9 +11627,9 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Velocidade de imagem em espelho girante",
-    "text": "Um espelho plano gira com velocidade angular constante ω em torno de um ponto fixo P, enquanto um objeto se move com velocidade de módulo constante v por uma trajetória não retilínea. Em determinado instante, a uma distância d do ponto P, o objeto pode tomar um movimento em qualquer direção e sentido, conforme a figura, sempre mantendo a velocidade escalar v. A máxima e a mínima velocidades escalares da imagem do objeto gerada pelo espelho são, respectivamente:",
+    "text": "Um espelho plano gira com velocidade angular constante $\\omega$ em torno de um ponto fixo P, enquanto um objeto se move com velocidade de módulo constante v por uma trajetória não retilínea. Em determinado instante, a uma distância d do ponto P, o objeto pode tomar um movimento em qualquer direção e sentido, conforme a figura, sempre mantendo a velocidade escalar v. A máxima e a mínima velocidades escalares da imagem do objeto gerada pelo espelho são, respectivamente:",
     "options": [
-      "ωd + v e |ωd − v|",
+      "$\\omega d + v e |\\omega d - v|$",
       "ωd + v e √[(ωd)² + v²]",
       "√[(ωd)² + v²] e |ωd − v|",
       "2ωd + v e |2ωd − v|",
@@ -11749,11 +11749,11 @@ export const importedQuestions: Question[] = [
     "title": "Energia em subida de plano inclinado",
     "text": "Um bloco, que se movia com velocidade constante v em uma superfície horizontal sem atrito, sobe um plano inclinado até atingir uma altura h, permanecendo em seguida em equilíbrio estável. Se a aceleração da gravidade local é g, pode-se afirmar que:",
     "options": [
-      "v² = 2gh",
-      "v² > 2gh",
-      "v² < 2gh",
-      "v² = gh/2",
-      "v² = 4gh"
+      "$v^{2} = 2gh$",
+      "$v^{2} > 2gh$",
+      "$v^{2} < 2gh$",
+      "$v^{2} = \\frac{gh}{2}$",
+      "$v^{2} = 4gh$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -11777,7 +11777,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Carga de capacitor por rede resistiva",
-    "text": "No circuito da Figura 1, após o fechamento da chave Ch, o resistor R dissipa uma energia de 8 × 10⁻⁶ Wh. Para que essa energia seja dissipada, o capacitor C de 100 μF deve ser carregado completamente pelo circuito da Figura 2 ao ser ligado entre os pontos:",
+    "text": "No circuito da Figura 1, após o fechamento da chave Ch, o resistor R dissipa uma energia de 8 × $10^{-6}$ Wh. Para que essa energia seja dissipada, o capacitor C de 100 μF deve ser carregado completamente pelo circuito da Figura 2 ao ser ligado entre os pontos:",
     "options": [
       "A e B",
       "B e C",
@@ -11807,13 +11807,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Empuxo em cone parcialmente imerso",
-    "text": "Um cone de base circular, de vértice V e altura h, é parcialmente imerso em um líquido de massa específica μ, conforme as situações I e II da figura. Em ambas as situações, o cone está em equilíbrio estático e seu eixo cruza a superfície do líquido perpendicularmente no ponto A. A razão entre o comprimento do segmento VA e a altura h do cone é:",
+    "text": "Um cone de base circular, de vértice V e altura h, é parcialmente imerso em um líquido de massa específica $\\mu$, conforme as situações I e II da figura. Em ambas as situações, o cone está em equilíbrio estático e seu eixo cruza a superfície do líquido perpendicularmente no ponto A. A razão entre o comprimento do segmento VA e a altura h do cone é:",
     "options": [
-      "2/3",
-      "1/2",
-      "1/3",
-      "1/√2",
-      "1/∛2"
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$1/\\sqrt{2}$",
+      "$1/∛2$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -11837,7 +11837,7 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Travessia de túnel diametral em planeta",
-    "text": "Considere um túnel retilíneo que atravesse um planeta esférico ao longo de seu diâmetro. O tempo que um ponto material abandonado em uma das extremidades do túnel leva para atingir a outra extremidade é dado por uma das expressões abaixo. Dados: constante de gravitação universal G; massa específica do planeta ρ. Para o cálculo do campo gravitacional, desconsidere a presença do túnel.",
+    "text": "Considere um túnel retilíneo que atravesse um planeta esférico ao longo de seu diâmetro. O tempo que um ponto material abandonado em uma das extremidades do túnel leva para atingir a outra extremidade é dado por uma das expressões abaixo. Dados: constante de gravitação universal G; massa específica do planeta $\\rho$. Para o cálculo do campo gravitacional, desconsidere a presença do túnel.",
     "options": [
       "√[3/(πρG)]",
       "√[3π/(4ρG)]",
@@ -11867,13 +11867,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Lançamento e observação de objeto na piscina",
-    "text": "Um banhista faz o lançamento horizontal de um objeto com velocidade 5√3 m/s em direção a uma piscina. Após tocar a superfície da água, o objeto submerge até o fundo com velocidade horizontal desprezível. Em seguida, o banhista observa o objeto em um ângulo de 30° em relação ao horizonte. A altura de observação e a de lançamento são iguais a 1,80 m em relação ao nível da água. Dados: índice de refração do ar n_ar = 1; índice de refração da água n_água = 5√3/6. A profundidade da piscina, em metros, é:",
+    "text": "Um banhista faz o lançamento horizontal de um objeto com velocidade 5$\\sqrt{3}$ m/s em direção a uma piscina. Após tocar a superfície da água, o objeto submerge até o fundo com velocidade horizontal desprezível. Em seguida, o banhista observa o objeto em um ângulo de 30° em relação ao horizonte. A altura de observação e a de lançamento são iguais a 1,80 m em relação ao nível da água. Dados: índice de refração do ar n_ar = 1; índice de refração da água n_água = 5$\\sqrt{3}$/6. A profundidade da piscina, em metros, é:",
     "options": [
       "2",
       "1,6",
-      "1,6√3",
-      "2√3",
-      "√3"
+      "$1,6\\sqrt{3}$",
+      "$2\\sqrt{3}$",
+      "$\\sqrt{3}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -11897,7 +11897,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Tensão em balança com cabos resistivos",
-    "text": "O dispositivo da figura é composto por dois cabos condutores conectados ao teto nos pontos a e b, que sustentam uma barra condutora cd. Entre os pontos a e d está conectada uma bateria e, entre a e b, uma resistência R. Sem objetos sobre a barra, a diferença de potencial V_cb é 5 V e os cabos têm comprimento L₀ e seção transversal S₀. Com um objeto sobre a barra, o comprimento dos cabos aumenta 10% e a seção transversal diminui 10%. Dados: tensão da bateria V_bat = 10 V; resistência da barra R_barra = 1 kΩ; resistência R = 1 kΩ. O novo valor aproximado de V_cb, em volts, é:",
+    "text": "O dispositivo da figura é composto por dois cabos condutores conectados ao teto nos pontos a e b, que sustentam uma barra condutora cd. Entre os pontos a e d está conectada uma bateria e, entre a e b, uma resistência R. Sem objetos sobre a barra, a diferença de potencial V_cb é 5 V e os cabos têm comprimento $L_{0}$ e seção transversal $S_{0}$. Com um objeto sobre a barra, o comprimento dos cabos aumenta 10% e a seção transversal diminui 10%. Dados: tensão da bateria V_bat = 10 V; resistência da barra R_barra = 1 kΩ; resistência R = 1 kΩ. O novo valor aproximado de V_cb, em volts, é:",
     "options": [
       "2,0",
       "2,7",
@@ -11927,13 +11927,13 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Lugar geométrico de interferência construtiva",
-    "text": "Considere duas fontes pontuais localizadas em (0, −a/2) e (0, a/2), sendo λ o comprimento de onda e a = √2λ. Em coordenadas cartesianas, o lugar geométrico de todos os pontos onde ocorrem interferências construtivas de primeira ordem é:",
+    "text": "Considere duas fontes pontuais localizadas em (0, −a/2) e (0, a/2), sendo $\\lambda$ o comprimento de onda e a = $\\sqrt{2}$λ. Em coordenadas cartesianas, o lugar geométrico de todos os pontos onde ocorrem interferências construtivas de primeira ordem é:",
     "options": [
-      "y²/2 − x² = λ²",
-      "y² − x²/2 = λ²",
-      "y² − 2x² = λ²",
-      "y² − x² = λ²/2",
-      "y² − x² = λ²/4"
+      "$\\frac{y^{2}}{2} - x^{2} = \\lambda^{2}$",
+      "$y^{2} - \\frac{x^{2}}{2} = \\lambda^{2}$",
+      "$y^{2} - 2x^{2} = \\lambda^{2}$",
+      "$y^{2} - x^{2} = \\lambda^{2}/2$",
+      "$y^{2} - x^{2} = \\lambda^{2}/4$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -11957,7 +11957,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Energia usada na dilatação de objeto",
-    "text": "Um objeto de 160 g repousa durante um minuto sobre a superfície de uma placa de 30 cm de espessura e, ao final, seu volume é 1% superior ao inicial. A base da placa é mantida a 195 °C e sua superfície permanece a 175 °C. Dados: condutividade térmica da placa 50 W/(m·°C); calor específico do objeto 432 J/(kg·°C); coeficiente de dilatação linear 1,6 × 10⁻⁵ °C⁻¹; área da placa 0,6 m². A fração de energia, em porcentagem, efetivamente utilizada para deformar a peça é:",
+    "text": "Um objeto de 160 g repousa durante um minuto sobre a superfície de uma placa de 30 cm de espessura e, ao final, seu volume é 1% superior ao inicial. A base da placa é mantida a 195 °C e sua superfície permanece a 175 °C. Dados: condutividade térmica da placa 50 W/(m·°C); calor específico do objeto 432 J/(kg·°C); coeficiente de dilatação linear 1,6 × $10^{-5}$ °$C^{-1}$; área da placa 0,6 $m^{2}$. A fração de energia, em porcentagem, efetivamente utilizada para deformar a peça é:",
     "options": [
       "4",
       "12",
@@ -11987,13 +11987,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Potência elétrica de gerador eólico",
-    "text": "Um gerador eólico de diâmetro d é acionado por uma corrente de ar de velocidade v durante um tempo t, na direção frontal à turbina. Sabendo que a massa específica do ar é ρ e o rendimento do sistema é η, sua potência elétrica é dada por:",
+    "text": "Um gerador eólico de diâmetro d é acionado por uma corrente de ar de velocidade v durante um tempo t, na direção frontal à turbina. Sabendo que a massa específica do ar é $\\rho$ e o rendimento do sistema é $\\eta$, sua potência elétrica é dada por:",
     "options": [
-      "πηρd²v³/2",
-      "πηρd²v³/4",
-      "πηρd²v³/8",
-      "πηρd³v³/10",
-      "πηρd³v³/12"
+      "$\\pi \\eta \\rho d^{2}\\frac{v^{3}}{2}$",
+      "$\\pi \\eta \\rho d^{2}\\frac{v^{3}}{4}$",
+      "$\\pi \\eta \\rho d^{2}\\frac{v^{3}}{8}$",
+      "$\\pi \\eta \\rho d^{3}\\frac{v^{3}}{10}$",
+      "$\\pi \\eta \\rho d^{3}\\frac{v^{3}}{12}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -12047,13 +12047,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Distância mínima entre helicóptero e avião",
-    "text": "Ao passar pelo ponto O, um helicóptero segue na direção norte com velocidadev constante. Nesse momento, um avião passa pelo ponto P, a uma distância δ de O, e voa para o oeste, em direção a O, com velocidade u também constante, conforme mostra a figura. Considerando t o instante em que a distânciad entre o helicóptero e o avião for mínima, assinale a alternativa correta.",
+    "text": "Ao passar pelo ponto O, um helicóptero segue na direção norte com velocidadev constante. Nesse momento, um avião passa pelo ponto P, a uma distância $\\delta$ de O, e voa para o oeste, em direção a O, com velocidade u também constante, conforme mostra a figura. Considerando t o instante em que a distânciad entre o helicóptero e o avião for mínima, assinale a alternativa correta.",
     "options": [
       "A distância percorrida pelo helicóptero quando o avião alcança O é δu/v.",
-      "A distância do helicóptero a O no instante t é δv/√(v² + u²).",
-      "A distância do avião a O no instante t é δv²/(v² + u²).",
-      "O instante t é δv/(v² + u²).",
-      "A distância mínima d é δu/√(v² + u²)."
+      "A distância do helicóptero a O no instante t é δv/$\\sqrt{v^{2} + u^{2}}$.",
+      "A distância do avião a O no instante t é δv²/($v^{2}$ + $u^{2}$).",
+      "O instante t é δv/($v^{2}$ + $u^{2}$).",
+      "A distância mínima d é δu/$\\sqrt{v^{2} + u^{2}}$."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -12079,11 +12079,11 @@ export const importedQuestions: Question[] = [
     "title": "Caixa que perde contato com o piso",
     "text": "No interior de uma caixa de massa M, apoiada num piso horizontal, encontra-se fixada uma mola de constante elásticak presa a um corpo de massa m, em equilíbrio na vertical. Conforme a figura, este corpo também se encontra preso a um fio tracionado, de mas sa desprez ível, fixado à caixa, de modo que resulte uma deformaçãob da mola. Considere que a mola e o fio se encontram no eixo vertical de simetria da caixa. Após o rompimento do fio, a caixa vai perder contato com o piso se",
     "options": [
-      "b > (M + m)g/k",
-      "b > (M + 2m)g/k",
-      "b > (M − m)g/k",
-      "b > (2M − m)g/k",
-      "b > (M − 2m)g/k"
+      "$b > (M + m)\\frac{g}{k}$",
+      "$b > (M + 2m)\\frac{g}{k}$",
+      "$b > (M - m)\\frac{g}{k}$",
+      "$b > (2M - m)\\frac{g}{k}$",
+      "$b > (M - 2m)\\frac{g}{k}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -12107,13 +12107,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Franjas de Young no ar e na água",
-    "text": "Num experimento clássico de Young,d representa a distância entre as fendas e D a distância entre o plano destas fendas e a tela de projeção das franjas de interferência, como ilustrado na figura. Num primeiro experimento, no ar, utiliza-se luz de comprimento de onda λ 1 e, num segundo experimento, na água, utiliza-se luz cujo comprimento de onda no ar éλ 2. As franjas de interferência dos experimentos são registradas numa mesma tela. Sendo o índice de refração da água igual an, assinale a expressão para a distância entre as franjas de interferência construtiva de ordem m para o primeiro experimento e as de ordem M para o segundo experimento.",
+    "text": "Num experimento clássico de Young,d representa a distância entre as fendas e D a distância entre o plano destas fendas e a tela de projeção das franjas de interferência, como ilustrado na figura. Num primeiro experimento, no ar, utiliza-se luz de comprimento de onda $\\lambda$ 1 e, num segundo experimento, na água, utiliza-se luz cujo comprimento de onda no ar éλ 2. As franjas de interferência dos experimentos são registradas numa mesma tela. Sendo o índice de refração da água igual an, assinale a expressão para a distância entre as franjas de interferência construtiva de ordem m para o primeiro experimento e as de ordem M para o segundo experimento.",
     "options": [
-      "|D(Mλ₂ − mnλ₁)/(nd)|",
-      "|D(Mλ₂ − mλ₁)/(nd)|",
-      "|D(Mλ₂ − mnλ₁)/d|",
-      "|Dn(Mλ₂ − mλ₁)/d|",
-      "|D(Mnλ₂ − mλ₁)/d|"
+      "$|D\\frac{M\\lambda_{2} - mn\\lambda_{1}}{nd}|$",
+      "$|D\\frac{M\\lambda_{2} - m\\lambda_{1}}{nd}|$",
+      "$|D\\frac{M\\lambda_{2} - mn\\lambda_{1}}{d}|$",
+      "$|Dn\\frac{M\\lambda_{2} - m\\lambda_{1}}{d}|$",
+      "$|D\\frac{Mn\\lambda_{2} - m\\lambda_{1}}{d}|$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -12139,11 +12139,11 @@ export const importedQuestions: Question[] = [
     "title": "Três cilindros acelerados em contato",
     "text": "Num certo experimento, três cilindros idênticos encontram-se e m contato pleno entre si, apoiados sobre uma mesa e sob a ação de uma força horizontalF, constante, aplicada na altura do centro de massa do cilindro da esquerda, perpendicularmente ao seu eixo, conforme a figura. Desconsiderando qualquer tipo de atrito, para que os três cilindros permaneçam emcontato entre si, a aceleraçãoa provocada pela força deve ser tal que",
     "options": [
-      "g/(3√3) ≤ a ≤ g/√3",
-      "2g/(3√2) ≤ a ≤ 4g/√2",
-      "g/(2√3) ≤ a ≤ 4g/(3√3)",
-      "2g/(3√2) ≤ a ≤ 3g/(4√2)",
-      "g/(2√3) ≤ a ≤ 3g/(4√3)"
+      "$\\frac{g}{3\\sqrt{3}} \\le a \\le g/\\sqrt{3}$",
+      "$\\frac{2g}{3\\sqrt{2}} \\le a \\le 4g/\\sqrt{2}$",
+      "$\\frac{g}{2\\sqrt{3}} \\le a \\le \\frac{4g}{3\\sqrt{3}}$",
+      "$\\frac{2g}{3\\sqrt{2}} \\le a \\le \\frac{3g}{4\\sqrt{2}}$",
+      "$\\frac{g}{2\\sqrt{3}} \\le a \\le \\frac{3g}{4\\sqrt{3}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -12169,11 +12169,11 @@ export const importedQuestions: Question[] = [
     "title": "Barra com massas em casca hemisférica",
     "text": "Duas partículas, de massasm e M, estão respectivamente fixadas nas extremidades de uma barra de comprimento L e massa desprez ível. Tal sistema é então apoiado no interior de u ma casca hemisférica de raior, de modo a se ter equilíbrio estático comm posicionado na borda P da casca e M, num ponto Q, conforme mostra a figura. Desconsiderando forças de atrito, a razãom/M entre as massas é igual a",
     "options": [
-      "(L² − 2r²)/(2r²)",
-      "(2L² − 3r²)/(2r²)",
-      "(L² − 2r²)(r² − L²)",
-      "(2L² − 3r²)/(r² − L²)",
-      "(3L² − 2r²)/(L² − 2r²)"
+      "$\\frac{L^{2} - 2r^{2}}{2r^{2}}$",
+      "$\\frac{2L^{2} - 3r^{2}}{2r^{2}}$",
+      "$(L^{2} - 2r^{2})(r^{2} - L^{2})$",
+      "$\\frac{2L^{2} - 3r^{2}}{r^{2} - L^{2}}$",
+      "$\\frac{3L^{2} - 2r^{2}}{L^{2} - 2r^{2}}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -12199,11 +12199,11 @@ export const importedQuestions: Question[] = [
     "title": "Corda deslizando sobre cilindro",
     "text": "Uma corda, de massa desprez ível, tem fixada em cada uma de suas extremidades, F e G, uma partícula de massa m. Esse sistema encontra-se em equilíbrio apoiado numa superfície cil índrica sem atrito, de raio r, abrangendo um ângulo de 90 o e simetricamente disposto em relação ao ápiceP do cilindro, conforme mostra a figura. Se a corda for levemente deslocada e começa a escorregar no sentido anti-horário, o ânguloθ ≡ ∠FOP em que a partícula na extremidade F perde contato com a superfície é tal que",
     "options": [
-      "2 cos θ = 1",
-      "2 cos θ − sen θ = √2",
-      "2 sen θ + cos θ = √2",
-      "2 cos θ + sen θ = √2",
-      "2 cos θ + sen θ = √2/2"
+      "$2 \\cos \\theta = 1$",
+      "$2 \\cos \\theta - \\operatorname{sen} \\theta = \\sqrt{2}$",
+      "$2 \\operatorname{sen} \\theta + \\cos \\theta = \\sqrt{2}$",
+      "$2 \\cos \\theta + \\operatorname{sen} \\theta = \\sqrt{2}$",
+      "$2 \\cos \\theta + \\operatorname{sen} \\theta = \\sqrt{2}/2$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -12229,11 +12229,11 @@ export const importedQuestions: Question[] = [
     "title": "Ricochete de bola em parede",
     "text": "Uma pequena bola de massa m é lançada de um pontoP contra uma parede vertical lisa com uma certa velocidade v0, numa direção de ânguloα em relação à horizontal. Considere que após a colisão a bola retorna ao seu ponto de lançamento, a uma distância d da parede, como mostra a figura. Nestas condições, o coeficiente de restituição deve ser",
     "options": [
-      "e = gd/(v₀² sen 2α − gd)",
-      "e = 2gd/(v₀² cos 2α − 2gd)",
-      "e = 3gd/(2v₀² sen 2α − 2gd)",
-      "e = 4gd/(v₀² cos 2α − gd)",
-      "e = 2gd/(v₀² tan 2α − gd)"
+      "$e = \\frac{gd}{v_{0}^{2} \\operatorname{sen} 2\\alpha - gd}$",
+      "$e = \\frac{2gd}{v_{0}^{2} \\cos 2\\alpha - 2gd}$",
+      "$e = \\frac{3gd}{2v_{0}^{2} \\operatorname{sen} 2\\alpha - 2gd}$",
+      "$e = \\frac{4gd}{v_{0}^{2} \\cos 2\\alpha - gd}$",
+      "$e = \\frac{2gd}{v_{0}^{2} \\tan 2\\alpha - gd}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -12259,7 +12259,7 @@ export const importedQuestions: Question[] = [
     "title": "Expansão adiabática com êmbolo livre",
     "text": "A figura mostra um sistema, livre de qualquer força externa, com u m êmbolo que pode ser deslocado sem atrito em seu interior. Fixando o êmbolo e preenchendo o recipiente de volume V com um gás ideal a pressãoP, e em seguida liberando o êmbolo, o gás expande-se adiabaticamente. Considerando as respectivas massas mc, do cilindro, e me, do êmbolo, muito maiores que a massa mg do gás, e sendoγ o expoente de Poisson, a variação da energia interna ∆U do gás quando a velocidade do cilindro for vc é dada aproximadamente por",
     "options": [
-      "3PVγ/2",
+      "$3PV\\gamma /2$",
       "3PV/[2(γ − 1)]",
       "−m𝒄(mₑ + m𝒄)v𝒄²/(2mₑ)",
       "−(m𝒄 + mₑ)v𝒄²/2",
@@ -12287,13 +12287,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Bloco deslizando sobre rampa móvel",
-    "text": "Uma rampa maciça de 120 kg inicialmente em repouso, apoiada sobre u m piso horizontal, tem sua declividade dada por tan θ = 3 / 4. Um corpo de 80 kg desliza nessa rampa a partir do repouso, nela percorrendo 15 m até alcançar o piso. No final desse percurso, e desconsiderando qualquer tipo de atrito, a velocidade da rampa em relação ao piso é de aproximadamente",
+    "text": "Uma rampa maciça de 120 kg inicialmente em repouso, apoiada sobre u m piso horizontal, tem sua declividade dada por tan $\\theta$ = 3 / 4. Um corpo de 80 kg desliza nessa rampa a partir do repouso, nela percorrendo 15 m até alcançar o piso. No final desse percurso, e desconsiderando qualquer tipo de atrito, a velocidade da rampa em relação ao piso é de aproximadamente",
     "options": [
-      "1 m/s",
-      "3 m/s",
-      "5 m/s",
-      "2 m/s",
-      "4 m/s"
+      "$1 \\frac{m}{s}$",
+      "$3 \\frac{m}{s}$",
+      "$5 \\frac{m}{s}$",
+      "$2 \\frac{m}{s}$",
+      "$4 \\frac{m}{s}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -12347,7 +12347,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Autoindução em circuito",
-    "text": "O circuito mostrado na figura é constitu ído por um gerador com f.e.m. ε e um resistor de resistênciaR. Considere as seguintes afirmações, sendo a chaveS fechada: I - Logo após a chave S ser fechada haverá uma f.e.m. autoinduzida no circuito. II - Após um tempo suficientemente grande cessará o fenômeno de autoindução no circuito. III - A autoindução no circuito ocorrerá sempre que houver variação da corrente elétrica no tempo. Assinale a alternativa verdadeira.",
+    "text": "O circuito mostrado na figura é constitu ído por um gerador com f.e.m. $\\varepsilon$ e um resistor de resistênciaR. Considere as seguintes afirmações, sendo a chaveS fechada: I - Logo após a chave S ser fechada haverá uma f.e.m. autoinduzida no circuito. II - Após um tempo suficientemente grande cessará o fenômeno de autoindução no circuito. III - A autoindução no circuito ocorrerá sempre que houver variação da corrente elétrica no tempo. Assinale a alternativa verdadeira.",
     "options": [
       "Apenas a I é correta.",
       "Apenas a II é correta.",
@@ -12437,13 +12437,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Correntes em circuito com dois geradores",
-    "text": "Considere o circuito elétrico mostrado na figura formado por quatro resistores de mesma resistência,R = 10 Ω, e dois geradores ideais cujas respectivas forças eletromotrizes sãoε1 = 30 V e ε2 = 10 V. Pode-se afirmar que as correntes i1, i2, i3 e i4 nos trechos indicados na figura, em ampères, são respectivamente de",
+    "text": "Considere o circuito elétrico mostrado na figura formado por quatro resistores de mesma resistência,R = 10 $\\Omega$, e dois geradores ideais cujas respectivas forças eletromotrizes sãoε1 = 30 V e ε2 = 10 V. Pode-se afirmar que as correntes i1, i2, i3 e i4 nos trechos indicados na figura, em ampères, são respectivamente de",
     "options": [
-      "2, 2/3, 5/3 e 4",
-      "7/3, 2/3, 5/3 e 4",
-      "4, 4/3, 2/3 e 2",
-      "2, 4/3, 7/3 e 5/3",
-      "2, 2/3, 4/3 e 4"
+      "$2, \\frac{2}{3}, \\frac{5}{3} e 4$",
+      "$\\frac{7}{3}, \\frac{2}{3}, \\frac{5}{3} e 4$",
+      "$4, \\frac{4}{3}, \\frac{2}{3} e 2$",
+      "$2, \\frac{4}{3}, \\frac{7}{3} e \\frac{5}{3}$",
+      "$2, \\frac{2}{3}, \\frac{4}{3} e 4$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -12497,13 +12497,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Esfera entre dois líquidos e mola",
-    "text": "Um recipiente contém dois líquidos homogêneos e imisc íveis,A e B, com densidades respectivas ρA e ρB. Uma esfera sólida, maciça e homogênea, de massam = 5 kg, permanece em equilíbrio sob ação de uma mola de constante elásticak = 800 N/m, com metade de seu volume imerso em cada um dos líquidos, respectivamente, conforme a figura. SendoρA = 4ρ e ρB = 6ρ, em que ρ é a densidade da esfera, pode-se afirmar que a deformação da mola é de",
+    "text": "Um recipiente contém dois líquidos homogêneos e imisc íveis,A e B, com densidades respectivas ρA e ρB. Uma esfera sólida, maciça e homogênea, de massam = 5 kg, permanece em equilíbrio sob ação de uma mola de constante elásticak = 800 N/m, com metade de seu volume imerso em cada um dos líquidos, respectivamente, conforme a figura. SendoρA = 4ρ e ρB = 6ρ, em que $\\rho$ é a densidade da esfera, pode-se afirmar que a deformação da mola é de",
     "options": [
       "0 m",
-      "9/16 m",
-      "3/8 m",
-      "1/4 m",
-      "1/8 m"
+      "$\\frac{9}{16} m$",
+      "$\\frac{3}{8} m$",
+      "$\\frac{1}{4} m$",
+      "$\\frac{1}{8} m$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -12557,7 +12557,7 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Efeito fotoelétrico com hidrogênio",
-    "text": "Num experimento de efeito fotoelétrico, ilumina-se um metal com luz proveniente de átomos de hidrogênio que transitam do estado n para o fundamental. A função trabalho φ do metal é igual à metade da energia de ionização do hidrogênio, cuja energia do estado n é Eₙ = E₁/n². Considere: I. A energia cinética máxima é E𝒄 = E₁/n² − E₁/2. II. A função trabalho é φ = −E₁/2. III. A energia cinética máxima dos elétrons aumenta com a frequência da luz incidente a partir da frequência mínima de emissão. Assinale a alternativa verdadeira.",
+    "text": "Num experimento de efeito fotoelétrico, ilumina-se um metal com luz proveniente de átomos de hidrogênio que transitam do estado n para o fundamental. A função trabalho $\\phi$ do metal é igual à metade da energia de ionização do hidrogênio, cuja energia do estado n é Eₙ = $E_{1}$/$n^{2}$. Considere: I. A energia cinética máxima é E𝒄 = $E_{1}$/$n^{2}$ − $E_{1}$/2. II. A função trabalho é $\\phi$ = −$E_{1}$/2. III. A energia cinética máxima dos elétrons aumenta com a frequência da luz incidente a partir da frequência mínima de emissão. Assinale a alternativa verdadeira.",
     "options": [
       "Apenas I e III são corretas.",
       "Apenas II e III são corretas.",
@@ -12589,11 +12589,11 @@ export const importedQuestions: Question[] = [
     "title": "Campo de espira e fios paralelos",
     "text": "Uma espira circular de raio R é percorrida por uma corrente elétricai criando um campo magnético. Em seguida, no mesmo plano da espira, mas em lados opostos, a uma distância 2 R do seu centro colocam-se dois fios condutores retil íneos, muito longos e paralelos entre si, percorridos por correntes i1 e i2 não nulas, de sentidos opostos, como indicado na figura. O valor de i e o seu sentido para que o módulo do campo de indução resultante no centro da espira não se altere são respectivamente",
     "options": [
-      "i = (i₁ + i₂)/(2π), sentido horário.",
-      "i = (i₁ + i₂)/(2π), sentido anti-horário.",
-      "i = (i₁ + i₂)/(4π), sentido horário.",
-      "i = (i₁ + i₂)/(4π), sentido anti-horário.",
-      "i = (i₁ + i₂)/π, sentido horário."
+      "i = ($i_{1}$ + $i_{2}$)/(2π), sentido horário.",
+      "i = ($i_{1}$ + $i_{2}$)/(2π), sentido anti-horário.",
+      "i = ($i_{1}$ + $i_{2}$)/(4π), sentido horário.",
+      "i = ($i_{1}$ + $i_{2}$)/(4π), sentido anti-horário.",
+      "i = ($i_{1}$ + $i_{2}$)/π, sentido horário."
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -12622,7 +12622,7 @@ export const importedQuestions: Question[] = [
       "E = −GMm/(2a)",
       "E = −GMm/(2b)",
       "E = −GMm/(2e)",
-      "E = −GMm/√(a² + b²)",
+      "E = −GMm/$\\sqrt{a^{2} + b^{2}}$",
       "v′ = √[2GM/(a − e)]"
     ],
     "answer": 0,
@@ -12649,11 +12649,11 @@ export const importedQuestions: Question[] = [
     "title": "Partícula em campos elétricos ortogonais",
     "text": "Uma partícula de carga q e massa m está sujeita a dois campos elétricos ortogonais Ex(t) e Ey(t), dados por Ex(t) = 5 sen(2t) e Ey(t) = 12 cos(2t). Sabe-se que a trajetória da partícula constitui uma elipse. A velocidade escalar máxima atingida pela partícula é:",
     "options": [
-      "(5/2)|q/m|",
-      "5|q/m|",
-      "6|q/m|",
-      "(13/2)|q/m|",
-      "13|q/m|"
+      "$(\\frac{5}{2})|\\frac{q}{m}|$",
+      "$5|\\frac{q}{m}|$",
+      "$6|\\frac{q}{m}|$",
+      "$(\\frac{13}{2})|\\frac{q}{m}|$",
+      "$13|\\frac{q}{m}|$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -12679,11 +12679,11 @@ export const importedQuestions: Question[] = [
     "title": "Rotação de espelho para acompanhar foguete",
     "text": "Um foguete de brinquedo voa na direção e no sentido indicados na figura, com velocidade constante v. Durante todo o voo, um par de espelhos, composto por um espelho fixo e um espelho giratório em torno do ponto A, faz com que um raio laser sempre atinja o foguete. O módulo da velocidade de rotação do espelho é:",
     "options": [
-      "v sen(θ)/d",
-      "v sen²(θ/2)/d",
-      "v sen²(θ)/d",
-      "v sen(θ)/(2d)",
-      "v sen²(θ)/(2d)"
+      "$v \\operatorname{sen}\\frac{\\theta}{d}$",
+      "$v \\operatorname{sen}^{2}\\frac{\\theta /2}{d}$",
+      "$v \\operatorname{sen}^{2}\\frac{\\theta}{d}$",
+      "$v \\operatorname{sen}\\frac{\\theta}{2d}$",
+      "$v \\operatorname{sen}^{2}\\frac{\\theta}{2d}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -12737,7 +12737,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Variação do momento em lançamento oblíquo",
-    "text": "Um corpo de 300 g é lançado de uma altura de 2,20 m em relação ao chão. O vetor velocidade inicial v0 tem módulo 20 m/s e faz um ângulo de 60° com a vertical. Adotando g = 10 m/s², o módulo do vetor diferença entre o momento linear no instante do lançamento e o momento linear no instante em que o objeto atinge o solo, em kg·m/s, é:",
+    "text": "Um corpo de 300 g é lançado de uma altura de 2,20 m em relação ao chão. O vetor velocidade inicial v0 tem módulo 20 m/s e faz um ângulo de 60° com a vertical. Adotando g = 10 m/$s^{2}$, o módulo do vetor diferença entre o momento linear no instante do lançamento e o momento linear no instante em que o objeto atinge o solo, em kg·m/s, é:",
     "options": [
       "0,60",
       "1,80",
@@ -12767,7 +12767,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Tensão normal em cabo de estrutura",
-    "text": "A figura mostra uma estrutura em equilíbrio formada por uma barra vertical AC e um cabo CD, de pesos desprezíveis, e por uma barra horizontal BD. A barra vertical é fixada em A e apoia a barra horizontal. O cabo, de seção transversal 100 mm², é inextensível e está preso em C e D. A barra horizontal é composta por dois materiais de densidades lineares μ1 e μ2. Adotando g = 10 m/s², μ1 = 600 kg/m e μ2 = 800 kg/m, a força normal por unidade de área, em MPa, no cabo CD é:",
+    "text": "A figura mostra uma estrutura em equilíbrio formada por uma barra vertical AC e um cabo CD, de pesos desprezíveis, e por uma barra horizontal BD. A barra vertical é fixada em A e apoia a barra horizontal. O cabo, de seção transversal 100 $mm^{2}$, é inextensível e está preso em C e D. A barra horizontal é composta por dois materiais de densidades lineares μ1 e μ2. Adotando g = 10 m/$s^{2}$, μ1 = 600 kg/m e μ2 = 800 kg/m, a força normal por unidade de área, em MPa, no cabo CD é:",
     "options": [
       "100",
       "125",
@@ -12827,13 +12827,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Partícula carregada em campo magnético",
-    "text": "Uma partícula com velocidade v, carga q e massa m penetra perpendicularmente em uma região submetida a um campo magnético B. Um anteparo está a uma distância d do centro do arco de raio r da trajetória. Para v = 10 m/s, B = 0,5 T, q = 10 μC, m = 10×10⁻²⁰ kg e d = (√2/2)r, o tempo necessário para a partícula chocar-se com o anteparo, em segundos, é:",
+    "text": "Uma partícula com velocidade v, carga q e massa m penetra perpendicularmente em uma região submetida a um campo magnético B. Um anteparo está a uma distância d do centro do arco de raio r da trajetória. Para v = 10 m/s, B = 0,5 T, q = 10 μC, m = 10×$10^{-20}$ kg e d = ($\\sqrt{2}$/2)r, o tempo necessário para a partícula chocar-se com o anteparo, em segundos, é:",
     "options": [
-      "40π×10⁻¹⁵",
-      "20π×10⁻¹⁵",
-      "10π×10⁻¹⁵",
-      "5π×10⁻¹⁵",
-      "2,5π×10⁻¹⁵"
+      "$40\\pi \\times 10^{-15}$",
+      "$20\\pi \\times 10^{-15}$",
+      "$10\\pi \\times 10^{-15}$",
+      "$5\\pi \\times 10^{-15}$",
+      "$2,5\\pi \\times 10^{-15}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -12857,7 +12857,7 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Dimensão de parâmetro em escoamento",
-    "text": "Em problemas de escoamento em dutos encontra-se a expressão γ = kal³/ν². A grandeza γ tem a dimensão da razão entre potência e temperatura; k é a condutividade térmica; e a e l têm, respectivamente, as dimensões de aceleração e comprimento. A dimensão de ν para que a equação seja correta é igual a:",
+    "text": "Em problemas de escoamento em dutos encontra-se a expressão $\\gamma$ = $kal^{3}$/ν². A grandeza $\\gamma$ tem a dimensão da razão entre potência e temperatura; k é a condutividade térmica; e a e l têm, respectivamente, as dimensões de aceleração e comprimento. A dimensão de ν para que a equação seja correta é igual a:",
     "options": [
       "raiz quadrada da aceleração.",
       "quadrado da velocidade.",
@@ -12887,7 +12887,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Efeito Doppler para observador oblíquo",
-    "text": "Uma onda plana de frequência f propaga-se com velocidade v horizontalmente para a direita. Um observador em A desloca-se com velocidade constante u (u < v). Sabendo que α é o ângulo entre a direção de propagação da onda e a de deslocamento do observador, a frequência medida por ele é:",
+    "text": "Uma onda plana de frequência f propaga-se com velocidade v horizontalmente para a direita. Um observador em A desloca-se com velocidade constante u (u < v). Sabendo que $\\alpha$ é o ângulo entre a direção de propagação da onda e a de deslocamento do observador, a frequência medida por ele é:",
     "options": [
       "[1 + (u/v)cos(α)]f",
       "[1 − (u/v)cos(α)]f",
@@ -12919,11 +12919,11 @@ export const importedQuestions: Question[] = [
     "title": "Reflexões sucessivas em lâmina de vidro",
     "text": "Um feixe de luz de intensidade I incide perpendicularmente em uma lâmina de vidro. A intensidade transmitida do ar para o vidro e vice-versa é reduzida por um fator q (0 < q < 1). Em cada interface a onda se divide em refletida e transmitida. A intensidade total que atravessa o vidro após sucessivas reflexões internas é:",
     "options": [
-      "q²I",
-      "qI/(2 − q²)",
-      "2qI/(1 + q)",
-      "qI/(2 − q)",
-      "q(1 + q)I/2"
+      "$q^{2}I$",
+      "$\\frac{qI}{2 - q^{2}}$",
+      "$\\frac{2qI}{1 + q}$",
+      "$\\frac{qI}{2 - q}$",
+      "$q(1 + q)\\frac{I}{2}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -12947,12 +12947,12 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Altura máxima após trajetória circular",
-    "text": "Um objeto puntiforme de massa m é lançado do ponto A descrevendo inicialmente uma trajetória circular de raio R. Ao passar pelo ponto P, o módulo da força resultante sobre o objeto é √17·mg. Sendo g a aceleração da gravidade, a altura máxima hmax que o objeto atinge na rampa é:",
+    "text": "Um objeto puntiforme de massa m é lançado do ponto A descrevendo inicialmente uma trajetória circular de raio R. Ao passar pelo ponto P, o módulo da força resultante sobre o objeto é $\\sqrt{17}$·mg. Sendo g a aceleração da gravidade, a altura máxima hmax que o objeto atinge na rampa é:",
     "options": [
       "3R",
-      "(√17 − 1)R",
-      "(√17 + 1)R",
-      "(√17 + 2)R",
+      "$(\\sqrt{17} - 1)R$",
+      "$(\\sqrt{17} + 1)R$",
+      "$(\\sqrt{17} + 2)R$",
       "18R"
     ],
     "answer": 0,
@@ -13039,11 +13039,11 @@ export const importedQuestions: Question[] = [
     "title": "Mistura térmica e escalas de temperatura",
     "text": "Há três recipientes E1, E2 e E3. Um termômetro na escala X indica 10 °X em E1, com massa M1 de água a 41 °F, e 19 °X em E2, com massa M2 de água a 293 K. Em E3 há inicialmente massa M3 de água a 10 °C. Transferem-se M1 e M2 para E3 e, no equilíbrio, o termômetro indica 13 °X. Considerando apenas troca de calor entre as massas de água, a razão M1/M2 é:",
     "options": [
-      "2 + 0,2(M3/M2)",
+      "$2 + 0,2(\\frac{M3}{M2})$",
       "2",
-      "1 + M3/M2",
+      "$1 + \\frac{M3}{M2}$",
       "0,5",
-      "0,5 − 2(M3/M2)"
+      "$0,5 - 2(\\frac{M3}{M2})$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -13069,11 +13069,11 @@ export const importedQuestions: Question[] = [
     "title": "Proteção de fusível em circuito RC",
     "text": "No circuito da figura, a chave S é fechada e a corrente fornecida pela bateria é 20 A. Para que o fusível F, de 1,5 A, não abra durante o funcionamento, qual deve ser o valor da resistência variável R, em ohms? Considere o capacitor descarregado antes do fechamento da chave.",
     "options": [
-      "R ≥ 120",
-      "95 ≤ R ≤ 115",
-      "80 ≤ R ≤ 100",
-      "55 ≤ R ≤ 65",
-      "R ≤ 45"
+      "$R \\ge 120$",
+      "$95 \\le R \\le 115$",
+      "$80 \\le R \\le 100$",
+      "$55 \\le R \\le 65$",
+      "$R \\le 45$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -13097,13 +13097,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Dimensão do módulo de Young",
-    "text": "Ondas acústicas são ondas de compressão e propagam-se em meios compressíveis. Quando uma barra metálica é golpeada em sua extremidade, uma onda longitudinal propaga-se com velocidade v = √(Ea/ρ). A grandeza E é o módulo de Young, ρ é a massa específica e a é uma constante adimensional. Qual alternativa é condizente com a dimensão de E?",
+    "text": "Ondas acústicas são ondas de compressão e propagam-se em meios compressíveis. Quando uma barra metálica é golpeada em sua extremidade, uma onda longitudinal propaga-se com velocidade v = $\\sqrt{Ea/\\rho}$. A grandeza E é o módulo de Young, $\\rho$ é a massa específica e a é uma constante adimensional. Qual alternativa é condizente com a dimensão de E?",
     "options": [
-      "J/m²",
-      "N/m²",
-      "J/(s·m)",
-      "kg·m/s²",
-      "dyn/cm³"
+      "$\\frac{J}{m^{2}}$",
+      "$\\frac{N}{m^{2}}$",
+      "$\\frac{J}{s\\cdot m}$",
+      "$kg\\cdot \\frac{m}{s^{2}}$",
+      "dyn/$cm^{3}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -13127,13 +13127,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Tempos de subida e descida com atrito",
-    "text": "Considere uma rampa plana, inclinada de um ângulo θ em relação à horizontal, no in ício da qual encontra-se um carrinho. Ele então recebe uma pancada que o faz subir até uma certa distância, durante o tempo ts, descendo em seguida até sua posição inicial. A “viagem” completa dura um tempo total t. Sendo µ o coeficiente de atrito cinético entre o carrinho e a rampa, a relaç ãot/t s é igual a",
+    "text": "Considere uma rampa plana, inclinada de um ângulo $\\theta$ em relação à horizontal, no in ício da qual encontra-se um carrinho. Ele então recebe uma pancada que o faz subir até uma certa distância, durante o tempo ts, descendo em seguida até sua posição inicial. A “viagem” completa dura um tempo total t. Sendo $\\mu$ o coeficiente de atrito cinético entre o carrinho e a rampa, a relaç ãot/t s é igual a",
     "options": [
       "2",
-      "1 + √{(tan θ + μ)/|tan θ − μ|}",
-      "1 + √{(cos θ + μ)/|cos θ − μ|}",
-      "1 + √{(sen θ + μ)/|cos θ − μ|}",
-      "1 − √{(tan θ + μ)/|tan θ − μ|}"
+      "$1 + \\sqrt{(\\\\tan \\theta + \\mu)/|\\\\tan \\theta - \\mu |}$",
+      "$1 + \\sqrt{(\\\\cos \\theta + \\mu)/|\\\\cos \\theta - \\mu |}$",
+      "$1 + \\sqrt{(\\operatorname{\\operatorname{sen}} \\theta + \\mu)/|\\\\cos \\theta - \\mu |}$",
+      "$1 - \\sqrt{(\\\\tan \\theta + \\mu)/|\\\\tan \\theta - \\mu |}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -13217,7 +13217,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Rendimento de um gerador",
-    "text": "Um gerador elétrico alimenta um circuito cuja resistência equivalente varia de 50 a 150 Ω, dependendo das condições de uso desse circuito. Lembrando que, com resistência mínima, a potência útil do gerador é máxima, então, o rendimento do gerador na situação de resistência máxima, é igual a",
+    "text": "Um gerador elétrico alimenta um circuito cuja resistência equivalente varia de 50 a 150 $\\Omega$, dependendo das condições de uso desse circuito. Lembrando que, com resistência mínima, a potência útil do gerador é máxima, então, o rendimento do gerador na situação de resistência máxima, é igual a",
     "options": [
       "0,25.",
       "0,50.",
@@ -13279,11 +13279,11 @@ export const importedQuestions: Question[] = [
     "title": "Aceleração relativa em carrinho com mola",
     "text": "No interior de um carrinho de massa M mantido em repouso, uma mola de constante elástica k encontra-se comprimida de uma distância x, tendo uma extremidade presa e a outra conectada a um bloco de massa m, conforme a figura. Sendo o sistema então abandonado e considerando que não há atrito, pode-se afirmar que o valor inicial da aceleração do bloco relativa ao carrinho é",
     "options": [
-      "kx/m",
-      "kx/M",
-      "kx/(m + M)",
-      "kx(M − m)/(mM)",
-      "kx(M + m)/(mM)"
+      "$\\frac{kx}{m}$",
+      "$\\frac{kx}{M}$",
+      "$\\frac{kx}{m + M}$",
+      "$kx\\frac{M - m}{mM}$",
+      "$kx\\frac{M + m}{mM}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -13312,7 +13312,7 @@ export const importedQuestions: Question[] = [
       "a aceleração do corpo é constante.",
       "a distância percorrida é proporcional av2.",
       "o quadrado da velocidade é proporcional a t.",
-      "a força que atua sobre o corpo é proporcional a √ t.",
+      "a força que atua sobre o corpo é proporcional a $√ t$.",
       "a taxa de variação temporal da energia cinética não é constante."
     ],
     "answer": 2,
@@ -13429,11 +13429,11 @@ export const importedQuestions: Question[] = [
     "title": "Manômetro em elevador acelerado",
     "text": "No interior de um elevador encontra-se um tubo de vidro fino, em for ma de U, contendo um líquido sob vácuo na extremidade vedada, sendo a outra conectada a um recipiente de volume V com ar mantido à temperatura constante. Com o elevador em repouso, v erifica-se uma altura h de 10 cm entre os n íveis do líquido em ambos os braços do tubo. Com o elevador subindo com aceleração constante⃗ a(ver figura), os n íveis do líquido sofrem um deslocamento de altura de 1,0 cm. Pode-se dizer então que a aceleração do elevador é igual a",
     "options": [
-      "−1,1 m/s²",
-      "−0,91 m/s²",
-      "0,91 m/s²",
-      "1,1 m/s²",
-      "2,5 m/s²"
+      "$-1,1 \\frac{m}{s^{2}}$",
+      "$-0,91 \\frac{m}{s^{2}}$",
+      "$0,91 \\frac{m}{s^{2}}$",
+      "$1,1 \\frac{m}{s^{2}}$",
+      "$2,5 \\frac{m}{s^{2}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -13457,7 +13457,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Aquecimento elétrico da água",
-    "text": "Conforme a figura, um circuito elétrico dispõe de uma fonte de te nsão de 100 V e de dois resistores, cada qual de 0, 50 Ω. Um resistor encontra-se imerso no recipiente contendo 2, 0 kg de água com temperatura inicial de 20 oC, calor espec ífico 4, 18 kJ/kg·oC e calor latente de vaporização 2230 kJ/kg. Com a chave S fechada, a corrente elétrica do circuito faz com que o resistor imerso dissipe calor, que é integralmente absorvido pela água. Durante o processo, o sistem a é isolado termicamente e a temperatura da água permanece sempre homogênea. Mantido o resistor imers o durante todo o processo, o tempo necessário para vaporizar 1, 0 kg de água é",
+    "text": "Conforme a figura, um circuito elétrico dispõe de uma fonte de te nsão de 100 V e de dois resistores, cada qual de 0, 50 $\\Omega$. Um resistor encontra-se imerso no recipiente contendo 2, 0 kg de água com temperatura inicial de 20 oC, calor espec ífico 4, 18 kJ/kg·oC e calor latente de vaporização 2230 kJ/kg. Com a chave S fechada, a corrente elétrica do circuito faz com que o resistor imerso dissipe calor, que é integralmente absorvido pela água. Durante o processo, o sistem a é isolado termicamente e a temperatura da água permanece sempre homogênea. Mantido o resistor imers o durante todo o processo, o tempo necessário para vaporizar 1, 0 kg de água é",
     "options": [
       "67,0 s",
       "223 s",
@@ -13487,7 +13487,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Interferência de ondas circular e plana",
-    "text": "Na origem de um sistema de coordenadas em uma superfície líquida há um emissor de ondas circulares transversais. Longe da origem, h₁(x, y, t) = h₀ sen[2π(r/λ − ft)], em que r é a distância até a origem. Uma onda plana h₂(x, y, t) = h₀ sen[2π(x/λ − ft)] superpõe-se à primeira, como na figura. Sendo ℤ o conjunto dos inteiros, assinale a alternativa correta.",
+    "text": "Na origem de um sistema de coordenadas em uma superfície líquida há um emissor de ondas circulares transversais. Longe da origem, $h_{1}$(x, y, t) = $h_{0}$ sen[2π(r/λ − ft)], em que r é a distância até a origem. Uma onda plana $h_{2}$(x, y, t) = $h_{0}$ sen[2π(x/λ − ft)] superpõe-se à primeira, como na figura. Sendo ℤ o conjunto dos inteiros, assinale a alternativa correta.",
     "options": [
       "Nas posições (yₚ²/(2nλ) − nλ/8, yₚ), as ondas estão em fase se n ∈ ℤ.",
       "Nas posições (yₚ²/(2nλ) − nλ/2, yₚ), as ondas estão em oposição de fase se n ∈ ℤ e n ≠ 0.",
@@ -13519,11 +13519,11 @@ export const importedQuestions: Question[] = [
     "title": "Capacitor com placas metálicas internas",
     "text": "Um capacitor de placas paralelas de área A e distância 3h possui duas placas metálicas idênticas, de espessurah e áreaA cada uma. Compare a capacitânciaC deste capacitor com a capacitância C0 que ele teria sem as duas placas metálicas.",
     "options": [
-      "C = C₀",
-      "C > 4C₀",
-      "0 < C < C₀",
-      "C₀ < C < 2C₀",
-      "2C₀ < C < 4C₀"
+      "$C = C_{0}$",
+      "$C > 4C_{0}$",
+      "$0 < C < C_{0}$",
+      "$C_{0} < C < 2C_{0}$",
+      "$2C_{0} < C < 4C_{0}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -13579,11 +13579,11 @@ export const importedQuestions: Question[] = [
     "title": "Iluminamento em seção de cone",
     "text": "Uma fonte luminosa uniforme no vértice de um cone reto tem iluminame nto energético (fluxo energético por unidade de área)HA na áreaA da base desse cone. O iluminamento incidente numa seção desse cone que forma ângulo de 30o com a sua base, e de projeção verticalS sobre esta, é igual a",
     "options": [
-      "AHₐ/S",
-      "SHₐ/A",
-      "AHₐ/(2S)",
-      "√3AHₐ/(2S)",
-      "2AHₐ/(√3S)"
+      "$AHₐ/S$",
+      "$SHₐ/A$",
+      "$AHₐ/(2S)$",
+      "$\\sqrt{3}AHₐ/(2S)$",
+      "$2AHₐ/(\\sqrt{3}S)$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -13607,13 +13607,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Sensor piezorresistivo em ponte",
-    "text": "Alguns tipos de sensores piezorresistivos podem ser usados na con fecção de sensores de pressão baseados em pontes de Wheatstone. Suponha que o res istor Rx do circuito da figura seja um piezorresistor com variação de resistência dada porRx = kp + 10 Ω, em que k = 2, 0 × 10−4 Ω/Pa e p, a pressão. Usando este piezorresistor na construção de um sensor para medir pressões na faixa de 0,10 atm a 1,0 atm, assinale a faixa de valores do resistor R1 para que a ponte de Wheatstone seja balanceada. São dados: R2 = 20 Ω e R3 = 15 Ω.",
+    "text": "Alguns tipos de sensores piezorresistivos podem ser usados na con fecção de sensores de pressão baseados em pontes de Wheatstone. Suponha que o res istor Rx do circuito da figura seja um piezorresistor com variação de resistência dada porRx = kp + 10 $\\Omega$, em que k = 2, 0 × 10−4 Ω/Pa e p, a pressão. Usando este piezorresistor na construção de um sensor para medir pressões na faixa de 0,10 atm a 1,0 atm, assinale a faixa de valores do resistor R1 para que a ponte de Wheatstone seja balanceada. São dados: R2 = 20 $\\Omega$ e R3 = 15 $\\Omega$.",
     "options": [
-      "De R₁,min = 25 Ω a R₁,max = 30 Ω",
-      "De R₁,min = 20 Ω a R₁,max = 30 Ω",
-      "De R₁,min = 10 Ω a R₁,max = 25 Ω",
-      "De R₁,min = 9,0 Ω a R₁,max = 23 Ω",
-      "De R₁,min = 7,7 Ω a R₁,max = 9,0 Ω"
+      "$De R_{1},min = 25 \\Omega a R_{1},max = 30 \\Omega$",
+      "$De R_{1},min = 20 \\Omega a R_{1},max = 30 \\Omega$",
+      "$De R_{1},min = 10 \\Omega a R_{1},max = 25 \\Omega$",
+      "$De R_{1},min = 9,0 \\Omega a R_{1},max = 23 \\Omega$",
+      "$De R_{1},min = 7,7 \\Omega a R_{1},max = 9,0 \\Omega$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -13697,13 +13697,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Blocos com atrito em plano inclinado",
-    "text": "A Figura 1 mostra dois corpos de massas iguais a m presos por uma haste rígida de massa desprezível, na iminência do movimento sobre um plano inclinado de ângulo θ. Na Figura 2, o corpo inferior é substituído por outro de massa 2m. Para as duas situações, o coeficiente de atrito estático é μ; na segunda, o coeficiente cinético da massa superior é μ/2 e não há atrito para a massa inferior. A aceleração do conjunto ao longo do plano inclinado na Figura 2 é:",
+    "text": "A Figura 1 mostra dois corpos de massas iguais a m presos por uma haste rígida de massa desprezível, na iminência do movimento sobre um plano inclinado de ângulo $\\theta$. Na Figura 2, o corpo inferior é substituído por outro de massa 2m. Para as duas situações, o coeficiente de atrito estático é $\\mu$; na segunda, o coeficiente cinético da massa superior é μ/2 e não há atrito para a massa inferior. A aceleração do conjunto ao longo do plano inclinado na Figura 2 é:",
     "options": [
-      "(2g senθ)/3",
-      "(3g senθ)/2",
-      "(g senθ)/2",
-      "g(2 senθ − cosθ)",
-      "g(2 senθ + cosθ)"
+      "$\\frac{2g sen\\theta}{3}$",
+      "$\\frac{3g sen\\theta}{2}$",
+      "$\\frac{g sen\\theta}{2}$",
+      "$g(2 sen\\theta - cos\\theta)$",
+      "$g(2 sen\\theta + cos\\theta)$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -13727,13 +13727,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Força normal em trilho sob campo magnético",
-    "text": "Um objeto de massa m e carga +q faz movimento circular uniforme, com velocidade tangencial v, preso a um trilho sem atrito de raio r. Sob um campo magnético de módulo B paralelo ao plano do trilho, o módulo da força normal contra o trilho, em função de θ, é:",
+    "text": "Um objeto de massa m e carga +q faz movimento circular uniforme, com velocidade tangencial v, preso a um trilho sem atrito de raio r. Sob um campo magnético de módulo B paralelo ao plano do trilho, o módulo da força normal contra o trilho, em função de $\\theta$, é:",
     "options": [
-      "qvB senθ + mv²/r",
-      "|qvB senθ − mv²/r|",
-      "|qvB cosθ − mv²/r|",
-      "v√(q²B²sen²θ + m²v²/r²)",
-      "v√(q²B²cos²θ + m²v²/r²)"
+      "qvB senθ + $mv^{2}$/r",
+      "|qvB senθ − $mv^{2}$/r|",
+      "|qvB cosθ − $mv^{2}$/r|",
+      "$v\\sqrt{q^{2}B^{2}\\operatorname{\\operatorname{sen}}^{2}\\theta + m^{2}\\frac{v^{2}}{r^{2}}}$",
+      "$v\\sqrt{q^{2}B^{2}\\\\cos^{2}\\theta + m^{2}\\frac{v^{2}}{r^{2}}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -13757,7 +13757,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Trajetória da imagem em espelho giratório",
-    "text": "Num instante inicial, um espelho começa a girar em uma de suas extremidades, apoiada em P, com aceleração angular constante e valor inicial θ = π/2. A trajetória percorrida pela imagem do objeto puntiforme parado em Q até que a outra extremidade do espelho atinja o solo é um(a):",
+    "text": "Num instante inicial, um espelho começa a girar em uma de suas extremidades, apoiada em P, com aceleração angular constante e valor inicial $\\theta$ = π/2. A trajetória percorrida pela imagem do objeto puntiforme parado em Q até que a outra extremidade do espelho atinja o solo é um(a):",
     "options": [
       "semicircunferência",
       "arco de parábola",
@@ -13787,7 +13787,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de corpo suspenso por cabos",
-    "text": "Um corpo cúbico de 50 cm de aresta está suspenso por dois cabos AB e AC em equilíbrio. O peso específico volumétrico do material, a rigidez da mola do cabo AC e seu comprimento antes da colocação do corpo são 22,4 kN/m³, 10,0 kN/m e 0,5 m. Adotando √3 = 1,73 e √2 = 1,41, o comprimento do cabo AB, em metros, após a colocação do corpo é:",
+    "text": "Um corpo cúbico de 50 cm de aresta está suspenso por dois cabos AB e AC em equilíbrio. O peso específico volumétrico do material, a rigidez da mola do cabo AC e seu comprimento antes da colocação do corpo são 22,4 kN/$m^{3}$, 10,0 kN/m e 0,5 m. Adotando $\\sqrt{3}$ = 1,73 e $\\sqrt{2}$ = 1,41, o comprimento do cabo AB, em metros, após a colocação do corpo é:",
     "options": [
       "1,0",
       "1,5",
@@ -13817,7 +13817,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Choque inelástico seguido de atrito",
-    "text": "Duas bolas movem-se num piso liso. A bola 1 tem m1 = 2 kg e v1 = 1 m/s para a direita; a bola 2 tem m2 = 1 kg e v2 = 2 m/s, formando 60° com o eixo x. Após colidirem, permanecem unidas e entram em piso rugoso com coeficiente de atrito cinético 0,10 sec²β. Adotando g = 10 m/s², a distância, em metros, até parar é:",
+    "text": "Duas bolas movem-se num piso liso. A bola 1 tem m1 = 2 kg e v1 = 1 m/s para a direita; a bola 2 tem m2 = 1 kg e v2 = 2 m/s, formando 60° com o eixo x. Após colidirem, permanecem unidas e entram em piso rugoso com coeficiente de atrito cinético 0,10 $sec^{2}$β. Adotando g = 10 m/$s^{2}$, a distância, em metros, até parar é:",
     "options": [
       "0,2",
       "0,5",
@@ -13880,7 +13880,7 @@ export const importedQuestions: Question[] = [
     "text": "Um fio condutor rígido é sustentado por dois segmentos em campo magnético uniforme B, para dentro da página. O primeiro contém a mola M1 e o segundo a associação das molas M2 e M3. Com corrente no fio, cada segmento apresenta tração T. O campo não atua nas molas e a deformação de M1 é x. Dados: comprimento L, resistência R, massa M, k para M1, 2k para M2 e M3 e gravidade g. A relação entre a diferença de potencial no fio e o produto das deformações dos segmentos é:",
     "options": [
       "R(Mg − T)/(LBx)",
-      "R(Mg − 2T)/(LBx²)",
+      "R(Mg − 2T)/($LBx^{2}$)",
       "R(Mg − 2T)/(4LBx²)",
       "(Mg − T)/(2RLBx)",
       "(Mg − 2T)/(2RLBx)"
@@ -13907,13 +13907,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Análise dimensional em energia térmica",
-    "text": "Em problemas de aproveitamento de energia térmica encontra-se V = kαβ. V tem dimensão de potência/(área×temperatura); α é a taxa de variação de temperatura com a posição; e β é a viscosidade dinâmica, de dimensão (força×tempo)/área. Designando temperatura, comprimento e tempo por θ, L e T, a dimensão de k é:",
+    "text": "Em problemas de aproveitamento de energia térmica encontra-se V = kαβ. V tem dimensão de potência/(área×temperatura); $\\alpha$ é a taxa de variação de temperatura com a posição; e $\\beta$ é a viscosidade dinâmica, de dimensão (força×tempo)/área. Designando temperatura, comprimento e tempo por $\\theta$, L e T, a dimensão de k é:",
     "options": [
-      "L⁻²θ⁻²T⁻¹",
-      "L²θ⁻²T⁻²",
-      "L⁻²θ⁻²T",
-      "L⁻²θ⁻²T²",
-      "L⁻²θ²T⁻¹"
+      "$L^{-2}\\theta^{-2}T^{-1}$",
+      "$L^{2}\\theta^{-2}T^{-2}$",
+      "$L^{-2}\\theta^{-2}T$",
+      "$L^{-2}\\theta^{-2}T^{2}$",
+      "$L^{-2}\\theta^{2}T^{-1}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -13937,13 +13937,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Circuito RC associado a lançamento oblíquo",
-    "text": "A Figura 1 apresenta um circuito e a Figura 2 um lançamento oblíquo. Inicialmente a chave k está em a e o capacitor de 25 μF armazena 0,0162 J. Em t0, o corpo é lançado a 30° e a chave passa a b. A energia dissipada no resistor de 3 Ω entre t0 e a altura máxima é 432 J. Com g = 10 m/s², o alcance, em metros, é:",
+    "text": "A Figura 1 apresenta um circuito e a Figura 2 um lançamento oblíquo. Inicialmente a chave k está em a e o capacitor de 25 μF armazena 0,0162 J. Em t0, o corpo é lançado a 30° e a chave passa a b. A energia dissipada no resistor de 3 $\\Omega$ entre t0 e a altura máxima é 432 J. Com g = 10 m/$s^{2}$, o alcance, em metros, é:",
     "options": [
-      "1350√3",
-      "1440√3",
-      "1530√3",
-      "1620√3",
-      "1710√3"
+      "$1350\\sqrt{3}$",
+      "$1440\\sqrt{3}$",
+      "$1530\\sqrt{3}$",
+      "$1620\\sqrt{3}$",
+      "$1710\\sqrt{3}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -14027,7 +14027,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Capacitor, mola e circuito resistivo",
-    "text": "Uma placa metálica positiva P1, de massa desprezível, está fixa no teto a 10 cm de uma placa idêntica P2. Elas formam um capacitor de 16 pF carregado com 32 pC. P2 está colada a um bloco de madeira de 1 kg sobre uma mola inicialmente não comprimida. No instante de compressão máxima fecha-se S. Nesse instante, a potência em R2 é 2/3 W. Com g = 10 m/s², a constante da mola, em N/m, é:",
+    "text": "Uma placa metálica positiva P1, de massa desprezível, está fixa no teto a 10 cm de uma placa idêntica P2. Elas formam um capacitor de 16 pF carregado com 32 pC. P2 está colada a um bloco de madeira de 1 kg sobre uma mola inicialmente não comprimida. No instante de compressão máxima fecha-se S. Nesse instante, a potência em R2 é 2/3 W. Com g = 10 m/$s^{2}$, a constante da mola, em N/m, é:",
     "options": [
       "100",
       "120",
@@ -14057,13 +14057,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência em dupla fenda com incidência oblíqua",
-    "text": "Uma luz de comprimento de onda λ incide obliquamente sobre duas fendas paralelas separadas por a. Os feixes difratados interferem e os máximos são observados num anteparo a distância d (d >> a). Os valores de θ associados aos máximos são dados por, para n inteiro:",
+    "text": "Uma luz de comprimento de onda $\\lambda$ incide obliquamente sobre duas fendas paralelas separadas por a. Os feixes difratados interferem e os máximos são observados num anteparo a distância d (d >> a). Os valores de $\\theta$ associados aos máximos são dados por, para n inteiro:",
     "options": [
-      "cosθ = nλ/a − cosα",
-      "senθ = (2n + 1)λ/a − senα",
-      "senθ = nλ/a − senα",
-      "cosθ = nλ/a − senα",
-      "senθ = 2nλ/a − cosα"
+      "$cos\\theta = n\\lambda /a - cos\\alpha$",
+      "$sen\\theta = (2n + 1)\\lambda /a - sen\\alpha$",
+      "$sen\\theta = n\\lambda /a - sen\\alpha$",
+      "$cos\\theta = n\\lambda /a - sen\\alpha$",
+      "$sen\\theta = 2n\\lambda /a - cos\\alpha$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -14089,11 +14089,11 @@ export const importedQuestions: Question[] = [
     "title": "Energia cinética em órbitas planetárias",
     "text": "Um corpo orbitava a Terra em órbita circular a uma distância do solo igual a 2RT. Ele é colocado em órbita de outro planeta com 1/20 da massa e 1/3 do raio da Terra. A distância ao solo do novo planeta, para que sua energia cinética seja 1/10 da anterior, é:",
     "options": [
-      "(5/6)RT",
+      "$(\\frac{5}{6})RT$",
       "RT",
-      "(7/6)RT",
-      "(4/3)RT",
-      "(3/2)RT"
+      "$(\\frac{7}{6})RT$",
+      "$(\\frac{4}{3})RT$",
+      "$(\\frac{3}{2})RT$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -14119,11 +14119,11 @@ export const importedQuestions: Question[] = [
     "title": "Equilíbrio de chapa imersa e força elétrica",
     "text": "Uma chapa triangular, de material com 3 vezes a densidade da água, está parcialmente imersa e gira sem atrito em torno de P, na superfície. Na parte superior há uma carga positiva que interage com uma carga negativa presa ao teto. Se à distância L as cargas produzem força igual ao peso da chapa, a razão d/L necessária ao equilíbrio mostrado é:",
     "options": [
-      "√10/6",
-      "3√10/5",
-      "√14/6",
-      "√14/4",
-      "√30/6"
+      "$\\sqrt{10}/6$",
+      "$3\\sqrt{10}/5$",
+      "$\\sqrt{14}/6$",
+      "$\\sqrt{14}/4$",
+      "$\\sqrt{30}/6$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -14179,11 +14179,11 @@ export const importedQuestions: Question[] = [
     "title": "Rã sobre cubo flutuante",
     "text": "Um cubo maciço homogêneo com 4,0 cm de aresta flutua na água tranquila de uma lagoa, de modo a manter 70% da área total da sua superfície em contato com a água, conforme mostra a figura. A seguir, uma pequena rã se acomoda no centro da face superior do cubo e este se afunda mais 0,50 cm na água. Assinale a opção com os valores aproximados da densidade do cubo e da massa da rã, respectivamente.",
     "options": [
-      "0,20 g/cm³ e 6,4 g",
-      "0,70 g/cm³ e 6,4 g",
-      "0,70 g/cm³ e 8,0 g",
-      "0,80 g/cm³ e 6,4 g",
-      "0,80 g/cm³ e 8,0 g"
+      "$0,20 \\frac{g}{cm^{3}} e 6,4 g$",
+      "$0,70 \\frac{g}{cm^{3}} e 6,4 g$",
+      "$0,70 \\frac{g}{cm^{3}} e 8,0 g$",
+      "$0,80 \\frac{g}{cm^{3}} e 6,4 g$",
+      "$0,80 \\frac{g}{cm^{3}} e 8,0 g$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -14269,11 +14269,11 @@ export const importedQuestions: Question[] = [
     "title": "Bola ligada a duas molas",
     "text": "Sobre uma mesa sem atrito, uma bola de massa M é presa por duas molas alinhadas, de constante elástica k e comprimento natural ℓ₀, fixadas nas extremidades da mesa. A bola é deslocada uma distância x na direção perpendicular à linha inicial das molas e solta. Obtenha a aceleração da bola usando a aproximação (1 + a)ᵅ = 1 + αa.",
     "options": [
-      "a = −kx/M",
-      "a = −kx²/(2Mℓ₀)",
-      "a = −kx²/(Mℓ₀)",
-      "a = −kx³/(2Mℓ₀²)",
-      "a = −kx³/(Mℓ₀²)"
+      "$a = -\\frac{kx}{M}$",
+      "$a = -\\frac{kx^{2}}{2M\\ell_{0}}$",
+      "$a = -\\frac{kx^{2}}{M\\ell_{0}}$",
+      "$a = -\\frac{kx^{3}}{2M\\ell_{0}^{2}}$",
+      "$a = -\\frac{kx^{3}}{M\\ell_{0}^{2}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -14329,11 +14329,11 @@ export const importedQuestions: Question[] = [
     "title": "Amplitude a partir de distâncias no MHS",
     "text": "Uma partícula de massa m move-se sobre uma linha reta horizontal num Movimento Harmônico Simples (MHS) com centro O. Inicialmente, a partícula encontra-se na máxima distância x0 de O e, a seguir, percorre uma distância a no primeiro segundo e uma distância b no segundo seguinte, na mesma direção e sentido. Quanto vale a amplitude x0 desse movimento?",
     "options": [
-      "2a³/(3a² − b²)",
-      "2b²/(4a − b)",
-      "2a²/(3a − b)",
-      "2a²b/(3a² − b²)",
-      "4a²/(3a − 2b)"
+      "$\\frac{2a^{3}}{3a^{2} - b^{2}}$",
+      "$\\frac{2b^{2}}{4a - b}$",
+      "$\\frac{2a^{2}}{3a - b}$",
+      "$2a^{2}\\frac{b}{3a^{2} - b^{2}}$",
+      "$\\frac{4a^{2}}{3a - 2b}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -14357,13 +14357,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Encontro de dois projéteis",
-    "text": "Duas partículas idênticas, de mesma massa m, são projetadas de uma origem O comum, num plano vertical, com velocidades iniciais de mesmo módulo e ângulos de lançamento respectivamente α e β em relação à horizontal. Considere T1 e T2 os respectivos tempos de alcance do ponto mais alto de cada trajetória e t1 e t2 os respectivos tempos para as partículas alcançar um ponto comum de ambas as trajetórias. Assinale a opção com o valor da expressão t1T1 +t2T2.",
+    "text": "Duas partículas idênticas, de mesma massa m, são projetadas de uma origem O comum, num plano vertical, com velocidades iniciais de mesmo módulo e ângulos de lançamento respectivamente $\\alpha$ e $\\beta$ em relação à horizontal. Considere T1 e T2 os respectivos tempos de alcance do ponto mais alto de cada trajetória e t1 e t2 os respectivos tempos para as partículas alcançar um ponto comum de ambas as trajetórias. Assinale a opção com o valor da expressão t1T1 +t2T2.",
     "options": [
-      "2v₀²(tan α + tan β)/g²",
-      "2v₀²/g²",
-      "4v₀² sen α/g²",
-      "4v₀² sen β/g²",
-      "2v₀²(sen α + sen β)/g²"
+      "$2v_{0}^{2}\\frac{\\tan \\alpha + \\tan \\beta}{g^{2}}$",
+      "$2v_{0}^{2}/g^{2}$",
+      "$4v_{0}^{2} \\operatorname{sen} \\alpha /g^{2}$",
+      "$4v_{0}^{2} \\operatorname{sen} \\beta /g^{2}$",
+      "$2v_{0}^{2}\\frac{\\operatorname{sen} \\alpha + \\operatorname{sen} \\beta}{g^{2}}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -14387,13 +14387,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Consistência dimensional da aceleração",
-    "text": "Um exercício de dinâmica começa assim: “Uma partícula move-se com aceleração de módulo μ(r + a³/r²), sendo r a distância entre a origem e a partícula. Considere que ela foi lançada a partir da distância a com velocidade inicial 2√(μa).” Existe algum erro conceitual nesse enunciado? Por quê?",
+    "text": "Um exercício de dinâmica começa assim: “Uma partícula move-se com aceleração de módulo μ(r + $a^{3}$/$r^{2}$), sendo r a distância entre a origem e a partícula. Considere que ela foi lançada a partir da distância a com velocidade inicial 2$\\sqrt{\\mu a}$.” Existe algum erro conceitual nesse enunciado? Por quê?",
     "options": [
       "Não, porque a expressão da velocidade é consistente com a da aceleração.",
-      "Sim, porque a expressão correta para a velocidade seria 2a²√μ.",
-      "Sim, porque a expressão correta para a velocidade seria 2a²√(μ/r).",
-      "Sim, porque a expressão correta para a velocidade seria 2√(a²μ/r).",
-      "Sim, porque a expressão correta para a velocidade seria 2a√μ."
+      "Sim, porque a expressão correta para a velocidade seria 2a²$√\\mu$.",
+      "Sim, porque a expressão correta para a velocidade seria 2a²$\\sqrt{\\\\frac{mu}{r}}$.",
+      "Sim, porque a expressão correta para a velocidade seria 2$\\sqrt{a^{2}\\\\frac{mu}{r}}$.",
+      "Sim, porque a expressão correta para a velocidade seria 2a$√\\mu$."
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -14477,13 +14477,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Feixe em hemisfério de vidro",
-    "text": "Um hemisfério de vidro maciço de raio de 10 cm e índice de refração n = 3/2 tem sua face plana apoiada sobre uma parede, como ilustra a figura. Um feixe colimado de luz de 1 cm de diâmetro incide sobre a face esférica, centrado na direção do eixo de simetria do hemisfério. Valendo-se das aproximações de ângulos pequenos, sen θ≈ θ e tg θ≈ θ, o diâmetro do círculo de luz que se forma sobre a superfície da parede é de",
+    "text": "Um hemisfério de vidro maciço de raio de 10 cm e índice de refração n = 3/2 tem sua face plana apoiada sobre uma parede, como ilustra a figura. Um feixe colimado de luz de 1 cm de diâmetro incide sobre a face esférica, centrado na direção do eixo de simetria do hemisfério. Valendo-se das aproximações de ângulos pequenos, sen θ≈ $\\theta$ e tg θ≈ $\\theta$, o diâmetro do círculo de luz que se forma sobre a superfície da parede é de",
     "options": [
       "1 cm",
-      "2/3 cm",
-      "1/2 cm",
-      "1/3 cm",
-      "1/10 cm"
+      "$\\frac{2}{3} cm$",
+      "$\\frac{1}{2} cm$",
+      "$\\frac{1}{3} cm$",
+      "$\\frac{1}{10} cm$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -14537,7 +14537,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Resolução óptica de faróis",
-    "text": "Fontes distantes de luz separadas por um ângulo α numa abertura de diâmetro D podem ser distinguidas quando α >1, 22λ/D, em que λ é o comprimento de onda da luz. Usando o valor de 5 mm para o diâmetro das suas pupilas, a que distância máxima aproximada de um carro você deveria estar para ainda poder distinguir seus faróis acesos? Considere uma separação entre os faróis de 2 m.",
+    "text": "Fontes distantes de luz separadas por um ângulo $\\alpha$ numa abertura de diâmetro D podem ser distinguidas quando $\\alpha$ >1, 22λ/D, em que $\\lambda$ é o comprimento de onda da luz. Usando o valor de 5 mm para o diâmetro das suas pupilas, a que distância máxima aproximada de um carro você deveria estar para ainda poder distinguir seus faróis acesos? Considere uma separação entre os faróis de 2 m.",
     "options": [
       "100 m",
       "500 m",
@@ -14569,11 +14569,11 @@ export const importedQuestions: Question[] = [
     "title": "Rede cúbica de capacitores",
     "text": "Uma diferença de potencial eletrostático V é estabelecida entre os pontos M e Q da rede cúbica de capacitores idênticos mostrada na figura. A diferença de potencial entre os pontos N e P é",
     "options": [
-      "V/2.",
-      "V/3.",
-      "V/4.",
-      "V/5.",
-      "V/6."
+      "$\\frac{V}{2}$.",
+      "$\\frac{V}{3}$.",
+      "$\\frac{V}{4}$.",
+      "$\\frac{V}{5}$.",
+      "$\\frac{V}{6}$."
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -14599,8 +14599,8 @@ export const importedQuestions: Question[] = [
     "title": "Corrente de fusão de fios",
     "text": "Um fio condutor é derretido quando o calor gerado pela corrente que passa por ele se mantém maior que o calor perdido pela superfície do fio (desprezando a condução de calor pelos contatos). Dado que uma corrente de 1 A é a mínima necessária para derreter um fio de seção transversal circular de 1 mm de raio e 1 cm de comprimento, determine a corrente mínima necessária para derreter um outro fio da mesma substância com seção transversal circular de 4 mm de raio e 4 cm de comprimento.",
     "options": [
-      "1/8 A",
-      "1/4 A",
+      "$\\frac{1}{8} A$",
+      "$\\frac{1}{4} A$",
       "1 A",
       "4 A",
       "8 A"
@@ -14630,9 +14630,9 @@ export const importedQuestions: Question[] = [
     "text": "Prótons (carga e e massa mp), deuterons (carga e e massa md = 2mp) e partículas alfas (carga 2e e massa ma = 4mp) entram em um campo magnético uniforme ⃗B perpendicular a suas velocidades, onde se movimentam em órbitas circulares de períodos Tp, Td e Ta, respectivamente. Pode-se afirmar que as razões dos períodos Td/Tp e Ta/Tp são, respectivamente,",
     "options": [
       "1 e 1",
-      "1 e √2",
-      "√2 e 2",
-      "2 e √2",
+      "$1 e \\sqrt{2}$",
+      "$\\sqrt{2} e 2$",
+      "$2 e \\sqrt{2}$",
       "2 e 2"
     ],
     "answer": 4,
@@ -14657,12 +14657,12 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Carga induzida em bobina girada",
-    "text": "Uma bobina de 100 espiras, com seção transversal de área de 400 cm 2 e resistência de 20 Ω, está alinhada com seu plano perpendicular ao campo magnético da Terra, de 7,0 × 10−4 T na linha do Equador. Quanta carga flui pela bobina enquanto ela é virada de 180 ◦ em relação ao campo magnético?",
+    "text": "Uma bobina de 100 espiras, com seção transversal de área de 400 cm 2 e resistência de 20 $\\Omega$, está alinhada com seu plano perpendicular ao campo magnético da Terra, de 7,0 × 10−4 T na linha do Equador. Quanta carga flui pela bobina enquanto ela é virada de 180 ◦ em relação ao campo magnético?",
     "options": [
-      "1,4 × 10⁻⁴ C",
-      "2,8 × 10⁻⁴ C",
-      "1,4 × 10⁻² C",
-      "2,8 × 10⁻² C",
+      "$1,4 \\times 10^{-4} C$",
+      "$2,8 \\times 10^{-4} C$",
+      "$1,4 \\times 10^{-2} C$",
+      "$2,8 \\times 10^{-2} C$",
       "1,4 C"
     ],
     "answer": 1,
@@ -14690,9 +14690,9 @@ export const importedQuestions: Question[] = [
     "text": "No circuito ideal da figura, inicialmente aberto, o capacitor de capacitância CX encontra-se carregado e armazena uma energia potencial elétrica E. O capacitor de capacitância CY = 2CX está inicialmente descarregado. Após fechar o circuito e este alcançar um novo equilíbrio, pode-se afirmar que a soma das energias armazenadas nos capacitores é igual a",
     "options": [
       "0",
-      "E/9",
-      "E/3",
-      "4E/9",
+      "$\\frac{E}{9}$",
+      "$\\frac{E}{3}$",
+      "$\\frac{4E}{9}$",
       "E"
     ],
     "answer": 2,
@@ -14747,7 +14747,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Sistema de massas com colisão em máquina de Atwood",
-    "text": "Duas massas m1 = 5 kg e m2 = 20 kg estão presas por um fio que passa por uma roldana. Partindo do repouso, quando um cilindro oco de massa m = 5 kg atinge m1 com velocidade v = 36 m/s, ambos ficam colados. Determine a altura h, em metros, para que m1 chegue ao solo com velocidade nula. Adote g = 10 m/s² e considere roldana e fio ideais.",
+    "text": "Duas massas m1 = 5 kg e m2 = 20 kg estão presas por um fio que passa por uma roldana. Partindo do repouso, quando um cilindro oco de massa m = 5 kg atinge m1 com velocidade v = 36 m/s, ambos ficam colados. Determine a altura h, em metros, para que m1 chegue ao solo com velocidade nula. Adote g = 10 m/$s^{2}$ e considere roldana e fio ideais.",
     "options": [
       "5,4",
       "2,7",
@@ -14807,7 +14807,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Doppler com fonte e observador em movimento",
-    "text": "Um observador e uma fonte sonora de frequência constante movem-se, respectivamente, por Xo(t) = cos(t), Yo(t) = −cos(t), Xf(t) = sen(t) + cos(t) e Yf(t) = −2cos(t). A velocidade da onda é muito maior que as velocidades da fonte e do observador. Para 0 ≤ t < π, o observador perceberá uma frequência:",
+    "text": "Um observador e uma fonte sonora de frequência constante movem-se, respectivamente, por Xo(t) = cos(t), Yo(t) = −cos(t), Xf(t) = sen(t) + cos(t) e Yf(t) = −2cos(t). A velocidade da onda é muito maior que as velocidades da fonte e do observador. Para 0 ≤ t < $\\pi$, o observador perceberá uma frequência:",
     "options": [
       "constante",
       "variável e mais aguda em t = 0",
@@ -14839,11 +14839,11 @@ export const importedQuestions: Question[] = [
     "title": "Resistência equivalente em rede hexagonal",
     "text": "Determine a resistência equivalente entre os terminais A e B do circuito mostrado na figura, formado por resistores R e um resistor 2R.",
     "options": [
-      "R/2",
-      "6R/11",
-      "6R/13",
-      "16R/29",
-      "15R/31"
+      "$\\frac{R}{2}$",
+      "$\\frac{6R}{11}$",
+      "$\\frac{6R}{13}$",
+      "$\\frac{16R}{29}$",
+      "$\\frac{15R}{31}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -14957,7 +14957,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Indução entre dois solenoides",
-    "text": "Um circuito contém dois solenoides de resistências desprezíveis e dois resistores de 2 Ω ligados a uma bateria. Uma corrente é induzida numa espira entre os solenoides quando ela se desloca da direita para a esquerda a partir da posição equidistante. As influências mútuas dos campos no interior de cada solenoide são desprezíveis. Dados: B = 4×10⁻³ T, μ0 = 4π×10⁻⁷ T·m/A, 10 espiras por solenoide e comprimento 4 cm. A tensão da bateria e o sentido da corrente induzida para o observador são:",
+    "text": "Um circuito contém dois solenoides de resistências desprezíveis e dois resistores de 2 $\\Omega$ ligados a uma bateria. Uma corrente é induzida numa espira entre os solenoides quando ela se desloca da direita para a esquerda a partir da posição equidistante. As influências mútuas dos campos no interior de cada solenoide são desprezíveis. Dados: B = 4×$10^{-3}$ T, μ0 = 4π×$10^{-7}$ T·m/A, 10 espiras por solenoide e comprimento 4 cm. A tensão da bateria e o sentido da corrente induzida para o observador são:",
     "options": [
       "40/π V e sentido anti-horário",
       "80/π V e sentido horário",
@@ -15019,11 +15019,11 @@ export const importedQuestions: Question[] = [
     "title": "Amplitude de onda esférica",
     "text": "Uma fonte sonora pontual emite uma onda harmônica esférica em meio não dispersivo. Sabendo que a média temporal da intensidade é diretamente proporcional ao quadrado da amplitude, a amplitude a uma distância r da fonte é proporcional a:",
     "options": [
-      "1/r^(1/2)",
-      "1/r",
-      "1/r^(3/2)",
-      "1/r²",
-      "1/r³"
+      "$\\frac{1}{r^{\\frac{1}{2}}}$",
+      "$\\frac{1}{r}$",
+      "$\\frac{1}{r^{\\frac{3}{2}}}$",
+      "$\\frac{1}{r^{2}}$",
+      "$\\frac{1}{r^{3}}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -15077,7 +15077,7 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Forças no movimento de um pêndulo",
-    "text": "Uma pedra presa a um fio oscila como na figura. Chamando T a tração e θ o ângulo do fio com a vertical, considere: I) o módulo da resultante é T senθ; II) a componente da resultante na direção do movimento é máxima na altura máxima; III) a componente da resultante na direção do fio é nula na altura máxima. Estão corretas:",
+    "text": "Uma pedra presa a um fio oscila como na figura. Chamando T a tração e $\\theta$ o ângulo do fio com a vertical, considere: I) o módulo da resultante é T senθ; II) a componente da resultante na direção do movimento é máxima na altura máxima; III) a componente da resultante na direção do fio é nula na altura máxima. Estão corretas:",
     "options": [
       "I e II, apenas",
       "I e III, apenas",
@@ -15107,7 +15107,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Potência de bombeamento de água",
-    "text": "Um sistema de bombeamento tem alturas de sucção e recalque de 10 m e 15 m e vazão de 54 m³/h. A bomba é acionada por motor de corrente contínua alimentado em 200 V. Despreze perdas internas do motor e da bomba; considere perda de 30% no acoplamento, g = 10 m/s² e densidade da água 1 kg/L. A corrente do motor, em ampères, é aproximadamente:",
+    "text": "Um sistema de bombeamento tem alturas de sucção e recalque de 10 m e 15 m e vazão de 54 $m^{3}$/h. A bomba é acionada por motor de corrente contínua alimentado em 200 V. Despreze perdas internas do motor e da bomba; considere perda de 30% no acoplamento, g = 10 m/$s^{2}$ e densidade da água 1 kg/L. A corrente do motor, em ampères, é aproximadamente:",
     "options": [
       "13",
       "19",
@@ -15139,11 +15139,11 @@ export const importedQuestions: Question[] = [
     "title": "Divisão de potência entre geradores",
     "text": "Dois geradores G1 e G2, de tensão de saída VG, alimentam uma carga que opera com tensão V e corrente I. O valor de R2 em função de R1, para que G2 forneça 40% da potência da carga, é:",
     "options": [
-      "R1/2",
+      "$\\frac{R1}{2}$",
       "R1",
-      "3R1/2",
+      "$\\frac{3R1}{2}$",
       "2R1",
-      "5R1/2"
+      "$\\frac{5R1}{2}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -15199,11 +15199,11 @@ export const importedQuestions: Question[] = [
     "title": "Correção relativística do potencial gravitacional",
     "text": "Pela teoria Newtoniana da gravitação, o potencial gravitacional devido ao Sol, assumindo simetria esférica, é dado por−V =GM/r, em quer é a distância média do corpo ao centro do Sol. Segundo a teoria da relatividade de Einstein, essa equação de Newton deve ser corrigida para−V =GM/r +A/r2, em que A depende somente de G, de M e da velocidade da luz, c. Com base na análise dimensional e considerando k uma constante adimensional, assinale a opção que apresenta a expressão da constanteA, seguida da ordem de grandeza da razão entre o termo de correção,A/r2, obtido por Einstein, e o termo GM/r da equação de Newton, na posição da Terra, sabendo a priori quek=1.",
     "options": [
-      "A = kGM/c e 10⁻⁵",
-      "A = kG²M²/c e 10⁻⁸",
-      "A = kG²M²/c e 10⁻³",
-      "A = kG²M²/c² e 10⁻⁵",
-      "A = kG²M²/c² e 10⁻⁸"
+      "A = kGM/c e $10^{-5}$",
+      "$A = kG^{2}\\frac{M^{2}}{c} e 10^{-8}$",
+      "$A = kG^{2}\\frac{M^{2}}{c} e 10^{-3}$",
+      "$A = kG^{2}\\frac{M^{2}}{c^{2}} e 10^{-5}$",
+      "$A = kG^{2}\\frac{M^{2}}{c^{2}} e 10^{-8}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15229,8 +15229,8 @@ export const importedQuestions: Question[] = [
     "title": "Peso aparente na Terra em rotação",
     "text": "Considere a Terra como uma esfera homogênea de raio R que gira com velocidade angular uniformeω em torno do seu próprio eixo Norte-Sul. Na hipótese de ausência de rotação da Terra, sabe-se que a aceleração da gravidade seria dada porg =GM/R2. Como ω̸= 0, um corpo em repouso na superfície da Terra na realidade fica sujeito forçosamente a um peso aparente, que pode ser medido, por exemplo, por um dinamômetro, cuja direção pode não passar pelo centro do planeta. Então, o peso aparente de um corpo de massa m em repouso na superfície da Terra a uma latitudeλ é dado por",
     "options": [
-      "mg − mω²R cos λ",
-      "mg − mω²R sen² λ",
+      "$mg - m\\omega^{2}R \\cos \\lambda$",
+      "$mg - m\\omega^{2}R \\operatorname{sen}^{2} \\lambda$",
       "mg√{1 − [2ω²R/g + (ω²R/g)²]sen² λ}",
       "mg√{1 − [2ω²R/g − (ω²R/g)²]cos² λ}",
       "mg√{1 − [2ω²R/g − (ω²R/g)²]sen² λ}"
@@ -15289,11 +15289,11 @@ export const importedQuestions: Question[] = [
     "title": "Temperatura de escape do nitrogênio",
     "text": "A temperatura para a qual a velocidade associada à energia cinética média de uma molécula de nitrogênio,N2, é igual à velocidade de escape desta molécula da superfície da Terra é de, aproximadamente,",
     "options": [
-      "1,4 × 10⁵ K",
-      "1,4 × 10⁸ K",
-      "7,0 × 10²⁷ K",
-      "7,2 × 10⁴ K",
-      "8,4 × 10²⁸ K"
+      "$1,4 \\times 10^{5} K$",
+      "$1,4 \\times 10^{8} K$",
+      "$7,0 \\times 10^{27} K$",
+      "$7,2 \\times 10^{4} K$",
+      "$8,4 \\times 10^{28} K$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -15347,13 +15347,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Quadro dilatado suspenso por corda",
-    "text": "Um quadro quadrado de lado ℓ e massa m, feito de um material de coeficiente de dilatação superficialβ, é pendurado no pino O por uma corda inextensível, de massa desprezível, com as extremidades fixadas no meio das arestas laterais do quadro, conforme a figura. A força de tração máxima que a corda pode suportar éF. A seguir, o quadro é submetido a uma variação de temperatura ∆ T, dilatando. Considerando desprezível a variação no comprimento da corda devida à dilatação, podemos afirmar que o comprimento mínimo da corda para que o quadro possa ser pendurado com segurança é dado por",
+    "text": "Um quadro quadrado de lado $\\ell$ e massa m, feito de um material de coeficiente de dilatação superficialβ, é pendurado no pino O por uma corda inextensível, de massa desprezível, com as extremidades fixadas no meio das arestas laterais do quadro, conforme a figura. A força de tração máxima que a corda pode suportar éF. A seguir, o quadro é submetido a uma variação de temperatura ∆ T, dilatando. Considerando desprezível a variação no comprimento da corda devida à dilatação, podemos afirmar que o comprimento mínimo da corda para que o quadro possa ser pendurado com segurança é dado por",
     "options": [
-      "2ℓF√(βΔT)/(mg)",
-      "2ℓF(1 + βΔT)/(mg)",
-      "2ℓF(1 + βΔT)/√(4F² − m²g²)",
-      "2ℓF√(1 + βΔT)/(2F − mg)",
-      "2ℓF√(1 + βΔT)/(4F² − m²g²)"
+      "$2\\ell F\\sqrt{\\beta \\Delta T}/(mg)$",
+      "$2\\ell F\\frac{1 + \\beta \\Delta T}{mg}$",
+      "$2\\ell F(1 + \\beta \\Delta T)/\\sqrt{4F^{2} - m^{2}g^{2}}$",
+      "$2\\ell F\\sqrt{1 + \\beta \\Delta T}/(2F - mg)$",
+      "$2\\ell F\\sqrt{1 + \\beta \\Delta T}/(4F^{2} - m^{2}g^{2})$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15409,11 +15409,11 @@ export const importedQuestions: Question[] = [
     "title": "Elétron e próton em movimento ciclotrônico",
     "text": "Um elétron é acelerado do repouso através de uma diferença de potencial V e entra numa região na qual atua um campo magnético, onde ele inicia um movimento ciclotrônico, movendo-se num círculo de raioRE com períodoTE. Se um próton fosse acelerado do repouso através de uma diferença de potencial de mesma magnitude e entrasse na mesma região em que atua o campo magnético, poderíamos afirmar sobre seu raio RP e períodoTP que",
     "options": [
-      "Rₚ = Rₑ e Tₚ = Tₑ",
+      "$Rₚ = Rₑ e Tₚ = Tₑ$",
       "Rₚ > Rₑ e Tₚ > Tₑ",
-      "Rₚ > Rₑ e Tₚ = Tₑ",
-      "Rₚ < Rₑ e Tₚ = Tₑ",
-      "Rₚ = Rₑ e Tₚ < Tₑ"
+      "$Rₚ > Rₑ e Tₚ = Tₑ$",
+      "$Rₚ < Rₑ e Tₚ = Tₑ$",
+      "$Rₚ = Rₑ e Tₚ < Tₑ$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -15437,9 +15437,9 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Oscilador massa-mola em rotação",
-    "text": "Considere um oscilador harmônico simples composto por uma mola de constante elásticak, tendo uma extremidade fixada e a outra acoplada a uma partícula de massa m. O oscilador gira num plano horizontal com velocidade angular constante ω em torno da extremidade fixa, mantendo-se apenas na direção radial, conforme mostra a figura. ConsiderandoR0 a posição de equilíbrio do oscilador para ω = 0, pode-se afirmar que",
+    "text": "Considere um oscilador harmônico simples composto por uma mola de constante elásticak, tendo uma extremidade fixada e a outra acoplada a uma partícula de massa m. O oscilador gira num plano horizontal com velocidade angular constante $\\omega$ em torno da extremidade fixa, mantendo-se apenas na direção radial, conforme mostra a figura. ConsiderandoR0 a posição de equilíbrio do oscilador para $\\omega$ = 0, pode-se afirmar que",
     "options": [
-      "o movimento é harmônico simples para qualquer que seja velocidade angular ω.",
+      "o movimento é harmônico simples para qualquer que seja velocidade angular $\\omega$.",
       "o ponto de equilíbrio é deslocado paraR<R 0.",
       "a frequência do MHS cresce em relação ao caso deω = 0.",
       "o quadrado da frequência do MHS depende linearmente do quadrado da velocidade angular.",
@@ -15470,10 +15470,10 @@ export const importedQuestions: Question[] = [
     "text": "Uma máquina térmica opera segundo o ciclo JKLMJ mostrado no diagrama T-S da figura. Pode-se afirmar que",
     "options": [
       "O processo JK corresponde a uma compressão isotérmica.",
-      "O trabalho realizado pela máquina em um ciclo é W = (T₂ − T₁)(S₂ − S₁).",
-      "O rendimento da máquina é η = 1 − T₂/T₁.",
-      "Durante o processo LM, uma quantidade de calor QLM = T₁(S₂ − S₁) é absorvida pelo sistema.",
-      "Outra máquina térmica que opere entre T₂ e T₁ poderia eventualmente possuir rendimento maior que o desta."
+      "O trabalho realizado pela máquina em um ciclo é W = ($T_{2}$ − $T_{1}$)($S_{2}$ − $S_{1}$).",
+      "O rendimento da máquina é $\\eta$ = 1 − $T_{2}$/$T_{1}$.",
+      "Durante o processo LM, uma quantidade de calor QLM = $T_{1}$($S_{2}$ − $S_{1}$) é absorvida pelo sistema.",
+      "Outra máquina térmica que opere entre $T_{2}$ e $T_{1}$ poderia eventualmente possuir rendimento maior que o desta."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -15619,11 +15619,11 @@ export const importedQuestions: Question[] = [
     "title": "Balança com interação eletrostática",
     "text": "Considere uma balança de braços desiguais, de comprimentosℓ1 e ℓ2, conforme mostra a figura. No lado esquerdo encontra-se pendurada uma carga de magnitude Q e massa desprezível, situada a uma certa distância de outra carga,q. No lado direito encontra-se uma massa m sobre um prato de massa desprezível. Considerando as cargas como puntuais e desprezível a massa do prato da direita, o valor de q para equilibrar a massa m é dado por",
     "options": [
-      "−mgℓ₂d²/(k₀Qℓ₁)",
-      "−8mgℓ₂d²/(k₀Qℓ₁)",
-      "−4mgℓ₂d²/(3k₀Qℓ₁)",
-      "−2mgℓ₂d²/(√3k₀Qℓ₁)",
-      "−8mgℓ₂d²/(3√3k₀Qℓ₁)"
+      "$-mg\\ell_{2}\\frac{d^{2}}{k_{0}Q\\ell_{1}}$",
+      "$-8mg\\ell_{2}\\frac{d^{2}}{k_{0}Q\\ell_{1}}$",
+      "$-4mg\\ell_{2}\\frac{d^{2}}{3k_{0}Q\\ell_{1}}$",
+      "$-2mg\\ell_{2}\\frac{d^{2}}{\\sqrt{3}k_{0}Q\\ell_{1}}$",
+      "$-8mg\\ell_{2}\\frac{d^{2}}{3\\sqrt{3}k_{0}Q\\ell_{1}}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15679,7 +15679,7 @@ export const importedQuestions: Question[] = [
     "title": "Cargas em cavidades de condutor",
     "text": "Uma esfera condutora de raio R possui no seu interior duas cavidades esféricas, de raioa e b, respectivamente, conforme mostra a figura. No centro de uma cavidade há uma carga puntual qa e no centro da outra, uma carga também puntualqb, cada qual distando do centro da esfera condutora de x e y, respectivamente. É correto afirmar que",
     "options": [
-      "A força entre qₐ e qᵦ é k₀qₐqᵦ/(x² + y² − 2xy cos θ).",
+      "A força entre qₐ e qᵦ é $k_{0}$qₐqᵦ/($x^{2}$ + $y^{2}$ − 2xy cos $\\theta$).",
       "A força entre qₐ e qᵦ é nula.",
       "Não é possível determinar a força entre as cargas, pois não há dados suficientes.",
       "Se houvesse uma terceira carga q𝒄 nas proximidades do condutor, ela não sentiria força alguma.",
@@ -15737,11 +15737,11 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Espira entrando ou saindo de solenoide",
-    "text": "Considere um aparato experimental composto de um solenoide com n voltas por unidade de comprimento, pelo qual passa uma corrente I, e uma espira retangular de largura ℓ, resistênciaR e massa m presa por um de seus lados a uma corda inextensível, não condutora, a qual passa por uma polia de massa desprezível e sem atrito, conforme a figura. Se alguém puxar a corda com velocidade constantev, podemos afirmar que a força exercida por esta pessoa é igual a",
+    "text": "Considere um aparato experimental composto de um solenoide com n voltas por unidade de comprimento, pelo qual passa uma corrente I, e uma espira retangular de largura $\\ell$, resistênciaR e massa m presa por um de seus lados a uma corda inextensível, não condutora, a qual passa por uma polia de massa desprezível e sem atrito, conforme a figura. Se alguém puxar a corda com velocidade constantev, podemos afirmar que a força exercida por esta pessoa é igual a",
     "options": [
-      "(μ₀nIℓ)²v/R + mg, com a espira dentro do solenoide.",
-      "(μ₀nIℓ)²v/R + mg, com a espira saindo do solenoide.",
-      "(μ₀nIℓ)²v/R + mg, com a espira entrando no solenoide.",
+      "(μ₀nIℓ$)^{2}$v/R + mg, com a espira dentro do solenoide.",
+      "(μ₀nIℓ$)^{2}$v/R + mg, com a espira saindo do solenoide.",
+      "(μ₀nIℓ$)^{2}$v/R + mg, com a espira entrando no solenoide.",
       "μ₀nI²ℓ + mg, com a espira dentro do solenoide.",
       "mg, independentemente da posição da espira em relação ao solenoide."
     ],
@@ -15829,11 +15829,11 @@ export const importedQuestions: Question[] = [
     "title": "Lente no plano de transição entre meios",
     "text": "Uma lente convergente de distância focal f está no plano de transição entre o vácuo e um material de índice n. O fator de ampliação de um objeto muito pequeno colocado a uma distância p da lente é:",
     "options": [
-      "f/|p − f|",
-      "f/|np − f|",
-      "nf/|p − f|",
-      "nf/|p − nf|",
-      "f/|np − f|"
+      "$f/|p - f|$",
+      "$f/|np - f|$",
+      "$nf/|p - f|$",
+      "$nf/|p - nf|$",
+      "$f/|np - f|$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -15857,7 +15857,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Equilíbrio de barras articuladas",
-    "text": "Duas barras AC e BC suportam em equilíbrio uma força F aplicada em C. Para que os esforços em AC e BC sejam 36 N (compressão) e 160 N (tração), determine o valor e o sentido das componentes vertical e horizontal de F. Despreze os pesos e adote √3 = 1,7.",
+    "text": "Duas barras AC e BC suportam em equilíbrio uma força F aplicada em C. Para que os esforços em AC e BC sejam 36 N (compressão) e 160 N (tração), determine o valor e o sentido das componentes vertical e horizontal de F. Despreze os pesos e adote $\\sqrt{3}$ = 1,7.",
     "options": [
       "80 N para baixo e 100 N para a direita",
       "100 N para baixo e 80 N para a direita",
@@ -15887,7 +15887,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Atrito antes da compressão de mola",
-    "text": "Um bloco de 4 kg, com velocidade inicial 2 m/s, percorre 70 cm numa superfície horizontal rugosa até atingir uma mola de constante 200 N/m. Comprime 10 cm da mola até parar, deslizando sem atrito durante a compressão. Adotando g = 10 m/s², o coeficiente de atrito é:",
+    "text": "Um bloco de 4 kg, com velocidade inicial 2 m/s, percorre 70 cm numa superfície horizontal rugosa até atingir uma mola de constante 200 N/m. Comprime 10 cm da mola até parar, deslizando sem atrito durante a compressão. Adotando g = 10 m/$s^{2}$, o coeficiente de atrito é:",
     "options": [
       "0,15",
       "0,20",
@@ -15917,7 +15917,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Partícula em campos magnéticos opostos",
-    "text": "Uma partícula eletrizada penetra perpendicularmente em um local dividido em duas regiões de campos magnéticos de sentidos opostos. Para que saia formando 30°, sabendo que L/R = √3, a eletrização da partícula e o campo da região cujo sentido sai do papel devem ser, respectivamente:",
+    "text": "Uma partícula eletrizada penetra perpendicularmente em um local dividido em duas regiões de campos magnéticos de sentidos opostos. Para que saia formando 30°, sabendo que L/R = $\\sqrt{3}$, a eletrização da partícula e o campo da região cujo sentido sai do papel devem ser, respectivamente:",
     "options": [
       "positiva e B/3",
       "positiva e B/6",
@@ -15949,11 +15949,11 @@ export const importedQuestions: Question[] = [
     "title": "Resistência equivalente de malha infinita",
     "text": "Todos os resistores da malha infinita mostrada têm resistência R. A resistência equivalente entre A e B é:",
     "options": [
-      "R(1 + √2)/2",
-      "R(1 + √3)/2",
-      "3R/2",
-      "R(1 + √5)/2",
-      "R(1 + √6)/2"
+      "$R\\frac{1 + \\sqrt{2}}{2}$",
+      "$R\\frac{1 + \\sqrt{3}}{2}$",
+      "$\\frac{3R}{2}$",
+      "$R\\frac{1 + \\sqrt{5}}{2}$",
+      "$R\\frac{1 + \\sqrt{6}}{2}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -16009,11 +16009,11 @@ export const importedQuestions: Question[] = [
     "title": "Dimensão de grandeza termo-fluidodinâmica",
     "text": "Uma grandeza é o produto da massa específica, calor específico, área superficial, velocidade de deslocamento, inverso do volume e diferença de temperatura entre o corpo e o ambiente. Sua dimensão em massa M, comprimento L e tempo t é:",
     "options": [
-      "M²L⁻¹t⁻³",
-      "ML⁻¹t⁻²",
-      "ML⁻¹t⁻³",
-      "ML⁻²t⁻³",
-      "M²L⁻²t⁻²"
+      "$M^{2}L^{-1}t^{-3}$",
+      "$ML^{-1}t^{-2}$",
+      "$ML^{-1}t^{-3}$",
+      "$ML^{-2}t^{-3}$",
+      "$M^{2}L^{-2}t^{-2}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -16039,10 +16039,10 @@ export const importedQuestions: Question[] = [
     "title": "Massa presa entre molas",
     "text": "Na Situação I, em equilíbrio, a massa M presa a duas molas idênticas está à altura h/3. Na Situação II, a mola inferior é subitamente retirada. As molas em repouso têm comprimento h/2. O módulo da velocidade da massa na iminência de tocar o solo é:",
     "options": [
-      "4gh/(2√2)",
-      "3gh/(2√2)",
-      "2gh/(2√2)",
-      "gh/(2√2)",
+      "$\\frac{4gh}{2\\sqrt{2}}$",
+      "$\\frac{3gh}{2\\sqrt{2}}$",
+      "$\\frac{2gh}{2\\sqrt{2}}$",
+      "$\\frac{gh}{2\\sqrt{2}}$",
       "0"
     ],
     "answer": 4,
@@ -16067,7 +16067,7 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Aquecimento resistivo de líquido isolante",
-    "text": "Um frasco contém 0,20 kg de líquido isolante a 20 °C e um resistor R1 = 8 Ω. O capacitor C = 16 μF está descarregado. Na posição A, sua energia é 0,08 J. Em seguida a chave fica 5 s em B e o líquido chega a 26 °C. Todo o calor de R1 é absorvido pelo líquido; o calor de R2 e R3 não chega ao frasco. Dado 1 cal = 4,2 J, o calor específico em cal·g⁻¹·°C⁻¹ é:",
+    "text": "Um frasco contém 0,20 kg de líquido isolante a 20 °C e um resistor R1 = 8 $\\Omega$. O capacitor C = 16 μF está descarregado. Na posição A, sua energia é 0,08 J. Em seguida a chave fica 5 s em B e o líquido chega a 26 °C. Todo o calor de R1 é absorvido pelo líquido; o calor de R2 e R3 não chega ao frasco. Dado 1 cal = 4,2 J, o calor específico em cal·$g^{-1}$·°$C^{-1}$ é:",
     "options": [
       "0,4",
       "0,6",
@@ -16187,13 +16187,13 @@ export const importedQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Difícil",
     "title": "Mola e equilíbrio eletrostático",
-    "text": "Uma mola isolante não deformada ocupa um tubo não condutor de altura h = 50 cm. Com um corpo de 0,2 kg e carga positiva 9×10⁻⁶ C, a mola ocupa metade da altura. Qual carga deve ser fixada no topo para equilibrar o corpo a 5 cm do fundo? Dados: g = 10 m/s² e K = 9×10⁹ N·m²/C².",
+    "text": "Uma mola isolante não deformada ocupa um tubo não condutor de altura h = 50 cm. Com um corpo de 0,2 kg e carga positiva 9×$10^{-6}$ C, a mola ocupa metade da altura. Qual carga deve ser fixada no topo para equilibrar o corpo a 5 cm do fundo? Dados: g = 10 m/$s^{2}$ e K = 9×$10^{9}$ N·$m^{2}$/$C^{2}$.",
     "options": [
-      "2×10⁻⁶ C",
-      "4×10⁻⁴ C",
-      "4×10⁻⁶ C",
-      "8×10⁻⁴ C",
-      "8×10⁻⁶ C"
+      "$2\\times 10^{-6} C$",
+      "$4\\times 10^{-4} C$",
+      "$4\\times 10^{-6} C$",
+      "$8\\times 10^{-4} C$",
+      "$8\\times 10^{-6} C$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -16249,11 +16249,11 @@ export const importedQuestions: Question[] = [
     "title": "Dimensão do momento angular",
     "text": "Sabe-se que o momento angular de uma massa pontual é dado pe lo produto vetorial do vetor posição dessa massa pelo seu momento linear. Então, em termos das dimensões de comprimento (L), de massa (M), e de tempo (T), um momento angular qualquer tem sua dimensão dada por",
     "options": [
-      "L⁰MT⁻¹",
-      "LM⁰T⁻¹",
-      "LMT⁻¹",
-      "L²MT⁻¹",
-      "L²MT⁻²"
+      "$L^{0}$MT⁻¹",
+      "$LM^{0}$T⁻¹",
+      "$LMT^{-1}$",
+      "$L^{2}MT^{-1}$",
+      "$L^{2}MT^{-2}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -16339,11 +16339,11 @@ export const importedQuestions: Question[] = [
     "title": "Velocidades médias de um ciclista",
     "text": "Na figura, um ciclista percorre o trecho AB com velocidade escalar média de 22,5 km/h e, em seguida, o trecho BC de 3,00 km de extensão. No retorno, ao passar em B, verifica ser de 20,0 km/h sua velocidade escalar média no percurso então percorrido,ABCB. Finalmente, ele chega em A perfazendo todo o percurso de ida e volta em 1,00 h, com velocidade escala r média de 24,0 km/h. Assinale o módulo v do vetor velocidade média referente ao percurso ABCB.",
     "options": [
-      "v = 12,0 km/h",
-      "v = 12,00 km/h",
-      "v = 20,0 km/h",
-      "v = 20,00 km/h",
-      "v = 36,0 km/h"
+      "$v = 12,0 \\frac{km}{h}$",
+      "$v = 12,00 \\frac{km}{h}$",
+      "$v = 20,0 \\frac{km}{h}$",
+      "$v = 20,00 \\frac{km}{h}$",
+      "$v = 36,0 \\frac{km}{h}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -16367,13 +16367,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Carrinho em loop com atrito",
-    "text": "A partir do repouso, um carrinho de montanha russa desliza d e uma altura H = 20 √ 3 m sobre uma rampa de 60 o de inclinação e corre 20 m num trecho horizontal antes de ch egar em um loop circular, de pista sem atrito. Sabendo que o coeficiente de at rito da rampa e do plano horizontal é 1/2, assinale o valor do raio máximo que pode ter esse loop para que o carrinho faça todo o percurso sem perder o contato com a sua pista.",
+    "text": "A partir do repouso, um carrinho de montanha russa desliza d e uma altura H = 20 $\\sqrt{3}$ m sobre uma rampa de 60 o de inclinação e corre 20 m num trecho horizontal antes de ch egar em um loop circular, de pista sem atrito. Sabendo que o coeficiente de at rito da rampa e do plano horizontal é 1/2, assinale o valor do raio máximo que pode ter esse loop para que o carrinho faça todo o percurso sem perder o contato com a sua pista.",
     "options": [
-      "R = 8√3 m",
-      "R = 4(√3 − 1) m",
-      "R = 8(√3 − 1) m",
-      "R = 4(2√3 − 1) m",
-      "R = 40(√3 − 1)/3 m"
+      "$R = 8\\sqrt{3} m$",
+      "$R = 4(\\sqrt{3} - 1) m$",
+      "$R = 8(\\sqrt{3} - 1) m$",
+      "$R = 4(2\\sqrt{3} - 1) m$",
+      "$R = 40\\frac{\\sqrt{3} - 1}{3} m$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -16457,13 +16457,13 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Carga suportada por uma balsa",
-    "text": "Uma balsa tem o formato de um prisma reto de comprimento L e seção transversal como vista na figura. Quando sem carga, ela submerge parcialmente até a uma profundidade h0. Sendo ρ a massa espec ífica da água eg a aceleração da gravidade, e supondo seja mantido o equilíbrio hidrostático, assinale a carga P que a balsa suporta quando submersa a uma profundidade h1.",
+    "text": "Uma balsa tem o formato de um prisma reto de comprimento L e seção transversal como vista na figura. Quando sem carga, ela submerge parcialmente até a uma profundidade h0. Sendo $\\rho$ a massa espec ífica da água eg a aceleração da gravidade, e supondo seja mantido o equilíbrio hidrostático, assinale a carga P que a balsa suporta quando submersa a uma profundidade h1.",
     "options": [
-      "P = ρgL(h₁² − h₀²) sen θ",
-      "P = ρgL(h₁² − h₀²) tan θ",
-      "P = ρgL(h₁² − h₀²) sen(θ/2)",
-      "P = ρgL(h₁² − h₀²) tan(θ/2)",
-      "P = 2ρgL(h₁² − h₀²) tan(θ/2)"
+      "$P = \\rho gL(h_{1}^{2} - h_{0}^{2}) \\operatorname{sen} \\theta$",
+      "$P = \\rho gL(h_{1}^{2} - h_{0}^{2}) \\tan \\theta$",
+      "$P = \\rho gL(h_{1}^{2} - h_{0}^{2}) \\operatorname{sen}(\\theta /2)$",
+      "$P = \\rho gL(h_{1}^{2} - h_{0}^{2}) \\tan(\\theta /2)$",
+      "$P = 2\\rho gL(h_{1}^{2} - h_{0}^{2}) \\tan(\\theta /2)$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -16489,11 +16489,11 @@ export const importedQuestions: Question[] = [
     "title": "Distância entre dois projéteis",
     "text": "Considere hipoteticamente duas bolas lançadas de um mesmo lugar ao mesmo tempo: a bola 1, com velocidade para cima de 30 m/s, e a bola 2, com velocidad e de 50 m/s formando um ângulo de 30o com a horizontal. Considerando g = 10 m/s 2, assinale a distância entre as bolas no instante em que a primeira alcança sua máxima altura.",
     "options": [
-      "d = √6250 m",
-      "d = √7217 m",
-      "d = √17100 m",
-      "d = √19375 m",
-      "d = √26875 m"
+      "$d = \\sqrt{6250} m$",
+      "$d = \\sqrt{7217} m$",
+      "$d = \\sqrt{17100} m$",
+      "$d = \\sqrt{19375} m$",
+      "$d = \\sqrt{26875} m$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -16549,11 +16549,11 @@ export const importedQuestions: Question[] = [
     "title": "Imagem em espelho convexo",
     "text": "Um espelho esférico convexo reflete uma imagem equivalent e a 3/4 da altura de um objeto dele situado a uma distânciap1. Então, para que essa imagem seja refletida com apenas 1/4 da sua altura, o objeto deverá se situar a uma distânciap2 do espelho, dada por",
     "options": [
-      "p₂ = 9p₁",
-      "p₂ = 9p₁/4",
-      "p₂ = 9p₁/7",
-      "p₂ = 15p₁/7",
-      "p₂ = −15p₁/7"
+      "$p_{2} = 9p_{1}$",
+      "$p_{2} = \\frac{9p_{1}}{4}$",
+      "$p_{2} = \\frac{9p_{1}}{7}$",
+      "$p_{2} = \\frac{15p_{1}}{7}$",
+      "$p_{2} = -\\frac{15p_{1}}{7}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -16577,10 +16577,10 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência em cunha de vidro",
-    "text": "Uma lâmina de vidro com índice de refraçãon em forma de cunha é iluminada perpendicularmente por uma luz monocromática de comprimento de onda λ. Os raios refletidos pela superfície superior e pela inferior apresentam uma série de franjas es curas com espaçamentoe entre elas, sendo que a m-ésima encontra-se a uma distânciax do vértice. Assinale o ânguloθ, em radianos, que as superfícies da cunha formam entre si.",
+    "text": "Uma lâmina de vidro com índice de refraçãon em forma de cunha é iluminada perpendicularmente por uma luz monocromática de comprimento de onda $\\lambda$. Os raios refletidos pela superfície superior e pela inferior apresentam uma série de franjas es curas com espaçamentoe entre elas, sendo que a m-ésima encontra-se a uma distânciax do vértice. Assinale o ânguloθ, em radianos, que as superfícies da cunha formam entre si.",
     "options": [
-      "θ = λ/(2ne)",
-      "θ = λ/(4ne)",
+      "$\\theta = \\lambda /(2ne)$",
+      "$\\theta = \\lambda /(4ne)$",
       "θ = (m + 1)λ/(2nme)",
       "θ = (2m + 1)λ/(4nme)",
       "θ = (2m − 1)λ/(4nme)"
@@ -16609,11 +16609,11 @@ export const importedQuestions: Question[] = [
     "title": "Campo e potencial em esfera condutora",
     "text": "Uma carga q distribui-se uniformemente na superfície de uma esfera condutora, isolada, de raio R. Assinale a opção que apresenta a magnitude do campo elétrico e o potencial elétrico num ponto situado a uma distânciar = R/ 3 do centro da esfera.",
     "options": [
-      "E = 0 V/m e U = 0 V",
-      "E = 0 V/m e U = q/(4πε₀R)",
-      "E = 0 V/m e U = 3q/(4πε₀R)",
-      "E = 0 V/m e U = qr/(4πε₀R²)",
-      "E = rq/(4πε₀R³) e U = 0 V"
+      "$E = 0 \\frac{V}{m} e U = 0 V$",
+      "$E = 0 \\frac{V}{m} e U = \\frac{q}{4\\pi \\varepsilon_{0}R}$",
+      "$E = 0 \\frac{V}{m} e U = \\frac{3q}{4\\pi \\varepsilon_{0}R}$",
+      "$E = 0 \\frac{V}{m} e U = \\frac{qr}{4\\pi \\varepsilon_{0}R^{2}}$",
+      "$E = \\frac{rq}{4\\pi \\varepsilon_{0}R^{3}} e U = 0 V$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -16637,7 +16637,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Haste deslizando em campo magnético",
-    "text": "Uma haste metálica com 5,0 kg de massa e resistência de 2,0 Ω desliza sem atrito sobre duas barras paralelas separadas de 1,0 m, interligadas por u m condutor de resistência nula e apoiadas em um plano de 30 o com a horizontal, conforme a figura. Tudo encontra-se imerso num campo magnético ⃗B, perpendicular ao plano do movimento, e as barras de apoio têm resistência e atrito desprez íveis. Considerando que após deslizar durante um certo tempo a vel ocidade da haste permanece constante em 2,0 m/s, assinale o valor do campo magnético.",
+    "text": "Uma haste metálica com 5,0 kg de massa e resistência de 2,0 $\\Omega$ desliza sem atrito sobre duas barras paralelas separadas de 1,0 m, interligadas por u m condutor de resistência nula e apoiadas em um plano de 30 o com a horizontal, conforme a figura. Tudo encontra-se imerso num campo magnético ⃗B, perpendicular ao plano do movimento, e as barras de apoio têm resistência e atrito desprez íveis. Considerando que após deslizar durante um certo tempo a vel ocidade da haste permanece constante em 2,0 m/s, assinale o valor do campo magnético.",
     "options": [
       "25,0 T",
       "20,0 T",
@@ -16699,11 +16699,11 @@ export const importedQuestions: Question[] = [
     "title": "Carga induzida em dielétrico",
     "text": "Na figura, o circuito consiste de uma bateria de tensão V conectada a um capacitor de placas paralelas, de área S e distânciad entre si, dispondo de um dielétrico de permissividade elé trica ǫ que preenche completamente o espaço entre elas. Assinale a magnitude da carga q induzida sobre a superfície do dielétrico.",
     "options": [
-      "q = εVd",
-      "q = εSV/d",
-      "q = (ε − ε₀)Vd",
-      "q = (ε − ε₀)SV/d",
-      "q = (ε + ε₀)SV/d"
+      "$q = \\varepsilon Vd$",
+      "$q = \\varepsilon \\frac{SV}{d}$",
+      "$q = (\\varepsilon - \\varepsilon_{0})Vd$",
+      "$q = (\\varepsilon - \\varepsilon_{0})\\frac{SV}{d}$",
+      "$q = (\\varepsilon + \\varepsilon_{0})\\frac{SV}{d}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -16759,11 +16759,11 @@ export const importedQuestions: Question[] = [
     "title": "Bola lançada em elevador em queda livre",
     "text": "Dentro de um elevador em queda livre num campo gravitaciona l g, uma bola é jogada para baixo com velocidade v de uma altura h. Assinale o tempo previsto para a bola atingir o piso do eleva dor.",
     "options": [
-      "t = v/g",
-      "t = h/v",
-      "t = √(2h/g)",
-      "t = (√(v² + 2gh) − v)/g",
-      "t = (√(v² − 2gh) − v)/g"
+      "$t = \\frac{v}{g}$",
+      "$t = \\frac{h}{v}$",
+      "$t = \\sqrt{\\frac{2h}{g}}$",
+      "$t = \\frac{\\sqrt{v^{2} + 2gh} - v}{g}$",
+      "$t = \\frac{\\sqrt{v^{2} - 2gh} - v}{g}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -16847,7 +16847,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Tempo de propagação em película multicamada",
-    "text": "Um raio de luz de frequência 5×10¹⁴ Hz atravessa uma película composta por quatro materiais diferentes, com comprimentos de onda e distâncias percorridas indicados na figura. O tempo para percorrer toda a película, em ns, é:",
+    "text": "Um raio de luz de frequência 5×$10^{14}$ Hz atravessa uma película composta por quatro materiais diferentes, com comprimentos de onda e distâncias percorridas indicados na figura. O tempo para percorrer toda a película, em ns, é:",
     "options": [
       "0,250",
       "0,640",
@@ -16877,13 +16877,13 @@ export const importedQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Dilatação térmica e força entre cargas",
-    "text": "Uma barra metálica de comprimento L = 12 m, inicialmente a 20 °C, está entre a parede P1 e um bloco isolante. Uma carga Q1 no bloco está a 20 cm de Q2, presa à parede P2, com força F1. Substitui-se Q2 por Q3 = 2Q2 e aquece-se a barra a 270 °C; sua dilatação desloca o bloco e a nova força é F2 = 32F1. Desprezando alterações no bloco e forças entre as cargas e a barra, o coeficiente de dilatação linear, em °C⁻¹, é:",
+    "text": "Uma barra metálica de comprimento L = 12 m, inicialmente a 20 °C, está entre a parede P1 e um bloco isolante. Uma carga Q1 no bloco está a 20 cm de Q2, presa à parede P2, com força F1. Substitui-se Q2 por Q3 = 2Q2 e aquece-se a barra a 270 °C; sua dilatação desloca o bloco e a nova força é F2 = 32F1. Desprezando alterações no bloco e forças entre as cargas e a barra, o coeficiente de dilatação linear, em °$C^{-1}$, é:",
     "options": [
-      "2,0×10⁻⁵",
-      "3,0×10⁻⁵",
-      "4,0×10⁻⁵",
-      "5,0×10⁻⁵",
-      "6,0×10⁻⁵"
+      "$2,0\\times 10^{-5}$",
+      "$3,0\\times 10^{-5}$",
+      "$4,0\\times 10^{-5}$",
+      "$5,0\\times 10^{-5}$",
+      "$6,0\\times 10^{-5}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -16907,7 +16907,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Flutuação de recipiente composto",
-    "text": "Uma chapa de densidade superficial ρ forma as quatro faces laterais de um cubo de aresta L. No fundo fixa-se uma peça h×L×L de massa específica μp. O recipiente é colocado numa piscina e 25% do seu volume é preenchido com água de massa específica μa. Em equilíbrio, o nível externo corresponde à metade da altura do cubo. A dimensão h é:",
+    "text": "Uma chapa de densidade superficial $\\rho$ forma as quatro faces laterais de um cubo de aresta L. No fundo fixa-se uma peça h×L×L de massa específica μp. O recipiente é colocado numa piscina e 25% do seu volume é preenchido com água de massa específica μa. Em equilíbrio, o nível externo corresponde à metade da altura do cubo. A dimensão h é:",
     "options": [
       "(16ρ − Lμa)/[4(μa − μp)]",
       "(8ρ − Lμa)/[2(μa − μp)]",
@@ -16937,7 +16937,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Trabalho da resistência do ar",
-    "text": "Um objeto de 1 kg é largado de 20 m e atinge o solo a 10 m/s. A força de resistência do ar varia com a altura conforme o gráfico e g = 10 m/s². A altura h, em metros, a partir da qual a resistência passa a ser constante é:",
+    "text": "Um objeto de 1 kg é largado de 20 m e atinge o solo a 10 m/s. A força de resistência do ar varia com a altura conforme o gráfico e g = 10 m/$s^{2}$. A altura h, em metros, a partir da qual a resistência passa a ser constante é:",
     "options": [
       "4",
       "5",
@@ -16970,10 +16970,10 @@ export const importedQuestions: Question[] = [
     "text": "Duas faces metálicas de um reservatório funcionam como placas paralelas. Vazio, o capacitor tem carga Q1 e capacitância C1; cheio de líquido, tem Q2 e C2. Se Q1/Q2 = 0,5, a capacitância quando o líquido ocupa metade do reservatório é:",
     "options": [
       "C1",
-      "3C2/4",
+      "$\\frac{3C2}{4}$",
       "C2",
-      "3C2/2",
-      "3C1/4"
+      "$\\frac{3C2}{2}$",
+      "$\\frac{3C1}{4}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -16999,10 +16999,10 @@ export const importedQuestions: Question[] = [
     "title": "Resistência equivalente em rede de resistores",
     "text": "Determine a resistência equivalente entre os terminais A e B da rede mostrada, formada por resistores R e 2R.",
     "options": [
-      "R/3",
-      "R/2",
-      "2R/3",
-      "4R/3",
+      "$\\frac{R}{3}$",
+      "$\\frac{R}{2}$",
+      "$\\frac{2R}{3}$",
+      "$\\frac{4R}{3}$",
       "2R"
     ],
     "answer": 3,
@@ -17089,7 +17089,7 @@ export const importedQuestions: Question[] = [
     "title": "MHS diante de espelho côncavo",
     "text": "Um objeto PP' está num carrinho de massa m em movimento harmônico simples sem atrito ao longo do eixo de um espelho côncavo de raio R. O carrinho está preso a uma mola de constante k fixada ao centro do espelho, relaxada quando o objeto passa pelo foco. Sendo x a distância entre o carrinho e o foco, as expressões da frequência angular w de inversão entre imagem real e virtual e do aumento M são:",
     "options": [
-      "w = √(k/m) e M = −R/(2x)",
+      "$w = \\sqrt{\\frac{k}{m}} e M = -\\frac{R}{2x}$",
       "w = √(m/k) e M = −R(R + 2x)/[4x(R/2 + x)]",
       "w = √(k/m) e M = R(R + x)/[4x(R/2 + x)]",
       "w = √(k/R) e M = −2x/R",
@@ -17179,11 +17179,11 @@ export const importedQuestions: Question[] = [
     "title": "Localização de fissura por pulsos acústicos",
     "text": "Uma estaca homogênea de comprimento L pode ter uma fissura em toda a seção. Após uma percussão no topo, observa-se um primeiro repique após t1 e um segundo e último repique t2 após o primeiro, com t1 ≠ t2. Admitindo uma única fissura, sua distância ao topo é:",
     "options": [
-      "Lt1/t2",
-      "Lt1/(3t2)",
-      "Lt1/(t1 + t2)",
-      "Lt2/(t1 + t2)",
-      "Lt2/(2t1)"
+      "$\\frac{Lt1}{t2}$",
+      "$\\frac{Lt1}{3t2}$",
+      "$\\frac{Lt1}{t1 + t2}$",
+      "$\\frac{Lt2}{t1 + t2}$",
+      "$\\frac{Lt2}{2t1}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17209,11 +17209,11 @@ export const importedQuestions: Question[] = [
     "title": "Unidade da condutividade térmica",
     "text": "Numa chapa de aço, o calor transferido por tempo é proporcional à área e à diferença de temperatura e inversamente proporcional à espessura. Uma possível unidade SI da constante de proporcionalidade é:",
     "options": [
-      "kg·m·s⁻³·K⁻¹",
-      "kg·m²·s·K",
-      "m·s·K⁻¹",
-      "m²·s⁻³·K",
-      "kg·m·s⁻¹·K⁻¹"
+      "$kg\\cdot m\\cdot s^{-3}\\cdot K^{-1}$",
+      "$kg\\cdot m^{2}\\cdot s\\cdot K$",
+      "$m\\cdot s\\cdot K^{-1}$",
+      "$m^{2}\\cdot s^{-3}\\cdot K$",
+      "$kg\\cdot m\\cdot s^{-1}\\cdot K^{-1}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -17239,11 +17239,11 @@ export const importedQuestions: Question[] = [
     "title": "Massas da estrela e do planeta",
     "text": "Um planeta de massa m e raio r orbita uma estrela de massa M numa órbita circular de raio R e período T. Um pêndulo simples de comprimento L na superfície do planeta tem período t. Dada a constante G, as massas da estrela e do planeta são, respectivamente:",
     "options": [
-      "4π²r²R/(T²G) e 4π²Lr²/(t²G)",
-      "4π²R³/(T²G) e 4π²L²r/(t²G)",
-      "4π²R³/(T²G) e 4π²Lr²/(t²G)",
-      "4π²rR²/(T²G) e 4π²L³/(t²G)",
-      "4π²rR²/(T²G) e 4π²L²r/(t²G)"
+      "$4\\pi^{2}r^{2}\\frac{R}{T^{2}G} e 4\\pi^{2}\\frac{Lr^{2}}{t^{2}G}$",
+      "$4\\pi^{2}\\frac{R^{3}}{T^{2}G} e 4\\pi^{2}L^{2}\\frac{r}{t^{2}G}$",
+      "$4\\pi^{2}\\frac{R^{3}}{T^{2}G} e 4\\pi^{2}\\frac{Lr^{2}}{t^{2}G}$",
+      "$4\\pi^{2}\\frac{rR^{2}}{T^{2}G} e 4\\pi^{2}\\frac{L^{3}}{t^{2}G}$",
+      "$4\\pi^{2}\\frac{rR^{2}}{T^{2}G} e 4\\pi^{2}L^{2}\\frac{r}{t^{2}G}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17417,13 +17417,13 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Análise dimensional da intensidade de onda",
-    "text": "Define-se intensidade I de uma onda como a razão entre a potência que essa onda transporta por unidade de área perpendicular à direção de propagação. Considere que, para certa onda de amplitude a, frequência f e velocidade v, que se propaga em um meio de densidade ρ, a intensidade seja dada por I = 2π² fˣ ρ v aʸ. Indique os valores adequados para x e y, respectivamente.",
+    "text": "Define-se intensidade I de uma onda como a razão entre a potência que essa onda transporta por unidade de área perpendicular à direção de propagação. Considere que, para certa onda de amplitude a, frequência f e velocidade v, que se propaga em um meio de densidade $\\rho$, a intensidade seja dada por I = 2π² fˣ $\\rho$ v aʸ. Indique os valores adequados para x e y, respectivamente.",
     "options": [
-      "x = 2; y = 2",
-      "x = 1; y = 2",
-      "x = 1; y = 1",
-      "x = −2; y = 2",
-      "x = −2; y = −2"
+      "$x = 2; y = 2$",
+      "$x = 1; y = 2$",
+      "$x = 1; y = 1$",
+      "$x = -2; y = 2$",
+      "$x = -2; y = -2$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -17507,9 +17507,9 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Torque máximo em uma espira",
-    "text": "Considere uma espira retangular de lados a e b percorrida por uma corrente I, cujo plano da espira é paralelo a um campo magnético B. Sabe-se que o módulo do torque sobre essa espira é dado por τ = I B a b. Supondo que a mesma espira possa assumir qualquer outra forma geométrica, indique o valor máximo possível que se consegue para o torque.",
+    "text": "Considere uma espira retangular de lados a e b percorrida por uma corrente I, cujo plano da espira é paralelo a um campo magnético B. Sabe-se que o módulo do torque sobre essa espira é dado por $\\tau$ = I B a b. Supondo que a mesma espira possa assumir qualquer outra forma geométrica, indique o valor máximo possível que se consegue para o torque.",
     "options": [
-      "IB(a + b)²/π",
+      "$IB(a + b)^{2}/\\pi$",
       "IBab",
       "2IBab",
       "IBab/(2π)",
@@ -17537,13 +17537,13 @@ export const importedQuestions: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Aniquilação elétron-pósitron",
-    "text": "Um elétron e um pósitron, de massa m = 9,11 x 10 -31 kg, cada qual com energia cinética de 1,20 MeV e mesma quantidade de movimento, colidem entre si em sentidos opostos. Neste processo colisional as partículas aniquilam-se, produzindo dois fótons 1γ e 2γ. Sendo dados: constante de Planck h = 6,63 x 10 -34 J.s; velocidade da luz c = 3,00 x 10 8 m/s; 1 eV = 1,6 x 10 -19 J; 1 femtometro = 1 fm = 1 x 10 -15 m, indique os respectivos valores de energia E e do comprimento de onda dos fótons.",
+    "text": "Um elétron e um pósitron, de massa m = $9,11 \\times 10^{-31}$ kg, cada qual com energia cinética de 1,20 MeV e mesma quantidade de movimento, colidem entre si em sentidos opostos. Neste processo colisional as partículas aniquilam-se, produzindo dois fótons 1γ e 2γ. Sendo dados: constante de Planck h = $6,63 \\times 10^{-34}$ J.s; velocidade da luz c = 3,00 x 10 8 m/s; 1 eV = $1,6 \\times 10^{-19}$ J; 1 femtometro = 1 fm = $1 \\times 10^{-15}$ m, indique os respectivos valores de energia E e do comprimento de onda dos fótons.",
     "options": [
-      "E = 1,20 MeV; λ = 2435 fm",
-      "E = 1,20 MeV; λ = 1035 fm",
-      "E = 1,71 MeV; λ = 726 fm",
-      "E = 1,46 MeV; λ = 0,28 x 10-2 fm",
-      "E = 1,71 MeV; λ = 559 fm"
+      "E = 1,20 MeV; $\\lambda$ = 2435 fm",
+      "E = 1,20 MeV; $\\lambda$ = 1035 fm",
+      "E = 1,71 MeV; $\\lambda$ = 726 fm",
+      "E = 1,46 MeV; $\\lambda$ = $0,28 \\times 10^{-2}$ fm",
+      "E = 1,71 MeV; $\\lambda$ = 559 fm"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17567,7 +17567,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Carga induzida em bobina girada",
-    "text": "– A figura mostra uma bobina com 80 espiras de 0,5 m 2 de área e 40 Ω de resistência. Uma indução magnética de 4 teslas é inicialmente aplicada ao longo do plano da bobina. Esta é então girada de modo que seu plano perfaça um ângulo de 30 o em relação à posição inicial. Nesse caso, qual o valor da carga elétrica que deve fluir pela bobina?",
+    "text": "– A figura mostra uma bobina com 80 espiras de 0,5 m 2 de área e 40 $\\Omega$ de resistência. Uma indução magnética de 4 teslas é inicialmente aplicada ao longo do plano da bobina. Esta é então girada de modo que seu plano perfaça um ângulo de 30 o em relação à posição inicial. Nesse caso, qual o valor da carga elétrica que deve fluir pela bobina?",
     "options": [
       "0,025 C",
       "2,0 C",
@@ -17627,7 +17627,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Bloco com atrito em plano inclinado",
-    "text": "Na figura, um bloco sobe um plano inclinado, com velocidade inicial V o. Considere μ ο coeficiente de atrito entre o bloco e a superfície. Indique a sua velocidade na descida ao passar pela posição inicial.",
+    "text": "Na figura, um bloco sobe um plano inclinado, com velocidade inicial V o. Considere $\\mu$ ο coeficiente de atrito entre o bloco e a superfície. Indique a sua velocidade na descida ao passar pela posição inicial.",
     "options": [
       "V₀√[(sen θ − μ sen θ)/(cos θ − μ cos θ)]",
       "V₀√[(sen θ − μ cos θ)/(sen θ + μ cos θ)]",
@@ -17657,7 +17657,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Salto de gato sobre prancha flutuante",
-    "text": "Na figura, um gato de massa m encontra-se parado próximo a uma das extremidades de uma prancha de massa M que flutua em repouso na superfície de um lago. A seguir, o gato salta e alcança uma nova posição na prancha, à distância L. Desprezando o atrito entre a água e a prancha, sendo θ o ângulo entre a velocidade inicial do gato e a horizontal, e g a aceleração da gravidade, indique qual deve ser a velocidade u de deslocamento da prancha logo após o salto.",
+    "text": "Na figura, um gato de massa m encontra-se parado próximo a uma das extremidades de uma prancha de massa M que flutua em repouso na superfície de um lago. A seguir, o gato salta e alcança uma nova posição na prancha, à distância L. Desprezando o atrito entre a água e a prancha, sendo $\\theta$ o ângulo entre a velocidade inicial do gato e a horizontal, e g a aceleração da gravidade, indique qual deve ser a velocidade u de deslocamento da prancha logo após o salto.",
     "options": [
       "u = √{gLM/[(1 + M/m)m sen θ cos θ]}",
       "u = √{gLM/[(1 + M/m)2m sen(2θ)]}",
@@ -17689,11 +17689,11 @@ export const importedQuestions: Question[] = [
     "title": "Aro preso a mola oblíqua",
     "text": "Um aro de 1 kg de massa encontra-se preso a uma mola de massa desprezível, constante elástica k = 10N/m e comprimento inicial Lo = 1 m quando não distendida, afixada no ponto O. A figura mostra o aro numa posição P em uma barra horizontal fixa ao longo da qual o aro pode deslizar sem atrito. Soltando o aro do ponto P, qual deve ser sua velocidade, em m/s, ao alcançar o ponto T, a 2 m de distância?",
     "options": [
-      "√30,0",
-      "√40,0",
-      "√23,4",
-      "√69,5",
-      "√8,2"
+      "$\\sqrt{30,0}$",
+      "$\\sqrt{40,0}$",
+      "$\\sqrt{23,4}$",
+      "$\\sqrt{69,5}$",
+      "$\\sqrt{8,2}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17717,7 +17717,7 @@ export const importedQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Difícil",
     "title": "Reflexão e transmissão em fio",
-    "text": "No estudo de ondas que se propagam em meios elásticos, a impedância característica de um material é z = μv. Uma onda de amplitude a₁ no meio 1, ao penetrar no meio 2, origina ondas refletida e transmitida com amplitudes aᵣ = [(z₁ − z₂)/(z₁ + z₂)]a₁ e aₜ = [2z₁/(z₁ + z₂)]a₁. Num fio sob tensão τ, a velocidade da onda é v = √(τ/μ). Considere uma onda que se propaga num fio de densidade linear μ (meio 1) e penetra num trecho de densidade linear 4μ (meio 2). Indique a figura que representa corretamente as ondas refletida r e transmitida t.",
+    "text": "No estudo de ondas que se propagam em meios elásticos, a impedância característica de um material é z = μv. Uma onda de amplitude $a_{1}$ no meio 1, ao penetrar no meio 2, origina ondas refletida e transmitida com amplitudes aᵣ = [($z_{1}$ − $z_{2}$)/($z_{1}$ + $z_{2}$)]$a_{1}$ e aₜ = [2z₁/($z_{1}$ + $z_{2}$)]$a_{1}$. Num fio sob tensão $\\tau$, a velocidade da onda é v = $\\sqrt{\\tau /\\mu}$. Considere uma onda que se propaga num fio de densidade linear $\\mu$ (meio 1) e penetra num trecho de densidade linear 4μ (meio 2). Indique a figura que representa corretamente as ondas refletida r e transmitida t.",
     "options": [
       "Figura A da página original.",
       "Figura B da página original.",
@@ -17779,7 +17779,7 @@ export const importedQuestions: Question[] = [
     "title": "Resgate com corda e colisão inelástica",
     "text": "Numa brincadeira de aventura, o garoto (de massa M) lança-se por uma corda amarrada num galho de árvore num ponto de altura L acima do gatinho (de massa m) da figura, que pretende resgatar. Sendo g a aceleração da gravidade e H a altura da plataforma de onde se lança, indique o valor da tensão na corda, imediatamente após o garoto apanhar o gato para aterrisá-lo na outra margem do lago.",
     "options": [
-      "Mg(1 + 2H/L)",
+      "$Mg(1 + \\frac{2H}{L})$",
       "(M + m)g[1 − ((M + m)/M)²(2H/L)]",
       "Mg(1 − 2H/L)",
       "(M + m)g[1 + (M/(M + m))²(2H/L)]",
@@ -17807,7 +17807,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Interferência com dois comprimentos de onda",
-    "text": "Um feixe de luz é composto de luzes de comprimentos de onda λ 1 e λ 2, sendo λ 1 15% maior que λ2. Esse feixe de luz incide perpendicularmente num anteparo com dois pequenos orifícios, separados entre si por uma distância d. A luz que sai dos orificios é projetada num segundo anteparo, onde se observa uma figura de interferência. Pode-se afirmar então, que",
+    "text": "Um feixe de luz é composto de luzes de comprimentos de onda $\\lambda$ 1 e $\\lambda$ 2, sendo $\\lambda$ 1 15% maior que λ2. Esse feixe de luz incide perpendicularmente num anteparo com dois pequenos orifícios, separados entre si por uma distância d. A luz que sai dos orificios é projetada num segundo anteparo, onde se observa uma figura de interferência. Pode-se afirmar então, que",
     "options": [
       "o ângulo de arcsen (5 λ1/d) corresponde à posição onde somente a luz de comprimento de onda λ1 é observada.",
       "o ângulo de arcsen (10 λ1/d) corresponde à posição onde somente a luz de comprimento de onda λ1 é observada.",
@@ -17839,11 +17839,11 @@ export const importedQuestions: Question[] = [
     "title": "Capacitor com lâmina dielétrica",
     "text": "A figura 1 mostra um capacitor de placas paralelas com vácuo entre as placas, cuja capacitância é C o. Num determinado instante, uma placa dielétrica de espessura d/4 e constante dielétrica K é colocada entre as placas do capacitor, conforme a figura 2. Tal modificação altera a capacitância do capacitor para um valor C1. Determine a razão C0/C1.",
     "options": [
-      "(3K + 1)/(4K)",
-      "4K/(3K + 1)",
-      "(4 + 12K)/3",
-      "3/(4 + 12K)",
-      "1/(4 + 12K)"
+      "$\\frac{3K + 1}{4K}$",
+      "$\\frac{4K}{3K + 1}$",
+      "$\\frac{4 + 12K}{3}$",
+      "$\\frac{3}{4 + 12K}$",
+      "$\\frac{1}{4 + 12K}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -17869,11 +17869,11 @@ export const importedQuestions: Question[] = [
     "title": "Compressão adiabática do oxigênio",
     "text": "Certa quantidade de oxigênio, considerado gás ideal, ocupa um volume vᵢ a uma temperatura Tᵢ e pressão pᵢ. A seguir, toda essa quantidade é comprimida por um processo adiabático e quase estático até o volume v𝒇 = vᵢ/2. Indique o trabalho realizado sobre o gás.",
     "options": [
-      "W = (3/2)(pᵢvᵢ)(2⁰·⁷ − 1)",
-      "W = (5/2)(pᵢvᵢ)(2⁰·⁷ − 1)",
-      "W = (5/2)(pᵢvᵢ)(2⁰·⁴ − 1)",
-      "W = (3/2)(pᵢvᵢ)(2¹·⁷ − 1)",
-      "W = (5/2)(pᵢvᵢ)(2¹·⁴ − 1)"
+      "$W = (\\frac{3}{2})(pᵢvᵢ)(2^{0}\\cdot^{7} - 1)$",
+      "$W = (\\frac{5}{2})(pᵢvᵢ)(2^{0}\\cdot^{7} - 1)$",
+      "$W = (\\frac{5}{2})(pᵢvᵢ)(2^{0}\\cdot^{4} - 1)$",
+      "$W = (\\frac{3}{2})(pᵢvᵢ)(2^{1}\\cdot^{7} - 1)$",
+      "$W = (\\frac{5}{2})(pᵢvᵢ)(2^{1}\\cdot^{4} - 1)$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17899,11 +17899,11 @@ export const importedQuestions: Question[] = [
     "title": "Aceleração média em gráfico de velocidade",
     "text": "O gráfico apresenta a velocidade de um objeto em função do tempo. A aceleração média no intervalo de 0 a 4t é:",
     "options": [
-      "v/t",
-      "3v/(4t)",
-      "v/(4t)",
-      "−v/(4t)",
-      "−3v/(4t)"
+      "$\\frac{v}{t}$",
+      "$\\frac{3v}{4t}$",
+      "$\\frac{v}{4t}$",
+      "$-\\frac{v}{4t}$",
+      "$-\\frac{3v}{4t}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -17927,7 +17927,7 @@ export const importedQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Cubo preso a mola parcialmente submerso",
-    "text": "Um cubo homogêneo de lado L = 0,40 m e massa M = 40 kg está preso à extremidade superior de uma mola, cuja outra extremidade está no fundo de um recipiente vazio. Seu peso deforma a mola 20 cm. Coloca-se água de densidade 1000 kg/m³ até metade do cubo ficar submersa. A deformação passa a ser:",
+    "text": "Um cubo homogêneo de lado L = 0,40 m e massa M = 40 kg está preso à extremidade superior de uma mola, cuja outra extremidade está no fundo de um recipiente vazio. Seu peso deforma a mola 20 cm. Coloca-se água de densidade 1000 kg/$m^{3}$ até metade do cubo ficar submersa. A deformação passa a ser:",
     "options": [
       "2 cm",
       "3 cm",
@@ -18017,7 +18017,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Corrente em circuito com duas fontes",
-    "text": "O circuito resistivo da figura está ligado a duas fontes de tensão constante. Considerando as resistências em ohms, o módulo da corrente I no resistor de 2 Ω é aproximadamente:",
+    "text": "O circuito resistivo da figura está ligado a duas fontes de tensão constante. Considerando as resistências em ohms, o módulo da corrente I no resistor de 2 $\\Omega$ é aproximadamente:",
     "options": [
       "0,86 A",
       "1,57 A",
@@ -18047,7 +18047,7 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Queda diante de espelho côncavo",
-    "text": "Uma pequena barra metálica é solta em t = 0 do topo de um prédio de 32 m, com g = 10 m/s², em direção a um espelho côncavo no solo. Em certo instante, sua imagem fica invertida, 30 cm acima da barra e quatro vezes maior. Esse instante é aproximadamente:",
+    "text": "Uma pequena barra metálica é solta em t = 0 do topo de um prédio de 32 m, com g = 10 m/$s^{2}$, em direção a um espelho côncavo no solo. Em certo instante, sua imagem fica invertida, 30 cm acima da barra e quatro vezes maior. Esse instante é aproximadamente:",
     "options": [
       "2,1 s",
       "2,2 s",
@@ -18197,7 +18197,7 @@ export const importedQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Difícil",
     "title": "Aceleração angular após cessar aceleração do vagão",
-    "text": "Um vagão move-se horizontalmente com aceleração a. Um fio ideal de comprimento L preso ao teto sustenta massa puntiforme m. Num instante, o vagão passa a velocidade constante, mantendo direção e sentido. Nesse momento, a aceleração angular α da massa em relação ao ponto de suspensão é:",
+    "text": "Um vagão move-se horizontalmente com aceleração a. Um fio ideal de comprimento L preso ao teto sustenta massa puntiforme m. Num instante, o vagão passa a velocidade constante, mantendo direção e sentido. Nesse momento, a aceleração angular $\\alpha$ da massa em relação ao ponto de suspensão é:",
     "options": [
       "(g/L)sen[arctg(a/g)]",
       "(g/L)cos[arctg(a/g)]",
@@ -18227,13 +18227,13 @@ export const importedQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Difração em fenda sustentada por molas",
-    "text": "Uma fonte de comprimento de onda λ ilumina uma fenda formada por duas placas ligadas por duas molas de constante K. As placas têm largura L, comprimento C e espessura E; a figura de difração é projetada a distância D. Sendo g a gravidade, a massa específica ρ para que o segundo máximo fique a distância B do primeiro é:",
+    "text": "Uma fonte de comprimento de onda $\\lambda$ ilumina uma fenda formada por duas placas ligadas por duas molas de constante K. As placas têm largura L, comprimento C e espessura E; a figura de difração é projetada a distância D. Sendo g a gravidade, a massa específica $\\rho$ para que o segundo máximo fique a distância B do primeiro é:",
     "options": [
       "2KB/(CLEg)",
       "2KDλ/(CLEg)",
-      "Kλ√(D² + B²)/(CLEgB)",
-      "2Kλ√(D² + B²)/(CLEgB)",
-      "2K√(D² + B²)/(CLEg)"
+      "Kλ$\\sqrt{D^{2} + B^{2}}$/(CLEgB)",
+      "2Kλ$\\sqrt{D^{2} + B^{2}}$/(CLEgB)",
+      "2K$\\sqrt{D^{2} + B^{2}}$/(CLEg)"
     ],
     "answer": null,
     "answerLabel": null,
@@ -18257,13 +18257,13 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Bloco subindo e descendo plano inclinado",
-    "text": "Um bloco de 4 kg parte de plano horizontal sem atrito e sobe plano inclinado a 6 m/s. Na altura de 1 m, para. Depois retorna e passa pela posição inicial. Com g = 10 m/s² e a mesma perda por atrito na volta, sua velocidade ao passar pela posição inicial é:",
+    "text": "Um bloco de 4 kg parte de plano horizontal sem atrito e sobe plano inclinado a 6 m/s. Na altura de 1 m, para. Depois retorna e passa pela posição inicial. Com g = 10 m/$s^{2}$ e a mesma perda por atrito na volta, sua velocidade ao passar pela posição inicial é:",
     "options": [
-      "1 m/s",
-      "2 m/s",
-      "3 m/s",
-      "4 m/s",
-      "5 m/s"
+      "$1 \\frac{m}{s}$",
+      "$2 \\frac{m}{s}$",
+      "$3 \\frac{m}{s}$",
+      "$4 \\frac{m}{s}$",
+      "$5 \\frac{m}{s}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -18381,8 +18381,8 @@ export const importedQuestions: Question[] = [
     "options": [
       "subindo com velocidade constante de 1 m/s.",
       "descendo com velocidade constante de 1 m/s.",
-      "subindo com aceleração constante de 1 m/s².",
-      "descendo com aceleração constante de 1 m/s².",
+      "subindo com aceleração constante de 1 m/$s^{2}$.",
+      "descendo com aceleração constante de 1 m/$s^{2}$.",
       "parado."
     ],
     "answer": 2,
@@ -18469,11 +18469,11 @@ export const importedQuestions: Question[] = [
     "title": "Componente da velocidade em campo magnético",
     "text": "Uma partícula carregada penetra ortogonalmente num campo magnético uniforme com velocidade v em (0,0) e sai em (0,2R). Durante sua permanência no campo, a componente x da velocidade no instante t é:",
     "options": [
-      "v sen(πvt/R)",
-      "v cos(πvt/R)",
-      "v cos(vt/R)",
-      "v cos(2vt/R)",
-      "v cos(vt/(2R))"
+      "$v \\operatorname{sen}(\\pi \\frac{vt}{R})$",
+      "$v \\cos(\\pi \\frac{vt}{R})$",
+      "$v \\cos(\\frac{vt}{R})$",
+      "$v \\cos(\\frac{2vt}{R})$",
+      "$v \\cos(\\frac{vt}{2R})$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -18617,7 +18617,7 @@ export const importedQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Trações em cabos de bloco suspenso",
-    "text": "Um bloco de massa M = 20 kg está pendurado por três cabos em repouso. Adotando g = 10 m/s², √2 ≅ 1,414 e √3 ≅ 1,732, as forças de tração, em newtons, nos cabos 1 e 2 são, respectivamente:",
+    "text": "Um bloco de massa M = 20 kg está pendurado por três cabos em repouso. Adotando g = 10 m/$s^{2}$, $\\sqrt{2}$ ≅ 1,414 e $\\sqrt{3}$ ≅ 1,732, as forças de tração, em newtons, nos cabos 1 e 2 são, respectivamente:",
     "options": [
       "146 e 179",
       "179 e 146",
@@ -18707,13 +18707,13 @@ export const importedQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Altura de salto em dois planetas",
-    "text": "Um astronauta alcança 0,5 m em saltos verticais num planeta. Num segundo, alcança altura seis vezes maior. Supondo densidades uniformes μ e μ/32, respectivamente, a razão entre o raio do segundo planeta e o do primeiro é:",
+    "text": "Um astronauta alcança 0,5 m em saltos verticais num planeta. Num segundo, alcança altura seis vezes maior. Supondo densidades uniformes $\\mu$ e μ/32, respectivamente, a razão entre o raio do segundo planeta e o do primeiro é:",
     "options": [
-      "1/2",
-      "1/3",
-      "1/4",
-      "1/6",
-      "1/8"
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{8}$"
     ],
     "answer": 2,
     "answerLabel": "C",

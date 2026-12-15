@@ -1,8 +1,9 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { importedQuestions, Question } from './questions';
+import { MathText } from './math-text';
 import { bnccForQuestion, bnccLabel, bnccSkills } from '@/lib/bncc';
 import { applyQuestionCurations, normalizeQuestionText } from '@/lib/question-overrides';
 import type { QuestionCuration, SafeUser, TeacherSchool } from '@/lib/user-types';
@@ -55,6 +56,23 @@ function normalizedLevel(question: Question): DifficultyFilter {
   return 'Difícil';
 }
 
+function readBoardMode() {
+  try {
+    return window.localStorage.getItem('fisica-resolvida:modo-quadro') === '1';
+  } catch {
+    return false;
+  }
+}
+
+function subscribeBoardMode(onChange: () => void) {
+  window.addEventListener('fisica-resolvida:modo-quadro', onChange);
+  window.addEventListener('storage', onChange);
+  return () => {
+    window.removeEventListener('fisica-resolvida:modo-quadro', onChange);
+    window.removeEventListener('storage', onChange);
+  };
+}
+
 export default function QuestionsClient({
   currentUser,
   teacherSchools = [],
@@ -83,6 +101,24 @@ export default function QuestionsClient({
     curatedQuestions.slice(0, 3).map((question) => question.id),
   );
   const [showSource, setShowSource] = useState(false);
+  // Modo quadro: fórmulas manuscritas, como desenho de giz no quadro.
+  // Padrão desligado; a escolha do aluno fica salva no navegador.
+  const boardMode = useSyncExternalStore(
+    subscribeBoardMode,
+    () => readBoardMode(),
+    () => false,
+  );
+  const toggleBoardMode = () => {
+    try {
+      window.localStorage.setItem(
+        'fisica-resolvida:modo-quadro',
+        boardMode ? '0' : '1',
+      );
+    } catch {
+      // Persistência é um conforto; sem ela o modo não alterna.
+    }
+    window.dispatchEvent(new Event('fisica-resolvida:modo-quadro'));
+  };
   const [scriptQuestion, setScriptQuestion] = useState((curatedQuestions[0] ?? importedQuestions[0]).id);
   const canUseTeacherTools = ['professor', 'manager', 'admin'].includes(currentUser.role);
   const canManageContent = ['manager', 'admin'].includes(currentUser.role);
@@ -429,7 +465,7 @@ export default function QuestionsClient({
   }
 
   return (
-    <main>
+    <main className={boardMode ? 'board-mode' : undefined}>
       <header className="topbar">
         <Link className="brand" href="/" prefetch={false} aria-label="Ir para a página inicial">
           <span>φ</span>
@@ -472,6 +508,16 @@ export default function QuestionsClient({
           <a href="/ajuda">Ajuda</a>
           <a href="/conta">Minha conta</a>
         </nav>
+        <button
+          type="button"
+          className="board-toggle"
+          aria-pressed={boardMode}
+          onClick={toggleBoardMode}
+          title="Fórmulas manuscritas, como desenho de giz no quadro"
+        >
+          <span className="board-toggle-dot" aria-hidden="true" />
+          ✎ Modo quadro
+        </button>
         <a className="profile" href="/conta" aria-label="Abrir minha conta">
           {currentUser.avatarUrl ? <img src={currentUser.avatarUrl} alt="" /> : initials}
         </a>
@@ -644,7 +690,7 @@ export default function QuestionsClient({
               </span>
             </div>
             <h1>{active.title}</h1>
-            <p className="statement">{active.text}</p>
+            <p className="statement"><MathText text={active.text} /></p>
             {active.sourceImage && (
               <button
                 className="source-toggle"
@@ -694,7 +740,7 @@ export default function QuestionsClient({
                   }
                 >
                   <b>{String.fromCharCode(65 + index)}</b>
-                  <span>{option}</span>
+                  <span><MathText text={option} /></span>
                   {checked && active.answer === index && <i>✓</i>}
                 </button>
               ))}
@@ -889,10 +935,10 @@ export default function QuestionsClient({
                     <b>{index + 1}.</b>
                     <div>
                       <small>{question.code}</small>
-                      <p>{question.text}</p>
+                      <p><MathText text={question.text} /></p>
                       {question.options.map((option, optionIndex) => (
                         <span key={optionIndex + '-' + option}>
-                          ({String.fromCharCode(65 + optionIndex)}) {option}
+                          ({String.fromCharCode(65 + optionIndex)}) <MathText text={option} />
                         </span>
                       ))}
                     </div>

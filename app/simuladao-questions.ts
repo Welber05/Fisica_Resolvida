@@ -223,13 +223,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "PUCC-SP - problema 8",
-    "text": "Andrômeda é uma galáxia distante\n2,3 x 106 anos-luz da Via Láctea, a nossa galáxia. A\nluz proveniente de Andrômeda, viajando à velocidade de 3,0 x 105 km/s, percorre a distância aproximada até a Terra, em quilômetros, igual a",
+    "text": "Andrômeda é uma galáxia distante\n$2,3 \\times 10^{6}$ anos-luz da Via Láctea, a nossa galáxia. A\nluz proveniente de Andrômeda, viajando à velocidade de $3,0 \\times 10^{5}$ km/s, percorre a distância aproximada até a Terra, em quilômetros, igual a",
     "options": [
-      "4 x 1015",
-      "6 x 1017",
-      "2 x 1019",
-      "7 x 1021",
-      "9 x 1023"
+      "$4 \\times 10^{15}$",
+      "$6 \\times 10^{17}$",
+      "$2 \\times 10^{19}$",
+      "$7 \\times 10^{21}$",
+      "$9 \\times 10^{23}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -315,11 +315,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 11",
     "text": "O Sr. José sai de sua casa caminhando com velocidade escalar constante de 3,6 km/h,\ndirigindo-se para o supermercado que está a 1,5 km.\nSeu filho Fernão, 5 minutos após, corre ao encontro\ndo pai, levando a carteira que ele havia esquecido.\nSabendo que o rapaz encontra o pai no instante\nem que este chega ao supermercado, podemos afirmar que a velocidade escalar média de Fernão foi\nigual a:",
     "options": [
-      "5,4 km/h",
-      "5,0 km/h",
-      "4,5 km/h",
-      "4,0 km/h",
-      "3,8 km/h"
+      "$5,4 \\frac{km}{h}$",
+      "$5,0 \\frac{km}{h}$",
+      "$4,5 \\frac{km}{h}$",
+      "$4,0 \\frac{km}{h}$",
+      "$3,8 \\frac{km}{h}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -373,7 +373,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "UFPE - problema 13",
-    "text": "O gráfico representa a posição de uma\npartícula em função do tempo. Qual a velocidade\nmédia da partícula, em metros por segundo, entre\nos instantes t = 2,0 min e t = 6,0 min?\nx (m)\n8,0 x 102\n6,0 x 102\n4,0 x 102\n2,0 x 102\n0 1,5 3,0 4,5 6,0 t (min)",
+    "text": "O gráfico representa a posição de uma\npartícula em função do tempo. Qual a velocidade\nmédia da partícula, em metros por segundo, entre\nos instantes t = 2,0 min e t = 6,0 min?\nx (m)\n$8,0 \\times 10^{2}$\n$6,0 \\times 10^{2}$\n$4,0 \\times 10^{2}$\n$2,0 \\times 10^{2}$\n0 1,5 3,0 4,5 6,0 t (min)",
     "options": [
       "1,5",
       "2,5",
@@ -815,10 +815,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unimep-SP - problema 28",
     "text": "Uma partícula parte do repouso e\nem 5 segundos percorre 100 metros. Considerando\no movimento retilíneo e uniformemente variado,\npodemos afirmar que a aceleração da partícula é de:",
     "options": [
-      "8 m/s2",
-      "4 m/s2",
-      "20 m/s2",
-      "4,5 m/s2",
+      "$8 \\frac{m}{s2}$",
+      "$4 \\frac{m}{s2}$",
+      "$20 \\frac{m}{s2}$",
+      "$4,5 \\frac{m}{s2}$",
       "Nenhuma das anteriores"
     ],
     "answer": 0,
@@ -1547,10 +1547,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "Fafi-BH - problema 54",
     "text": "Um menino lança uma bola verticalmente para cima do nível da rua. Uma pessoa que está\nnuma sacada a 10 m acima do solo apanha essa bola\nquando está a caminho do chão.\nSabendo-se que a velocidade inicial da bola é de\n15 m/s, pode-se dizer que a velocidade da bola, ao\nser apanhada pela pessoa, era de\n10 m",
     "options": [
-      "15 m/s",
-      "10 m/s",
-      "5 m/s",
-      "0 m/s"
+      "$15 \\frac{m}{s}$",
+      "$10 \\frac{m}{s}$",
+      "$5 \\frac{m}{s}$",
+      "$0 \\frac{m}{s}$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -1857,11 +1857,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "FM-Itajubá-MG - problema 65",
     "text": "Um barco atravessa um rio seguindo a menor distância entre as margens, que são\nparalelas. Sabendo que a largura do rio é de 2,0 km,\na travessia é feita em 15 min e a velocidade da correnteza é 6,0 km/h, podemos afirmar que o módulo\nda velocidade do barco em relação à água é:",
     "options": [
-      "2,0 km/h",
-      "6,0 km/h",
-      "8,0 km/h",
-      "10 km/h",
-      "14 km/h"
+      "$2,0 \\frac{km}{h}$",
+      "$6,0 \\frac{km}{h}$",
+      "$8,0 \\frac{km}{h}$",
+      "$10 \\frac{km}{h}$",
+      "$14 \\frac{km}{h}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2421,10 +2421,10 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma partícula percorre uma trajetória circular de raio 10 m com velocidade constante em módulo, gastando 4,0 s num percurso de\n80 m. Assim sendo, o período e a aceleração desse\nmovimento serão, respectivamente, iguais a:\npi pi",
     "options": [
       "s e zero",
-      "s e 40 m/s2",
-      "pi s e 20 m/s2",
+      "$s e 40 \\frac{m}{s2}$",
+      "$pi s e 20 \\frac{m}{s2}$",
       "s e zero 2 3 pi",
-      "pi s e 40 m/s2 3"
+      "$pi s e 40 \\frac{m}{s2} 3$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -2703,7 +2703,7 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "0,4",
       "0,8",
-      "1,0 ← F 1 ← F 3 ← y x t (s) 0 1 2 3 4 v (m/s) 10 12 14 16 18",
+      "$1,0 ← F 1 ← F 3 ← y x t (s) 0 1 2 3 4 v (\\frac{m}{s}) 10 12 14 16 18$",
       "2,0",
       "5,0"
     ],
@@ -2900,11 +2900,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 102",
     "text": "O conjunto abaixo, constituído de\nfio e polia ideais, é abandonado do repouso no instante t = 0 e a velocidade do corpo A varia em função do tempo segundo o\ndiagrama dado. Desprezando o atrito e admitindo g = 10 m/s2, a relação\nentre as massas de A (m )\nA\ne de B (m ) é:\nB",
     "options": [
-      "m = 1,5 m",
-      "m = 1,5 m",
-      "m = 0,5 m A B",
-      "m = 0,5 m B A B B",
-      "m = m A B A B"
+      "$m = 1,5 m$",
+      "$m = 1,5 m$",
+      "$m = 0,5 m A B$",
+      "$m = 0,5 m B A B B$",
+      "$m = m A B A B$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -3008,7 +3008,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 106",
-    "text": "Uma carga de 10 x 103 kg é abaixada para o porão de um navio atracado. A velocidade de descida da carga em função do tempo está\nrepresentada no gráfico da figura.\nx (m/s)\n3\n0 6 12 14 t (s)",
+    "text": "Uma carga de $10 \\times 10^{3}$ kg é abaixada para o porão de um navio atracado. A velocidade de descida da carga em função do tempo está\nrepresentada no gráfico da figura.\nx (m/s)\n3\n0 6 12 14 t (s)",
     "options": [
       "Esboce um gráfico da aceleração a em função do tempo t para esse movimento",
       "Considerando g = 10 m/s2, determine os módulos das forças de tração T , T e T no cabo que susten1 2 3, ta a carga, entre 0 e 6 segundos, entre 6 e 12 segundos e entre 12 e 14 segundos, respectivamente"
@@ -3497,11 +3497,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 122",
     "text": "Na figura, o carrinho A tem 10 kg e\no bloco B, 0,5 kg. O conjunto está em movimento e\no bloco B, simplesmente encostado, não cai devido\nao atrito com A (mu = 0,4). O menor módulo da aceleração do conjunto, necessário para que isso ocorra, é: Adote g = 10 m/s2.\nmovimento\nA B",
     "options": [
-      "25 m/s2",
-      "20 m/s2",
-      "15 m/s2",
-      "10 m/2",
-      "5 m/s2"
+      "$25 \\frac{m}{s2}$",
+      "$20 \\frac{m}{s2}$",
+      "$15 \\frac{m}{s2}$",
+      "$10 \\frac{m}{2}$",
+      "$5 \\frac{m}{s2}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -3883,11 +3883,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "FMU-SP - problema 136",
     "text": "A velocidade que deve ter um corpo\nque descreve uma curva de 100 m de raio, para que\nfique sujeito a uma força centrípeta numericamente\nigual ao seu peso, é\nObs.: Considere a aceleração da gravidade igual a\n10 m/s2.",
     "options": [
-      "31,6 m/s",
-      "1 000 m/s",
-      "63,2 m/s",
-      "9,8 m/s",
-      "630,4 m/s"
+      "$31,6 \\frac{m}{s}$",
+      "$1 000 \\frac{m}{s}$",
+      "$63,2 \\frac{m}{s}$",
+      "$9,8 \\frac{m}{s}$",
+      "$630,4 \\frac{m}{s}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -3943,11 +3943,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unitau-SP - problema 138",
     "text": "Um corpo de massa 1,0 kg, acoplado a uma mola, descreve uma trajetória circular de\nraio 1,0 m em um plano horizontal, sem atrito, à\nrazão de 30 voltas por segundo. Estando a mola\ndeformada de 2,0 cm, pode-se afirmar que sua constante elástica vale:",
     "options": [
-      "pi2 N/m",
-      "pi x 10 N/m",
-      "ppi2 x 102 N/m",
-      "pi2 x 103 N/m",
-      "1,8pi2 x 105 N/m"
+      "$pi2 \\frac{N}{m}$",
+      "$pi x 10 \\frac{N}{m}$",
+      "ppi$2 \\times 10^{2}$ N/m",
+      "$pi2 \\times 10^{3} \\frac{N}{m}$",
+      "$1,8pi2 \\times 10^{5} \\frac{N}{m}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -4196,11 +4196,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "FMJ-SP - problema 147",
     "text": "Um grupo de pessoas, por intermédio\nde uma corda, arrasta um caixote de 50 kg em movimento retilíneo praticamente uniforme, na direção\nda corda. Sendo a velocidade do caixote 0,50 m/s e\na tração aplicada pelo grupo de pessoas na corda\nigual a 1 200 N, o trabalho realizado por essa tração, em 10 s, é, no mínimo, igual a:",
     "options": [
-      "1,2 x 102 J",
-      "6,0 x 102 J",
-      "1,2 x 103 J ← N ← P ← d ← a ← F ← f c ← N ← P ← F ← M M",
-      "6,0 x 103 J",
-      "6,0 x 104 J"
+      "$1,2 \\times 10^{2} J$",
+      "$6,0 \\times 10^{2} J$",
+      "$1,2 \\times 10^{3} J ← N ← P ← d ← a ← F ← f c ← N ← P ← F ← M M$",
+      "$6,0 \\times 10^{3} J$",
+      "$6,0 \\times 10^{4} J$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -4376,11 +4376,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "PUCC-SP - problema 153",
     "text": "Um operário leva um bloco de massa 50 kg até uma altura de 6,0 m, por meio de um\nplano inclinado sem atrito, de comprimento 10 m,\ncomo mostra a figura abaixo.\nm\n10\n6,0 m\nSabendo que a aceleração da gravidade é\ng = 10 m/s2 e que o bloco sobe com velocidade constante, a intensidade da força exercida pelo operário, em newtons, e o trabalho que ele realiza nessa\noperação, em joules, valem, respectivamente:",
     "options": [
-      "5,0 x 102 e 5,0 x 103",
-      "5,0 x 102 e 4,0 x 103",
-      "4,0 x 102 e 4,0 x 103",
-      "3,0 x 102 e 4,0 x 103",
-      "3,0 x 102 e 3,0 x 103"
+      "$5,0 \\times 10^{2} e 5,0 \\times 10^{3}$",
+      "$5,0 \\times 10^{2} e 4,0 \\times 10^{3}$",
+      "$4,0 \\times 10^{2} e 4,0 \\times 10^{3}$",
+      "$3,0 \\times 10^{2} e 4,0 \\times 10^{3}$",
+      "$3,0 \\times 10^{2} e 3,0 \\times 10^{3}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -4545,11 +4545,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Fafeod-MG - problema 159",
     "text": "6 000 litros de água pura, de densidade 103 kg/m3, foram bombeados na vertical para\numa caixa situada a 4 m de altura em 10 min. Qual\na potência dissipada pela bomba e o trabalho que\nela realizou, respectivamente?",
     "options": [
-      "4,0 x 103 W e 2,4 x 103 J",
+      "$4,0 \\times 10^{3} W e 2,4 \\times 10^{3} J$",
       "2,4 kJ e 4,0 kW",
       "0,4 kJ e 240 W",
       "0,4 kW e 240 kJ",
-      "4,0 x 102 W e 2,4 x 103 J"
+      "$4,0 \\times 10^{2} W e 2,4 \\times 10^{3} J$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -4992,11 +4992,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 175",
     "text": "A potência da força resultante que\nage sobre um carro de 500 kg, que se movimenta\nem uma trajetória retilínea com aceleração constante, é dada, em função do tempo, pelo diagrama\nabaixo. No instante 4 s a velocidade do carro era de:\nx (m/s)\n125\n0 10 t (s)",
     "options": [
-      "30 m/s",
-      "25 m/s",
-      "20 m/s",
-      "15 m/s",
-      "10 m/s"
+      "$30 \\frac{m}{s}$",
+      "$25 \\frac{m}{s}$",
+      "$20 \\frac{m}{s}$",
+      "$15 \\frac{m}{s}$",
+      "$10 \\frac{m}{s}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -5575,7 +5575,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "PUC-MG - problema 196",
-    "text": "Na figura desta questão a mola tem\nconstante elástica k = 1,0 x 103 N/m e está comprimida de 0,20 m. A única\nforça horizontal que atua na\nesfera após ela ter abandonado a mola é a força de\natrito cinético, que é constante e vale 10 N. A distância percorrida pela esfera,\nem metros, até parar, é:",
+    "text": "Na figura desta questão a mola tem\nconstante elástica k = $1,0 \\times 10^{3}$ N/m e está comprimida de 0,20 m. A única\nforça horizontal que atua na\nesfera após ela ter abandonado a mola é a força de\natrito cinético, que é constante e vale 10 N. A distância percorrida pela esfera,\nem metros, até parar, é:",
     "options": [
       "4,0",
       "3,2",
@@ -5719,13 +5719,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 201",
-    "text": "Um automóvel de massa 1,0 x 103 kg\ndesloca-se com velocix (m)\ndade constante numa\n5\nestrada retilínea, quando, no instante t = 0,\ninicia-se o estudo de seu\n2\nmovimento. Após os re0 5 t (s)\ngistros de algumas posições, construiu-se o\n-4\ngráfico abaixo, da posição (x) em função do\ntempo (t). O módulo do\nvetor quantidade de\nmovimento no instante\nt = 5 s é:",
+    "text": "Um automóvel de massa $1,0 \\times 10^{3}$ kg\ndesloca-se com velocix (m)\ndade constante numa\n5\nestrada retilínea, quando, no instante t = 0,\ninicia-se o estudo de seu\n2\nmovimento. Após os re0 5 t (s)\ngistros de algumas posições, construiu-se o\n-4\ngráfico abaixo, da posição (x) em função do\ntempo (t). O módulo do\nvetor quantidade de\nmovimento no instante\nt = 5 s é:",
     "options": [
-      "1,0 x 103 kg x m/s",
-      "1,8 x 103 kg x m/s",
-      "2,0 x 103 kg x m/s",
-      "3,0 x 103 kg x m/s",
-      "5,0 x 103 kg x m/s"
+      "$1,0 \\times 10^{3} kg x \\frac{m}{s}$",
+      "$1,8 \\times 10^{3} kg x \\frac{m}{s}$",
+      "$2,0 \\times 10^{3} kg x \\frac{m}{s}$",
+      "$3,0 \\times 10^{3} kg x \\frac{m}{s}$",
+      "$5,0 \\times 10^{3} kg x \\frac{m}{s}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -5837,11 +5837,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Esam-RN - problema 205",
     "text": "F (N)\n100\n0 10 t (s)\nO gráfico mostra a variação do módulo da força resultante que atua num corpo em função do tempo.\nA variação da quantidade de movimento do corpo,\nnos primeiros 10 segundos, em kgm/s, é:",
     "options": [
-      "1 x 102",
-      "5 x 102",
-      "7 x 102",
-      "8 x 102",
-      "1 x 103"
+      "$1 \\times 10^{2}$",
+      "$5 \\times 10^{2}$",
+      "$7 \\times 10^{2}$",
+      "$8 \\times 10^{2}$",
+      "$1 \\times 10^{3}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5924,10 +5924,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unitau-SP - problema 208",
     "text": "Uma garota de massa m está sobre\num carrinho de massa 4m e segura em sua mão uma\nm\nbola de massa , todos em repouso em relação\n10\nao solo. Ela atira a bola, horizontalmente, com velocidade de 21 m/s em relação ao carrinho. Desprezando-se qualquer atrito, o módulo da velocidade\nde recuo do carrinho é aproximadamente igual a:",
     "options": [
-      "1,0 m/s",
-      "2,0 m/s",
-      "0,50 m/s",
-      "0,41 m/s",
+      "$1,0 \\frac{m}{s}$",
+      "$2,0 \\frac{m}{s}$",
+      "$0,50 \\frac{m}{s}$",
+      "$0,41 \\frac{m}{s}$",
       "zero"
     ],
     "answer": 3,
@@ -5954,10 +5954,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "UERJ - problema 209",
     "text": "Um homem de 70 kg corre ao encontro\nde um carrinho de 30 kg, que se desloca livremente. Para um observador fixo no solo, o homem se\ndesloca a 3,0 m/s e o carrinho a 1,0 m/s, no mesmo\nsentido.\nApós alcançar o carrinho, o homem salta para cima\ndele, passando ambos a se deslocar, segundo o\nmesmo observador, com velocidade estimada de:",
     "options": [
-      "1,2 m/s",
-      "2,4 m/s",
-      "3,6 m/s",
-      "4,8 m/s"
+      "$1,2 \\frac{m}{s}$",
+      "$2,4 \\frac{m}{s}$",
+      "$3,6 \\frac{m}{s}$",
+      "$4,8 \\frac{m}{s}$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -6043,11 +6043,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFU-MG - problema 212",
     "text": "Um passageiro de 90 kg viaja no banco da frente de um carro, que se move a 30 km/h. O\ncarro, cuja massa é 810 kg, colide com um poste,\nparando bruscamente. A velocidade com a qual o\npassageiro será projetado para a frente, caso não\nesteja utilizando o cinto de segurança, será, aproximadamente:",
     "options": [
-      "30 km/h",
-      "300 km/h",
-      "150 km/h",
-      "90 km/h",
-      "15 km/h"
+      "$30 \\frac{km}{h}$",
+      "$300 \\frac{km}{h}$",
+      "$150 \\frac{km}{h}$",
+      "$90 \\frac{km}{h}$",
+      "$15 \\frac{km}{h}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -6151,11 +6151,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Vunesp-SP - problema 216",
     "text": "A figura mostra o gráfico das velocidades de dois carrinhos que se movem sem atrito\nsobre um mesmo par de trilhos horizontais e\nretilíneos. Em torno do instante 3 segundos, os carrinhos colidem.\nv (m/s)\ncarrinho 2\n4\ncarrinho 1\n3\n2\ncarrinho 2\n1\n0\n1 2 3 4 5 6 t (s)\n-1\ncarrinho 1\n-2\nSe as massas dos carrinhos 1 e 2 são, respectivamente, m e m , então:\n1 2",
     "options": [
-      "m = 3m",
-      "3m = m",
-      "3m = 5m 1 2",
-      "3m = 7m 1 2 1 2",
-      "5m = 3m 1 2 1 2"
+      "$m = 3m$",
+      "$3m = m$",
+      "$3m = 5m 1 2$",
+      "$3m = 7m 1 2 1 2$",
+      "$5m = 3m 1 2 1 2$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -6234,11 +6234,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Fuvest-SP - problema 219",
     "text": "Dois caixotes de mesma altura e\nmesma massa, A e B, podem movimentar-se sobre\numa superfície plana sem atrito. Estando inicialmente\nA parado próximo a uma parede, o caixote B aproxima-se perpendicularmente à parede com velocidade V , provocando uma sucessão de colisões elásti0\ncas no plano da figura.\nApós todas as colisões, é possível afirmar que os\nmódulos das velocidades dos dois blocos serão aproximadamente:",
     "options": [
-      "V = V e V = 0 A 0 B V",
-      "V = 0 e V = 2V A 2 B 0",
-      "V = 0 e V = 2V A B 0 V V",
-      "V = 0 e V = 0 A B 2 2",
-      "V = 0 e V = V A B 0"
+      "$V = V e V = 0 A 0 B V$",
+      "$V = 0 e V = 2V A 2 B 0$",
+      "$V = 0 e V = 2V A B 0 V V$",
+      "$V = 0 e V = 0 A B 2 2$",
+      "$V = 0 e V = V A B 0$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -6524,11 +6524,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFMG - problema 229",
     "text": "Um corpo está situado ao nível do mar\ne próximo da linha do equador. Sejam m e P a massa\nE E\ne o peso do corpo nessa posição. Suponha que esse\ncorpo seja transportado para as proximidades do\npólo Norte, permanecendo, ainda, ao nível do mar.\nSejam m e P , os valores de sua massa e de seu\nN N\npeso nessa posição. Considerando essas informações, pode-se afirmar que:",
     "options": [
-      "m = m e P = P",
-      "m = m e P < P",
+      "$m = m e P = P$",
+      "$m = m e P < P$",
       "m < m e P < P N E N E",
-      "m = m e P < P N E N E N E N E",
-      "m < m e P = P N E N E N E N E"
+      "$m = m e P < P N E N E N E N E$",
+      "$m < m e P = P N E N E N E N E$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -7299,8 +7299,8 @@ export const simuladaoQuestions: Question[] = [
     "title": "Fatec-SP - problema 257",
     "text": "Uma tábua homogênea e uniforme\nde 3 kg tem uma de suas extremidades sobre um\napoio e a outra é sustentada por um fio ligado a\numa mola, conforme a figura. Sobre a tábua encontra-se uma massa m = 2 kg. Considerando a aceleração da gravidade g = 10 m/s2, podemos afirmar\n→\nque, com relação à força F que a mola exerce:",
     "options": [
-      "F = 50 N",
-      "F = 25 N",
+      "$F = 50 N$",
+      "$F = 25 N$",
       "F < 25 N",
       "F < 25 N m",
       "F → ∞"
@@ -7327,13 +7327,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Estática",
     "level": "Médio",
     "title": "Acafe-SC - problema 258",
-    "text": "A barra OP, uniforme, cujo peso é\n1,0 x 102 N, pode girar livremente em torno de O.\nEla sustenta, na extremidade P, um corpo de peso\n2,0 x 102 N. A barra é mantida em equilíbrio, em\nposição horizontal, pelo fio de sustentação PQ. Qual\né o valor da força de tração no fio?",
+    "text": "A barra OP, uniforme, cujo peso é\n$1,0 \\times 10^{2}$ N, pode girar livremente em torno de O.\nEla sustenta, na extremidade P, um corpo de peso\n$2,0 \\times 10^{2}$ N. A barra é mantida em equilíbrio, em\nposição horizontal, pelo fio de sustentação PQ. Qual\né o valor da força de tração no fio?",
     "options": [
-      "1,0 x 102 N A",
-      "2,0 x 102 N",
-      "3,0 x 102 N 30° P",
-      "4,0 x 102 N O",
-      "5,0 x 102 N 2,0 x 102 N 1,0 m"
+      "$1,0 \\times 10^{2} N A$",
+      "$2,0 \\times 10^{2} N$",
+      "$3,0 \\times 10^{2} N 30^{\\circ} P$",
+      "$4,0 \\times 10^{2} N O$",
+      "$5,0 \\times 10^{2} N 2,0 \\times 10^{2} N 1,0 m$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -7387,7 +7387,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Estática",
     "level": "Médio",
     "title": "ITA-SP - problema 260",
-    "text": "Uma barra homogênea de peso P tem\numa extremidade apoiada num assoalho na horizontal e a outra numa parede vertical. O coeficiente de\natrito com relação ao assoalho e com relação à parede são iguais a µ. Quando a inclinação da barra\ncom relação à vertical é de 45º, a barra encontra-se\nna iminência de deslizar. Podemos, então, concluir\nque o valor de µ é:",
+    "text": "Uma barra homogênea de peso P tem\numa extremidade apoiada num assoalho na horizontal e a outra numa parede vertical. O coeficiente de\natrito com relação ao assoalho e com relação à parede são iguais a $\\mu$. Quando a inclinação da barra\ncom relação à vertical é de 45º, a barra encontra-se\nna iminência de deslizar. Podemos, então, concluir\nque o valor de $\\mu$ é:",
     "options": [
       "1 - ⎛ 2 ⎞",
       "2 - 1",
@@ -7501,11 +7501,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "FEI-SP - problema 264",
     "text": "Um garoto deseja mover uma pedra de\nmassa m = 500 kg. Ele dispõe de uma barra com\n3 m de comprimento, sendo que apoiou a mesma\n→\nconforme a figura. Aproximadamente que força F\nterá que fazer para mexer a pedra se ele apoiar a\nbarra a 0,5 m da pedra?\nObs.: Desprezar a altura do apoio.\nF\n0,5 m\napoio",
     "options": [
-      "F = 1 000 N",
-      "F = 2 500 N",
-      "F = 3 000 N",
-      "F = 3 500 N",
-      "F = 5 000 N"
+      "$F = 1 000 N$",
+      "$F = 2 500 N$",
+      "$F = 3 000 N$",
+      "$F = 3 500 N$",
+      "$F = 5 000 N$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -7557,11 +7557,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 266",
     "text": "a b\nfigura 2\nfigura 1\nO sistema de polias ilustrado na figura 1 é ideal e se\nencontra em equilíbrio quando suspendemos os pesos P e P nas posições exibidas. Se esses mesmos\n1 2\npesos estiverem equilibrando uma barra de peso\ndesprezível, como na figura 2, a relação entre a e b\nserá:",
     "options": [
-      "a = b",
-      "a = b",
-      "a = b 4",
-      "a = 8 x b 8",
-      "a = 6 x b 6"
+      "$a = b$",
+      "$a = b$",
+      "$a = b 4$",
+      "$a = 8 x b 8$",
+      "$a = 6 x b 6$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -7587,11 +7587,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unimep-SP - problema 267",
     "text": "Uma esfera oca de ferro possui uma\nmassa de 760 g e um volume total de 760 cm3. O\nvolume da parte oca é de 660 cm3. Assim sendo, a\nmassa específica do ferro é igual a:",
     "options": [
-      "1 g/cm3",
-      "6,6 g/cm3",
-      "7,6 g/cm3",
-      "1,15 g/cm3",
-      "5,5 g/cm3"
+      "$1 \\frac{g}{cm3}$",
+      "$6,6 \\frac{g}{cm3}$",
+      "$7,6 \\frac{g}{cm3}$",
+      "$1,15 \\frac{g}{cm3}$",
+      "$5,5 \\frac{g}{cm3}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -7705,7 +7705,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "Unicamp-SP - problema 271",
-    "text": "As fronteiras entre real e imaginário vão se tornando cada vez mais sutis à medida\nque melhoramos nosso conhecimento e desenvolvemos nossa capacidade de abstração. Átomos e\nmoléculas: sem enxergá-los podemos imaginá-los.\nQual será o tamanho dos átomos e das moléculas?\nQuantos átomos ou moléculas há numa certa quantidade de matéria? Parece que essas perguntas só\npodem ser respondidas com o uso de aparelhos sofisticados. Porém, um experimento simples pode nos\ndar respostas adequadas a essas questões. Numa\nbandeja com água espalha-se sobre a superfície um\npó muito fino que fica boiando. A seguir, no centro\nda bandeja adiciona-se 1,6 x 10-5 cm3 de um ácido\norgânico (densidade = 0,9 g/cm3), insolúvel em\nágua. Com a adição do ácido, forma-se imediata-",
+    "text": "As fronteiras entre real e imaginário vão se tornando cada vez mais sutis à medida\nque melhoramos nosso conhecimento e desenvolvemos nossa capacidade de abstração. Átomos e\nmoléculas: sem enxergá-los podemos imaginá-los.\nQual será o tamanho dos átomos e das moléculas?\nQuantos átomos ou moléculas há numa certa quantidade de matéria? Parece que essas perguntas só\npodem ser respondidas com o uso de aparelhos sofisticados. Porém, um experimento simples pode nos\ndar respostas adequadas a essas questões. Numa\nbandeja com água espalha-se sobre a superfície um\npó muito fino que fica boiando. A seguir, no centro\nda bandeja adiciona-se $1,6 \\times 10^{-5}$ cm3 de um ácido\norgânico (densidade = 0,9 g/cm3), insolúvel em\nágua. Com a adição do ácido, forma-se imediata-",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -7793,11 +7793,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFPR - problema 274",
     "text": "Quatro cubos metálicos homogêneos e\niguais, de aresta 10-1 m, acham-se dispostos sobre\num plano. Sabe-se que a pressão aplicada sobre o\nconjunto sobre o plano é 104 N/m2. Adotando\ng = 10 m/s2, podemos afirmar que a densidade dos\ncubos será aproximadamente de:",
     "options": [
-      "4 x 103 kg/m3",
-      "2,5 x 103 kg/m3",
-      "103 kg/m3",
-      "0,4 x 103 kg/m3",
-      "0,25 x 103 kg/m3"
+      "$4 \\times 10^{3} \\frac{kg}{m3}$",
+      "$2,5 \\times 10^{3} \\frac{kg}{m3}$",
+      "$103 \\frac{kg}{m3}$",
+      "$0,4 \\times 10^{3} \\frac{kg}{m3}$",
+      "$0,25 \\times 10^{3} \\frac{kg}{m3}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -7878,7 +7878,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "UFES - problema 277",
-    "text": "Um automóvel de massa 800 kg em repouso apóia-se sobre quatro pneus idênticos. Considerando que o peso do automóvel seja distribuído\nigualmente sobre os quatro pneus e que a pressão\nem cada pneu seja de 1,6 x 105 N/m2 (equivalente a\n24 lbf/pol2) a superfície de contato de cada pneu\ncom o solo é, em centímetros cúbicos:",
+    "text": "Um automóvel de massa 800 kg em repouso apóia-se sobre quatro pneus idênticos. Considerando que o peso do automóvel seja distribuído\nigualmente sobre os quatro pneus e que a pressão\nem cada pneu seja de $1,6 \\times 10^{5}$ N/m2 (equivalente a\n24 lbf/pol2) a superfície de contato de cada pneu\ncom o solo é, em centímetros cúbicos:",
     "options": [
       "100",
       "125",
@@ -7994,7 +7994,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrostática",
     "level": "Médio",
     "title": "Problema 281 de Hidrostática",
-    "text": "O organismo humano pode ser submetido, sem\nconseqüências danosas, a uma pressão de, no máximo, 4 x 105 N/m2 e a uma taxa de variação de pressão de, no máximo, 104 N/m2 por segundo. Nestas\ncondições:",
+    "text": "O organismo humano pode ser submetido, sem\nconseqüências danosas, a uma pressão de, no máximo, $4 \\times 10^{5}$ N/m2 e a uma taxa de variação de pressão de, no máximo, 104 N/m2 por segundo. Nestas\ncondições:",
     "options": [
       "Qual a máxima profundidade recomendada a um mergulhador? Adote pressão atmosférica igual a 105 N/m2; g = 10 m/s2 e densidade da água = 103 kg/m3",
       "Qual a máxima velocidade de movimentação na vertical recomendada para um mergulhador?"
@@ -8106,7 +8106,7 @@ export const simuladaoQuestions: Question[] = [
     "text": "O esquema abaixo ilustra um dispositivo, usado pelos técnicos de uma companhia petrolífera, para trabalhar em águas profundas (sino\nsubmarino).\nSino submarino 150 m\nAr a alta\npressão",
     "options": [
       "Explique porque a água não ocupa todo o interior do sino, uma vez que todo ele está imerso em água",
-      "Determine a pressão no interior do sino. Dados: pressão atmosférica: 1,0 x 105 N/m2 aceleração da gravidade: 9,8 m/s2 massa específica da água do mar: 1,2 x 103 kg/m3"
+      "Determine a pressão no interior do sino. Dados: pressão atmosférica: $1,0 \\times 10^{5}$ N/m2 aceleração da gravidade: 9,8 m/s2 massa específica da água do mar: $1,2 \\times 10^{3}$ kg/m3"
     ],
     "answer": null,
     "answerLabel": null,
@@ -8860,7 +8860,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Hidrodinâmica",
     "level": "Médio",
     "title": "Problema 312 de Hidrodinâmica",
-    "text": "O tubo da figura tem 50 cm de diâmetro na\nseção A e 40 cm na seção B. A pressão em A é\n2 x 105 N/m2.\nv\nB\nv B\nA 3 m\nA\nO óleo transmitido por este tubo tem massa específica igual a 0,8 g/cm3 e sua vazão é de 70 -/s. Considere pi = 3,14.",
+    "text": "O tubo da figura tem 50 cm de diâmetro na\nseção A e 40 cm na seção B. A pressão em A é\n$2 \\times 10^{5}$ N/m2.\nv\nB\nv B\nA 3 m\nA\nO óleo transmitido por este tubo tem massa específica igual a 0,8 g/cm3 e sua vazão é de 70 -/s. Considere pi = 3,14.",
     "options": [
       "Calcule v e v . A B",
       "Calcule a pressão no ponto B"
@@ -9025,7 +9025,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "MACK-SP - problema 318",
-    "text": "As escalas termométricas mais utilizadas atualmente são a Celsius, a Fahrenheit e a\nKelvin. Se tomarmos por base a temperatura no interior do Sol, estimada em 2 x 107 °C, podemos dizer que tal valor seria praticamente:",
+    "text": "As escalas termométricas mais utilizadas atualmente são a Celsius, a Fahrenheit e a\nKelvin. Se tomarmos por base a temperatura no interior do Sol, estimada em $2 \\times 10^{7}$ °C, podemos dizer que tal valor seria praticamente:",
     "options": [
       "o mesmo, se a escala termométrica utilizada fosse a Kelvin",
       "o mesmo, se a escala termométrica utilizada fosse a Fahrenheit",
@@ -9207,10 +9207,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "UEPI - problema 324",
     "text": "Duas escalas termométricas arbitrárias, E\ne G, foram confeccionadas de tal modo que as suas\nrespectivas correspondências com a escala Celsius\nobedecem à tabela abaixo.\nEscala C Escala E Escala G\n180 °C ––– 70 °G\n100 °C 70 °E –––\n0 °C 20 °E 10 °G\nA relação de conversão entre as escalas E e G é dada\npor:\n⎛ 3 ⎞",
     "options": [
-      "t = ⎜ ⎟ t + 5",
-      "t = E",
-      "t = t – 10 E ⎝ 2 ⎠ G G E (2t + 50)",
-      "t = 2t – 5 G 3 G E"
+      "$t = ⎜ ⎟ t + 5$",
+      "$t = E$",
+      "$t = t - 10 E ⎝ 2 ⎠ G G E (2t + 50)$",
+      "$t = 2t - 5 G 3 G E$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -9266,11 +9266,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unifor-CE - problema 326",
     "text": "Fazendo-se passar vapor d’água por\num tubo metálico oco, verifica-se que a sua temperatura sobe de 25 °C para 98 °C. Verifica-se também que o comprimento do tubo passa de 800 mm\npara 801 mm. Pode-se concluir daí que o coeficiente de dilatação linear do metal vale, em °C-1:",
     "options": [
-      "1,2 x 10-5",
-      "1,7 x 10-5",
-      "2,1 x 10-5",
-      "2,5 x 10-5",
-      "2,9 x 10-5"
+      "$1,2 \\times 10^{-5}$",
+      "$1,7 \\times 10^{-5}$",
+      "$2,1 \\times 10^{-5}$",
+      "$2,5 \\times 10^{-5}$",
+      "$2,9 \\times 10^{-5}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -9382,7 +9382,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Unipa-MG - problema 330",
-    "text": "Considere o microssistema abaixo\nformado por duas pequenas peças metálicas, I e II,\npresas em duas paredes laterais. Observamos que,\nna temperatura de 15 °C, a peça I tem tamanho\nigual a 2 cm, enquanto a peça II possui apenas 1\ncm de comprimento. Ainda nesta temperatura as\npeças estavam afastadas apenas por uma pequena\ndistância d igual a 5 x 10-3 cm. Sabendo-se que o\ncoeficiente de dilatação linear theta da peça I é igual\nI\na 3 x 10-5 °C-1 e que o da peça II (theta ) é igual a\nII\n4 x 10-5 °C-1, qual deve ser a temperatura do sistema, em °C, para que as duas peças entrem em\ncontato sem empenar?",
+    "text": "Considere o microssistema abaixo\nformado por duas pequenas peças metálicas, I e II,\npresas em duas paredes laterais. Observamos que,\nna temperatura de 15 °C, a peça I tem tamanho\nigual a 2 cm, enquanto a peça II possui apenas 1\ncm de comprimento. Ainda nesta temperatura as\npeças estavam afastadas apenas por uma pequena\ndistância d igual a $5 \\times 10^{-3}$ cm. Sabendo-se que o\ncoeficiente de dilatação linear theta da peça I é igual\nI\na $3 \\times 10^{-5}$ °C-1 e que o da peça II (theta ) é igual a\nII\n$4 \\times 10^{-5}$ °C-1, qual deve ser a temperatura do sistema, em °C, para que as duas peças entrem em\ncontato sem empenar?",
     "options": [
       "20",
       "35 I II",
@@ -9412,7 +9412,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UEPI - problema 331",
-    "text": "O coeficiente de dilatação térmica linear\nde um material sendo de 2,0 x 10-6 °C-1, significa\ndizer que:",
+    "text": "O coeficiente de dilatação térmica linear\nde um material sendo de $2,0 \\times 10^{-6}$ °C-1, significa\ndizer que:",
     "options": [
       "o material sofre uma variação de 2,0 m para cada 10-6 °C-1 de variação de temperatura",
       "2,0 m deste material sofrem uma variação de 10-6 m para 1 °C na temperatura",
@@ -9442,7 +9442,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "MACK-SP - problema 332",
-    "text": "À temperatura de 0 °C, uma barra\nmetálica A (theta = 2 x 10-5 °C-1) tem comprimenA\nto de 202,0 milímetros, e outra barra metálica B\n(theta = 5 x 10-5 °C-1) tem comprimento 200,8 mm.\nB\nAquecendo-se essas barras, elas apresentarão o\nmesmo comprimento à temperatura de:",
+    "text": "À temperatura de 0 °C, uma barra\nmetálica A (theta = $2 \\times 10^{-5}$ °C-1) tem comprimenA\nto de 202,0 milímetros, e outra barra metálica B\n(theta = $5 \\times 10^{-5}$ °C-1) tem comprimento 200,8 mm.\nB\nAquecendo-se essas barras, elas apresentarão o\nmesmo comprimento à temperatura de:",
     "options": [
       "100 °C",
       "150 °C",
@@ -9532,7 +9532,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UEBA - problema 335",
-    "text": "Uma peça de zinco é construída a partir\nde uma chapa quadrada de lado 30 cm, da qual foi\nretirado um pedaço de área de 500 cm2. Elevando-se\nde 50 °C a temperatura da peça restante, sua área final, em centímetros quadrados, será mais próxima de:\n(Dado: coeficiente de dilatação linear do zinco =\n2,5 x 10-5 °C-1.)",
+    "text": "Uma peça de zinco é construída a partir\nde uma chapa quadrada de lado 30 cm, da qual foi\nretirado um pedaço de área de 500 cm2. Elevando-se\nde 50 °C a temperatura da peça restante, sua área final, em centímetros quadrados, será mais próxima de:\n(Dado: coeficiente de dilatação linear do zinco =\n$2,5 \\times 10^{-5}$ °C-1.)",
     "options": [
       "400",
       "401",
@@ -9562,7 +9562,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "FAFEOD-MG - problema 336",
-    "text": "Uma chapa de aço tem um orifício circular de 0,4 m de diâmetro e sujeita-se a uma\nvariação de temperatura da ordem de 100 °C. Considerando que o aço tem coeficiente de dilatação\nsuperficial igual a 22 x 10-6 °C-1, em relação à condição acima descrita é CORRETO afirmar:",
+    "text": "Uma chapa de aço tem um orifício circular de 0,4 m de diâmetro e sujeita-se a uma\nvariação de temperatura da ordem de 100 °C. Considerando que o aço tem coeficiente de dilatação\nsuperficial igual a $22 \\times 10^{-6}$ °C-1, em relação à condição acima descrita é CORRETO afirmar:",
     "options": [
       "A área do orifício sofre um aumento de aproximadamente 280 mm2",
       "Embora a chapa de aço aumente de tamanho, o orifício permanece com seu tamanho inalterado",
@@ -9590,7 +9590,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "MACK-SP - problema 337",
-    "text": "Uma placa de aço sofre uma dilatação de 2,4 cm2, quando aquecida de 100 °C. Sabendo que o coeficiente de dilatação linear médio\ndo aço, no intervalo considerado, é 1,2 x 10-6 °C-1,\npodemos afirmar que a área da placa, antes desse\naquecimento, era:",
+    "text": "Uma placa de aço sofre uma dilatação de 2,4 cm2, quando aquecida de 100 °C. Sabendo que o coeficiente de dilatação linear médio\ndo aço, no intervalo considerado, é $1,2 \\times 10^{-6}$ °C-1,\npodemos afirmar que a área da placa, antes desse\naquecimento, era:",
     "options": [
       "200,0 m2",
       "100,0 m2",
@@ -9620,7 +9620,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UECE - problema 338",
-    "text": "Uma placa quadrada e homogênea é feita de um material cujo coeficiente superficial de dilatação é alpha = 1,6 x 10-4/°C. O acréscimo de temperatura, em graus Celsius, necessário para que a placa tenha um aumento de 10% em sua área é:",
+    "text": "Uma placa quadrada e homogênea é feita de um material cujo coeficiente superficial de dilatação é alpha = $1,6 \\times 10^{-4}$/°C. O acréscimo de temperatura, em graus Celsius, necessário para que a placa tenha um aumento de 10% em sua área é:",
     "options": [
       "80",
       "160",
@@ -9732,7 +9732,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Cesesp-PE - problema 342",
-    "text": "O tanque de gasolina de um carro,\ncom capacidade para 60 litros, é completamente\ncheio a 10 °C, e o carro é deixado num estacionamento onde a temperatura é de 30 °C. Sendo o coeficiente de dilatação volumétrica da gasolina igual\na 1,1 x 10-3 °C-1, e considerando desprezível a variação de volume do tanque, a quantidade de gasolina derramada é, em litros:",
+    "text": "O tanque de gasolina de um carro,\ncom capacidade para 60 litros, é completamente\ncheio a 10 °C, e o carro é deixado num estacionamento onde a temperatura é de 30 °C. Sendo o coeficiente de dilatação volumétrica da gasolina igual\na $1,1 \\times 10^{-3}$ °C-1, e considerando desprezível a variação de volume do tanque, a quantidade de gasolina derramada é, em litros:",
     "options": [
       "1,32",
       "1,64",
@@ -9789,7 +9789,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UNEB-BA - problema 344",
-    "text": "Um recipiente de vidro de capacidade 500 cm3 está cheio de um líquido a 10 °C.\nSendo o coeficiente de dilatação linear do vidro\n6 x 10-5/°C e o coeficiente de dilatação volumétrica\ndo líquido 4 x 10-4/°C, o volume do líquido, em centímetros cúbicos, que transborda, quando a temperatura aumenta para 70 °C, é:",
+    "text": "Um recipiente de vidro de capacidade 500 cm3 está cheio de um líquido a 10 °C.\nSendo o coeficiente de dilatação linear do vidro\n$6 \\times 10^{-5}$/°C e o coeficiente de dilatação volumétrica\ndo líquido $4 \\times 10^{-4}$/°C, o volume do líquido, em centímetros cúbicos, que transborda, quando a temperatura aumenta para 70 °C, é:",
     "options": [
       "6,6",
       "5,8",
@@ -9879,13 +9879,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFPA - problema 347",
-    "text": "Um recipiente de vidro encontra-se completamente cheio de um líquido a 0 °C. Quando se\naquece o conjunto até 80 °C, o volume do líquido\nque transborda corresponde a 4% do volume que o\nlíquido possuía a 0 °C. Sabendo que o coeficiente\nde dilatação volumétrica do vidro é 27 x 10-6 °C-1,\no coeficiente de dilatação real do líquido vale:",
+    "text": "Um recipiente de vidro encontra-se completamente cheio de um líquido a 0 °C. Quando se\naquece o conjunto até 80 °C, o volume do líquido\nque transborda corresponde a 4% do volume que o\nlíquido possuía a 0 °C. Sabendo que o coeficiente\nde dilatação volumétrica do vidro é $27 \\times 10^{-6}$ °C-1,\no coeficiente de dilatação real do líquido vale:",
     "options": [
-      "27 x 10-7 °C-1",
-      "127 x 10-7 °C-1",
-      "473 x 10-6 °C-1",
-      "500 x 10-6 °C-1",
-      "527 x 10-6 °C-1"
+      "$27 \\times 10^{-7} {}^\\circ\\mathrm{C}^{-1}$",
+      "$127 \\times 10^{-7} {}^\\circ\\mathrm{C}^{-1}$",
+      "$473 \\times 10^{-6} {}^\\circ\\mathrm{C}^{-1}$",
+      "$500 \\times 10^{-6} {}^\\circ\\mathrm{C}^{-1}$",
+      "$527 \\times 10^{-6} {}^\\circ\\mathrm{C}^{-1}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -9939,7 +9939,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFRS - problema 349",
-    "text": "Um recipiente de vidro, cujas paredes são\nfinas, contém glicerina. O conjunto se encontra a\n20 °C. O coeficiente de dilatação linear do vidro é\n27 x 10-6 °C-1, e o coeficiente de dilatação volumétrica da glicerina é 5,0 x 10-4 °C-1. Se a temperatura do conjunto se elevar para 60 °C, pode-se afirmar que o nível da glicerina no recipiente:",
+    "text": "Um recipiente de vidro, cujas paredes são\nfinas, contém glicerina. O conjunto se encontra a\n20 °C. O coeficiente de dilatação linear do vidro é\n$27 \\times 10^{-6}$ °C-1, e o coeficiente de dilatação volumétrica da glicerina é $5,0 \\times 10^{-4}$ °C-1. Se a temperatura do conjunto se elevar para 60 °C, pode-se afirmar que o nível da glicerina no recipiente:",
     "options": [
       "baixa, porque a glicerina sofre um aumento de volume menor do que o aumento na capacidade do recipiente",
       "se eleva, porque a glicerina aumenta de volume e a capacidade do recipiente diminui de volume",
@@ -10111,8 +10111,8 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "0,06%",
       "0,03% Dados:",
-      "0,003% theta = 3 x 10-2 cal/g x °C Pb",
-      "0,0006% theta = 3 x 10-5 °C-1 Pb",
+      "0,003% theta = $3 \\times 10^{-2}$ cal/g x °C Pb",
+      "0,0006% theta = $3 \\times 10^{-5}$ °C-1 Pb",
       "0,0003%"
     ],
     "answer": 0,
@@ -10139,11 +10139,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFAL - problema 356",
     "text": "O calor específico do chumbo é\n0,031 cal/g x °C. Em um trabalho científico, esse valor deve ser expresso, no Sistema Internacional,\nem J/kg x K. Lembrando que 1 cal = 4,186 J, o calor\nespecífico do chumbo é, no Sistema Internacional:",
     "options": [
-      "1,3 x 10-2",
-      "1,3 x 10-1",
+      "$1,3 \\times 10^{-2}$",
+      "$1,3 \\times 10^{-1}$",
       "1,3",
-      "1,3 x 101",
-      "1,3 x 102"
+      "$1,3 \\times 10^{1}$",
+      "$1,3 \\times 10^{2}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -10167,7 +10167,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "PUC-SP - problema 357",
-    "text": "Uma barra de alumínio, inicialmente a\n20 °C, tem, nessa temperatura, uma densidade linear de massa igual a 2,8 x 10-3 g/mm. A barra é\naquecida, sofrendo uma variação de comprimento\nde 3 mm. Sabe-se que o alumínio tem coeficiente",
+    "text": "Uma barra de alumínio, inicialmente a\n20 °C, tem, nessa temperatura, uma densidade linear de massa igual a $2,8 \\times 10^{-3}$ g/mm. A barra é\naquecida, sofrendo uma variação de comprimento\nde 3 mm. Sabe-se que o alumínio tem coeficiente",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -10193,7 +10193,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFPel-RS - problema 358",
-    "text": "No nordeste do Brasil, as condições\nde insolação favorecem o uso do fogão solar, cujo\nfuncionamento é baseado na concentração de energia por meio de espelhos. A água absorve 2 x 104\ncalorias por minuto quando aquecida num determinado tipo de fogão solar. Determine o tempo necessário para aquecer 4 kg de água de 30 °C a 80 °C.\nConsidere o calor específico da água a 1 cal/g °C.",
+    "text": "No nordeste do Brasil, as condições\nde insolação favorecem o uso do fogão solar, cujo\nfuncionamento é baseado na concentração de energia por meio de espelhos. A água absorve $2 \\times 10^{4}$\ncalorias por minuto quando aquecida num determinado tipo de fogão solar. Determine o tempo necessário para aquecer 4 kg de água de 30 °C a 80 °C.\nConsidere o calor específico da água a 1 cal/g °C.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -10358,7 +10358,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Unitau-SP - problema 364",
-    "text": "Uma garota ingeriu, durante uma\nrefeição, 1,0 x 103 calorias em alimentos, que corresponde a 1,0 x 106 calorias das que normalmente se\nusa em Física. A fim de “eliminar” essas calorias, a\nestudante resolveu praticar exercícios e, para tanto,\nse propôs a levantar várias vezes um corpo de massa\n50 kg até uma altura de 2,0 m e depois soltá-lo.\nQual o número de vezes que o exercício deve ser\nrepetido até que sejam “queimadas” todas as calorias ingeridas?\nConsidere: 1 cal = 4,18 J; aceleração da gravidade:\ng = 10 m/s2.",
+    "text": "Uma garota ingeriu, durante uma\nrefeição, $1,0 \\times 10^{3}$ calorias em alimentos, que corresponde a $1,0 \\times 10^{6}$ calorias das que normalmente se\nusa em Física. A fim de “eliminar” essas calorias, a\nestudante resolveu praticar exercícios e, para tanto,\nse propôs a levantar várias vezes um corpo de massa\n50 kg até uma altura de 2,0 m e depois soltá-lo.\nQual o número de vezes que o exercício deve ser\nrepetido até que sejam “queimadas” todas as calorias ingeridas?\nConsidere: 1 cal = 4,18 J; aceleração da gravidade:\ng = 10 m/s2.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -10472,13 +10472,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Cefet-RJ - problema 368",
-    "text": "Vários estudos têm concluído que, em\nvirtude do efeito estufa, do comprometimento da\ncamada de ozônio e de outros fatores, há grande\npossibilidade de fusão das camadas de gelo das calotas polares e, em conseqüência, o nível das águas\ndos oceanos se elevará.\nSupondo-se que houvesse a fusão da massa total de\ngelo das calotas polares (m = 4,0 x 108 ton, a uma\ntemperatura média de -10 °",
+    "text": "Vários estudos têm concluído que, em\nvirtude do efeito estufa, do comprometimento da\ncamada de ozônio e de outros fatores, há grande\npossibilidade de fusão das camadas de gelo das calotas polares e, em conseqüência, o nível das águas\ndos oceanos se elevará.\nSupondo-se que houvesse a fusão da massa total de\ngelo das calotas polares (m = $4,0 \\times 10^{8}$ ton, a uma\ntemperatura média de -10 °",
     "options": [
-      "32 x 109 cal",
-      "34 x 109 cal",
-      "2 x 1011 cal",
-      "32 x 1015 cal",
-      "34 x 1015cal"
+      "$32 \\times 10^{9}$ cal",
+      "$34 \\times 10^{9}$ cal",
+      "$2 \\times 10^{11}$ cal",
+      "$32 \\times 10^{15}$ cal",
+      "$34 \\times 10^{15}$cal"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -10505,7 +10505,7 @@ export const simuladaoQuestions: Question[] = [
     "text": "Uma barra de alumínio, de massa igual\na 100 g, tem comprimento de 50,00 cm e encontrase à temperatura de 20 °C. A partir dessa condição\ninicial, a barra é aquecida. Considerando a situação\nproposta, responda às questões abaixo.",
     "options": [
       "Qual será a temperatura da barra, quando seu comprimento se tornar igual a 50,12 cm?",
-      "Que quantidade de calor deve ser fornecida a essa barra, a partir de sua condição inicial, para conseguir derretê-la completamente, sob pressão normal? São dados, para o alumínio, os seguintes valores: coeficiente de dilatação linear = 24 x 10-6 °C-1; calor específico = 0,22 cal/g x °C; calor latente de fusão = 95 cal/g; temperatura de fusão = 660 °C"
+      "Que quantidade de calor deve ser fornecida a essa barra, a partir de sua condição inicial, para conseguir derretê-la completamente, sob pressão normal? São dados, para o alumínio, os seguintes valores: coeficiente de dilatação linear = $24 \\times 10^{-6}$ °C-1; calor específico = 0,22 cal/g x °C; calor latente de fusão = 95 cal/g; temperatura de fusão = 660 °C"
     ],
     "answer": null,
     "answerLabel": null,
@@ -11124,7 +11124,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFRJ - problema 391",
-    "text": "Um calorímetro de capacidade térmica\ndesprezível tem uma de suas paredes inclinada como\nmostra a figura.\nposição em que\nfoi abandonado\n1,68 x 10-1 m posição em\nque pára\nUm bloco de gelo, a 0 °C, é abandonado a\n1,68 x 10-1 m de altura e desliza até atingir a base\ndo calorímetro, quando pára.",
+    "text": "Um calorímetro de capacidade térmica\ndesprezível tem uma de suas paredes inclinada como\nmostra a figura.\nposição em que\nfoi abandonado\n$1,68 \\times 10^{-1}$ m posição em\nque pára\nUm bloco de gelo, a 0 °C, é abandonado a\n$1,68 \\times 10^{-1}$ m de altura e desliza até atingir a base\ndo calorímetro, quando pára.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -11802,7 +11802,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "ITA-SP - problema 415",
-    "text": "Um copo de 10 cm de altura está totalmente cheio de cerveja e apoiado sobre uma mesa.\nUma bolha de gás se desprende do fundo do copo e\nalcança a superfície, onde a pressão atmosférica é\nde 1,01 x 105 P . Considere que a densidade da cerA\nveja seja igual à da água pura e que a temperatura e\no número de mols do gás dentro da bolha permaneçam constantes enquanto esta sobe. Qual a razão\nentre o volume final (quando atinge a superfície) e\ninicial da bolha?",
+    "text": "Um copo de 10 cm de altura está totalmente cheio de cerveja e apoiado sobre uma mesa.\nUma bolha de gás se desprende do fundo do copo e\nalcança a superfície, onde a pressão atmosférica é\nde $1,01 \\times 10^{5}$ P . Considere que a densidade da cerA\nveja seja igual à da água pura e que a temperatura e\no número de mols do gás dentro da bolha permaneçam constantes enquanto esta sobe. Qual a razão\nentre o volume final (quando atinge a superfície) e\ninicial da bolha?",
     "options": [
       "1,03",
       "1,04",
@@ -11921,7 +11921,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "UFAC - problema 419",
-    "text": "Tem-se 6,4 x 10-2 kg de gás oxigênio\n(O ) cuja massa molar é 32 g/mol, considerando\n2\ncomo ideal, num volume de 10 litros, à temperatura\nde 27 °C. (Dado: constante universal dos gases perfeitos = 0,08 atm x -/mol x K). A pressão exercida\npelo gás é:",
+    "text": "Tem-se $6,4 \\times 10^{-2}$ kg de gás oxigênio\n(O ) cuja massa molar é 32 g/mol, considerando\n2\ncomo ideal, num volume de 10 litros, à temperatura\nde 27 °C. (Dado: constante universal dos gases perfeitos = 0,08 atm x -/mol x K). A pressão exercida\npelo gás é:",
     "options": [
       "0,48 atm",
       "0,50 atm",
@@ -11955,9 +11955,9 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "13 m3 Constante dos gases R R = 8,3 J / (mol x K) ou",
       "6,2 m3 R = 0,082 atm x - / (mol x K)",
-      "3,1 m3 P = 1 atm atmosférica < 1 x 105 Pa",
-      "0,98 m3 (1 Pa = 1 N/m2)",
-      "0,27 m3 1 m3 = 1 000"
+      "3,1 m3 P = 1 atm atmosférica < $1 \\times 10^{5}$ Pa",
+      "$0,98 m3 (1 Pa = 1 \\frac{N}{m2})$",
+      "$0,27 m3 1 m3 = 1 000$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -12572,7 +12572,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 442",
-    "text": "Quando o Sol está pino, uma menina coloca um lápis de 7,0 x 10-3 m de diâmetro\nparalelamente ao solo e observa a sombra por ele\nformada pela luz do Sol. Ela nota que a sombra do\nlápis é bem nítida quando ele está próximo ao solo\nmas, à medida que vai levantando o lápis, a sombra\nperde a nitidez até desaparecer, restando apenas a\npenumbra. Sabendo-se que o diâmetro do Sol é de\n14 x 108 m e a distância do Sol à Terra é de 15 x 1010 m,\npode-se afirmar que a sombra desaparece quando a\naltura do lápis em relação ao solo é de:",
+    "text": "Quando o Sol está pino, uma menina coloca um lápis de $7,0 \\times 10^{-3}$ m de diâmetro\nparalelamente ao solo e observa a sombra por ele\nformada pela luz do Sol. Ela nota que a sombra do\nlápis é bem nítida quando ele está próximo ao solo\nmas, à medida que vai levantando o lápis, a sombra\nperde a nitidez até desaparecer, restando apenas a\npenumbra. Sabendo-se que o diâmetro do Sol é de\n$14 \\times 10^{8}$ m e a distância do Sol à Terra é de $15 \\times 10^{10}$ m,\npode-se afirmar que a sombra desaparece quando a\naltura do lápis em relação ao solo é de:",
     "options": [
       "1,5 m",
       "1,4 m",
@@ -13515,13 +13515,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "Unifor-CE - problema 475",
-    "text": "O índice de refração absoluto de\num material transparente é 1,3. Sendo a velocidade\nda luz no vácuo 3,0 x 108 m/s, nesse material ela é,\nem metros/segundo, igual a:",
+    "text": "O índice de refração absoluto de\num material transparente é 1,3. Sendo a velocidade\nda luz no vácuo $3,0 \\times 10^{8}$ m/s, nesse material ela é,\nem metros/segundo, igual a:",
     "options": [
-      "1,7 x 108",
-      "2,3 x 108",
-      "3,0 x 108",
-      "3,9 x 108",
-      "4,3 x 108"
+      "$1,7 \\times 10^{8}$",
+      "$2,3 \\times 10^{8}$",
+      "$3,0 \\times 10^{8}$",
+      "$3,9 \\times 10^{8}$",
+      "$4,3 \\times 10^{8}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -13545,7 +13545,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "FMU-SP - problema 476",
-    "text": "Um raio de luz passa no vácuo, onde\nsua velocidade é 3 x 108 m/s, para um líquido, onde\na velocidade passa a ser 2,4 x 108 m/s. O índice de\nrefração do líquido é:",
+    "text": "Um raio de luz passa no vácuo, onde\nsua velocidade é $3 \\times 10^{8}$ m/s, para um líquido, onde\na velocidade passa a ser $2,4 \\times 10^{8}$ m/s. O índice de\nrefração do líquido é:",
     "options": [
       "0,6",
       "1,25",
@@ -13805,7 +13805,7 @@ export const simuladaoQuestions: Question[] = [
       "1",
       "2",
       "2 ar 90° 2 líquido",
-      "3 i = L"
+      "$3 i = L$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -15587,11 +15587,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 548",
     "text": "Um menino na beira de um lago\nobservou uma rolha que flutuava na superfície da\nágua, completando uma oscilação vertical a cada 2 s\ndevido à ocorrencia de ondas. Esse menino estimou\ncomo sendo 3 m a distância entre duas cristas consecutivas. Com essas observações, o menino concluiu\nque a velocidade de propagação dessas ondas era de:",
     "options": [
-      "0,5 m/s",
-      "1,0 m/s",
-      "1,5 m/s",
-      "3,0 m/s",
-      "6,0 m/s"
+      "$0,5 \\frac{m}{s}$",
+      "$1,0 \\frac{m}{s}$",
+      "$1,5 \\frac{m}{s}$",
+      "$3,0 \\frac{m}{s}$",
+      "$6,0 \\frac{m}{s}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -15643,11 +15643,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Fuvest-SP - problema 550",
     "text": "Uma bóia pode se deslocar livremente ao longo de uma haste vertical, fixada no\nfundo do mar. Na figura, a curva cheia representa\numa onda no instante t = 0 s, e a curva tracejada, a\nmesma onda no instante t = 0,2 s. Com a passagem dessa onda, a bóia oscila.\nbóia\nhaste 0,5 m\nNessa situação, o menor valor possível da velocidade da onda e o correspondente período de oscilação da bóia valem:",
     "options": [
-      "2,5 m/s e 0,2 s",
-      "5,0 m/s e 0,4 s",
-      "0,5 m/s e 0,2 s",
-      "5,0 m/s e 0,8 s",
-      "2,5 m/s e 0,8 s"
+      "$2,5 \\frac{m}{s} e 0,2 s$",
+      "$5,0 \\frac{m}{s} e 0,4 s$",
+      "$0,5 \\frac{m}{s} e 0,2 s$",
+      "$5,0 \\frac{m}{s} e 0,8 s$",
+      "$2,5 \\frac{m}{s} e 0,8 s$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15755,11 +15755,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFCE - problema 554",
     "text": "Você está parado, em um cruzamento,\nesperando que o sinal vermelho fique verde. A distância que vai de seu olho até o sinal é de 10 metros.\nEssa distância corresponde a vinte milhões de vezes o\ncomprimento de onda da luz emitida pelo sinal. Usando essa informação, você pode concluir, corretamente, que a freqüência da luz vermelha é, em hertz:",
     "options": [
-      "6 x 106",
-      "6 x 108",
-      "6 x 1010",
-      "6 x 1012",
-      "6 x 1014"
+      "$6 \\times 10^{6}$",
+      "$6 \\times 10^{8}$",
+      "$6 \\times 10^{10}$",
+      "$6 \\times 10^{12}$",
+      "$6 \\times 10^{14}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15783,13 +15783,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "Fuvest-SP - problema 555",
-    "text": "Um rádio receptor opera em duas\nmodalidades: uma, AM, cobre o intervalo de 550 a\n1 550 kHz, e outra, FM, de 88 a 108 MHz. A velocidade das ondas eletromagnéticas vale 3 x 108 m/s. Quais,\naproximadamente, o menor e o maior comprimentos\nde onda que podem ser captados por esse rádio?",
+    "text": "Um rádio receptor opera em duas\nmodalidades: uma, AM, cobre o intervalo de 550 a\n1 550 kHz, e outra, FM, de 88 a 108 MHz. A velocidade das ondas eletromagnéticas vale $3 \\times 10^{8}$ m/s. Quais,\naproximadamente, o menor e o maior comprimentos\nde onda que podem ser captados por esse rádio?",
     "options": [
       "0,0018 m e 0,36 m",
       "0,55 m e 108 m",
       "2,8 m e 545 m",
-      "550 x 103 m e 108 x 106 m",
-      "1,6 x 1014 m e 3,2 x 1016 m"
+      "$550 \\times 10^{3} m e 108 \\times 10^{6} m$",
+      "$1,6 \\times 10^{14} m e 3,2 \\times 10^{16} m$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -15922,7 +15922,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "UFPI - problema 560",
-    "text": "Um feixe de luz verde tem comprimento\nde onda de 600 nm (6 x 10-7 m) no ar. Qual o comprimento de onda dessa luz, em nm, dentro d’água,\nonde a velocidade da luz vale somente 75% do seu\nvalor no ar?",
+    "text": "Um feixe de luz verde tem comprimento\nde onda de 600 nm ($6 \\times 10^{-7}$ m) no ar. Qual o comprimento de onda dessa luz, em nm, dentro d’água,\nonde a velocidade da luz vale somente 75% do seu\nvalor no ar?",
     "options": [
       "350",
       "400",
@@ -16042,13 +16042,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "UEL-PR - problema 564",
-    "text": "Um feixe de luz cujo comprimento de\nonda é 5,0 x 10-8 m e cuja freqüência é 6,0 x 1015 Hz\nno ar, de índice de refração 1,0, passa para o vidro\nde índice de refração 1,5. Os valores da freqüência,\nda velocidade e do comprimento de onda no vidro\ndesse feixe de luz são:\nFreqüência Velocidade Comprimento de\n(Hz) (m/s) onda (m)",
+    "text": "Um feixe de luz cujo comprimento de\nonda é $5,0 \\times 10^{-8}$ m e cuja freqüência é $6,0 \\times 10^{15}$ Hz\nno ar, de índice de refração 1,0, passa para o vidro\nde índice de refração 1,5. Os valores da freqüência,\nda velocidade e do comprimento de onda no vidro\ndesse feixe de luz são:\nFreqüência Velocidade Comprimento de\n(Hz) (m/s) onda (m)",
     "options": [
-      "4,0 x 1015 3,0 x 108 3,3 x 10-7",
-      "6,0 x 1015 2,0 x 108 3,3 x 10-8",
-      "6,0 x 1015 3,0 x 108 3,0 x 10-7",
-      "7,5 x 1015 2,0 x 108 3,0 x 10-8",
-      "7,5 x 1015 3,0 x 108 3,3 x 10-8"
+      "$4,0 \\times 10^{15} 3,0 \\times 10^{8} 3,3 \\times 10^{-7}$",
+      "$6,0 \\times 10^{15} 2,0 \\times 10^{8} 3,3 \\times 10^{-8}$",
+      "$6,0 \\times 10^{15} 3,0 \\times 10^{8} 3,0 \\times 10^{-7}$",
+      "$7,5 \\times 10^{15} 2,0 \\times 10^{8} 3,0 \\times 10^{-8}$",
+      "$7,5 \\times 10^{15} 3,0 \\times 10^{8} 3,3 \\times 10^{-8}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -16130,10 +16130,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "ITA-SP - problema 567",
     "text": "Uma onda transversal é aplicada sobre\num fio preso pelas extremidades, usando-se um\nvibrador cuja freqüência é de 50 Hz. A distância\nmédia entre os pontos que praticamente não se\nmovem é de 47 cm. Então, a velocidade das ondas\nneste fio é de:",
     "options": [
-      "47 m/s",
-      "23,5 m/s",
-      "0,94 m/s",
-      "1,1 m/s",
+      "$47 \\frac{m}{s}$",
+      "$23,5 \\frac{m}{s}$",
+      "$0,94 \\frac{m}{s}$",
+      "$1,1 \\frac{m}{s}$",
       "outro valor"
     ],
     "answer": 0,
@@ -16338,7 +16338,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "Uniube-MG - problema 575",
-    "text": "O homem, em condições normais\nde audição, consegue ouvir ondas sonoras de comprimentos de onda compreendidos entre 1,7 x 101 m\ne 1,7 x 10-2 m, que se propagam no ar com velocidade de 340 m/s. As freqüências da onda no ar correspondentes a esses comprimentos de ondas são,\nrespectivamente,",
+    "text": "O homem, em condições normais\nde audição, consegue ouvir ondas sonoras de comprimentos de onda compreendidos entre $1,7 \\times 10^{1}$ m\ne $1,7 \\times 10^{-2}$ m, que se propagam no ar com velocidade de 340 m/s. As freqüências da onda no ar correspondentes a esses comprimentos de ondas são,\nrespectivamente,",
     "options": [
       "40 e 60 000 hertz",
       "25 e 40 000 hertz",
@@ -16487,13 +16487,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "Fuvest-SP - problema 580",
-    "text": "Uma onda eletromagnética propaga-se no ar com velocidade praticamente igual à luz\nno vácuo (c = 3 x 108 m/s), enquanto o som propaga-se no ar com velocidade aproximada de 330 m/s.\nDeseja-se produzir uma onda audível que se propague no ar com o mesmo comprimento de onda daquelas utilizadas para transmissões de rádio em freqüência modulada (FM) de 100 MHz (100 x 106 Hz).\nA freqüência da onda audível deverá ser aproximadamente de:",
+    "text": "Uma onda eletromagnética propaga-se no ar com velocidade praticamente igual à luz\nno vácuo (c = $3 \\times 10^{8}$ m/s), enquanto o som propaga-se no ar com velocidade aproximada de 330 m/s.\nDeseja-se produzir uma onda audível que se propague no ar com o mesmo comprimento de onda daquelas utilizadas para transmissões de rádio em freqüência modulada (FM) de 100 MHz ($100 \\times 10^{6}$ Hz).\nA freqüência da onda audível deverá ser aproximadamente de:",
     "options": [
       "110 Hz",
       "1 033 Hz",
       "11 000 Hz",
       "108 Hz",
-      "9 x 1013 Hz"
+      "$9 \\times 10^{13} Hz$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -16752,11 +16752,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unitau-SP - problema 589",
     "text": "O ouvido externo do homem pode\nser considerado um tubo sonoro com 2,5 cm de\ncomprimento, aberto em uma das extremidades e\nfechado na outra pelo tímpano. A freqüência fundamental de ressonância do ouvido é de:\n(Dado: v = 330 m/s.)\nsom",
     "options": [
-      "3,4 x 102 Hz",
-      "1,3 x 102 Hz",
-      "0,8 x 102 Hz",
-      "4,0 x 102 Hz",
-      "6,6 x 103 Hz"
+      "$3,4 \\times 10^{2} Hz$",
+      "$1,3 \\times 10^{2} Hz$",
+      "$0,8 \\times 10^{2} Hz$",
+      "$4,0 \\times 10^{2} Hz$",
+      "$6,6 \\times 10^{3} Hz$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -17412,13 +17412,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unitau-SP - problema 611",
-    "text": "Uma esfera metálica tem carga elétri\nca negativa de valor igual a 3,2 x 10-4 C. Sendo a\ncarga do elétron igual a 1,6 x 10-19 C, pode-se concluir que a esfera contém:",
+    "text": "Uma esfera metálica tem carga elétri\nca negativa de valor igual a $3,2 \\times 10^{-4}$ C. Sendo a\ncarga do elétron igual a $1,6 \\times 10^{-19}$ C, pode-se concluir que a esfera contém:",
     "options": [
-      "2 x 1015 elétrons",
+      "$2 \\times 10^{15}$ elétrons",
       "200 elétrons",
-      "um excesso de 2 x 1015 elétrons",
-      "2 x 1010 elétrons",
-      "um excesso de 2 x 1010 elétrons"
+      "um excesso de $2 \\times 10^{15}$ elétrons",
+      "$2 \\times 10^{10}$ elétrons",
+      "um excesso de $2 \\times 10^{10}$ elétrons"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17496,11 +17496,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UNI-RIO - problema 614",
     "text": "Três esferas idênticas, muito leves,\nestão penduradas por fios perfeitamente isolantes,\nnum ambiente seco, conforme mostra a figura. Num\ndeterminado instante, a esfera A (Q = 20 muC) toca\nA\na esfera B (Q = -2 muC); após alguns instantes, afasB\nta-se e toca na esfera C (Q = -6 muC), retornando\nC\nà posição inicial.\nA B C\nQ Q Q\nC A B\nApós os contatos descritos, as cargas das esferas A,\nB e C são, respectivamente, iguais a (em muC):",
     "options": [
-      "Q = 1,5 Q = 9,0 Q = 1,5 A B C",
-      "Q = 1,5 Q = 11 Q = 9,0 A B C",
-      "Q = 2,0 Q = -2,0 Q = -6,0 A B C",
-      "Q = 9,0 Q = 9,0 Q = 9,0 A B C",
-      "Q = 9,0 Q = 9,0 Q = 1,5 A B C"
+      "$Q = 1,5 Q = 9,0 Q = 1,5 A B C$",
+      "$Q = 1,5 Q = 11 Q = 9,0 A B C$",
+      "$Q = 2,0 Q = -2,0 Q = -6,0 A B C$",
+      "$Q = 9,0 Q = 9,0 Q = 9,0 A B C$",
+      "$Q = 9,0 Q = 9,0 Q = 1,5 A B C$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -17812,13 +17812,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UNI-RIO - problema 625",
-    "text": "Duas esferas metálicas idênticas,\nde dimensões desprezíveis, eletrizadas com cargas\nelétricas de módulos Q e 3Q atraem-se com força\nde intensidade 3,0 x 10-1 N quando colocadas a uma\ndistância d, em certa região do espaço. Se forem\ncolocadas em contato e, após o equilíbrio\neletrostático, levadas à mesma região do espaço e\nseparadas pela mesma distância d, a nova força de\ninteração elétrica entre elas será:",
+    "text": "Duas esferas metálicas idênticas,\nde dimensões desprezíveis, eletrizadas com cargas\nelétricas de módulos Q e 3Q atraem-se com força\nde intensidade $3,0 \\times 10^{-1}$ N quando colocadas a uma\ndistância d, em certa região do espaço. Se forem\ncolocadas em contato e, após o equilíbrio\neletrostático, levadas à mesma região do espaço e\nseparadas pela mesma distância d, a nova força de\ninteração elétrica entre elas será:",
     "options": [
-      "repulsiva de intensidade 1,0 x 10-1 N",
-      "repulsiva de intensidade 1,5 x 10-1 N",
-      "repulsiva de intensidade 2,0 x 10-1 N",
-      "atrativa de intensidade 1,0 x 10-1 N",
-      "atrativa de intensidade 2,0 x 10-1 N"
+      "repulsiva de intensidade $1,0 \\times 10^{-1}$ N",
+      "repulsiva de intensidade $1,5 \\times 10^{-1}$ N",
+      "repulsiva de intensidade $2,0 \\times 10^{-1}$ N",
+      "atrativa de intensidade $1,0 \\times 10^{-1}$ N",
+      "atrativa de intensidade $2,0 \\times 10^{-1}$ N"
     ],
     "answer": null,
     "answerLabel": null,
@@ -17875,7 +17875,7 @@ export const simuladaoQuestions: Question[] = [
     "text": "A figura mostra a configuração\nde equilíbrio de uma pequena esfera A e um pêndulo B que possuem cargas de mesmo módulo.\ntheta\n0,1 m\nA\nB",
     "options": [
       "O que pode ser afirmado sobre os sinais das cargas de A e B?",
-      "Se tg theta = 4 e a massa de B é 0,1 kg, determine 3 os módulos das cargas de A e B. (Dados: aceleração da gravidade g = 10 m/s2; k = 0 9 x 109 N x m2/C2)"
+      "Se tg theta = 4 e a massa de B é 0,1 kg, determine 3 os módulos das cargas de A e B. (Dados: aceleração da gravidade g = 10 m/s2; k = 0 $9 \\times 10^{9}$ N x m2/C2)"
     ],
     "answer": null,
     "answerLabel": null,
@@ -17930,11 +17930,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "FEI-SP - problema 629",
     "text": "Duas cargas elétricas puntiformes\nQ e Q = 4Q estão fixas nos pontos A e B, distan1 2 1\ntes 30 cm. Em que posição (x) deve ser colocada\numa carga Q = 2Q para ficar em equilíbrio sob\n3 1\nação somente de forças elétricas?\nQ Q Q\n1 3 2\nA B\nx\n30 cm",
     "options": [
-      "x = 5 cm",
-      "x = 10 cm",
-      "x = 15 cm",
-      "x = 20 cm",
-      "x = 25 cm"
+      "$x = 5 cm$",
+      "$x = 10 cm$",
+      "$x = 15 cm$",
+      "$x = 20 cm$",
+      "$x = 25 cm$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -18013,7 +18013,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unitau-SP - problema 632",
-    "text": "Um tubo de vidro na posição vertical contém duas esferas iguais A e B, de massas\n1,0 x 10-4 kg. A esfera A é fixada no fundo do\ntubo enquanto B pode subir ou descer dentro do\ntubo, acima de A. Quando a carga q = -4,0 x 10-8 C\né colocada em cada esfera, a esfera B permanece",
+    "text": "Um tubo de vidro na posição vertical contém duas esferas iguais A e B, de massas\n$1,0 \\times 10^{-4}$ kg. A esfera A é fixada no fundo do\ntubo enquanto B pode subir ou descer dentro do\ntubo, acima de A. Quando a carga q = -$4,0 \\times 10^{-8}$ C\né colocada em cada esfera, a esfera B permanece",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -18065,13 +18065,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFPel-RS - problema 634",
-    "text": "Numa certa experiência, verificou-se\nque a carga de 5 mC, colocada num certo ponto\ndo espaço, ficou submetida a uma força de origem\nelétrica de valor 4 x 10-3 N. Nesse ponto, a intensidade do campo elétrico é igual a:",
+    "text": "Numa certa experiência, verificou-se\nque a carga de 5 mC, colocada num certo ponto\ndo espaço, ficou submetida a uma força de origem\nelétrica de valor $4 \\times 10^{-3}$ N. Nesse ponto, a intensidade do campo elétrico é igual a:",
     "options": [
-      "20 kN/C",
+      "$20 \\frac{kN}{C}$",
       "0,8 muN/C",
-      "0,8 kN/C",
+      "$0,8 \\frac{kN}{C}$",
       "20 muN/C",
-      "0,8 N/C"
+      "$0,8 \\frac{N}{C}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -18095,7 +18095,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Ceetps-SP - problema 635",
-    "text": "Uma partícula de massa 1,0 x 10-5 kg\ne carga elétrica 2,0 mC fica em equilíbrio quando\ncolocada em certa região de um campo elétrico.\nAdotando-se g = 10 m/s2, o campo elétrico naquela região tem intensidade, em V/m, de:",
+    "text": "Uma partícula de massa $1,0 \\times 10^{-5}$ kg\ne carga elétrica 2,0 mC fica em equilíbrio quando\ncolocada em certa região de um campo elétrico.\nAdotando-se g = 10 m/s2, o campo elétrico naquela região tem intensidade, em V/m, de:",
     "options": [
       "500",
       "0,050",
@@ -18157,11 +18157,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFAC - problema 637",
     "text": "Uma carga elétrica de 6 muC pode produzir em um ponto situado a 30 cm da carga um\ncampo elétrico de:",
     "options": [
-      "6 x 105 N/C",
-      "9 x 105 N/C",
-      "12 x 105 N/C (Dado: k = 9 x 109 N x m2/C2) 0",
-      "16 x 105 N/C",
-      "54 x 105 N/C"
+      "$6 \\times 10^{5} \\frac{N}{C}$",
+      "$9 \\times 10^{5} \\frac{N}{C}$",
+      "$12 \\times 10^{5}$ N/C (Dado: k = $9 \\times 10^{9}$ N x m2/C2) 0",
+      "$16 \\times 10^{5} \\frac{N}{C}$",
+      "$54 \\times 10^{5} \\frac{N}{C}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -18187,10 +18187,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 638",
     "text": "O módulo do vetor campo elétrico\n(",
     "options": [
-      "um excesso de 1 x 1010 elétrons em relação ao número de prótons",
-      "um excesso de 2 x 1010 elétrons em relação ao número de prótons",
-      "um excesso de 1 x 1010 prótons em relação ao número de elétrons",
-      "um excesso de 2 x 1010 prótons em relação ao número de elétrons",
+      "um excesso de $1 \\times 10^{10}$ elétrons em relação ao número de prótons",
+      "um excesso de $2 \\times 10^{10}$ elétrons em relação ao número de prótons",
+      "um excesso de $1 \\times 10^{10}$ prótons em relação ao número de elétrons",
+      "um excesso de $2 \\times 10^{10}$ prótons em relação ao número de elétrons",
       "igual número de elétrons e prótons"
     ],
     "answer": 3,
@@ -18221,7 +18221,7 @@ export const simuladaoQuestions: Question[] = [
       "1 N",
       "2 N",
       "120 N",
-      "1,4 x 10-2 N"
+      "$1,4 \\times 10^{-2} N$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -18298,13 +18298,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "MACK-SP - problema 642",
-    "text": "As cargas puntiformes q = 20 muC e\n1\nq = 64 mC estão fixas no vácuo (k = 9 x 109 N x m2/C2),\n2 0\nrespectivamente nos pontos A e B.\nq 1 P q 2\nA B\n20 cm\n1 m\nO campo elétrico resultante no ponto P tem intensidade de:",
+    "text": "As cargas puntiformes q = 20 muC e\n1\nq = 64 mC estão fixas no vácuo (k = $9 \\times 10^{9}$ N x m2/C2),\n2 0\nrespectivamente nos pontos A e B.\nq 1 P q 2\nA B\n20 cm\n1 m\nO campo elétrico resultante no ponto P tem intensidade de:",
     "options": [
-      "3,0 x 106 N/C",
-      "3,6 x 106 N/C",
-      "4,0 x 106 N/C",
-      "4,5 x 106 N/C",
-      "5,4 x 106 N/C"
+      "$3,0 \\times 10^{6} \\frac{N}{C}$",
+      "$3,6 \\times 10^{6} \\frac{N}{C}$",
+      "$4,0 \\times 10^{6} \\frac{N}{C}$",
+      "$4,5 \\times 10^{6} \\frac{N}{C}$",
+      "$5,4 \\times 10^{6} \\frac{N}{C}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -18357,7 +18357,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "PUCC-SP - problema 644",
-    "text": "Duas cargas puntiformes\nQ = -3,0 x 10-6 C e Q = +7,5 x 10-5 C\n1 2\nestão fixas sobre um eixo x, nos pontos de abscissas\n24 cm e 60 cm, respectivamente. Os módulos dos\nvetores campo elétrico gerados por Q e Q serão iguais\n1 2\nnos pontos do eixo x cujas abscissas, em cm, valem:",
+    "text": "Duas cargas puntiformes\nQ = -$3,0 \\times 10^{-6}$ C e Q = +$7,5 \\times 10^{-5}$ C\n1 2\nestão fixas sobre um eixo x, nos pontos de abscissas\n24 cm e 60 cm, respectivamente. Os módulos dos\nvetores campo elétrico gerados por Q e Q serão iguais\n1 2\nnos pontos do eixo x cujas abscissas, em cm, valem:",
     "options": [
       "-1 e 9,0",
       "9,0 e 15",
@@ -18495,11 +18495,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unicruz-RS - problema 649",
     "text": "Quatro cargas elétricas puntiformes\nde mesma carga q estão dispostas nos vértices de\num losango, conforme indica a figura:\n-q\nL L\nd\nD\n+q +q\nL L\n-q\nSabendo-se que a diagonal maior D vale o dobro da\ndiagonal menor, d, qual a intensidade do vetor campo elétrico resultante no centro do losango? (k =\nconstante dielétrica do meio)\n32",
     "options": [
-      "1 0 2 kq/L2",
-      "kq/L2",
-      "kq/L2 4",
-      "5 kq/L2 5",
-      "10 kq/L2 2 5"
+      "$1 0 2 \\frac{kq}{L2}$",
+      "$\\frac{kq}{L2}$",
+      "$\\frac{kq}{L2} 4$",
+      "$5 \\frac{kq}{L2} 5$",
+      "$10 \\frac{kq}{L2} 2 5$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -18549,7 +18549,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFBA - problema 651",
-    "text": "O campo elétrico criado por um dipolo\nelétrico tem intensidade 4,5 x 108 N/C no ponto\nmédio da reta que une as cargas.\nSabendo que a constante eletrostática do meio é\n9 x 109 N x m2/C2, a distância entre as cargas é igual a\n20 cm e o módulo de cada uma das cargas que constituem o dipolo é X x 10-5, determine o valor de X.",
+    "text": "O campo elétrico criado por um dipolo\nelétrico tem intensidade $4,5 \\times 10^{8}$ N/C no ponto\nmédio da reta que une as cargas.\nSabendo que a constante eletrostática do meio é\n$9 \\times 10^{9}$ N x m2/C2, a distância entre as cargas é igual a\n20 cm e o módulo de cada uma das cargas que constituem o dipolo é X x 10-5, determine o valor de X.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -18692,7 +18692,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unimep-SP - problema 656",
-    "text": "Uma partícula de massa 2,0 x 10-17 kg\ne carga de 4,0 x 10-19 C é abandonada em um campo elétrico uniforme de intensidade 3,0 x 102 N/C.\nDesta forma pode-se concluir que a partícula:",
+    "text": "Uma partícula de massa $2,0 \\times 10^{-17}$ kg\ne carga de $4,0 \\times 10^{-19}$ C é abandonada em um campo elétrico uniforme de intensidade $3,0 \\times 10^{2}$ N/C.\nDesta forma pode-se concluir que a partícula:",
     "options": [
       "permanece em repouso",
       "adquire uma velocidade constante de 2,0 m/s",
@@ -18722,7 +18722,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UEL-PR - problema 657",
-    "text": "Um próton tem massa m e carga elétrica e. Uma partícula α tem massa 4 m e carga 2 e.\nColocando sucessivamente um próton e uma partícula a numa região em que há um campo elétrico\nconstante e uniforme, estas partículas ficarão sujeitas a forças elétricas F e Fα, respectivamente.\np\nF\nA razão p vale:\nFtheta\n1 1",
+    "text": "Um próton tem massa m e carga elétrica e. Uma partícula $\\alpha$ tem massa 4 m e carga 2 e.\nColocando sucessivamente um próton e uma partícula a numa região em que há um campo elétrico\nconstante e uniforme, estas partículas ficarão sujeitas a forças elétricas F e Fα, respectivamente.\np\nF\nA razão p vale:\nFtheta\n1 1",
     "options": [
       "1",
       "2",
@@ -18750,13 +18750,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unifor-CE - problema 658",
-    "text": "A figura abaixo representa uma partícula de carga q = 2 x 10-8 C, imersa, em repouso, num campo elétrico uniforme de intensidade\nE = 3 x 10-2 N/C.\n+\nqO peso da partícula, em newtons, é de:",
+    "text": "A figura abaixo representa uma partícula de carga q = $2 \\times 10^{-8}$ C, imersa, em repouso, num campo elétrico uniforme de intensidade\nE = $3 \\times 10^{-2}$ N/C.\n+\nqO peso da partícula, em newtons, é de:",
     "options": [
-      "1,5 x 10-10",
-      "2 x 10-10",
-      "6 x 10-10",
-      "12 x 10-10",
-      "15 x 10-10"
+      "$1,5 \\times 10^{-10}$",
+      "$2 \\times 10^{-10}$",
+      "$6 \\times 10^{-10}$",
+      "$12 \\times 10^{-10}$",
+      "$15 \\times 10^{-10}$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -18780,12 +18780,12 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Problema 659 de Eletrostática",
-    "text": "650 (UFJF-MG) Uma gotícula de óleo, de massa\nm = 9,6 x 10-15 kg e carregada com carga elétrica\nq = -3,2 x 10-19 C, cai verticalmente no vácuo.\nNum certo instante, liga-se nesta região um campo\nelétrico uniforme, vertical e apontando para baixo.\nO módulo deste campo elétrico é ajustado até que a\ngotícula passe a cair com movimento retilíneo e uniforme. Nesta situação, qual o valor do módulo do\ncampo elétrico?",
+    "text": "650 (UFJF-MG) Uma gotícula de óleo, de massa\nm = $9,6 \\times 10^{-15}$ kg e carregada com carga elétrica\nq = -$3,2 \\times 10^{-19}$ C, cai verticalmente no vácuo.\nNum certo instante, liga-se nesta região um campo\nelétrico uniforme, vertical e apontando para baixo.\nO módulo deste campo elétrico é ajustado até que a\ngotícula passe a cair com movimento retilíneo e uniforme. Nesta situação, qual o valor do módulo do\ncampo elétrico?",
     "options": [
-      "3,0 x 105 N/C",
-      "2,0 x 107 N/C",
-      "5,0 x 103 N/C",
-      "8,0 x 10-3 N/C"
+      "$3,0 \\times 10^{5} \\frac{N}{C}$",
+      "$2,0 \\times 10^{7} \\frac{N}{C}$",
+      "$5,0 \\times 10^{3} \\frac{N}{C}$",
+      "$8,0 \\times 10^{-3} \\frac{N}{C}$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -18835,7 +18835,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFF-RJ - problema 661",
-    "text": "A figura representa duas placas metálicas paralelas de largura L = 1,0 x 10-2 m entre as\nquais é criado um campo elétrico uniforme, vertical,\nperpendicular às placas, dirigido para baixo e de\nmódulo E = 1,0 x 104 V/m.\nUm elétron incide no ponto O, com velocidade horizontal v = 1,0 x 107 m/s, percorrendo a região entre\nas placas. Após emergir desta região, o elétron atingirá uma tela vertical situada à distância de 0,40 m\ndas placas. (Dados: massa do elétron = 9,1 x 10-31 kg;\ncarga do elétron = 1,6 x 10-19",
+    "text": "A figura representa duas placas metálicas paralelas de largura L = $1,0 \\times 10^{-2}$ m entre as\nquais é criado um campo elétrico uniforme, vertical,\nperpendicular às placas, dirigido para baixo e de\nmódulo E = $1,0 \\times 10^{4}$ V/m.\nUm elétron incide no ponto O, com velocidade horizontal v = $1,0 \\times 10^{7}$ m/s, percorrendo a região entre\nas placas. Após emergir desta região, o elétron atingirá uma tela vertical situada à distância de 0,40 m\ndas placas. (Dados: massa do elétron = $9,1 \\times 10^{-31}$ kg;\ncarga do elétron = $1,6 \\times 10^{-19}$",
     "options": [
       "o módulo da força elétrica que atua no elétron entre as placas, representando, na figura a seguir, sua direção e sentido",
       "Tela L 0,40 m V O Considerando desprezíveis o campo elétrico na região externa às placas e a ação gravitacional, calcule:"
@@ -18862,7 +18862,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFOP-MG - problema 662",
-    "text": "Um próton penetra com energia\ncinética K = 2,4 x 10-16 J numa região extensa de\num campo elétrico uniforme, cuja intensidade é\nE = 3,0 x 104 N/C. A trajetória descrita é retilínea,\ncom a partícula invertendo o sentido do movimento\napós percorrer uma distância d. Sabendo-se que a\nmassa do próton é m = 1,67 x 10-27 kg e que sua\ncarga é q = 1,6 x 10-19 C, determine:",
+    "text": "Um próton penetra com energia\ncinética K = $2,4 \\times 10^{-16}$ J numa região extensa de\num campo elétrico uniforme, cuja intensidade é\nE = $3,0 \\times 10^{4}$ N/C. A trajetória descrita é retilínea,\ncom a partícula invertendo o sentido do movimento\napós percorrer uma distância d. Sabendo-se que a\nmassa do próton é m = $1,67 \\times 10^{-27}$ kg e que sua\ncarga é q = $1,6 \\times 10^{-19}$ C, determine:",
     "options": [
       "o valor de d",
       "o tempo gasto para percorrer a distância d"
@@ -18919,7 +18919,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFBA - problema 664",
-    "text": "A figura representa uma placa condutora\nA, eletricamente carregada, que gera um campo elétrico uniforme E, de módulo igual a 7 x 104 N/C. A\nbolinha B, de 10 g de massa e carga negativa igual a\n-1 muC, é lançada verticalmente para cima, com velocidade de módulo igual a 6 m/s. Considerando que\no módulo da aceleração da gravidade local vale\n10 m/s2, que não há colisão entre a bolinha e a placa e desprezando a resistência do ar, determine o tempo, em segunA\ndos, necessário para a g E\nbolinha retornar ao v\nponto de lançamento. B",
+    "text": "A figura representa uma placa condutora\nA, eletricamente carregada, que gera um campo elétrico uniforme E, de módulo igual a $7 \\times 10^{4}$ N/C. A\nbolinha B, de 10 g de massa e carga negativa igual a\n-1 muC, é lançada verticalmente para cima, com velocidade de módulo igual a 6 m/s. Considerando que\no módulo da aceleração da gravidade local vale\n10 m/s2, que não há colisão entre a bolinha e a placa e desprezando a resistência do ar, determine o tempo, em segunA\ndos, necessário para a g E\nbolinha retornar ao v\nponto de lançamento. B",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -18971,7 +18971,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFAL - problema 666",
-    "text": "Duas cargas elétricas puntiformes de\n1,0 x 10-7 C e 2,0 x 10-8 C estão a uma distância de\n10 cm uma da outra. Aumentando-se a distância\nentre elas de Deltad, a energia potencial elétrica do sistema diminui 1,35 x 10-4 J. Sendo a constante\neletrostática igual a 9,0 x 109 N x m2/C2, determine o\nvalor de Deltad, em centímetros.",
+    "text": "Duas cargas elétricas puntiformes de\n$1,0 \\times 10^{-7}$ C e $2,0 \\times 10^{-8}$ C estão a uma distância de\n10 cm uma da outra. Aumentando-se a distância\nentre elas de Deltad, a energia potencial elétrica do sistema diminui $1,35 \\times 10^{-4}$ J. Sendo a constante\neletrostática igual a $9,0 \\times 10^{9}$ N x m2/C2, determine o\nvalor de Deltad, em centímetros.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -19029,11 +19029,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unip-SP - problema 668",
     "text": "Considere uma partícula eletrizada com\numa carga Q fixa em um ponto A.\nA B C\n(Q)\nd d\nSabe-se que o potencial elétrico em B vale 20 V\ne o vetor campo elétrico em C tem módulo igual\na 20 N/C. O potencial elétrico em C (V ) e o\nC\nmódulo do vetor campo elétrico em B (E ) serão\nB\ndados por:",
     "options": [
-      "V = 10 V e E = 40 N/C C B",
-      "V = 10 V e E = 80 N/C C B",
-      "V = 40 V e E = 10 N/C C B",
-      "V = 20 V e E = 20 N/C C B",
-      "V = 40 V e E = 80 N/C C B"
+      "$V = 10 V e E = 40 \\frac{N}{C} C B$",
+      "$V = 10 V e E = 80 \\frac{N}{C} C B$",
+      "$V = 40 V e E = 10 \\frac{N}{C} C B$",
+      "$V = 20 V e E = 20 \\frac{N}{C} C B$",
+      "$V = 40 V e E = 80 \\frac{N}{C} C B$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -19057,12 +19057,12 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unitau-SP - problema 669",
-    "text": "Num dado ponto P, a uma certa\ndistância de uma carga elétrica, puntiforme, o\nmódulo do campo elétrico é igual a 500 N/C e o\npotencial vale -3,0 x 103 V. Sendo a constante da\nlei de Coulomb, k = 9 x 109 N x m2/C2, a distância\n0\ndo ponto à carga e o valor da carga elétrica valem,\nrespectivamente:",
+    "text": "Num dado ponto P, a uma certa\ndistância de uma carga elétrica, puntiforme, o\nmódulo do campo elétrico é igual a 500 N/C e o\npotencial vale -$3,0 \\times 10^{3}$ V. Sendo a constante da\nlei de Coulomb, k = $9 \\times 10^{9}$ N x m2/C2, a distância\n0\ndo ponto à carga e o valor da carga elétrica valem,\nrespectivamente:",
     "options": [
-      "6,0 m e 2,0 x 10-6 C",
-      "6,0 m e 2,0 x 10-6 C",
-      "3,0 m e -2,0 x 10-6 C",
-      "3,0 m e 2,0 x 10-6 C",
+      "$6,0 m e 2,0 \\times 10^{-6} C$",
+      "$6,0 m e 2,0 \\times 10^{-6} C$",
+      "$3,0 m e -2,0 \\times 10^{-6} C$",
+      "$3,0 m e 2,0 \\times 10^{-6} C$",
       "6,0 m e zero"
     ],
     "answer": 1,
@@ -19227,11 +19227,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Uniube-MG - problema 675",
     "text": "Uma carga elétrica puntiforme\nQ = 4 muC vai de um ponto X a um ponto Y situados\nem uma região de campo elétrico onde o potencial\nV = 800 V e V = 1 200 V. O trabalho realizado\nx y\npela força elétrica em Q no percurso citado é:",
     "options": [
-      "-1,6 x 10-3 J",
-      "1,6 x 10-3 J",
-      "8,0 x 10-3 J",
-      "-8,0 x 10-3 J",
-      "9,0 x 10-3 J"
+      "$-1,6 \\times 10^{-3} J$",
+      "$1,6 \\times 10^{-3} J$",
+      "$8,0 \\times 10^{-3} J$",
+      "$-8,0 \\times 10^{-3} J$",
+      "$9,0 \\times 10^{-3} J$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -19255,10 +19255,10 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "FURRN - problema 676",
-    "text": "Entre dois pontos do espaço existe uma\ndiferença de potencial de 100 volts.\nUma carga elétrica de 5,0 x 10-4 C que se desloca\nentre esses pontos sofre uma variação de energia\ncinética, em joules, de módulo:",
+    "text": "Entre dois pontos do espaço existe uma\ndiferença de potencial de 100 volts.\nUma carga elétrica de $5,0 \\times 10^{-4}$ C que se desloca\nentre esses pontos sofre uma variação de energia\ncinética, em joules, de módulo:",
     "options": [
-      "5,0 x 10-2",
-      "2,0 x 10-4",
+      "$5,0 \\times 10^{-2}$",
+      "$2,0 \\times 10^{-4}$",
       "5,0",
       "20",
       "500"
@@ -19285,7 +19285,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFPI - problema 677",
-    "text": "Uma partícula, com carga elétrica\nq = 2 x 1029 C, é liberada do repouso numa região\nonde existe um campo elétrico externo. Após se afastar alguns centímetros da posição inicial, a partícula já\nadquiriu uma energia cinética, dada por K = 4 x 10-6 J.\nSobre a diferença de potencial (DeltaV = V - V ), entre\n1 2\nessas duas posições, podemos afirmar:",
+    "text": "Uma partícula, com carga elétrica\nq = $2 \\times 10^{29}$ C, é liberada do repouso numa região\nonde existe um campo elétrico externo. Após se afastar alguns centímetros da posição inicial, a partícula já\nadquiriu uma energia cinética, dada por K = $4 \\times 10^{-6}$ J.\nSobre a diferença de potencial (DeltaV = V - V ), entre\n1 2\nessas duas posições, podemos afirmar:",
     "options": [
       "DeltaV = -2 KV",
       "DeltaV = -4 KV",
@@ -19315,13 +19315,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "MACK-SP - problema 678",
-    "text": "Uma partícula beta (q = -1,6 x 10-19 C;\nm = 9,1 x 10-31 kg), inicialmente em repouso, passa a\nse movimentar devido à ação exclusiva de um campo\nelétrico uniforme de intensidade E = 2,0 x 104 V/m.\nApós um deslocamento de 1,0 mm, o vetor quantidade de movimento dessa partícula tem módulo\naproximadamente igual a:",
+    "text": "Uma partícula beta (q = -$1,6 \\times 10^{-19}$ C;\nm = $9,1 \\times 10^{-31}$ kg), inicialmente em repouso, passa a\nse movimentar devido à ação exclusiva de um campo\nelétrico uniforme de intensidade E = $2,0 \\times 10^{4}$ V/m.\nApós um deslocamento de 1,0 mm, o vetor quantidade de movimento dessa partícula tem módulo\naproximadamente igual a:",
     "options": [
-      "1,0 x 106 N x s",
-      "1,7 x 106 N x s",
-      "2,4 x 10-24 N x s",
-      "1,2 x 10-25 N x s",
-      "2,4 x 10-25 N x s"
+      "$1,0 \\times 10^{6} N x s$",
+      "$1,7 \\times 10^{6} N x s$",
+      "$2,4 \\times 10^{-24} N x s$",
+      "$1,2 \\times 10^{-25} N x s$",
+      "$2,4 \\times 10^{-25} N x s$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -19345,11 +19345,11 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFJF-MG - problema 679",
-    "text": "Em uma região de campo elétrico\nuniforme de intensidade E = 20 000 V/m, uma carga q = 4 x 10-8 C é levada de um ponto A, onde\nV = 200 V, para um ponto B, onde V = 80 V. O\nA B\ntrabalho realizado pela força elétrica, no deslocamento da carga entre A e B e a distância entre os\npontos A e B são, respectivamente, iguais a:",
+    "text": "Em uma região de campo elétrico\nuniforme de intensidade E = 20 000 V/m, uma carga q = $4 \\times 10^{-8}$ C é levada de um ponto A, onde\nV = 200 V, para um ponto B, onde V = 80 V. O\nA B\ntrabalho realizado pela força elétrica, no deslocamento da carga entre A e B e a distância entre os\npontos A e B são, respectivamente, iguais a:",
     "options": [
-      "4,8 x 10-6 N e 6 x 10-3 m",
-      "4,8 x 10-6 J e 6 x 10-3 m",
-      "2,4 x 10-5 J e 8 x 10-3 m"
+      "$4,8 \\times 10^{-6} N e 6 \\times 10^{-3} m$",
+      "$4,8 \\times 10^{-6} J e 6 \\times 10^{-3} m$",
+      "$2,4 \\times 10^{-5} J e 8 \\times 10^{-3} m$"
     ],
     "answer": null,
     "answerLabel": null,
@@ -19373,13 +19373,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UNI-RIO/Ence - problema 680",
-    "text": "Uma superfície plana e infinita,\npositivamente carregada, origina um campo elétrico de módulo 6,0 x 107 N/C.\n+\n+ C E\n+\n+\n+ E\n+ A B\n+\n+\nE\n+\nConsidere que os pontos B e C da figura são\neqüidistantes da superfície carregada e, além disso,\nconsidere também que a distância entre os pontos A\ne B é de 3,0 m, e entre os pontos B e C é de 4,0 m.\nCom isso, os valores encontrados para a diferença de\npotencial elétrico entre os pontos A, B e C, ou seja:\nDeltaV , DeltaV e DeltaV são, respectivamente, iguais a:\nAB BC AC",
+    "text": "Uma superfície plana e infinita,\npositivamente carregada, origina um campo elétrico de módulo $6,0 \\times 10^{7}$ N/C.\n+\n+ C E\n+\n+\n+ E\n+ A B\n+\n+\nE\n+\nConsidere que os pontos B e C da figura são\neqüidistantes da superfície carregada e, além disso,\nconsidere também que a distância entre os pontos A\ne B é de 3,0 m, e entre os pontos B e C é de 4,0 m.\nCom isso, os valores encontrados para a diferença de\npotencial elétrico entre os pontos A, B e C, ou seja:\nDeltaV , DeltaV e DeltaV são, respectivamente, iguais a:\nAB BC AC",
     "options": [
-      "zero; 3,0 x 108 V; 1,8 x 108 V",
-      "1,8 x 108 V; zero; 3,0 x 108 V",
-      "1,8 x 108 V; 1,8 x 108 V; 3,0 x 108 V",
-      "1,8 x 108 V; 3,0 x 108 V; zero",
-      "1,8 x 108 V; zero; 1,8 x 108 V B"
+      "zero; $3,0 \\times 10^{8}$ V; $1,8 \\times 10^{8}$ V",
+      "$1,8 \\times 10^{8}$ V; zero; $3,0 \\times 10^{8}$ V",
+      "$1,8 \\times 10^{8} V; 1,8 \\times 10^{8} V; 3,0 \\times 10^{8} V$",
+      "$1,8 \\times 10^{8}$ V; $3,0 \\times 10^{8}$ V; zero",
+      "$1,8 \\times 10^{8}$ V; zero; $1,8 \\times 10^{8}$ V B"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -19459,7 +19459,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Esam-RN - problema 683",
-    "text": "A figura mostra linhas de força de um\ncampo elétrico uniforme, de 2 x 103 V/m de intensidade, separadas 3 cm uma de outra, e duas superfícies eqüipotenciais desse campo, distantes 4 cm.\nB\nA 3 cm E\n4 cm\nO trabalho realizado pela força do campo para deslocar uma carga elétrica positiva de 6 x 10-6 C de A\naté B, em 10-4 joules, será:",
+    "text": "A figura mostra linhas de força de um\ncampo elétrico uniforme, de $2 \\times 10^{3}$ V/m de intensidade, separadas 3 cm uma de outra, e duas superfícies eqüipotenciais desse campo, distantes 4 cm.\nB\nA 3 cm E\n4 cm\nO trabalho realizado pela força do campo para deslocar uma carga elétrica positiva de $6 \\times 10^{-6}$ C de A\naté B, em 10-4 joules, será:",
     "options": [
       "3,6",
       "4,8",
@@ -19545,7 +19545,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "PUC-SP - problema 686",
-    "text": "Uma partícula emitida por um núcleo\nradioativo incide na direção do eixo central de um\ncampo elétrico uniforme de intensidade 5 x 103 N/C,\nde direção e sentido indicados na figura, gerado por\nduas placas uniformemente carregadas e distanciadas de 2 cm.\nE\nAssinale a alternativa que representa uma possível\nsituação quanto à:\nI. natureza da carga elétrica da partícula;\nII. trajetória descrita pela partícula no interior do\ncampo elétrico e\nIII. ddp entre o ponto de incidência sobre o campo\nelétrico e o ponto de colisão numa das placas.",
+    "text": "Uma partícula emitida por um núcleo\nradioativo incide na direção do eixo central de um\ncampo elétrico uniforme de intensidade $5 \\times 10^{3}$ N/C,\nde direção e sentido indicados na figura, gerado por\nduas placas uniformemente carregadas e distanciadas de 2 cm.\nE\nAssinale a alternativa que representa uma possível\nsituação quanto à:\nI. natureza da carga elétrica da partícula;\nII. trajetória descrita pela partícula no interior do\ncampo elétrico e\nIII. ddp entre o ponto de incidência sobre o campo\nelétrico e o ponto de colisão numa das placas.",
     "options": [
       "← V 0 ← O I. carga elétrica II. trajetória III. ddp negativa = 50 V positiva 300 V negativa = -300 V negativa -50 V positiva = -50 V = ="
     ],
@@ -19734,7 +19734,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFSC - problema 693",
-    "text": "Assinale a(s) proposição(ões) corretas(s):\n(01) O campo elétrico, no interior de um condutor\neletrizado em equilíbrio eletrostático, é nulo.\n(02) O campo elétrico, no interior de um condutor eletrizado, é sempre diferente de zero, fazendo com que o\nexcesso de carga se localize na superfície do condutor.\n(04) Uma pessoa dentro de um carro está protegida\nde raios e descargas elétricas porque uma estrutura\nmetálica blinda o seu interior contra efeitos elétricos externos.\n(08) Numa região pontiaguda de um condutor, há\numa concentração de cargas elétricas maior do\nque numa região plana, por isso a intensidade do\ncampo elétrico próximo às pontas do condutor é\nmuito maior do que nas proximidades de regiões\nmais planas.\n(16) Como a rigidez dielétrica do ar é 3 x 106 N/C, a\ncarga máxima que podemos transferir a uma esfera\nde 30 cm de raio é de 10 microcoulombs.\n(32) O potencial elétrico, no interior de um condutor carregado, é nulo.\n(64) Devido ao poder das pontas, a carga que podemos transferir a um corpo condutor pontiagudo é\nmenor que a carga que podemos transferir para uma\nesfera condutora que tenha o mesmo volume.",
+    "text": "Assinale a(s) proposição(ões) corretas(s):\n(01) O campo elétrico, no interior de um condutor\neletrizado em equilíbrio eletrostático, é nulo.\n(02) O campo elétrico, no interior de um condutor eletrizado, é sempre diferente de zero, fazendo com que o\nexcesso de carga se localize na superfície do condutor.\n(04) Uma pessoa dentro de um carro está protegida\nde raios e descargas elétricas porque uma estrutura\nmetálica blinda o seu interior contra efeitos elétricos externos.\n(08) Numa região pontiaguda de um condutor, há\numa concentração de cargas elétricas maior do\nque numa região plana, por isso a intensidade do\ncampo elétrico próximo às pontas do condutor é\nmuito maior do que nas proximidades de regiões\nmais planas.\n(16) Como a rigidez dielétrica do ar é $3 \\times 10^{6}$ N/C, a\ncarga máxima que podemos transferir a uma esfera\nde 30 cm de raio é de 10 microcoulombs.\n(32) O potencial elétrico, no interior de um condutor carregado, é nulo.\n(64) Devido ao poder das pontas, a carga que podemos transferir a um corpo condutor pontiagudo é\nmenor que a carga que podemos transferir para uma\nesfera condutora que tenha o mesmo volume.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -19760,13 +19760,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UEL-PR - problema 694",
-    "text": "Um condutor esférico, de 20 cm de diâmetro, está uniformemente eletrizado com carga\nde 4,0 muC e em equilíbrio eletrostático. Em relação\na um referencial no infinito, o potencial elétrico de\num ponto P que está a 8,0 cm do centro do condutor vale, em volts:\n(Dado: constante eletrostática do meio = 9,0 x 109\nN x m2/C2)",
+    "text": "Um condutor esférico, de 20 cm de diâmetro, está uniformemente eletrizado com carga\nde 4,0 muC e em equilíbrio eletrostático. Em relação\na um referencial no infinito, o potencial elétrico de\num ponto P que está a 8,0 cm do centro do condutor vale, em volts:\n(Dado: constante eletrostática do meio = $9,0 \\times 10^{9}$\nN x m2/C2)",
     "options": [
-      "3,6 x 105",
-      "9,0 x 104",
-      "4,5 x 104",
-      "3,6 x 104",
-      "4,5 x 103"
+      "$3,6 \\times 10^{5}$",
+      "$9,0 \\times 10^{4}$",
+      "$4,5 \\times 10^{4}$",
+      "$3,6 \\times 10^{4}$",
+      "$4,5 \\times 10^{3}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -19790,7 +19790,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unicap-PE - problema 695",
-    "text": "Na figura, Q = 32 muC e Q = 18 muC\nA B\n(o meio é o vácuo)\nInformações para as proposições 0-0, 1-1 e 2-2.\n8 m\nQ C\nA\n5 m\nD 6 m\n5 m\nQ\nB\nVerifique se as afirmativas a seguir são verdadeiras\nou falsas.\n(0 0) O módulo do campo elétrico criado pela carga\nQ , no ponto C, é igual ao módulo do campo elétriA\nco criado pela carga Q no ponto C.\nB\n(1 1) O potencial elétrico, no ponto C, é 6,3 x 104 V.\n(2 2) O trabalho necessário para se deslocar uma\ncarga de prova de C para D é independente do valor\nda carga e é numericamente igual à energia potencial eletrostática do sistema.\n(3 3) A carga de um condutor, em equilíbrio\neletrostático, está concentrada em seu centro.\n(4 4) O potencial, numa região de campo elétrico\nuniforme, é constante.",
+    "text": "Na figura, Q = 32 muC e Q = 18 muC\nA B\n(o meio é o vácuo)\nInformações para as proposições 0-0, 1-1 e 2-2.\n8 m\nQ C\nA\n5 m\nD 6 m\n5 m\nQ\nB\nVerifique se as afirmativas a seguir são verdadeiras\nou falsas.\n(0 0) O módulo do campo elétrico criado pela carga\nQ , no ponto C, é igual ao módulo do campo elétriA\nco criado pela carga Q no ponto C.\nB\n(1 1) O potencial elétrico, no ponto C, é $6,3 \\times 10^{4}$ V.\n(2 2) O trabalho necessário para se deslocar uma\ncarga de prova de C para D é independente do valor\nda carga e é numericamente igual à energia potencial eletrostática do sistema.\n(3 3) A carga de um condutor, em equilíbrio\neletrostático, está concentrada em seu centro.\n(4 4) O potencial, numa região de campo elétrico\nuniforme, é constante.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -19876,13 +19876,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Unitau-SP - problema 698",
-    "text": "Uma partícula com carga +5,0 x 10-6 C\né colocada no centro de uma esfera metálica, oca,\nde raios R e R , e descarregada, como indica a figu1 2\nra. As quantidades de cargas que se acumulam nas\nsuperfícies interna e externa da esfera valem, respectivamente:",
+    "text": "Uma partícula com carga +$5,0 \\times 10^{-6}$ C\né colocada no centro de uma esfera metálica, oca,\nde raios R e R , e descarregada, como indica a figu1 2\nra. As quantidades de cargas que se acumulam nas\nsuperfícies interna e externa da esfera valem, respectivamente:",
     "options": [
       "zero e zero",
-      "+5,0 x 10-6 C e -5,0 x 10-6 C",
-      "-5,0 x 10-6 C e +5,0 x 10-6 C q R 1",
-      "zero e +5,0 x 10-6 C R 2",
-      "-5,0 x 10-6 C e zero"
+      "$+5,0 \\times 10^{-6} C e -5,0 \\times 10^{-6} C$",
+      "$-5,0 \\times 10^{-6} C e +5,0 \\times 10^{-6} C q R 1$",
+      "zero e +$5,0 \\times 10^{-6}$ C R 2",
+      "-$5,0 \\times 10^{-6}$ C e zero"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -19906,11 +19906,11 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFJF-MG - problema 699",
-    "text": "A cúpula de um gerador Van de Graaff\né constituída de uma casca esférica de raio 10 cm.\nDeixa-se o gerador ligado até que sua cúpula adquira carga de 6 x 10-8 C e fique em equilíbrio\neletrostático. Uma carga de prova de 10-9 C é colocada no centro da cúpula do gerador.\nA respeito da força eletrostática e do potencial a\nque a carga de prova fica submetida, podemos afirmar que seus módulos são, respectivamente:",
+    "text": "A cúpula de um gerador Van de Graaff\né constituída de uma casca esférica de raio 10 cm.\nDeixa-se o gerador ligado até que sua cúpula adquira carga de $6 \\times 10^{-8}$ C e fique em equilíbrio\neletrostático. Uma carga de prova de 10-9 C é colocada no centro da cúpula do gerador.\nA respeito da força eletrostática e do potencial a\nque a carga de prova fica submetida, podemos afirmar que seus módulos são, respectivamente:",
     "options": [
-      "5,4 x 10-5 N; 5,4 x 103 V",
-      "zero; 5,4 x 103 V",
-      "5,4 x 10-5 N; depende da localização do ponto",
+      "$5,4 \\times 10^{-5} N; 5,4 \\times 10^{3} V$",
+      "zero; $5,4 \\times 10^{3}$ V",
+      "$5,4 \\times 10^{-5}$ N; depende da localização do ponto",
       "zero; zero"
     ],
     "answer": null,
@@ -19962,7 +19962,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "MACK-SP - problema 702",
-    "text": "Considerando um ponto do infinito\ncomo referencial, o potencial elétrico de uma esfera\ncondutora no vácuo (k = 9 x 109 N x m2/C2) varia\n0\ncom a distância ao seu centro, segundo o gráfico.\nV (V)\nb\n60\n0 a 15 d (cm)\nA capacidade elétrica dessa esfera é 10 pF. Os valores de a e b do gráfico são, respectivamente:",
+    "text": "Considerando um ponto do infinito\ncomo referencial, o potencial elétrico de uma esfera\ncondutora no vácuo (k = $9 \\times 10^{9}$ N x m2/C2) varia\n0\ncom a distância ao seu centro, segundo o gráfico.\nV (V)\nb\n60\n0 a 15 d (cm)\nA capacidade elétrica dessa esfera é 10 pF. Os valores de a e b do gráfico são, respectivamente:",
     "options": [
       "5 e 100",
       "6 e 100",
@@ -19992,7 +19992,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFMG - problema 703",
-    "text": "Uma esfera metálica de raio R = 0,50 m\né carregada a um potencial de 300 V. A esfera ficará carregada com uma carga de (dado: k = 9 x 109",
+    "text": "Uma esfera metálica de raio R = 0,50 m\né carregada a um potencial de 300 V. A esfera ficará carregada com uma carga de (dado: k = $9 \\times 10^{9}$",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -20021,10 +20021,10 @@ export const simuladaoQuestions: Question[] = [
     "text": "Com relação à questão anterior, os campos elétricos nos pontos situados a 1,0 cm e a 10 cm\ndo centro da esfera são, respectivamente:",
     "options": [
       "zero e zero",
-      "1,0 x 105 V/m e 2,7 x 105 V/m",
-      "2,7 x 105 V/m e 2,7 x 105 V/m",
-      "zero e 2,7 x 105 V/m",
-      "5,4 x 104 V/m e 2,7 x 105 V/m"
+      "$1,0 \\times 10^{5} \\frac{V}{m} e 2,7 \\times 10^{5} \\frac{V}{m}$",
+      "$2,7 \\times 10^{5} \\frac{V}{m} e 2,7 \\times 10^{5} \\frac{V}{m}$",
+      "zero e $2,7 \\times 10^{5}$ V/m",
+      "$5,4 \\times 10^{4} \\frac{V}{m} e 2,7 \\times 10^{5} \\frac{V}{m}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -20050,10 +20050,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFMG - problema 705",
     "text": "Retome o enunciado da questão anterior.\nOs campos elétricos em dois pontos situados a 0,10 m\ne 3,0 m do centro da esfera são:",
     "options": [
-      "1,8 x 10-3 e 5,0 x 103 V/m",
-      "4,5 e 5,0 V/m",
-      "15 x 103 e 17 V/m",
-      "zero e 3,0 x 10-5 V/m",
+      "$1,8 \\times 10^{-3} e 5,0 \\times 10^{3} \\frac{V}{m}$",
+      "$4,5 e 5,0 \\frac{V}{m}$",
+      "$15 \\times 10^{3} e 17 \\frac{V}{m}$",
+      "zero e $3,0 \\times 10^{-5}$ V/m",
       "zero e 17 V/m"
     ],
     "answer": 4,
@@ -20104,7 +20104,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFOP-MG - problema 707",
-    "text": "Uma esfera metálica de raio R = 10 cm\ne carga +3 x 10-6 C é ligada por um fio condutor\na outra esfera metálica, de raio r = 5 cm e carga\n+2 x 10-6 C.\nA fio condutor\nB\nR r\nI. Ao se estabelecer a ligação surge no fio um campo\nelétrico dirigido da esfera maior para a esfera menor.\nII. Quando se faz a ligação, elétrons deslocam-se da\nesfera maior para a esfera menor.\nIII. Após estabelecido o equilíbrio eletrostático, as\nesferas estarão carregadas com cargas iguais.\nDentre as afirmativas podemos dizer que:",
+    "text": "Uma esfera metálica de raio R = 10 cm\ne carga +$3 \\times 10^{-6}$ C é ligada por um fio condutor\na outra esfera metálica, de raio r = 5 cm e carga\n+$2 \\times 10^{-6}$ C.\nA fio condutor\nB\nR r\nI. Ao se estabelecer a ligação surge no fio um campo\nelétrico dirigido da esfera maior para a esfera menor.\nII. Quando se faz a ligação, elétrons deslocam-se da\nesfera maior para a esfera menor.\nIII. Após estabelecido o equilíbrio eletrostático, as\nesferas estarão carregadas com cargas iguais.\nDentre as afirmativas podemos dizer que:",
     "options": [
       "todas são corretas",
       "são corretas apenas I e II",
@@ -20187,13 +20187,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UEPI - problema 710",
-    "text": "Um capacitor possui capacitância igual\na 4,0 x 10-6 F. Quando submetido a uma tensão\nde 200 V ele acumula uma quantidade de carga\nigual a:",
+    "text": "Um capacitor possui capacitância igual\na $4,0 \\times 10^{-6}$ F. Quando submetido a uma tensão\nde 200 V ele acumula uma quantidade de carga\nigual a:",
     "options": [
-      "4,0 x 10-4 C",
-      "5,0 x 10-4 C",
-      "6,0 x 10-4 C",
-      "7,0 x 10-4 C",
-      "8,0 x 10-4 C"
+      "$4,0 \\times 10^{-4} C$",
+      "$5,0 \\times 10^{-4} C$",
+      "$6,0 \\times 10^{-4} C$",
+      "$7,0 \\times 10^{-4} C$",
+      "$8,0 \\times 10^{-4} C$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -20247,7 +20247,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "Uneb-BA - problema 712",
-    "text": "Um capacitor isolado possui carga\nelétrica de 2 x 10-6 C e potencial elétrico de 104 V.\nSe sua carga for modificada para 4 x 10-6 C, seu\nnovo potencial, em kV, será",
+    "text": "Um capacitor isolado possui carga\nelétrica de $2 \\times 10^{-6}$ C e potencial elétrico de 104 V.\nSe sua carga for modificada para $4 \\times 10^{-6}$ C, seu\nnovo potencial, em kV, será",
     "options": [
       "5",
       "8",
@@ -20330,7 +20330,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFPB - problema 715",
-    "text": "Um capacitor está carregado com uma\ncarga de 5,4 x 10-5 C. Uma das placas do capacitor\nestá a um potencial de 90 V e a outra placa, a um\npotencial de 60 V.\nDetermine:",
+    "text": "Um capacitor está carregado com uma\ncarga de $5,4 \\times 10^{-5}$ C. Uma das placas do capacitor\nestá a um potencial de 90 V e a outra placa, a um\npotencial de 60 V.\nDetermine:",
     "options": [
       "a capacitância do capacitor",
       "a energia potencial acumulada no capacitor"
@@ -20357,7 +20357,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrostática",
     "level": "Médio",
     "title": "UFPB - problema 716",
-    "text": "Um canhão eletrônico de um tubo de\nimagem de televisor consiste, basicamente, de duas\nplacas metálicas paralelas separadas por uma distância d, e mantidas a uma diferença de potencial\nDV. Elétrons liberados, em repouso, nas proximidades de uma das placas, são acelerados pelo campo\nelétrico uniforme existente entre elas, atingindo a\nposição da outra placa com uma energia cinética K.\nSendo d = 2 cm, a carga do elétron q = -1,6 x 10-19 C\ne K = 3,2 x 10-15 J, determine:",
+    "text": "Um canhão eletrônico de um tubo de\nimagem de televisor consiste, basicamente, de duas\nplacas metálicas paralelas separadas por uma distância d, e mantidas a uma diferença de potencial\nDV. Elétrons liberados, em repouso, nas proximidades de uma das placas, são acelerados pelo campo\nelétrico uniforme existente entre elas, atingindo a\nposição da outra placa com uma energia cinética K.\nSendo d = 2 cm, a carga do elétron q = -$1,6 \\times 10^{-19}$ C\ne K = $3,2 \\times 10^{-15}$ J, determine:",
     "options": [
       "a diferença de potencial DeltaV entre as placas",
       "o módulo do campo elétrico entre as placas"
@@ -20442,11 +20442,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Aman-RJ - problema 719",
     "text": "Na figura aplica-se entre os pontos\nA e B uma ddp de 100 V.\n6 muF 3 muF\nB\n3 muF\nA\nA energia potencial elétrica armazenada na associação dos capacitores vale:",
     "options": [
-      "7,5 x 10-1 J",
-      "2,5 x 10-2 J",
-      "2,0 x 10-2 J",
-      "7,5 x 10-3 J",
-      "5,0 x 10-2 J"
+      "$7,5 \\times 10^{-1} J$",
+      "$2,5 \\times 10^{-2} J$",
+      "$2,0 \\times 10^{-2} J$",
+      "$7,5 \\times 10^{-3} J$",
+      "$5,0 \\times 10^{-2} J$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -20642,11 +20642,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unifor-CE - problema 726",
     "text": "Um fio condutor, de secção constante, é percorrido por uma corrente elétrica constante de 4,0 A O número de elétrons que passa por\numa secção reta desse fio, em um minuto, é:",
     "options": [
-      "1,5 x 1021",
-      "4,0 x 1020",
-      "2,5 x 1019 (Dado: carga elementar = 1,6 x 10-19C)",
-      "1,5 x 1018",
-      "4,0 x 1017"
+      "$1,5 \\times 10^{21}$",
+      "$4,0 \\times 10^{20}$",
+      "$2,5 \\times 10^{19}$ (Dado: carga elementar = $1,6 \\times 10^{-19}$C)",
+      "$1,5 \\times 10^{18}$",
+      "$4,0 \\times 10^{17}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -20700,7 +20700,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "IME-RJ - problema 728",
-    "text": "A intensidade da corrente elétrica em\num condutor metálico varia, com o tempo, de acordo com o gráfico a seguir.\ni (mA)\n64\n0 2 4 6 8 t (min)\nSendo o módulo da carga elementar e = 1,6 x\n10-19 C, determine:",
+    "text": "A intensidade da corrente elétrica em\num condutor metálico varia, com o tempo, de acordo com o gráfico a seguir.\ni (mA)\n64\n0 2 4 6 8 t (min)\nSendo o módulo da carga elementar e = $1,6 \\times 10^{-19}$ C, determine:",
     "options": [
       "a carga elétrica que atravessa uma secção do condutor em 8 s",
       "o número de elétrons que atravessa uma secção do condutor durante esse mesmo tempo",
@@ -20728,7 +20728,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFGO - problema 729",
-    "text": "O transporte ativo de Na+ e K+ através\nda membrana celular é realizado por uma proteína\ncomplexa, existente na membrana, denominada\n“sódio-potássio-adenosina-trifosfatase” ou, simplesmente, bomba de sódio.\nCada bomba de sódio dos neurônios do cérebro\nhumano pode transportar, por segundo, até 200 Na+\npara fora da célula e, 130 K+ para dentro da célula.\nDado: carga elementar do elétron = 1,6 x 10-19 C.",
+    "text": "O transporte ativo de Na+ e K+ através\nda membrana celular é realizado por uma proteína\ncomplexa, existente na membrana, denominada\n“sódio-potássio-adenosina-trifosfatase” ou, simplesmente, bomba de sódio.\nCada bomba de sódio dos neurônios do cérebro\nhumano pode transportar, por segundo, até 200 Na+\npara fora da célula e, 130 K+ para dentro da célula.\nDado: carga elementar do elétron = $1,6 \\times 10^{-19}$ C.",
     "options": [
       "Sabendo-se que um pequeno neurônio possui cerca de um milhão de bombas de sódio, calcule a carga líquida que atravessa a membrana desse neurônio",
       "Calcule também a corrente elétrica média através da membrana de um neurônio"
@@ -20782,13 +20782,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFAL - problema 731",
-    "text": "A corrente elétrica no filamento de uma\nlâmpada é 200 mA. Considerando a carga elementar igual a 1,6 x 10-19 C, pode-se concluir que, em\num minuto, passam pelo filamento da lâmpada:",
+    "text": "A corrente elétrica no filamento de uma\nlâmpada é 200 mA. Considerando a carga elementar igual a $1,6 \\times 10^{-19}$ C, pode-se concluir que, em\num minuto, passam pelo filamento da lâmpada:",
     "options": [
-      "1,3 x 1019 prótons",
-      "1,3 x 1019 elétrons",
-      "7,5 x 1019 prótons",
-      "7,5 x 1019 elétrons",
-      "1,3 x 1020 elétrons"
+      "$1,3 \\times 10^{19}$ prótons",
+      "$1,3 \\times 10^{19}$ elétrons",
+      "$7,5 \\times 10^{19}$ prótons",
+      "$7,5 \\times 10^{19}$ elétrons",
+      "$1,3 \\times 10^{20}$ elétrons"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -20816,9 +20816,9 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "2,0",
       "5,0",
-      "2,0 x 10",
-      "2,0 x 103",
-      "5,0 x 103"
+      "$2,0 x 10$",
+      "$2,0 \\times 10^{3}$",
+      "$5,0 \\times 10^{3}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -20986,7 +20986,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Unitau-SP - problema 738",
-    "text": "Dois condutores metálicos (1) e (2),\nde materiais diferentes mas com as mesmas dimensões geométricas, apresentam o comportamento\nilustrado na figura, quando sujeitos a tensões crescentes.\nV (volts)\n(2)\n8,0\n(1)\n2,0\n0 0,2 0,4 i (ampére)\nohm ohm\nSendo e as suas resistividades respectivas, a re1 2\nρ\nlação 1 é igual a:\nρ\n2\n1 1 2",
+    "text": "Dois condutores metálicos (1) e (2),\nde materiais diferentes mas com as mesmas dimensões geométricas, apresentam o comportamento\nilustrado na figura, quando sujeitos a tensões crescentes.\nV (volts)\n(2)\n8,0\n(1)\n2,0\n0 0,2 0,4 i (ampére)\nohm ohm\nSendo e as suas resistividades respectivas, a re1 2\n$\\rho$\nlação 1 é igual a:\n$\\rho$\n2\n1 1 2",
     "options": [
       "1",
       "2",
@@ -21204,10 +21204,10 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFF-RJ - problema 746",
-    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da ordem de 2,5 x 107 V entre dois pontos da atmosfera.\nNessas circunstâncias, estima-se que a intensidade\nda corrente seja 2,0 x 105 A e que o intervalo de\ntempo em que ocorre a descarga seja 1,0 x 10-3 s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g ºC)",
+    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da ordem de $2,5 \\times 10^{7}$ V entre dois pontos da atmosfera.\nNessas circunstâncias, estima-se que a intensidade\nda corrente seja $2,0 \\times 10^{5}$ A e que o intervalo de\ntempo em que ocorre a descarga seja $1,0 \\times 10^{-3}$ s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g ºC)",
     "options": [
       "Calcule, em kWh, a energia total liberada durante a produção do raio",
-      "Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é 3,5 x 102 kWh",
+      "Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é $3,5 \\times 10^{2}$ kWh",
       "Suponha que 30% da energia do raio seja utilizada para se elevar, em 10 ºC, a temperatura da água contida em um reservatório que abastece as n casas. Na hipótese de não haver perda de energia para o meio exterior e de a capacidade térmica do reservatório ser desprezível, calcule a massa de água nesse reservatório"
     ],
     "answer": null,
@@ -21564,7 +21564,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFF-RJ - problema 759",
-    "text": "A figura ilustra a secção reta de um\nrecipiente isolante térmico cilíndrico cujo volume é\nregulado por um pistão que pode deslizar sem atrito. O pistão está preso à mola de constante elástica\nk = 1,0 x 104 N/m, que se encontra relaxada quando o pistão está encostado no fundo do recipiente.\nCerta quantidade de um gás ideal é colocada no\nrecipiente e, em equilíbrio térmico à temperatura\nT = 27 oC, a mola comprime-se de Deltax = 0,50 m.\n(Dado: constante universal dos gases (R) =\n8,31 J/mol x K)\n∆x\nR\npistão\n6,0 V",
+    "text": "A figura ilustra a secção reta de um\nrecipiente isolante térmico cilíndrico cujo volume é\nregulado por um pistão que pode deslizar sem atrito. O pistão está preso à mola de constante elástica\nk = $1,0 \\times 10^{4}$ N/m, que se encontra relaxada quando o pistão está encostado no fundo do recipiente.\nCerta quantidade de um gás ideal é colocada no\nrecipiente e, em equilíbrio térmico à temperatura\nT = 27 oC, a mola comprime-se de Deltax = 0,50 m.\n(Dado: constante universal dos gases (R) =\n8,31 J/mol x K)\n∆x\nR\npistão\n6,0 V",
     "options": [
       "Calcule o número de mols do gás no recipiente",
       "O gás é aquecido, durante 10 minutos, por meio de um resistor, com R = 20 Ω, ligado a uma fonte de tensão de 6,0 V. Calcule a quantidade de calor fornecida ao gás. Durante o aquecimento, o gás se expande quase estaticamente e, ao final, no equilíbrio térmico, o pistão encontra-se em uma nova posição, onde a mola está comprimida de Deltax = 0,55 m"
@@ -21618,7 +21618,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Unitau-SP - problema 761",
-    "text": "Um motor fornece uma potência\nmecânica de 8,50 x 102 W com eficiência de 85%\nquando atravessado por uma corrente elétrica de",
+    "text": "Um motor fornece uma potência\nmecânica de $8,50 \\times 10^{2}$ W com eficiência de 85%\nquando atravessado por uma corrente elétrica de",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -21750,10 +21750,10 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFF-RJ - problema 766",
-    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da\nordem de 2,5 x 107 V entre dois pontos da atmosfera. Nessas circunstâncias, estima-se que a\nintensidade da corrente seja 2,0 x 105 A e que o\nintervalo de tempo em que ocorre a descarga seja\n1,0 x 10-3 s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g oC)",
+    "text": "Raios são descargas elétricas produzidas quando há uma diferença de potencial da\nordem de $2,5 \\times 10^{7}$ V entre dois pontos da atmosfera. Nessas circunstâncias, estima-se que a\nintensidade da corrente seja $2,0 \\times 10^{5}$ A e que o\nintervalo de tempo em que ocorre a descarga seja\n$1,0 \\times 10^{-3}$ s.\nConsidere que na produção de um raio, conforme\nas condições acima, a energia liberada no processo\npossa ser armazenada.\n(Dados: 1,0 cal = 4,2 J; calor específico da água =\n1,0 cal/g oC)",
     "options": [
       "Calcule, em kWh, a energia total liberada durante a produção do raio",
-      "Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é 3,5 x 102 kWh",
+      "Determine o número n de casas que podem ser abastecidas durante um mês com a energia do raio, sabendo que o consumo mensal de energia elétrica, em cada casa, é $3,5 \\times 10^{2}$ kWh",
       "Suponha que 30% da energia do raio seja utilizada para se elevar, em 10 oC, a temperatura da água contida em um reservatório que abastece as n casas. Na hipótese de não haver perda de energia para o meio exterior e de a capacidade térmica do reservatório ser desprezível, calcule a massa de água nesse reservatório"
     ],
     "answer": null,
@@ -22606,7 +22606,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UMC-SP - problema 797",
-    "text": "Na figura 1 aparece um gerador de\nforça eletromotriz ε e resistência interna r.\nB ε r i A\nV Figura 1\nAB\nV (V)\nAB",
+    "text": "Na figura 1 aparece um gerador de\nforça eletromotriz $\\varepsilon$ e resistência interna r.\nB $\\varepsilon$ r i A\nV Figura 1\nAB\nV (V)\nAB",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -22632,7 +22632,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Problema 798 de Eletrodinâmica",
-    "text": "A figura repre- P (w)\nsenta a curva de po25\ntência útil de um gerador de fem (ε) e resistência interna (r).\nCalcular os valores de\nE e r. 0 5 10 i (A)",
+    "text": "A figura repre- P (w)\nsenta a curva de po25\ntência útil de um gerador de fem ($\\varepsilon$) e resistência interna (r).\nCalcular os valores de\nE e r. 0 5 10 i (A)",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -22797,7 +22797,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFPE - problema 804",
-    "text": "Uma bateria elétrica real equivale a uma\nfonte ideal com força eletromotriz ε em série com\numa resistência R, como mostra a figura. Quando\nos terminais A e B são ligados em curto-circuito a\ncorrente é de 10 A. Quando se coloca entre os pontos A e B uma resistência de 1,8 Ω a corrente é de",
+    "text": "Uma bateria elétrica real equivale a uma\nfonte ideal com força eletromotriz $\\varepsilon$ em série com\numa resistência R, como mostra a figura. Quando\nos terminais A e B são ligados em curto-circuito a\ncorrente é de 10 A. Quando se coloca entre os pontos A e B uma resistência de 1,8 Ω a corrente é de",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -22905,7 +22905,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFU-MG - problema 808",
-    "text": "Uma bateria de fem ε = 30 V e resistência interna r = 1 Ω está ligada, como mostra a figura,\na um fio de resistividade r = 20 x 10-5 Ω x m, comprimento 3 m e área de secção transversal S =\n2 x 10-4 m2. O amperímetro A tem resistência R = 3 Ω.\n2 m 1 m\nB C\nfio\ncursor\nA\nR\nε r\nAs seguintes afirmações são feitas:\nI. Com o cursor na posição indicada, a leitura no\namperímetro é de 5 A.\nII. Deslocando-se o cursor na direção do ponto B, a\nleitura no amperímetro diminui.\nIII. Na posição indicada do cursor, a potência dissipada no fio é de 50 W.\nAssinale a alternativa correta.",
+    "text": "Uma bateria de fem $\\varepsilon$ = 30 V e resistência interna r = 1 Ω está ligada, como mostra a figura,\na um fio de resistividade r = $20 \\times 10^{-5}$ Ω x m, comprimento 3 m e área de secção transversal S =\n$2 \\times 10^{-4}$ m2. O amperímetro A tem resistência R = 3 Ω.\n2 m 1 m\nB C\nfio\ncursor\nA\nR\n$\\varepsilon$ r\nAs seguintes afirmações são feitas:\nI. Com o cursor na posição indicada, a leitura no\namperímetro é de 5 A.\nII. Deslocando-se o cursor na direção do ponto B, a\nleitura no amperímetro diminui.\nIII. Na posição indicada do cursor, a potência dissipada no fio é de 50 W.\nAssinale a alternativa correta.",
     "options": [
       "I e III",
       "apenas I",
@@ -22986,7 +22986,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Problema 811 de Eletrodinâmica",
-    "text": "O circuito representado na figura é composto\npor um gerador de 1,0 x 103 V, um amperímetro e\num recipiente, com a forma de paralelepípedo, contendo um gás. As faces opostas, A e B, do recipiente têm dimensões 10 cm x 10 cm e são separadas\npor 1,00 m. Essas faces são metálicas, enquanto que\nas demais são feitas de material isolante.\nRaios-X\nface A face B\n+\n1000 V\nAmperímetro\nQuando o recipiente é exposto a um feixe de raiosX, o gás é ionizado e mede-se uma corrente de\n1,0 x 10-6 A através do circuito.",
+    "text": "O circuito representado na figura é composto\npor um gerador de $1,0 \\times 10^{3}$ V, um amperímetro e\num recipiente, com a forma de paralelepípedo, contendo um gás. As faces opostas, A e B, do recipiente têm dimensões 10 cm x 10 cm e são separadas\npor 1,00 m. Essas faces são metálicas, enquanto que\nas demais são feitas de material isolante.\nRaios-X\nface A face B\n+\n1000 V\nAmperímetro\nQuando o recipiente é exposto a um feixe de raiosX, o gás é ionizado e mede-se uma corrente de\n$1,0 \\times 10^{-6}$ A através do circuito.",
     "options": [
       "Qual o sentido do movimento dos íons positivos no recipiente?",
       "Qual a resistividade do gás?"
@@ -23068,7 +23068,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 814",
-    "text": "No cir- V\ncuito da figura, a fonte\nR\né uma bateria de fem\nε = 12 V, o resistor tem\nresistência R = 1 000 Ω,\nε A\nV representa um voltímetro e A um amperímetro.\nDetermine a leitura desses medidores:",
+    "text": "No cir- V\ncuito da figura, a fonte\nR\né uma bateria de fem\n$\\varepsilon$ = 12 V, o resistor tem\nresistência R = 1 000 Ω,\n$\\varepsilon$ A\nV representa um voltímetro e A um amperímetro.\nDetermine a leitura desses medidores:",
     "options": [
       "em condições ideais, ou seja, supondo que os fios e o amperímetro não tenham resistência elétrica e a resistência elétrica do voltímetro seja infinita",
       "em condições reais, em que a s resistências elétricas da bateria, do amperímetro e do voltímetro são r = 1,0 Ω, R = 50 Ω e R = 10 000 Ω, respectivaA V mente, desprezando apenas a resistência dos fios de ligação. (Não é necessário, nos seus cálculos, utilizar mais de três algarismos significativos"
@@ -23147,7 +23147,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UMC-SP - problema 817",
-    "text": "O diagrama representa, esquematicamente, o circuito de uma lanterna: três pilhas idênticas ligadas em série, uma lâmpada e uma chave\ninterruptora.\nB r r r A\nε ε ε\nL\nCh\nCom a chave Ch aberta, a diferença de potencial\nentre os pontos A e B é 4,5 V. Quando se fecha a\nchave Ch, a lâmpada, de resistência R = 10 Ω, acenL\nde-se e a diferença de potencial entre A e B cai para\n4,0 V. Resolva.",
+    "text": "O diagrama representa, esquematicamente, o circuito de uma lanterna: três pilhas idênticas ligadas em série, uma lâmpada e uma chave\ninterruptora.\nB r r r A\n$\\varepsilon$ $\\varepsilon$ $\\varepsilon$\nL\nCh\nCom a chave Ch aberta, a diferença de potencial\nentre os pontos A e B é 4,5 V. Quando se fecha a\nchave Ch, a lâmpada, de resistência R = 10 Ω, acenL\nde-se e a diferença de potencial entre A e B cai para\n4,0 V. Resolva.",
     "options": [
       "Qual é a força eletromotriz de cada pilha?",
       "Qual é a corrente que se estabelece no circuito quando se fecha Ch?",
@@ -23176,7 +23176,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 818",
-    "text": "O poraquê (Electrophorus\nelectricus) é um peixe provido de células elétricas\n(eletrocitos) dispostas em série, enfileiradas em sua\ncauda. Cada célula tem uma fem ε = 60 mV\n(0,060 V). Num espécime típico, esse conjunto de\ncélulas é capaz de gerar tensões de até 480 V, com\ndescargas que produzem correntes elétricas de intensidade máxima de até 1,0 A.",
+    "text": "O poraquê (Electrophorus\nelectricus) é um peixe provido de células elétricas\n(eletrocitos) dispostas em série, enfileiradas em sua\ncauda. Cada célula tem uma fem $\\varepsilon$ = 60 mV\n(0,060 V). Num espécime típico, esse conjunto de\ncélulas é capaz de gerar tensões de até 480 V, com\ndescargas que produzem correntes elétricas de intensidade máxima de até 1,0 A.",
     "options": [
       "Faça um esquema representando a associação dessas células elétricas na cauda do poraquê. Indique, nesse esquema, o número n de células elétricas que um poraquê pode ter. Justifique a sua avaliação",
       "Qual a potência elétrica máxima que o poraquê é capaz de gerar?"
@@ -23551,7 +23551,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFSC - problema 831",
-    "text": "No circuito representado, temos duas\nbaterias de forças eletromotrizes ε = 9,0 V e\n1\nε = 3,0 V, cujas resistências internas valem r =\n2 1\nr = 1,0 Ω. São conhecidos, também, os valores das\n2\nresistências R = R = 4,0 Ω e R = 2,0 Ω. V , V\n1 2 3 1 2\ne V são voltímetros e A é um amperímetro, todos\n3\nideais.\nV\n1\nε1\nr\n1\n- +\nV R R R\n3 1 2 3\n- + r",
+    "text": "No circuito representado, temos duas\nbaterias de forças eletromotrizes $\\varepsilon$ = 9,0 V e\n1\n$\\varepsilon$ = 3,0 V, cujas resistências internas valem r =\n2 1\nr = 1,0 Ω. São conhecidos, também, os valores das\n2\nresistências R = R = 4,0 Ω e R = 2,0 Ω. V , V\n1 2 3 1 2\ne V são voltímetros e A é um amperímetro, todos\n3\nideais.\nV\n1\nε1\nr\n1\n- +\nV R R R\n3 1 2 3\n- + r",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -23741,7 +23741,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UFMG - problema 838",
-    "text": "Na figura, vê-se um circuito formado\npor dois resistores, R e R , de 5,0 Ω cada um, um\n1 2\ncapacitor de 1,0 x 10-5 F e uma bateria de 12 V; um\namperímetro está ligado em série com o capacitor.\nNesta situação, o capacitor está totalmente\ncarrregado.\nbateria R capacitor",
+    "text": "Na figura, vê-se um circuito formado\npor dois resistores, R e R , de 5,0 Ω cada um, um\n1 2\ncapacitor de $1,0 \\times 10^{-5}$ F e uma bateria de 12 V; um\namperímetro está ligado em série com o capacitor.\nNesta situação, o capacitor está totalmente\ncarrregado.\nbateria R capacitor",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -23845,7 +23845,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "ITA-SP - problema 842",
-    "text": "No circuito mostrado na figura, a força\neletromotriz da bateria é E = 10 V e a sua resistência interna é r = 1,0 Ω.\na\nA\nε\nR C\nr\nb\nSabendo que R = 4,0 Ω e C = 2,0 muF, e que o\ncapacitor já se encontra totalmente carregado, considere as seguintes afirmações:\nI. A indicação no amperímetro é de 0 A.\nII. A carga armazenada no capacitor é 16 muC.\nIII. A tensão entre os pontos a e b é 2,0 V.\nIV. A corrente na resistência R é 2,5 A.\nDas afirmativas mencionadas, é(são) correta(s) :",
+    "text": "No circuito mostrado na figura, a força\neletromotriz da bateria é E = 10 V e a sua resistência interna é r = 1,0 Ω.\na\nA\n$\\varepsilon$\nR C\nr\nb\nSabendo que R = 4,0 Ω e C = 2,0 muF, e que o\ncapacitor já se encontra totalmente carregado, considere as seguintes afirmações:\nI. A indicação no amperímetro é de 0 A.\nII. A carga armazenada no capacitor é 16 muC.\nIII. A tensão entre os pontos a e b é 2,0 V.\nIV. A corrente na resistência R é 2,5 A.\nDas afirmativas mencionadas, é(são) correta(s) :",
     "options": [
       "apenas I",
       "I e II",
@@ -23874,7 +23874,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UEPG-PR - problema 843",
-    "text": "O circuito abaixo foi montado num\nlaboratório, sobre uma placa própria para conexões.\nA fonte de tensão tem resistência interna desprezível e o valor de e é 16 V. O capacitor (C = 3 muF)\nencontra-se carregado com 36 muC.\nε\nC\nR R\n1 2\nO valor da resistência R , para que o circuito seja\n1\natravessado por uma corrente de 2 A, deve ser:",
+    "text": "O circuito abaixo foi montado num\nlaboratório, sobre uma placa própria para conexões.\nA fonte de tensão tem resistência interna desprezível e o valor de e é 16 V. O capacitor (C = 3 muF)\nencontra-se carregado com 36 muC.\n$\\varepsilon$\nC\nR R\n1 2\nO valor da resistência R , para que o circuito seja\n1\natravessado por uma corrente de 2 A, deve ser:",
     "options": [
       "1 Ω",
       "2 Ω",
@@ -24588,7 +24588,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "MACK-SP - problema 869",
-    "text": "Uma espira circular condutora é\npercorrida por uma corrente elétrica de intensidade\ni e perfura ortogonalmente uma superfície plana e\nhorizontal, conforme a figura.\ni\nA\nE\nG\nD\nC\nH\nα F\nB\nO segmento CD, pertencente ao plano da superfície, é diâmetro dessa espira e o segmento AB, também pertencente a esse plano, é perpendicular a CD,\nassim como EF é perpendicular a GH e ambos\ncoplanares aos segmentos anteriores. Se apoiarmos\no centro de uma pequena agulha imantada sobre o\ncentro da espira, com liberdade de movimento, ela\nse alinhará a:",
+    "text": "Uma espira circular condutora é\npercorrida por uma corrente elétrica de intensidade\ni e perfura ortogonalmente uma superfície plana e\nhorizontal, conforme a figura.\ni\nA\nE\nG\nD\nC\nH\n$\\alpha$ F\nB\nO segmento CD, pertencente ao plano da superfície, é diâmetro dessa espira e o segmento AB, também pertencente a esse plano, é perpendicular a CD,\nassim como EF é perpendicular a GH e ambos\ncoplanares aos segmentos anteriores. Se apoiarmos\no centro de uma pequena agulha imantada sobre o\ncentro da espira, com liberdade de movimento, ela\nse alinhará a:",
     "options": [
       "AB",
       "CD",
@@ -24896,7 +24896,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Uneb-BA - problema 880",
-    "text": "Uma partícula eletrizada com carga\nelétrica q = 2 x 10-6 C é lançada com velocidade\nv = 5 x 104 m/s em uma região onde existe um campo magnético uniforme de intensidade 8 T.\nSabendo-se que o ângulo entre a velocidade e o\ncampo magnético é de 30°, pode-se afirmar que a\nintensidade, em newtons (N), da força magnética\nsofrida pela partícula é:",
+    "text": "Uma partícula eletrizada com carga\nelétrica q = $2 \\times 10^{-6}$ C é lançada com velocidade\nv = $5 \\times 10^{4}$ m/s em uma região onde existe um campo magnético uniforme de intensidade 8 T.\nSabendo-se que o ângulo entre a velocidade e o\ncampo magnético é de 30°, pode-se afirmar que a\nintensidade, em newtons (N), da força magnética\nsofrida pela partícula é:",
     "options": [
       "0,2",
       "0,4",
@@ -24988,10 +24988,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "ITA-SP - problema 883",
     "text": "Uma partícula com carga q e massa M\nmove-se ao longo de uma reta com velocidade v constante numa região onde estão presentes um campo\nelétrico de 500 V/m e um campo de indução magnética de 0,10 T. Sabe-se que ambos os campos e a direção de movimento da partícula são mutuamente\nperpendiculares. A velocidade da partícula é:",
     "options": [
-      "500 m/s",
+      "$500 \\frac{m}{s}$",
       "constante para quaisquer valores dos campos elétrico e magnético",
-      "(M/q) 5,0 x 103 m/s",
-      "5,0 x 103 m/s",
+      "$(\\frac{M}{q}) 5,0 \\times 10^{3} \\frac{m}{s}$",
+      "$5,0 \\times 10^{3} \\frac{m}{s}$",
       "faltam dados para o cálculo"
     ],
     "answer": 3,
@@ -25046,11 +25046,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFES - problema 885",
     "text": "Duas partículas, A e B, de massas e cargas elétricas desconhecidas, entram numa região\nonde há um campo magnético uniforme, com velocidades idênticas e perpendiculares ao campo. Elas\ndescrevem trajetórias circulares de raios r e r , resA B\npectivamente, tais que r < r . A respeito de suas\nA B\nmassas e cargas, podemos dizer que:\nm m",
     "options": [
-      "q < q ; m = m",
-      "q = q ; m < m",
+      "$q < q ; m = m$",
+      "$q = q ; m < m$",
       "A < B q q A B",
       "A < B A B A B q q A B m m",
-      "A = B A B A B q q A B m m"
+      "$A = B A B A B q q A B m m$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -25100,7 +25100,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFPE-UFRPE - problema 887",
-    "text": "Uma partícula carregada entra\nem uma região de campo magnético uniforme, B,\ncom a trajetória perpendicular ao campo. Quando a energia cinética da partícula é\n4,0 x 10-12 J, o raio v\nde sua órbita circular vale 60 cm.\nQual seria o valor, em centímetros, do raio de sua\nórbita circular, se esta mesma partícula tivesse uma\nenergia cinética igual a 2,56 x 10-12 J?\n ←\nB",
+    "text": "Uma partícula carregada entra\nem uma região de campo magnético uniforme, B,\ncom a trajetória perpendicular ao campo. Quando a energia cinética da partícula é\n$4,0 \\times 10^{-12}$ J, o raio v\nde sua órbita circular vale 60 cm.\nQual seria o valor, em centímetros, do raio de sua\nórbita circular, se esta mesma partícula tivesse uma\nenergia cinética igual a $2,56 \\times 10^{-12}$ J?\n ←\nB",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -25153,7 +25153,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Fuvest-SP - problema 889",
-    "text": "Um próton de massa M - 1,6 x 10-27 kg,\ncom carga elétrica Q = 1,6 x 10-19 C, é lançado em\nA, com velocidade v , em uma região onde atua um\n0\ncampo magnético uniforme B, na direção x. A velocidade v , que forma um ângulo q com o eixo x, tem\n0\ncomponentes v = 4,0 x 106 m/s e v = 3,0 x 106 m/s.\n0x 0y\nO próton descreve um movimento em forma de hélice,\nvoltando a cruzar o eixo x, em P, com a mesma velocidade inicial, a uma distância L = 12 m do ponto A.\n0\ny\nB\nV",
+    "text": "Um próton de massa M - $1,6 \\times 10^{-27}$ kg,\ncom carga elétrica Q = $1,6 \\times 10^{-19}$ C, é lançado em\nA, com velocidade v , em uma região onde atua um\n0\ncampo magnético uniforme B, na direção x. A velocidade v , que forma um ângulo q com o eixo x, tem\n0\ncomponentes v = $4,0 \\times 10^{6}$ m/s e v = $3,0 \\times 10^{6}$ m/s.\n0x 0y\nO próton descreve um movimento em forma de hélice,\nvoltando a cruzar o eixo x, em P, com a mesma velocidade inicial, a uma distância L = 12 m do ponto A.\n0\ny\nB\nV",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -25430,7 +25430,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Fuvest-SP - problema 899",
-    "text": "No anel do Lab. Nac. de Luz\nSincrotron em Campinas, SP, representado\nsimplificadamente na figura, elétrons (e) se movem\ncom velocidade v - c - 3 x 108 m/s formando um\nfeixe de pequeno diâmetro, numa órbita circular de\nraio R = 32 m.\ntubo com vácuo\nr = 32 m\ned = 1 cm\np+\nO valor da corrente elétrica, devido ao fluxo de elétrons através de uma secção transversal qualquer do\nfeixe, vale 0,12 A.",
+    "text": "No anel do Lab. Nac. de Luz\nSincrotron em Campinas, SP, representado\nsimplificadamente na figura, elétrons (e) se movem\ncom velocidade v - c - $3 \\times 10^{8}$ m/s formando um\nfeixe de pequeno diâmetro, numa órbita circular de\nraio R = 32 m.\ntubo com vácuo\nr = 32 m\ned = 1 cm\np+\nO valor da corrente elétrica, devido ao fluxo de elétrons através de uma secção transversal qualquer do\nfeixe, vale 0,12 A.",
     "options": [
       "Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."
     ],
@@ -25461,8 +25461,8 @@ export const simuladaoQuestions: Question[] = [
       "16 T",
       "16 Wb",
       "1,6 Wb",
-      "1,6 x 10-3 T",
-      "1,6 x 10-3 Wb"
+      "$1,6 \\times 10^{-3} T$",
+      "$1,6 \\times 10^{-3} Wb$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -25846,7 +25846,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Vunesp-SP - problema 914",
-    "text": "A figura representa uma das experiências de Faraday que ilustram a indução eletromagnética, em que ε é uma bateria de tensão constante, K é uma chave, B e B são duas bobinas en1 2\nroladas num núcleo de ferro doce e G é um\ngalvanômetro ligado aos terminais de B que, com\n2\no ponteiro na posição central, indica corrente elétrica de intensidade nula.\nε B B G\n1 2\nK\nQuando a chave K é ligada, o ponteiro do\ngalvanômetro se desloca para a direita e:",
+    "text": "A figura representa uma das experiências de Faraday que ilustram a indução eletromagnética, em que $\\varepsilon$ é uma bateria de tensão constante, K é uma chave, B e B são duas bobinas en1 2\nroladas num núcleo de ferro doce e G é um\ngalvanômetro ligado aos terminais de B que, com\n2\no ponteiro na posição central, indica corrente elétrica de intensidade nula.\n$\\varepsilon$ B B G\n1 2\nK\nQuando a chave K é ligada, o ponteiro do\ngalvanômetro se desloca para a direita e:",
     "options": [
       "assim se mantém até a chave ser desligada, quando o ponteiro se desloca para a esquerda por alguns instantes e volta à posição central",
       "logo em seguida volta à posição central e assim se mantém até a chave ser desligada, quando o ponteiro se desloca para a esquerda por alguns instantes e volta à posição central"
