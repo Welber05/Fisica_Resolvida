@@ -693,7 +693,9 @@ export default function QuestionsClient({
               >
                 {active.status === 'Anulada'
                   ? 'ANULADA'
-                  : '✓ GABARITO CONFERIDO'}
+                  : active.status === 'Adaptada'
+                    ? 'ADAPTADA · GABARITO CONFERIDO'
+                    : '✓ GABARITO CONFERIDO'}
               </span>
             </div>
             <h1>{active.title}</h1>
