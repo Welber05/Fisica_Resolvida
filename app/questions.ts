@@ -1,7 +1,8 @@
 import { enemQuestions } from './enem-questions';
 import { simuladaoQuestions } from './simuladao-questions';
+import { kuadroPhysicsQuestions } from './kuadro-physics-questions';
 
-export type Institution = 'ITA' | 'IME' | 'ENEM' | 'FTD';
+export type Institution = string;
 
 export type Question = {
   id: number;
@@ -27,6 +28,9 @@ export type Question = {
   sourceImage: string;
   essentialFigure: boolean;
   bnccCodes?: string[];
+  computingSkillCodes?: string[];
+  enemDescriptorCodes?: string[];
+  paebesDescriptorCodes?: string[];
   visibilityStatus?: 'active' | 'inactive' | 'deleted';
   curationNotes?: string;
   curatedAt?: number;
@@ -35,6 +39,7 @@ export type Question = {
 export const importedQuestions: Question[] = [
   ...simuladaoQuestions,
   ...enemQuestions,
+  ...kuadroPhysicsQuestions,
   {
     "id": 2026013,
     "code": "ITA 2026 · Q13",

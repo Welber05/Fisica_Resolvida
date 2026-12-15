@@ -34,7 +34,10 @@ const topicIcons: Record<string, string> = {
   'Eletrodinâmica': 'ϟ',
 };
 
-const institutions: InstitutionFilter[] = ['Todas', 'ITA', 'IME', 'ENEM', 'FTD'];
+const institutions: InstitutionFilter[] = [
+  'Todas',
+  ...Array.from(new Set(importedQuestions.map((question) => question.institution))).sort(),
+];
 const difficultyLevels: DifficultyFilter[] = ['Todas', 'Fácil', 'Médio', 'Difícil'];
 
 function examKey(question: Question) {
@@ -130,15 +133,13 @@ export default function QuestionsClient({
     .join('')
     .toUpperCase();
 
-  const institutionCounts = useMemo(
-    () => ({
-      ITA: questions.filter((question) => question.institution === 'ITA').length,
-      IME: questions.filter((question) => question.institution === 'IME').length,
-      ENEM: questions.filter((question) => question.institution === 'ENEM').length,
-      FTD: questions.filter((question) => question.institution === 'FTD').length,
-    }),
-    [questions],
-  );
+  const institutionCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const question of questions) {
+      counts[question.institution] = (counts[question.institution] ?? 0) + 1;
+    }
+    return counts;
+  }, [questions]);
 
   const editions = useMemo(() => {
     const seen = new Set<string>();
@@ -343,7 +344,7 @@ export default function QuestionsClient({
     downloadText(
       safeName(question.institution + '-' + question.edition) +
         '-q' +
-        question.number +
+        (question.number > 0 ? question.number : question.id) +
         '.txt',
       content,
     );
@@ -365,8 +366,10 @@ export default function QuestionsClient({
       question.title,
       '',
       '1. ABERTURA (0:00–0:15)',
-      'Hoje vamos resolver a questão ' +
-        question.number +
+      'Hoje vamos resolver ' +
+        (question.number > 0
+          ? 'a questão ' + question.number
+          : 'uma questão') +
         ' de Física do ' +
         question.institution +
         ' ' +
@@ -661,8 +664,12 @@ export default function QuestionsClient({
               {active.institution} {active.edition}
               <span>/</span>
               {active.phase.toUpperCase()}
-              <span>/</span>
-              QUESTÃO {active.number}
+              {active.number > 0 && (
+                <>
+                  <span>/</span>
+                  QUESTÃO {active.number}
+                </>
+              )}
             </div>
             <div className="chips">
               <span>{active.code}</span>
