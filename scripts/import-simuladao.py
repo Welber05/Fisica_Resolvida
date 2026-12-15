@@ -1,3 +1,10 @@
+"""Extração bruta das objetivas do Simuladão a partir do PDF do livro.
+
+Atenção: o arquivo app/simuladao-questions.ts do repositório é a versão
+curada (objetivas + discursivas de treino, KaTeX, correções manuais).
+Rodar este script sobrescreve esse arquivo só com a extração bruta das
+677 objetivas; use para conferir gabaritos/alternativas, não como deploy.
+"""
 import json
 import re
 from pathlib import Path
@@ -13,8 +20,8 @@ OUT_TS = ROOT / "app" / "simuladao-questions.ts"
 OUT_IMAGES = ROOT / "public" / "sources" / "simuladao-fisica"
 
 QUESTION_PAGE_START = 2
-QUESTION_PAGE_END = 158
-SOLUTION_PAGE_START = 158
+QUESTION_PAGE_END = 155  # PDF p.156 é divisória; questões vão até a p.155
+SOLUTION_PAGE_START = 157  # resoluções começam na p.157 do PDF (impressa 159)
 
 TOPIC_RANGES = [
     (1, 90, "Cinemática"),
@@ -34,7 +41,7 @@ ANSWER_LABELS = {"a": 0, "b": 1, "c": 2, "d": 3, "e": 4}
 CID_REPLACEMENTS = {
     "(cid:1)": "-",
     "(cid:2)": "=",
-    "(cid:3)": "<",
+    "(cid:3)": ">",  # na fonte do livro, cid:3 é ">" e cid:13 é "<"
     "(cid:4)": "x",
     "(cid:5)": "x",
     "(cid:6)": "+",
@@ -107,75 +114,84 @@ def extract_columns(page) -> list[str]:
 
 
 def extract_question_blocks(pdf) -> list[dict]:
-    blocks = []
-    pending_context = ""
-    pattern = re.compile(r"(?m)^(?P<num>\d{1,3})\s*(?=\(|[A-ZÁÉÍÓÚÂÊÔÃÕÇ])")
-    for page_index in range(QUESTION_PAGE_START - 1, QUESTION_PAGE_END):
-        page_number = page_index + 1
-        for column_text in extract_columns(pdf.pages[page_index]):
-            matches = list(pattern.finditer(column_text))
-            if not matches:
-                pending_context = (pending_context + "\n" + column_text).strip()
-                continue
-            if matches[0].start() > 0:
-                pending_context = (pending_context + "\n" + column_text[: matches[0].start()]).strip()
-            for index, match in enumerate(matches):
-                start = match.start()
-                end = matches[index + 1].start() if index + 1 < len(matches) else len(column_text)
-                raw = column_text[start:end].strip()
-                number = int(match.group("num"))
-                if number < 1 or number > 919:
-                    continue
-                if pending_context and re.search(r"questões?\s+\d+", pending_context, re.I):
-                    raw = pending_context + "\n" + raw
-                pending_context = ""
-                blocks.append({"number": number, "page": page_number, "raw": clean_text(raw)})
-    recovered = []
-    for block in blocks:
-        split_done = False
-        for embedded in (421, 441):
-            if block["number"] == embedded - 1:
-                marker = re.search(rf"{embedded}\s*\(", block["raw"])
-                if marker:
-                    recovered.append({**block, "raw": block["raw"][: marker.start()].strip()})
-                    recovered.append({
-                        "number": embedded,
-                        "page": block["page"],
-                        "raw": block["raw"][marker.start() :].strip(),
-                    })
-                    split_done = True
-                    break
-        if not split_done:
-            recovered.append(block)
+    # Fluxo em ordem de leitura (página, coluna esquerda, coluna direita),
+    # para não perder continuações de enunciado/alternativas na coluna seguinte.
+    segments = []
+    for page_number in range(QUESTION_PAGE_START, QUESTION_PAGE_END + 1):
+        for column_text in extract_columns(pdf.pages[page_number - 1]):
+            segments.append((page_number, column_text))
+    stream = ""
+    offsets = []
+    for page_number, column_text in segments:
+        offsets.append((len(stream), page_number))
+        stream += column_text + "\n"
 
-    unique = []
-    for block in recovered:
-        number = block["number"]
-        existing = next((item for item in unique if item["number"] == number), None)
-        if existing and number == 650 and any(item["number"] == 658 for item in unique):
-            block["number"] = 659
-            unique.append(block)
-            continue
-        if existing and number > 1 and not any(item["number"] == number - 1 for item in unique):
-            existing["number"] = number - 1
-            unique.append(block)
-            continue
-        if existing:
-            continue
-        unique.append(block)
-    return unique
+    def page_at(pos: int) -> int:
+        page = QUESTION_PAGE_START
+        for offset, page_number in offsets:
+            if offset <= pos:
+                page = page_number
+            else:
+                break
+        return page
+
+    pattern = re.compile(r"(?m)^(\d{1,3})\s*(?=\(|[A-ZÁÉÍÓÚÂÊÔÃÕÇ])")
+    candidates = [(int(m.group(1)), m.start()) for m in pattern.finditer(stream)]
+    selected = {}
+    pos = -1
+    for expected in range(1, 920):
+        found = next((p for n, p in candidates if p > pos and n == expected), None)
+        if found is not None:
+            selected[expected] = found
+            pos = found
+    blocks = {}
+    numbers = sorted(selected)
+    for index, number in enumerate(numbers):
+        start = selected[number]
+        end = selected[numbers[index + 1]] if index + 1 < len(numbers) else len(stream)
+        blocks[number] = {"number": number, "page": page_at(start), "raw": clean_text(stream[start:end])}
+    # Cabeçalhos embutidos no fim do bloco anterior / número impresso errado:
+    if 421 not in blocks and "421 (MACK-SP)" in blocks[420]["raw"]:
+        head, tail = blocks[420]["raw"].split("421 (MACK-SP)", 1)
+        blocks[420]["raw"] = head.rstrip()
+        blocks[421] = {"number": 421, "page": blocks[420]["page"], "raw": "421 (MACK-SP)" + tail}
+    if 441 not in blocks and "441 (Fuvest-SP)" in blocks[440]["raw"]:
+        head, tail = blocks[440]["raw"].split("441 (Fuvest-SP)", 1)
+        blocks[440]["raw"] = head.rstrip()
+        blocks[441] = {"number": 441, "page": blocks[440]["page"], "raw": "441 (Fuvest-SP)" + tail}
+    if 659 not in blocks and "650 (UFJF-MG)" in blocks[658]["raw"]:
+        head, tail = blocks[658]["raw"].split("650 (UFJF-MG)", 1)
+        blocks[658]["raw"] = head.rstrip()
+        blocks[659] = {"number": 659, "page": blocks[658]["page"], "raw": "659 (UFJF-MG)" + tail}
+    return [blocks[n] for n in sorted(blocks)]
 
 
 def extract_answers(pdf) -> dict[int, str]:
-    text = "\n".join(
-        clean_text(pdf.pages[i].extract_text(x_tolerance=1, y_tolerance=3) or "")
-        for i in range(SOLUTION_PAGE_START - 1, len(pdf.pages))
-    )
+    # Ler por colunas (esquerda, depois direita): a página inteira entrelaça
+    # as duas colunas e perde cabeçalhos "N Alternativa x" (era o falso 645).
+    chunks = []
+    for i in range(SOLUTION_PAGE_START - 1, 270):
+        chunks.extend(extract_columns(pdf.pages[i]))
+    text = "\n".join(chunks)
     answers = {}
-    for match in re.finditer(r"\b(\d{1,3})\s+Alternativa\s+([a-e])\.", text, re.I):
+    previous = 0
+    pattern = re.compile(r"(?<!\d)(\d{1,3})\s+(?:I\s*[–-]\s*)?Alterna[td]iva\s+([a-e])\b", re.I)
+    for match in pattern.finditer(text):
         number = int(match.group(1))
-        if 1 <= number <= 919:
-            answers[number] = match.group(2).lower()
+        if not 1 <= number <= 919:
+            continue
+        if number == previous and answers.get(number) == match.group(2).lower():
+            continue  # resolução duplicada no livro (Q858)
+        if number <= previous:
+            number = previous + 1  # Q891 impressa/extraída como "289"
+        answers[number] = match.group(2).lower()
+        previous = number
+    # Correções conferidas no conteúdo da resolução (cabeçalho errado no livro):
+    answers[881] = "e"  # cabeçalho "d", conteúdo: plano xy
+    answers[900] = "e"  # cabeçalho "d", conteúdo: 1,6 x 10-3 Wb
+    answers.pop(817, None)  # discursiva a-d; "Alternativa d" é erro do livro
+    # Objetivas sem cabeçalho "Alternativa" na resolução, gabarito pelo conteúdo:
+    answers.update({29: "b", 314: "b", 359: "a", 674: "e", 846: "e"})
     return answers
 
 
@@ -197,12 +213,14 @@ def split_question(raw: str, number: int) -> tuple[str, str, list[str]]:
             option = re.sub(r"\s+", " ", option)
             if option:
                 options_by_label[label] = option
-        options = [options_by_label[label] for label in "abcde" if label in options_by_label]
+        labels = "abcd" if sorted(options_by_label) == ["a", "b", "c", "d"] else "abcde"
+        options = [
+            options_by_label.get(label, f"Alternativa {label.upper()} conforme a figura/página original.")
+            for label in labels
+        ]
     else:
         statement = text
-        options = ["Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."]
-    if not options:
-        options = ["Questão discursiva ou com alternativas gráficas. Consulte a página original e a resolução."]
+        options = [f"Alternativa {label} conforme a figura/página original." for label in "ABCDE"]
     statement = clean_text(statement)
     if len(statement) < 30:
         statement = clean_text(text)
@@ -238,19 +256,18 @@ def build_questions() -> list[dict]:
         if answer_label not in ANSWER_LABELS:
             continue
         answer = ANSWER_LABELS[answer_label]
-        if len(options) < 5:
-            options.extend(
-                f"Alternativa {chr(65 + index)} conforme a figura/página original."
-                for index in range(len(options), 5)
-            )
-        status = "Importada"
+        status = (
+            "Objetiva incompleta"
+            if any("conforme a figura/página original" in option for option in options)
+            else "Importada"
+        )
         questions.append(
             {
                 "id": 80000000 + number,
                 "code": f"Simuladão Física · Q{number}",
                 "institution": "FTD",
                 "institutionName": "Editora FTD",
-                "edition": "Questões FTD",
+                "edition": "Quase 2000 Problemas Resolvidos",
                 "phase": "Livro de problemas resolvidos - Física",
                 "year": 0,
                 "number": number,
@@ -265,7 +282,7 @@ def build_questions() -> list[dict]:
                 "video": "",
                 "scriptStatus": "Pendente",
                 "sourcePage": block["page"],
-                "sourceFile": "Questões FTD - Física",
+                "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
                 "sourceImage": f"/sources/simuladao-fisica/page-{block['page']:03d}.jpg",
                 "essentialFigure": bool(re.search(r"\b(figura|gráfico|mapa|esquema|representa|mostra|abaixo|ao lado)\b", statement, re.I)),
             }
@@ -288,8 +305,8 @@ def main() -> None:
         raise FileNotFoundError(SOURCE)
     render_source_pages()
     questions = build_questions()
-    if len(questions) != 645:
-        raise RuntimeError(f"Esperadas 645 questões objetivas identificadas pelo gabarito; extraídas: {len(questions)}")
+    if len(questions) != 677:
+        raise RuntimeError(f"Esperadas 677 questões objetivas identificadas pelo gabarito; extraídas: {len(questions)}")
     write_typescript(questions)
     option_counts = {}
     for item in questions:
