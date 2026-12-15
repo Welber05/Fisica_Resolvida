@@ -19,7 +19,7 @@ import re
 import sys
 from collections import Counter
 
-FILES = ["app/questions.ts", "app/enem-questions.ts", "app/simuladao-questions.ts", "app/kuadro-physics-questions.ts"]
+FILES = ["app/questions.ts", "app/enem-questions.ts", "app/simuladao-questions.ts", "app/kuadro-physics-questions.ts", "app/ama-questions.ts"]
 
 GREEK = {
     "α": r"\alpha", "β": r"\beta", "γ": r"\gamma", "δ": r"\delta",

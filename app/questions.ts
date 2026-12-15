@@ -2,6 +2,7 @@ import { enemQuestions } from './enem-questions';
 import { simuladaoQuestions } from './simuladao-questions';
 import { kuadroPhysicsQuestions } from './kuadro-physics-questions';
 import { kuadroDiscursiveQuestions } from './kuadro-discursive-questions';
+import { amaQuestions } from './ama-questions';
 
 export type Institution = string;
 
@@ -43,6 +44,7 @@ export const importedQuestions: Question[] = [
   ...enemQuestions,
   ...kuadroPhysicsQuestions,
   ...kuadroDiscursiveQuestions,
+  ...amaQuestions,
   {
     "id": 2026013,
     "code": "ITA 2026 · Q13",
