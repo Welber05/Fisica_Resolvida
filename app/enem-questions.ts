@@ -1335,13 +1335,13 @@ export const enemQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Médio",
     "title": "Dilatação e alcoolômetro",
-    "text": "/g50/g3/g68/g79/g70/g82/g82/g79/g123/g80/g72/g87/g85/g82/g3/g42/g68/g92/g3/g47/g88/g86/g86/g68/g70/g3/g112/g3/g88/g80/g3/g76/g81/g86/g87/g85/g88/g80/g72/g81/g87/g82/g3/g71/g72/g86/g87/g76/g81/g68/g71/g82/g3 a medir o teor de álcool, em porcentagem de volume (v/v), de soluções de água e álcool na faixa de 0 °GL a 100 °GL, /g70/g82/g80/g3 /g71/g76/g89/g76/g86/g125/g72/g86/g3 /g71/g72/g3 /g19/g15/g20/g3/g131/g42/g47/g17/g3 /g36/g3 /g70/g82/g81/g70/g72/g83/g111/g109/g82/g3 /g71/g82/g3 /g68/g79/g70/g82/g82/g79/g123/g80/g72/g87/g85/g82/g3 /g86/g72/g3 /g69/g68/g86/g72/g76/g68/g3 /g81/g82/g3 /g83/g85/g76/g81/g70/g116/g83/g76/g82/g3 /g71/g72/g3 /g192/g88/g87/g88/g68/g69/g76/g79/g76/g71/g68/g71/g72/g3 /g71/g72/g3 /g36/g85/g84/g88/g76/g80/g72/g71/g72/g86/g15/g3 semelhante ao funcionamento de um densímetro. A escala do instrumento é aferida a 20 °C, sendo necessária a /g70/g82/g85/g85/g72/g111/g109/g82/g3/g71/g68/g3/g80/g72/g71/g76/g71/g68/g15/g3/g70/g68/g86/g82/g3/g68/g3/g87/g72/g80/g83/g72/g85/g68/g87/g88/g85/g68/g3/g71/g68/g3/g86/g82/g79/g88/g111/g109/g82/g3/g81/g109/g82/g3 /g72/g86/g87/g72/g77/g68/g3/g81/g68/g3/g87/g72/g80/g83/g72/g85/g68/g87/g88/g85/g68/g3/g71/g72/g3/g68/g73/g72/g85/g76/g111/g109/g82/g17/g3/g101/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g71/g68/g3/g83/g68/g85/g87/g72/g3/g71/g68/g3 /g87/g68/g69/g72/g79/g68/g3/g71/g72/g3/g70/g82/g85/g85/g72/g111/g109/g82/g3/g71/g72/g3/g88/g80/g3/g68/g79/g70/g82/g82/g79/g123/g80/g72/g87/g85/g82/g15/g3/g70/g82/g80/g3/g68/g3/g87/g72/g80/g83/g72/g85/g68/g87/g88/g85/g68/g17 Tabela de correção do alcoolômetro com temperatura 20 °C °GL Leitura da temperatura (°C) 20 21 22 23 24 25 35 35,0 34,6 34,2 33,8 33,4 33,0 36 36,0 35,6 35,2 34,8 34,4 34,0 Manual alcoolômetro Gay Lussac. Disponível em: www.incoterm.com.br. Acesso em: 4 dez. 2018 (adaptado). /g101/g3/g81/g72/g70/g72/g86/g86/g105/g85/g76/g68/g3/g68/g3/g70/g82/g85/g85/g72/g111/g109/g82/g3/g71/g68/g3/g80/g72/g71/g76/g71/g68/g3/g71/g82/g3/g76/g81/g86/g87/g85/g88/g80/g72/g81/g87/g82/g15/g3/g83/g82/g76/g86/g3 um aumento na temperatura promove o(a)",
+    "text": "O alcoolômetro Gay Lussac é um instrumento destinado a medir o teor de álcool, em porcentagem de volume (v/v), de soluções de água e álcool na faixa de 0 °GL a 100 °GL, com divisões de 0,1 °GL. A concepção do alcoolômetro se baseia no princípio de flutuabilidade de Arquimedes, semelhante ao funcionamento de um densímetro. A escala do instrumento é aferida a 20 °C, sendo necessária a correção da medida, caso a temperatura da solução não esteja na temperatura de aferição. É apresentada parte da tabela de correção de um alcoolômetro, com a temperatura. Tabela de correção do alcoolômetro com temperatura 20 °C: para °GL 35, as leituras da temperatura (°C) 20, 21, 22, 23, 24 e 25 correspondem, respectivamente, a 35,0; 34,6; 34,2; 33,8; 33,4 e 33,0; para °GL 36, correspondem, respectivamente, a 36,0; 35,6; 35,2; 34,8; 34,4 e 34,0. Manual alcoolômetro Gay Lussac. Disponível em: www.incotherm.com.br. Acesso em: 4 dez. 2018 (adaptado). É necessária a correção da medida do instrumento, pois um aumento na temperatura promove o(a)",
     "options": [
-      "/g68/g88/g80/g72/g81/g87/g82/g3/g71/g68/g3/g71/g76/g86/g86/g82/g70/g76/g68/g111/g109/g82/g3/g71/g68/g3/g105/g74/g88/g68/g17",
+      "aumento da dissociação da água.",
       "aumento da densidade da água e do álcool.",
-      "/g80/g88/g71/g68/g81/g111/g68/g3/g71/g82/g3/g89/g82/g79/g88/g80/g72/g3/g71/g82/g86/g3/g80/g68/g87/g72/g85/g76/g68/g76/g86/g3/g83/g82/g85/g3/g71/g76/g79/g68/g87/g68/g111/g109/g82/g17",
-      "/g68/g88/g80/g72/g81/g87/g82/g3/g71/g68/g3/g70/g82/g81/g70/g72/g81/g87/g85/g68/g111/g109/g82/g3/g71/g72/g3/g105/g79/g70/g82/g82/g79/g3/g71/g88/g85/g68/g81/g87/g72/g3/g68/g3/g80/g72/g71/g76/g71/g68/g17",
-      "/g68/g79/g87/g72/g85/g68/g111/g109/g82/g3 /g71/g68/g86/g3 /g83/g85/g82/g83/g85/g76/g72/g71/g68/g71/g72/g86/g3 /g84/g88/g116/g80/g76/g70/g68/g86/g3 /g71/g68/g3 /g80/g76/g86/g87/g88/g85/g68/g3 álcool e água."
+      "mudança do volume dos materiais por dilatação.",
+      "aumento da concentração de álcool durante a medida.",
+      "alteração das propriedades químicas da mistura álcool e água."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1365,7 +1365,7 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Tempo de recarga de carro elétrico",
-    "text": "/g38/g68/g85/g85/g82/g86/g3 /g72/g79/g112/g87/g85/g76/g70/g82/g86/g3 /g72/g86/g87/g109/g82/g3 /g70/g68/g71/g68/g3 /g89/g72/g93/g3 /g80/g68/g76/g86/g3 /g69/g68/g85/g68/g87/g82/g86/g15/g3 /g81/g82/g3 /g72/g81/g87/g68/g81/g87/g82/g15/g3 /g82/g86/g3 /g121/g85/g74/g109/g82/g86/g3 /g74/g82/g89/g72/g85/g81/g68/g80/g72/g81/g87/g68/g76/g86/g3 /g72/g3 /g68/g3 /g76/g81/g71/g126/g86/g87/g85/g76/g68/g3 /g86/g72/g3 preocupam com o tempo de recarga das baterias, que é muito mais lento quando comparado ao tempo gasto para encher o tanque de combustível. Portanto, os usuários de transporte individual precisam se conscientizar dos ganhos ambientais dessa mudança e planejar com antecedência seus percursos, pensando em pausas necessárias para recargas. Após realizar um percurso de 110 km, um motorista pretende recarregar as baterias de seu carro elétrico, que /g87/g72/g80/g3/g88/g80/g3/g71/g72/g86/g72/g80/g83/g72/g81/g75/g82/g3/g80/g112/g71/g76/g82/g3/g71/g72/g3/g24/g15/g19/g3/g78/g80/g18/g78/g58/g75/g15/g3/g88/g86/g68/g81/g71/g82/g3/g88/g80/g3 /g70/g68/g85/g85/g72/g74/g68/g71/g82/g85/g3/g76/g71/g72/g68/g79/g3/g84/g88/g72/g3/g82/g83/g72/g85/g68/g3/g68/g3/g88/g80/g68/g3/g87/g72/g81/g86/g109/g82/g3/g71/g72/g3/g21/g21/g19/g3/g57/g3/g72/g3/g112/g3 percorrido por uma corrente de 20 A. /g52/g88/g68/g81/g87/g68/g86/g3/g75/g82/g85/g68/g86/g3/g86/g109/g82/g3/g81/g72/g70/g72/g86/g86/g105/g85/g76/g68/g86/g3/g83/g68/g85/g68/g3/g85/g72/g70/g68/g85/g85/g72/g74/g68/g85/g3/g68/g3/g72/g81/g72/g85/g74/g76/g68/g3 /g88/g87/g76/g79/g76/g93/g68/g71/g68/g3/g81/g72/g86/g86/g72/g3/g83/g72/g85/g70/g88/g85/g86/g82/g34",
+    "text": "Carros elétricos estão cada vez mais baratos, no entanto, os órgãos governamentais e a indústria se preocupam com o tempo de recarga das baterias, que é muito mais lento quando comparado ao tempo gasto para encher o tanque de combustível. Portanto, os usuários de transporte individual precisam se conscientizar dos ganhos ambientais dessa mudança e planejar com antecedência seus percursos, pensando em pausas necessárias para recargas. Após realizar um percurso de 110 km, um motorista pretende recarregar as baterias de seu carro elétrico, que tem um desempenho médio de 5,0 km/kWh, usando um carregador ideal que opera a uma tensão de 220 V e é percorrido por uma corrente de 20 A. Quantas horas são necessárias para recarregar a energia utilizada nesse percurso?",
     "options": [
       "0,005",
       "0,125",
@@ -1395,13 +1395,13 @@ export const enemQuestions: Question[] = [
     "topic": "Oscilações",
     "level": "Médio",
     "title": "Frequência cardíaca no eletrocardiograma",
-    "text": "O eletrocardiograma é um exame cardíaco que mede /g68/g3/g76/g81/g87/g72/g81/g86/g76/g71/g68/g71/g72/g3/g71/g82/g86/g3/g86/g76/g81/g68/g76/g86/g3/g72/g79/g112/g87/g85/g76/g70/g82/g86/g3/g68/g71/g89/g76/g81/g71/g82/g86/g3/g71/g82/g3/g70/g82/g85/g68/g111/g109/g82/g17/g3 A imagem apresenta o resultado típico obtido em um paciente saudável e a intensidade do sinal (V /g40/g38/g2288) em /g73/g88/g81/g111/g109/g82/g3/g71/g82/g3/g87/g72/g80/g83/g82/g17 tempo (s) 0,2 VEC (mV) De acordo com o eletrocardiograma apresentado, qual foi o número de batimentos cardíacos por minuto desse /g83/g68/g70/g76/g72/g81/g87/g72/g3/g71/g88/g85/g68/g81/g87/g72/g3/g82/g3/g72/g91/g68/g80/g72/g34",
+    "text": "O eletrocardiograma é um exame cardíaco que mede a intensidade dos sinais elétricos advindos do coração. A imagem apresenta o resultado típico obtido em um paciente saudável e a intensidade do sinal (V_EC) em função do tempo. De acordo com o eletrocardiograma apresentado, qual foi o número de batimentos cardíacos por minuto desse paciente durante o exame?",
     "options": [
       "30",
       "60",
       "100",
       "120",
-      "180 Amarelo CN MT 2 Dia P1.indb 3 09/09/2021 18:51:56"
+      "180"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1425,13 +1425,13 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Potência de motores automotivos",
-    "text": "/g36/g81/g68/g79/g76/g86/g68/g81/g71/g82/g3/g68/g3/g191 /g3/g70/g75/g68/g3/g87/g112/g70/g81/g76/g70/g68/g3/g71/g72/g3/g88/g80/g3/g68/g88/g87/g82/g80/g121/g89/g72/g79/g3/g83/g82/g83/g88/g79/g68/g85/g15/g3/g89/g72/g85/g76/g191 /g3/g70/g68/g80/g16/g86/g72/g3/g68/g79/g74/g88/g80/g68/g86/g3/g70/g68/g85/g68/g70/g87/g72/g85/g116/g86/g87/g76/g70/g68/g86/g3/g72/g80/g3/g85/g72/g79/g68/g111/g109/g82/g3/g68/g82/g3/g86/g72/g88/g3 desempenho. Considerando o mesmo automóvel em duas versões, uma delas funcionando a álcool e outra, a /g74/g68/g86/g82/g79/g76/g81/g68/g15/g3/g87/g72/g80/g16/g86/g72/g3/g82/g86/g3/g71/g68/g71/g82/g86/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g71/g82/g86/g3/g81/g82/g3/g84/g88/g68/g71/g85/g82/g15/g3/g72/g80/g3/g85/g72/g79/g68/g111/g109/g82/g3/g68/g82/g3/g71/g72/g86/g72/g80/g83/g72/g81/g75/g82/g3/g71/g72/g3/g70/g68/g71/g68/g3/g80/g82/g87/g82/g85/g17 Parâmetro Motor a gasolina Motor a álcool /g36/g70/g72/g79/g72/g85/g68/g111/g109/g82 de 0 a 100 km/h em 13,4 s de 0 a 100 km/h em 12,9 s Velocidade máxima 165 km/h 163 km/h /g38/g82/g81/g86/g76/g71/g72/g85/g68/g81/g71/g82/g3/g71/g72/g86/g83/g85/g72/g93/g116/g89/g72/g79/g3/g68/g3/g85/g72/g86/g76/g86/g87/g114/g81/g70/g76/g68/g3/g71/g82/g3/g68/g85/g15/g3/g84/g88/g68/g79/g3/g89/g72/g85/g86/g109/g82/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g3/g68/g3/g80/g68/g76/g82/g85/g3/g83/g82/g87/g114/g81/g70/g76/g68/g34",
+    "text": "Analisando a ficha técnica de um automóvel popular, verificam-se algumas características em relação ao seu desempenho. Considerando o mesmo automóvel em duas versões, uma delas funcionando a álcool e outra, a gasolina, tem-se os dados apresentados no quadro, em relação ao desempenho de cada motor. Quadro — Parâmetro: Aceleração; Motor a gasolina: de 0 a 100 km/h em 13,4 s; Motor a álcool: de 0 a 100 km/h em 12,9 s. Parâmetro: Velocidade máxima; Motor a gasolina: 165 km/h; Motor a álcool: 163 km/h. Considerando desprezível a resistência do ar, qual versão apresenta a maior potência?",
     "options": [
-      "/g38/g82/g80/g82/g3/g68/g3/g89/g72/g85/g86/g109/g82/g3/g68/g3/g74/g68/g86/g82/g79/g76/g81/g68/g3/g70/g82/g81/g86/g72/g74/g88/g72/g3/g68/g3/g80/g68/g76/g82/g85/g3/g68/g70/g72/g79/g72/g85/g68/g111/g109/g82/g15/g3/g72/g86/g87/g68/g3/g112/g3/g68/g3/g84/g88/g72/g3/g71/g72/g86/g72/g81/g89/g82/g79/g89/g72/g3/g68/g3/g80/g68/g76/g82/g85/g3/g83/g82/g87/g114/g81/g70/g76/g68/g17",
-      "/g38/g82/g80/g82/g3/g68/g3/g89/g72/g85/g86/g109/g82/g3/g68/g3/g74/g68/g86/g82/g79/g76/g81/g68/g3/g68/g87/g76/g81/g74/g72/g3/g82/g3/g80/g68/g76/g82/g85/g3/g89/g68/g79/g82/g85/g3/g71/g72/g3/g72/g81/g72/g85/g74/g76/g68/g3/g70/g76/g81/g112/g87/g76/g70/g68/g15/g3/g72/g86/g87/g68/g3/g112/g3/g68/g3/g84/g88/g72/g3/g71/g72/g86/g72/g81/g89/g82/g79/g89/g72/g3/g68/g3/g80/g68/g76/g82/g85/g3/g83/g82/g87/g114/g81/g70/g76/g68/g17",
-      "/g38/g82/g80/g82/g3/g68/g3/g89/g72/g85/g86/g109/g82/g3/g68/g3/g105/g79/g70/g82/g82/g79/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g3/g68/g3/g80/g68/g76/g82/g85/g3/g87/g68/g91/g68/g3/g71/g72/g3/g89/g68/g85/g76/g68/g111/g109/g82/g3/g71/g72/g3/g72/g81/g72/g85/g74/g76/g68/g3/g70/g76/g81/g112/g87/g76/g70/g68/g15/g3/g72/g86/g87/g68/g3/g112/g3/g68/g3/g84/g88/g72/g3/g71/g72/g86/g72/g81/g89/g82/g79/g89/g72/g3/g68/g3/g80/g68/g76/g82/g85/g3 potência.",
-      "/g38/g82/g80/g82/g3 /g68/g80/g69/g68/g86/g3/g68/g86/g3/g89/g72/g85/g86/g125/g72/g86/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g80/g3 /g68/g3/g80/g72/g86/g80/g68/g3 /g89/g68/g85/g76/g68/g111/g109/g82/g3 /g71/g72/g3 /g89/g72/g79/g82/g70/g76/g71/g68/g71/g72/g3 /g81/g82/g3 /g70/g105/g79/g70/g88/g79/g82/g3 /g71/g68/g3 /g68/g70/g72/g79/g72/g85/g68/g111/g109/g82/g15/g3 /g68/g3/g83/g82/g87/g114/g81/g70/g76/g68/g3 desenvolvida é a mesma.",
-      "/g38/g82/g80/g82/g3/g68/g3/g89/g72/g85/g86/g109/g82/g3/g68/g3/g74/g68/g86/g82/g79/g76/g81/g68/g3/g191 /g3/g70/g68/g3/g70/g82/g80/g3/g82/g3/g80/g82/g87/g82/g85/g3/g87/g85/g68/g69/g68/g79/g75/g68/g81/g71/g82/g3/g83/g82/g85/g3/g80/g68/g76/g86/g3/g87/g72/g80/g83/g82/g3/g83/g68/g85/g68/g3/g68/g87/g76/g81/g74/g76/g85/g3/g82/g86/g3/g20/g19/g19/g3/g78/g80/g18/g75/g15/g3/g72/g86/g87/g68/g3/g112/g3/g68/g3/g84/g88/g72/g3 desenvolve a maior potência. Amarelo CN MT 2 Dia P1.indb 5 09/09/2021 18:51:57"
+      "Como a versão a gasolina consegue a maior aceleração, esta é a que desenvolve a maior potência.",
+      "Como a versão a gasolina atinge o maior valor de energia cinética, esta é a que desenvolve a maior potência.",
+      "Como a versão a álcool apresenta a maior taxa de variação de energia cinética, esta é a que desenvolve a maior potência.",
+      "Como ambas as versões apresentam a mesma variação de velocidade no cálculo da aceleração, a potência desenvolvida é a mesma.",
+      "Como a versão a gasolina fica com o motor trabalhando por mais tempo para atingir os 100 km/h, esta é a que desenvolve a maior potência."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1455,13 +1455,13 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Circuito seletor de lâmpadas",
-    "text": "Um garoto precisa montar um circuito que acenda três lâmpadas de cores diferentes, uma de cada vez. /g40/g79/g72/g3 /g71/g76/g86/g83/g125/g72/g3 /g71/g68/g86/g3 /g79/g107/g80/g83/g68/g71/g68/g86/g15/g3 /g71/g72/g3 /g191/g82/g86/g15/g3 /g88/g80/g68/g3 /g69/g68/g87/g72/g85/g76/g68/g3 /g72/g3 /g71/g82/g76/g86/g3 interruptores, como ilustrado, junto com seu símbolo de três pontos. Quando esse interruptor fecha AB, abre BC /g72/g3/g89/g76/g70/g72/g16/g89/g72/g85/g86/g68/g17 Lâmpadas VERDE VERMELHA AZUL Bateria ABC AB C O garoto fez cinco circuitos elétricos usando os dois interruptores, mas apenas um satisfaz a sua necessidade. Esse circuito é representado por A VERDE VERMELHA AZUL A B C A B C B VERDE VERMELHA AZUL A B C A B C C VERDE VERMELHA AZUL A B C",
+    "text": "Um garoto precisa montar um circuito que acenda três lâmpadas de cores diferentes, uma de cada vez. Ele dispõe das lâmpadas, de fios, uma bateria e dois interruptores, como ilustrado, junto com seu símbolo de três pontos. Quando esse interruptor fecha AB, abre BC e vice-versa. O garoto fez cinco circuitos elétricos usando os dois interruptores, mas apenas um satisfaz a sua necessidade. Esse circuito é representado por",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "VERDE VERMELHA AZUL A B C A B C",
-      "VERDE VERMELHA AZUL A B C A B C Amarelo CN MT 2 Dia P1.indb 6 09/09/2021 18:51:57"
+      "[circuito gráfico: os terminais superiores das lâmpadas VERDE, VERMELHA e AZUL ligam-se a um polo da bateria; o outro polo liga-se ao terminal B do interruptor esquerdo; a lâmpada VERDE liga-se ao terminal A esquerdo; o terminal C esquerdo liga-se ao terminal A direito, ao qual também se liga a lâmpada VERMELHA; a lâmpada AZUL liga-se ao terminal B direito; o terminal C direito fica sem ligação]",
+      "[circuito gráfico: os terminais superiores das três lâmpadas ligam-se a um polo da bateria; o outro polo liga-se ao terminal B do interruptor esquerdo; a lâmpada VERDE liga-se ao terminal A esquerdo; a lâmpada VERMELHA liga-se ao terminal A direito; a lâmpada AZUL liga-se ao terminal B direito; os terminais C esquerdo e C direito ligam-se entre si]",
+      "[circuito gráfico: os terminais superiores das três lâmpadas ligam-se a um polo da bateria; o outro polo liga-se aos terminais B dos dois interruptores e também à lâmpada AZUL; a lâmpada VERDE liga-se ao terminal A esquerdo; a lâmpada VERMELHA liga-se ao terminal A direito; os terminais C ficam sem ligação]",
+      "[circuito gráfico: os terminais superiores das três lâmpadas ligam-se a um polo da bateria; o outro polo liga-se ao terminal B do interruptor esquerdo; a lâmpada VERDE liga-se ao terminal A esquerdo; o terminal C esquerdo liga-se ao terminal B direito; a lâmpada VERMELHA liga-se ao terminal A direito; o terminal C direito liga-se à lâmpada AZUL]",
+      "[circuito gráfico: os terminais superiores das três lâmpadas ligam-se a um polo da bateria; o outro polo liga-se ao terminal B do interruptor esquerdo; os terminais A dos dois interruptores ligam-se entre si e às lâmpadas VERDE e VERMELHA; a lâmpada AZUL liga-se ao terminal B direito; os terminais C dos dois interruptores ligam-se entre si]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -1485,13 +1485,13 @@ export const enemQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Umidade e evaporação do suor",
-    "text": "/g38/g82/g81/g86/g76/g71/g72/g85/g72/g3/g68/g3/g87/g76/g85/g76/g81/g75/g68/g15/g3/g81/g68/g3/g86/g76/g87/g88/g68/g111/g109/g82/g3/g72/g80/g3/g84/g88/g72/g3/g68/g3/g87/g72/g80/g83/g72/g85/g68/g87/g88/g85/g68/g3/g71/g82/g3/g68/g80/g69/g76/g72/g81/g87/g72/g3/g112/g3/g76/g81/g73/g72/g85/g76/g82/g85/g3/g106/g3/g87/g72/g80/g83/g72/g85/g68/g87/g88/g85/g68/g3/g70/g82/g85/g83/g82/g85/g68/g79/g3/g71/g82/g86/g3/g83/g72/g85/g86/g82/g81/g68/g74/g72/g81/g86/g17 TÁ QUENTE HOJE, NÉ? É MESMO. MAS O QUE ME INCOMODA MESMO É A UMIDADE. VOCÊ NÃO GOSTA DE UMIDADE? NÃO MESMO. ENTÃO, SALTA CORRENDO. /g58/g36/g55/g55/g40/g53/g54/g50/g49/g15/g3/g37/g17/g3/g39/g76/g86/g83/g82/g81/g116/g89/g72/g79/g3/g72/g80/g29/g3/g75/g87/g87/g83/g86/g29/g18/g18/g81/g82/g89/g68/g72/g86/g70/g82/g79/g68/g17/g82/g85/g74/g17/g69/g85/g17/g3/g36/g70/g72/g86/g86/g82/g3/g72/g80/g29/g3/g20/g20/g3/g68/g74/g82/g17/g3/g21/g19/g20/g23/g17 /g50/g3/g76/g81/g70/g123/g80/g82/g71/g82/g3/g80/g72/g81/g70/g76/g82/g81/g68/g71/g82/g3/g83/g72/g79/g82/g3/g83/g72/g85/g86/g82/g81/g68/g74/g72/g80/g3/g71/g68/g3/g87/g76/g85/g76/g81/g75/g68/g3/g71/g72/g89/g72/g16/g86/g72/g3/g68/g82/g3/g73/g68/g87/g82/g3/g71/g72/g3/g84/g88/g72/g15/g3/g72/g80/g3/g71/g76/g68/g86/g3/g126/g80/g76/g71/g82/g86/g15",
+    "text": "Considere a tirinha, na situação em que a temperatura do ambiente é inferior à temperatura corporal dos personagens. [Tirinha em quatro quadros, com as falas: “TÁ QUENTE HOJE, NÉ?”; “É MESMO.”; “MAS O QUE ME INCOMODA MESMO É A UMIDADE.”; “VOCÊ NÃO GOSTA DE UMIDADE?”; “NÃO MESMO.”; “ENTÃO, SALTA CORRENDO.”] WATTERSON, B. Disponível em: https://novaescola.org.br. Acesso em: 11 ago. 2014. O incômodo mencionado pelo personagem da tirinha deve-se ao fato de que, em dias úmidos,",
     "options": [
-      "/g68/g3/g87/g72/g80/g83/g72/g85/g68/g87/g88/g85/g68/g3/g71/g82/g3/g89/g68/g83/g82/g85/g16/g71/g182/g105/g74/g88/g68/g3/g83/g85/g72/g86/g72/g81/g87/g72/g3/g81/g82/g3/g68/g85/g3/g112/g3/g68/g79/g87/g68/g17",
-      "/g82/g3/g86/g88/g82/g85/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g3/g80/g68/g76/g82/g85/g3/g71/g76/g191 /g3/g70/g88/g79/g71/g68/g71/g72/g3/g83/g68/g85/g68/g3/g72/g89/g68/g83/g82/g85/g68/g85/g3/g71/g82/g3/g70/g82/g85/g83/g82/g17",
-      "/g68/g3/g87/g68/g91/g68/g3/g71/g72/g3/g68/g69/g86/g82/g85/g111/g109/g82/g3/g71/g72/g3/g85/g68/g71/g76/g68/g111/g109/g82/g3/g83/g72/g79/g82/g3/g70/g82/g85/g83/g82/g3/g87/g82/g85/g81/g68/g16/g86/g72/g3/g80/g68/g76/g82/g85/g17",
-      "/g82/g3/g68/g85/g3/g87/g82/g85/g81/g68/g16/g86/g72/g3/g80/g68/g88/g3/g70/g82/g81/g71/g88/g87/g82/g85/g3/g72/g3/g71/g76/g191 /g3/g70/g88/g79/g87/g68/g3/g82/g3/g83/g85/g82/g70/g72/g86/g86/g82/g3/g71/g72/g3/g79/g76/g69/g72/g85/g68/g111/g109/g82/g3/g71/g72/g3/g70/g68/g79/g82/g85/g17",
-      "/g82/g3/g89/g68/g83/g82/g85/g16/g71/g182/g105/g74/g88/g68/g3/g83/g85/g72/g86/g72/g81/g87/g72/g3/g81/g82/g3/g68/g85/g3/g70/g82/g81/g71/g72/g81/g86/g68/g16/g86/g72/g3/g68/g82/g3/g72/g81/g87/g85/g68/g85/g3/g72/g80/g3/g70/g82/g81/g87/g68/g87/g82/g3/g70/g82/g80/g3/g68/g3/g83/g72/g79/g72/g17 Amarelo CN MT 2 Dia P1.indb 7 09/09/2021 18:51:57"
+      "a temperatura do vapor-d'água presente no ar é alta.",
+      "o suor apresenta maior dificuldade para evaporar do corpo.",
+      "a taxa de absorção de radiação pelo corpo torna-se maior.",
+      "o ar torna-se mau condutor e dificulta o processo de liberação de calor.",
+      "o vapor-d'água presente no ar condensa-se ao entrar em contato com a pele."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1515,13 +1515,13 @@ export const enemQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Ilha de calor e transferência térmica",
-    "text": "/g49/g68/g3 /g70/g76/g71/g68/g71/g72/g3 /g71/g72/g3 /g54/g109/g82/g3 /g51/g68/g88/g79/g82/g15/g3 /g68/g86/g3 /g76/g79/g75/g68/g86/g3 /g71/g72/g3 /g70/g68/g79/g82/g85/g3 /g86/g109/g82/g3 /g85/g72/g86/g83/g82/g81/g86/g105/g89/g72/g76/g86/g3/g83/g72/g79/g68/g3/g68/g79/g87/g72/g85/g68/g111/g109/g82/g3/g71/g68/g3/g71/g76/g85/g72/g111/g109/g82/g3/g71/g82/g3/g192/g88/g91/g82/g3/g71/g68/g3/g69/g85/g76/g86/g68/g3 /g80/g68/g85/g116/g87/g76/g80/g68/g3 /g84/g88/g72/g3 /g71/g72/g89/g72/g85/g76/g68/g3 /g68/g87/g76/g81/g74/g76/g85/g3 /g68/g3 /g85/g72/g74/g76/g109/g82/g3 /g71/g72/g3 /g80/g68/g81/g68/g81/g70/g76/g68/g76/g86/g17/g3 Mas, ao cruzar a ilha de calor, a brisa marítima agora /g72/g81/g70/g82/g81/g87/g85/g68/g3 /g88/g80/g3 /g192/g88/g91/g82/g3 /g71/g72/g3 /g68/g85/g3 /g89/g72/g85/g87/g76/g70/g68/g79/g15/g3 /g84/g88/g72/g3 /g87/g85/g68/g81/g86/g73/g72/g85/g72/g3 /g83/g68/g85/g68/g3 ela energia térmica absorvida das superfícies quentes /g71/g68/g3 /g70/g76/g71/g68/g71/g72/g15/g3 /g71/g72/g86/g79/g82/g70/g68/g81/g71/g82/g16/g68/g3 /g83/g68/g85/g68/g3 /g68/g79/g87/g68/g86/g3 /g68/g79/g87/g76/g87/g88/g71/g72/g86/g17/g3 /g39/g72/g86/g86/g68/g3 /g80/g68/g81/g72/g76/g85/g68/g15/g3/g75/g105/g3/g70/g82/g81/g71/g72/g81/g86/g68/g111/g109/g82/g3/g72/g3/g70/g75/g88/g89/g68/g86/g3/g73/g82/g85/g87/g72/g86/g3/g81/g82/g3/g70/g72/g81/g87/g85/g82/g3/g71/g68/g3 /g70/g76/g71/g68/g71/g72/g15/g3/g72/g80/g3/g89/g72/g93/g3/g71/g72/g3/g81/g68/g3/g85/g72/g74/g76/g109/g82/g3/g71/g72/g3/g80/g68/g81/g68/g81/g70/g76/g68/g76/g86/g17/g3/g36/g3/g76/g80/g68/g74/g72/g80/g3 apresenta os três subsistemas que trocam energia /g81/g72/g86/g86/g72/g3/g73/g72/g81/g123/g80/g72/g81/g82/g17 Sol Brisa marítima Ilha de calor No processo de fortes chuvas no centro da cidade /g71/g72/g3 /g54/g109/g82/g3 /g51/g68/g88/g79/g82/g15/g3 /g75/g105/g3 /g71/g82/g76/g86/g3 /g80/g72/g70/g68/g81/g76/g86/g80/g82/g86/g3 /g71/g82/g80/g76/g81/g68/g81/g87/g72/g86/g3 /g71/g72/g3 transferência de calor: entre o Sol e a ilha de calor, e entre a ilha de calor e a brisa marítima. VIVEIROS, M. Ilhas de calor afastam chuvas de represas. Disponível em: www2.feis.unesp.br. Acesso em: 3 dez. 2019 (adaptado). /g40/g86/g86/g72/g86/g3/g80/g72/g70/g68/g81/g76/g86/g80/g82/g86/g3/g86/g109/g82/g15/g3/g85/g72/g86/g83/g72/g70/g87/g76/g89/g68/g80/g72/g81/g87/g72/g15",
+    "text": "Na cidade de São Paulo, as ilhas de calor são responsáveis pela alteração da direção do fluxo da brisa marítima que deveria atingir a região de mananciais. Mas, ao cruzar a ilha de calor, a brisa marítima agora encontra um fluxo de ar vertical, que transfere para ela energia térmica absorvida das superfícies quentes da cidade, deslocando-a para altas altitudes. Dessa maneira, há condensação e chuvas fortes no centro da cidade, em vez de na região de mananciais. A imagem apresenta os três subsistemas que trocam energia nesse fenômeno. No processo de fortes chuvas no centro da cidade de São Paulo, há dois mecanismos dominantes de transferência de calor: entre o Sol e a ilha de calor, e entre a ilha de calor e a brisa marítima. VIVEIROS, M. Ilhas de calor afastam chuvas de represas. Disponível em: www2.feis.unesp.br. Acesso em: 3 dez. 2019 (adaptado). Esses mecanismos são, respectivamente,",
     "options": [
-      "/g76/g85/g85/g68/g71/g76/g68/g111/g109/g82/g3/g72/g3/g70/g82/g81/g89/g72/g70/g111/g109/g82/g17",
-      "/g76/g85/g85/g68/g71/g76/g68/g111/g109/g82/g3/g72/g3/g76/g85/g85/g68/g71/g76/g68/g111/g109/g82/g17",
-      "/g70/g82/g81/g71/g88/g111/g109/g82/g3/g72/g3/g76/g85/g85/g68/g71/g76/g68/g111/g109/g82/g17",
-      "/g70/g82/g81/g89/g72/g70/g111/g109/g82/g3/g72/g3/g76/g85/g85/g68/g71/g76/g68/g111/g109/g82/g17",
-      "/g70/g82/g81/g89/g72/g70/g111/g109/g82/g3/g72/g3/g70/g82/g81/g89/g72/g70/g111/g109/g82/g17"
+      "irradiação e convecção.",
+      "irradiação e irradiação.",
+      "condução e irradiação.",
+      "convecção e irradiação.",
+      "convecção e convecção."
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -1545,13 +1545,13 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Queda dos corpos e resistência do ar",
-    "text": "No seu estudo sobre a queda dos corpos, Aristóteles /g68/g191/g85/g80/g68/g89/g68/g3/g84/g88/g72/g3/g86/g72/g3/g68/g69/g68/g81/g71/g82/g81/g68/g85/g80/g82/g86/g3/g70/g82/g85/g83/g82/g86/g3/g79/g72/g89/g72/g86/g3/g72/g3/g83/g72/g86/g68/g71/g82/g86/g3 de uma mesma altura, o mais pesado chegaria mais rápido ao solo. Essa ideia está apoiada em algo que /g112/g3 /g71/g76/g73/g116/g70/g76/g79/g3 /g71/g72/g3 /g85/g72/g73/g88/g87/g68/g85/g15/g3 /g68/g3 /g82/g69/g86/g72/g85/g89/g68/g111/g109/g82/g3 /g71/g76/g85/g72/g87/g68/g3 /g71/g68/g3 /g85/g72/g68/g79/g76/g71/g68/g71/g72/g3 baseada no senso comum. Após uma aula de física, dois colegas estavam discutindo sobre a queda dos corpos, e um tentava /g70/g82/g81/g89/g72/g81/g70/g72/g85/g3/g82/g3/g82/g88/g87/g85/g82/g3/g71/g72/g3/g84/g88/g72/g3/g87/g76/g81/g75/g68/g3/g85/g68/g93/g109/g82/g29 Colega A: “O corpo mais pesado cai mais rápido que um menos pesado, quando largado de uma mesma altura. Eu provo, largando uma pedra e uma rolha. A pedra chega antes. Pronto! Tá provado!”. /g38/g82/g79/g72/g74/g68/g3/g37/g29/g3/g179/g40/g88/g3/g81/g109/g82/g3/g68/g70/g75/g82/g4/g3/g51/g72/g74/g88/g72/g76/g3/g88/g80/g68/g3/g73/g82/g79/g75/g68/g3/g71/g72/g3/g83/g68/g83/g72/g79/g3 esticado e deixei cair. Quando amassei, ela caiu mais /g85/g105/g83/g76/g71/g82/g17/g3/g38/g82/g80/g82/g3/g76/g86/g86/g82/g3/g112/g3/g83/g82/g86/g86/g116/g89/g72/g79/g34/g3/g54/g72/g3/g72/g85/g68/g3/g68/g3/g80/g72/g86/g80/g68/g3/g73/g82/g79/g75/g68/g3/g71/g72/g3 papel, deveria cair do mesmo jeito. Tem que ter outra /g72/g91/g83/g79/g76/g70/g68/g111/g109/g82/g4/g180/g17 HÜLSENDEGER, M. Uma análise das concepções dos alunos sobre a queda dos corpos. Caderno Brasileiro de Ensino de Física, n. 3, dez. 2004 (adaptado). O aspecto físico comum que explica a diferença de /g70/g82/g80/g83/g82/g85/g87/g68/g80/g72/g81/g87/g82/g3/g71/g82/g86/g3/g70/g82/g85/g83/g82/g86/g3/g72/g80/g3/g84/g88/g72/g71/g68/g3/g81/g72/g86/g86/g68/g3/g71/g76/g86/g70/g88/g86/g86/g109/g82/g3 é o(a)",
+    "text": "No seu estudo sobre a queda dos corpos, Aristóteles afirmava que se abandonarmos corpos leves e pesados de uma mesma altura, o mais pesado chegaria mais rápido ao solo. Essa ideia está apoiada em algo que é difícil de refutar, a observação direta da realidade baseada no senso comum. Após uma aula de física, dois colegas estavam discutindo sobre a queda dos corpos, e um tentava convencer o outro de que tinha razão: Colega A: “O corpo mais pesado cai mais rápido que um menos pesado, quando largado de uma mesma altura. Eu provo, largando uma pedra e uma rolha. A pedra chega antes. Pronto! Tá provado!”. Colega B: “Eu não acho! Peguei uma folha de papel esticado e deixei cair. Quando amassei, ela caiu mais rápido. Como isso é possível? Se era a mesma folha de papel, deveria cair do mesmo jeito. Tem que ter outra explicação!”. HÜLSENDEGER, M. Uma análise das concepções dos alunos sobre a queda dos corpos. Caderno Brasileiro de Ensino de Física, n. 3, dez. 2004 (adaptado). O aspecto físico comum que explica a diferença de comportamento dos corpos em queda nessa discussão é o(a)",
     "options": [
       "peso dos corpos.",
       "resistência do ar.",
       "massa dos corpos.",
       "densidade dos corpos.",
-      "/g68/g70/g72/g79/g72/g85/g68/g111/g109/g82/g3/g71/g68/g3/g74/g85/g68/g89/g76/g71/g68/g71/g72/g17"
+      "aceleração da gravidade."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1575,13 +1575,13 @@ export const enemQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Médio",
     "title": "Absorção de luz pelos pigmentos",
-    "text": "No outono, as folhas das árvores mudam de cor, de verde para tons de amarelo, castanho, laranja e vermelho. /g36/g3/g70/g82/g85/g3/g89/g72/g85/g71/g72/g3/g71/g68/g86/g3/g73/g82/g79/g75/g68/g86/g3/g71/g72/g89/g72/g16/g86/g72/g3/g68/g82/g3/g83/g76/g74/g80/g72/g81/g87/g82/g3/g70/g79/g82/g85/g82/g191/g79/g68/g17/g3/g49/g68/g86/g3/g83/g79/g68/g81/g87/g68/g86/g3/g71/g72/g3/g73/g82/g79/g75/g68/g86/g3/g70/g68/g71/g88/g70/g68/g86/g15/g3/g68/g3/g83/g85/g82/g71/g88/g111/g109/g82/g3/g71/g72/g3/g70/g79/g82/g85/g82/g191/g79/g68/g3/g71/g76/g80/g76/g81/g88/g76/g3/g72/g3 /g82/g3/g87/g82/g80/g3/g89/g72/g85/g71/g72/g3/g71/g72/g86/g89/g68/g81/g72/g70/g72/g15/g3/g83/g72/g85/g80/g76/g87/g76/g81/g71/g82/g3/g68/g86/g86/g76/g80/g3/g84/g88/g72/g3/g82/g88/g87/g85/g82/g86/g3/g83/g76/g74/g80/g72/g81/g87/g82/g86/g15/g3/g70/g82/g80/g82/g3/g82/g3/g70/g68/g85/g82/g87/g72/g81/g82/g15/g3/g71/g72/g3/g70/g82/g79/g82/g85/g68/g111/g109/g82/g3/g68/g80/g68/g85/g72/g79/g82/g16/g68/g79/g68/g85/g68/g81/g77/g68/g71/g82/g15/g3 /g72/g3/g68/g3/g68/g81/g87/g82/g70/g76/g68/g81/g76/g81/g68/g15/g3/g71/g72/g3/g87/g82/g81/g86/g3/g68/g89/g72/g85/g80/g72/g79/g75/g68/g71/g82/g86/g15/g3/g83/g68/g86/g86/g72/g80/g3/g68/g3/g71/g82/g80/g76/g81/g68/g85/g3/g68/g3/g87/g82/g81/g68/g79/g76/g71/g68/g71/g72/g3/g71/g68/g86/g3/g73/g82/g79/g75/g68/g86/g17/g3/g36/g3/g70/g82/g79/g82/g85/g68/g111/g109/g82/g3/g82/g69/g86/g72/g85/g89/g68/g71/g68/g3/g86/g72/g3/g71/g105/g3/g72/g80/g3 /g73/g88/g81/g111/g109/g82/g3/g71/g68/g3/g76/g81/g87/g72/g85/g68/g111/g109/g82/g3/g71/g72/g86/g86/g72/g86/g3/g83/g76/g74/g80/g72/g81/g87/g82/g86/g3/g70/g82/g80/g3/g68/g3/g85/g68/g71/g76/g68/g111/g109/g82/g3/g86/g82/g79/g68/g85/g17 /g38/g82/g81/g73/g82/g85/g80/g72/g3 /g68/g83/g85/g72/g86/g72/g81/g87/g68/g71/g82/g3 /g81/g82/g3 /g72/g86/g83/g72/g70/g87/g85/g82/g3 /g71/g72/g3 /g68/g69/g86/g82/g85/g111/g109/g82/g15/g3 /g68/g86/g3 /g80/g82/g79/g112/g70/g88/g79/g68/g86/g3 /g71/g72/g3 /g70/g79/g82/g85/g82/g191/g79/g68/g3 /g68/g69/g86/g82/g85/g89/g72/g80/g3 /g68/g3 /g85/g68/g71/g76/g68/g111/g109/g82/g3 /g86/g82/g79/g68/g85/g3 /g81/g68/g86/g3 /g85/g72/g74/g76/g125/g72/g86/g3/g71/g82/g3/g68/g93/g88/g79/g3/g72/g3/g71/g82/g3/g89/g72/g85/g80/g72/g79/g75/g82/g15/g3/g68/g86/g86/g76/g80/g3/g68/g3/g79/g88/g93/g3/g85/g72/g192/g72/g87/g76/g71/g68/g3/g83/g72/g79/g68/g86/g3/g73/g82/g79/g75/g68/g86/g3/g87/g72/g80/g3/g73/g68/g79/g87/g68/g3/g71/g72/g86/g86/g72/g86/g3/g71/g82/g76/g86/g3/g87/g82/g81/g86/g3/g72/g3/g68/g86/g3/g89/g72/g80/g82/g86/g3/g81/g68/g3/g70/g82/g85/g3/g89/g72/g85/g71/g72/g17/g3 /g45/g105/g3/g68/g86/g3/g68/g81/g87/g82/g70/g76/g68/g81/g76/g81/g68/g86/g3/g68/g69/g86/g82/g85/g89/g72/g80/g3/g68/g3/g79/g88/g93/g3/g71/g72/g86/g71/g72/g3/g82/g3/g68/g93/g88/g79/g3/g68/g87/g112/g3/g82/g3/g89/g72/g85/g71/g72/g17/g3/g49/g72/g86/g86/g72/g3/g70/g68/g86/g82/g15/g3/g68/g3/g79/g88/g93/g3/g85/g72/g192/g72/g87/g76/g71/g68/g3/g83/g72/g79/g68/g86/g3/g73/g82/g79/g75/g68/g86/g3/g84/g88/g72/g3/g70/g82/g81/g87/g114/g80/g3 /g68/g81/g87/g82/g70/g76/g68/g81/g76/g81/g68/g86/g3/g68/g83/g68/g85/g72/g70/g72/g3/g70/g82/g81/g73/g82/g85/g80/g72/g3/g68/g86/g3/g70/g82/g85/g72/g86/g3/g70/g82/g80/g83/g79/g72/g80/g72/g81/g87/g68/g85/g72/g86/g15/g3/g82/g88/g3/g86/g72/g77/g68/g15/g3/g89/g72/g85/g80/g72/g79/g75/g82/g16/g68/g79/g68/g85/g68/g81/g77/g68/g71/g82/g17 Espectro de absorção na região do visível Vermelho 630 Laranja 590 Amarelo 560 750 400 Violeta 430 Azul 480 Verde (nm)/g540 Cores complementares Absorção Comprimento de onda (nm) 300 400 Clorofila Antocianina 500 600 700 Disponível em: https://vidauniversoydemas.wordpress.com. Acesso em: 6 dez. 2017 (adaptado). /g40/g80/g3/g84/g88/g68/g79/g3/g73/g68/g76/g91/g68/g3/g71/g82/g3/g72/g86/g83/g72/g70/g87/g85/g82/g3/g89/g76/g86/g116/g89/g72/g79/g3/g82/g86/g3/g70/g68/g85/g82/g87/g72/g81/g82/g86/g3/g68/g69/g86/g82/g85/g89/g72/g80/g3/g80/g68/g77/g82/g85/g76/g87/g68/g85/g76/g68/g80/g72/g81/g87/g72/g34",
+    "text": "No outono, as folhas das árvores mudam de cor, de verde para tons de amarelo, castanho, laranja e vermelho. A cor verde das folhas deve-se ao pigmento clorofila. Nas plantas de folhas caducas, a produção de clorofila diminui e o tom verde desvanece, permitindo assim que outros pigmentos, como o caroteno, de coloração amarelo-alaranjado, e a antocianina, de tons avermelhados, passem a dominar a tonalidade das folhas. A coloração observada se dá em função da interação desses pigmentos com a radiação solar. Conforme apresentado no espectro de absorção, as moléculas de clorofila absorvem a radiação solar nas regiões do azul e do vermelho, assim a luz refletida pelas folhas tem falta desses dois tons e as vemos na cor verde. Já as antocianinas absorvem a luz desde o azul até o verde. Nesse caso, a luz refletida pelas folhas que contêm antocianinas aparece conforme as cores complementares, ou seja, vermelho-alaranjado. Disponível em: https://vidauniversoydemas.wordpress.com. Acesso em: 6 dez. 2017 (adaptado). Em qual faixa do espectro visível os carotenos absorvem majoritariamente?",
     "options": [
       "Entre o violeta e o azul.",
       "Entre o azul e o verde.",
       "Entre o verde e o amarelo.",
       "Entre o amarelo e o laranja.",
-      "Entre o laranja e o vermelho. Amarelo CN MT 2 Dia P1.indb 10 09/09/2021 18:51:58"
+      "Entre o laranja e o vermelho."
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -1605,7 +1605,7 @@ export const enemQuestions: Question[] = [
     "topic": "Gravitação",
     "level": "Médio",
     "title": "Planeta descrito em cordel",
-    "text": "TEXTO I No cordel intitulado Senhor dos Anéis, de autoria de /g42/g82/g81/g111/g68/g79/g82/g3/g41/g72/g85/g85/g72/g76/g85/g68/g3/g71/g68/g3/g54/g76/g79/g89/g68/g15/g3/g79/g114/g16/g86/g72/g3/g68/g3/g86/g72/g91/g87/g76/g79/g75/g68/g29 /g36/g3/g71/g76/g86/g87/g107/g81/g70/g76/g68/g3/g72/g80/g3/g85/g72/g79/g68/g111/g109/g82 Ao nosso planeta amado Pouco menos que a do Sol Ele está distanciado E menos denso que a água Quando no normal estado MEDEIROS, A.; AGRA, J. T. M., A astronomia na literatura de cordel, Física na Escola, n. 1, abr. 2010 (fragmento). TEXTO II Distâncias médias dos planetas ao Sol e suas densidades médias Planetas Distância média ao Sol (u.a.) Densidade relativa média *Mercúrio 0,39 5,6 *Vênus 0,72 5,2 *Terra 1,0 5,5 *Marte 1,5 4,0 **Ceres 2,8 2,1 *Júpiter 5,2 1,3 *Saturno 9,6 0,7 *Urano 19 1,2 *Netuno 30 1,7 /g13/g13/g51/g79/g88/g87/g109/g82 40 2,0 /g13/g13/g101/g85/g76/g86 68 2,5 /g88/g17/g68/g17/g3/g32/g3/g20/g23/g28/g3/g25/g19/g19/g3/g19/g19/g19/g3/g78/g80/g15/g3/g112/g3/g68/g3/g88/g81/g76/g71/g68/g71/g72/g3/g68/g86/g87/g85/g82/g81/g123/g80/g76/g70/g68/g15/g3/g13/g51/g79/g68/g81/g72/g87/g68/g3/g70/g79/g105/g86/g86/g76/g70/g82/g15/g3/g13/g13/g51/g79/g68/g81/g72/g87/g68/g16/g68/g81/g109/g82 Características dos planetas. Disponível em: www.astronoo.com. Acesso em: 8 nov. 2019 (adaptado). Considerando os versos da sextilha e as informações da /g87/g68/g69/g72/g79/g68/g15/g3/g68/g3/g84/g88/g68/g79/g3/g83/g79/g68/g81/g72/g87/g68/g3/g82/g3/g70/g82/g85/g71/g72/g79/g3/g73/g68/g93/g3/g85/g72/g73/g72/g85/g114/g81/g70/g76/g68/g34",
+    "text": "TEXTO I No cordel intitulado Senhor dos Anéis, de autoria de Gonçalo Ferreira da Silva, lê-se a sextilha: A distância em relação / Ao nosso planeta amado / Pouco menos que a do Sol / Ele está distanciado / E menos denso que a água / Quando no normal estado. MEDEIROS, A.; AGRA, J. T. M. A astronomia na literatura de cordel. Física na Escola, n. 1, abr. 2010 (fragmento). TEXTO II Distâncias médias dos planetas ao Sol e suas densidades médias — Planetas, Distância média ao Sol (u.a.), Densidade relativa média: *Mercúrio, 0,39, 5,6; *Vênus, 0,72, 5,2; *Terra, 1,0, 5,5; *Marte, 1,5, 4,0; **Ceres, 2,8, 2,1; *Júpiter, 5,2, 1,3; *Saturno, 9,6, 0,7; *Urano, 19, 1,2; *Netuno, 30, 1,7; **Plutão, 40, 2,0; **Éris, 68, 2,5. u.a. = 149 600 000 km, é a unidade astronômica, *Planeta clássico, **Planeta-anão. Características dos planetas. Disponível em: www.astronoo.com. Acesso em: 8 nov. 2019 (adaptado). Considerando os versos da sextilha e as informações da tabela, a qual planeta o cordel faz referência?",
     "options": [
       "Mercúrio.",
       "Júpiter.",
@@ -1635,13 +1635,13 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Resistência de fios nanométricos",
-    "text": "/g38/g76/g72/g81/g87/g76/g86/g87/g68/g86/g3 /g71/g68/g3 /g56/g81/g76/g89/g72/g85/g86/g76/g71/g68/g71/g72/g3 /g71/g72/g3 /g49/g72/g90/g3 /g54/g82/g88/g87/g75/g3 /g58/g68/g79/g72/g86/g15/g3 na Austrália, demonstraram em 2012 que a Lei de /g50/g75/g80/g3 /g112/g3 /g89/g105/g79/g76/g71/g68/g3 /g80/g72/g86/g80/g82/g3 /g83/g68/g85/g68/g3 /g191/g82/g86/g3 /g191/g81/g116/g86/g86/g76/g80/g82/g86/g15/g3 /g70/g88/g77/g68/g3 /g105/g85/g72/g68/g3 /g71/g68/g3 /g86/g72/g111/g109/g82/g3 /g85/g72/g87/g68/g3 /g70/g82/g80/g83/g85/g72/g72/g81/g71/g72/g3 /g68/g79/g74/g88/g81/g86/g3 /g83/g82/g88/g70/g82/g86/g3 /g105/g87/g82/g80/g82/g86/g17/g3 A tabela apresenta as áreas e comprimentos de alguns /g71/g82/g86/g3/g191/g82/g86/g3/g70/g82/g81/g86/g87/g85/g88/g116/g71/g82/g86/g3/g11/g85/g72/g86/g83/g72/g70/g87/g76/g89/g68/g80/g72/g81/g87/g72/g3/g70/g82/g80/g3/g68/g86/g3/g80/g72/g86/g80/g68/g86/g3 unidades de medida). Considere que a resistividade /g80/g68/g81/g87/g112/g80/g16/g86/g72/g3/g70/g82/g81/g86/g87/g68/g81/g87/g72/g3/g83/g68/g85/g68/g3/g87/g82/g71/g68/g86/g3/g68/g86/g3/g74/g72/g82/g80/g72/g87/g85/g76/g68/g86/g3/g11/g88/g80/g68/g3 /g68/g83/g85/g82/g91/g76/g80/g68/g111/g109/g82/g3/g70/g82/g81/g191/g85/g80/g68/g71/g68/g3/g83/g72/g79/g82/g3/g72/g86/g87/g88/g71/g82/g12/g17 Área Comprimento Resistência elétrica Fio 1 9 312 R1 Fio 2 4 47 R2 Fio 3 2 54 R3 Fio 4 1 106 R4 /g58/g40/g37/g40/g53/g15/g3/g54/g17/g3/g37/g17/g3/g72/g87/g3/g68/g79/g17/g3/g50/g75/g80/g182/g86/g3/g47/g68/g90/g3/g54/g88/g85/g89/g76/g89/g72/g86/g3/g87/g82/g3/g87/g75/g72/g3/g36/g87/g82/g80/g76/g70/g3/g54/g70/g68/g79/g72/g17/g3 Science, n. 335, jan. 2012 (adaptado). /g36/g86/g3/g85/g72/g86/g76/g86/g87/g114/g81/g70/g76/g68/g86/g3/g72/g79/g112/g87/g85/g76/g70/g68/g86/g3/g71/g82/g86/g3/g191/g82/g86/g15/g3/g72/g80/g3/g82/g85/g71/g72/g80/g3/g70/g85/g72/g86/g70/g72/g81/g87/g72/g15/g3/g86/g109/g82",
+    "text": "Cientistas da Universidade de New South Wales, na Austrália, demonstraram em 2012 que a Lei de Ohm é válida mesmo para fios finíssimos, cuja área da seção reta compreende alguns poucos átomos. A tabela apresenta as áreas e comprimentos de alguns dos fios construídos (respectivamente com as mesmas unidades de medida). Considere que a resistividade mantém-se constante para todas as geometrias (uma aproximação confirmada pelo estudo). Tabela — Fio 1: Área 9, Comprimento 312, Resistência elétrica R₁; Fio 2: Área 4, Comprimento 47, Resistência elétrica R₂; Fio 3: Área 2, Comprimento 54, Resistência elétrica R₃; Fio 4: Área 1, Comprimento 106, Resistência elétrica R₄. WEBER, S. B. et al. Ohm's Law Survives to the Atomic Scale. Science, n. 335, jan. 2012 (adaptado). As resistências elétricas dos fios, em ordem crescente, são",
     "options": [
-      "R1 /g31 R2 /g31 R3 /g31 R4.",
-      "R2 /g31 R1 /g31 R3 /g31 R4.",
-      "R2 /g31 R3 /g31 R1 /g31 R4.",
-      "R4 /g31 R1 /g31 R3 /g31 R2.",
-      "R4 /g31 R3 /g31 R2 /g31 R1."
+      "R₁ < R₂ < R₃ < R₄.",
+      "R₂ < R₁ < R₃ < R₄.",
+      "R₂ < R₃ < R₁ < R₄.",
+      "R₄ < R₁ < R₃ < R₂.",
+      "R₄ < R₃ < R₂ < R₁."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -1665,13 +1665,13 @@ export const enemQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Forças magnéticas em cargas opostas",
-    "text": "Duas esferas carregadas com cargas iguais em /g80/g121/g71/g88/g79/g82/g3 /g72/g3 /g86/g76/g81/g68/g76/g86/g3 /g70/g82/g81/g87/g85/g105/g85/g76/g82/g86/g3 /g72/g86/g87/g109/g82/g3 /g79/g76/g74/g68/g71/g68/g86/g3 /g83/g82/g85/g3 /g88/g80/g68/g3 haste rígida isolante na forma de haltere. O sistema se /g80/g82/g89/g76/g80/g72/g81/g87/g68/g3 /g86/g82/g69/g3 /g68/g111/g109/g82/g3 /g71/g68/g3 /g74/g85/g68/g89/g76/g71/g68/g71/g72/g3 /g81/g88/g80/g68/g3 /g85/g72/g74/g76/g109/g82/g3 /g84/g88/g72/g3 tem um campo magnético horizontal uniforme (/g1828), da esquerda para a direita. A imagem apresenta o sistema /g89/g76/g86/g87/g82/g3/g71/g72/g3/g70/g76/g80/g68/g3/g83/g68/g85/g68/g3/g69/g68/g76/g91/g82/g15/g3/g81/g82/g3/g80/g72/g86/g80/g82/g3/g86/g72/g81/g87/g76/g71/g82/g3/g71/g68/g3/g68/g70/g72/g79/g72/g85/g68/g111/g109/g82/g3 da gravidade (/g1859)/g3/g84/g88/g72/g3/g68/g87/g88/g68/g3/g81/g68/g3/g85/g72/g74/g76/g109/g82/g17 /g1828 /g1859 Visto de cima, o diagrama esquemático das forças magnéticas que atuam no sistema, no momento inicial em /g84/g88/g72/g3/g68/g86/g3/g70/g68/g85/g74/g68/g86/g3/g83/g72/g81/g72/g87/g85/g68/g80/g3/g81/g68/g3/g85/g72/g74/g76/g109/g82/g3/g71/g72/g3/g70/g68/g80/g83/g82/g3/g80/g68/g74/g81/g112/g87/g76/g70/g82/g15/g3 está representado em",
+    "text": "Duas esferas carregadas com cargas iguais em módulo e sinais contrários estão ligadas por uma haste rígida isolante na forma de haltere. O sistema se movimenta sob ação da gravidade numa região que tem um campo magnético horizontal uniforme (B⃗), da esquerda para a direita. A imagem apresenta o sistema visto de cima para baixo, no mesmo sentido da aceleração da gravidade (g⃗) que atua na região. Visto de cima, o diagrama esquemático das forças magnéticas que atuam no sistema, no momento inicial em que as cargas penetram na região de campo magnético, está representado em",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Amarelo CN MT 2 Dia P1.indb 12 09/09/2021 18:51:59"
+      "[diagrama gráfico: haltere horizontal com a carga positiva à esquerda e a negativa à direita; seta de força para baixo na carga positiva e para cima na carga negativa]",
+      "[diagrama gráfico: haltere horizontal com a carga positiva à esquerda e a negativa à direita; setas de força para baixo nas duas cargas]",
+      "[diagrama gráfico: haltere horizontal com a carga positiva à esquerda e a negativa à direita; seta de força para a direita na carga positiva e para a esquerda na carga negativa, ao longo da haste]",
+      "[diagrama gráfico: haltere horizontal com a carga positiva à esquerda e a negativa à direita; setas de força para cima nas duas cargas]",
+      "[diagrama gráfico: haltere horizontal com a carga positiva à esquerda e a negativa à direita; seta de força para cima na carga positiva e para baixo na carga negativa]"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -1695,13 +1695,13 @@ export const enemQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Condução térmica em panelas",
-    "text": "Na montagem de uma cozinha para um restaurante, a escolha do material correto para as panelas é importante, pois a panela que conduz mais calor é capaz de cozinhar os alimentos mais rapidamente e, com isso, há economia /g71/g72/g3 /g74/g105/g86/g17/g3 /g36/g3 /g87/g68/g91/g68/g3 /g71/g72/g3 /g70/g82/g81/g71/g88/g111/g109/g82/g3 /g71/g82/g3 /g70/g68/g79/g82/g85/g3 /g71/g72/g83/g72/g81/g71/g72/g3 /g71/g68/g3 condutividade k do material, de sua área A, da diferença de temperatura /g39T e da espessura d do material, sendo /g71/g68/g71/g68/g3/g83/g72/g79/g68/g3/g85/g72/g79/g68/g111/g109/g82/g3 /g543Q /g543t /g3404kA /g543T d. Em panelas com dois /g80/g68/g87/g72/g85/g76/g68/g76/g86/g15/g3/g68/g3/g87/g68/g91/g68/g3/g71/g72/g3/g70/g82/g81/g71/g88/g111/g109/g82/g3/g112/g3/g71/g68/g71/g68/g3/g83/g82/g85/g3/g543Q /g543t /g3404A /g543T d/g20 k/g20 /g3397d/g21 k/g21, em que d1 e d2/g3 /g86/g109/g82/g3 /g68/g86/g3 /g72/g86/g83/g72/g86/g86/g88/g85/g68/g86/g3 /g71/g82/g86/g3 /g71/g82/g76/g86/g3 /g80/g68/g87/g72/g85/g76/g68/g76/g86/g15/g3 e k1 e k2/g3 /g86/g109/g82/g3 /g68/g86/g3 /g70/g82/g81/g71/g88/g87/g76/g89/g76/g71/g68/g71/g72/g86/g3 /g71/g72/g3 /g70/g68/g71/g68/g3 /g80/g68/g87/g72/g85/g76/g68/g79/g17/g3 /g50/g86/g3/g80/g68/g87/g72/g85/g76/g68/g76/g86/g3/g80/g68/g76/g86/g3/g70/g82/g80/g88/g81/g86/g3/g81/g82/g3/g80/g72/g85/g70/g68/g71/g82/g3/g83/g68/g85/g68/g3/g83/g68/g81/g72/g79/g68/g86/g3/g86/g109/g82/g3 o alumínio (k /g32/g3/g21/g19/g3/g58/g18/g80/g3/g46/g12/g15/g3/g82/g3/g73/g72/g85/g85/g82/g3/g11k /g32/g3/g27/g3/g58/g18/g80/g3/g46/g12/g3/g72/g3/g82/g3/g68/g111/g82/g3 (k /g32/g3/g24/g3/g58/g18/g80/g3/g46/g12/g3/g70/g82/g80/g69/g76/g81/g68/g71/g82/g3/g70/g82/g80/g3/g82/g3/g70/g82/g69/g85/g72/g3/g11k /g32/g3/g23/g19/g3/g58/g18/g80/g3/g46/g12/g17 /g38/g82/g80/g83/g68/g85/g68/g16/g86/g72/g3/g88/g80/g68/g3/g83/g68/g81/g72/g79/g68/g3/g71/g72/g3/g73/g72/g85/g85/g82/g15/g3/g88/g80/g68/g3/g71/g72/g3/g68/g79/g88/g80/g116/g81/g76/g82/g3 e uma composta de /g20 /g21 da espessura em cobre e /g20 /g21 da espessura em aço, todas com a mesma espessura total e com a mesma área de fundo. /g36/g3 /g82/g85/g71/g72/g80/g3 /g70/g85/g72/g86/g70/g72/g81/g87/g72/g3 /g71/g68/g3 /g80/g68/g76/g86/g3 /g72/g70/g82/g81/g123/g80/g76/g70/g68/g3 /g83/g68/g85/g68/g3 /g68/g3 /g80/g72/g81/g82/g86/g3 /g72/g70/g82/g81/g123/g80/g76/g70/g68/g3/g112",
+    "text": "Na montagem de uma cozinha para um restaurante, a escolha do material correto para as panelas é importante, pois a panela que conduz mais calor é capaz de cozinhar os alimentos mais rapidamente e, com isso, há economia de gás. A taxa de condução do calor depende da condutividade k do material, de sua área A, da diferença de temperatura ΔT e da espessura d do material, sendo dada pela relação ΔQ/Δt = kA ΔT/d. Em panelas com dois materiais, a taxa de condução é dada por ΔQ/Δt = A ΔT/(d₁/k₁ + d₂/k₂), em que d₁ e d₂ são as espessuras dos dois materiais, e k₁ e k₂ são as condutividades de cada material. Os materiais mais comuns no mercado para panelas são o alumínio (k = 20 W/m K), o ferro (k = 8 W/m K) e o aço (k = 5 W/m K) combinado com o cobre (k = 40 W/m K). Compara-se uma panela de ferro, uma de alumínio e uma composta de 1/2 da espessura em cobre e 1/2 da espessura em aço, todas com a mesma espessura total e com a mesma área de fundo. A ordem crescente da mais econômica para a menos econômica é",
     "options": [
-      "/g70/g82/g69/g85/g72/g16/g68/g111/g82/g15/g3/g68/g79/g88/g80/g116/g81/g76/g82/g3/g72/g3/g73/g72/g85/g85/g82/g17",
-      "/g68/g79/g88/g80/g116/g81/g76/g82/g15/g3/g70/g82/g69/g85/g72/g16/g68/g111/g82/g3/g72/g3/g73/g72/g85/g85/g82/g17",
-      "/g70/g82/g69/g85/g72/g16/g68/g111/g82/g15/g3/g73/g72/g85/g85/g82/g3/g72/g3/g68/g79/g88/g80/g116/g81/g76/g82/g17",
-      "/g68/g79/g88/g80/g116/g81/g76/g82/g15/g3/g73/g72/g85/g85/g82/g3/g72/g3/g70/g82/g69/g85/g72/g16/g68/g111/g82/g17",
-      "/g73/g72/g85/g85/g82/g15/g3/g68/g79/g88/g80/g116/g81/g76/g82/g3/g72/g3/g70/g82/g69/g85/g72/g16/g68/g111/g82/g17 Amarelo CN MT 2 Dia P1.indb 13 09/09/2021 18:51:59"
+      "cobre-aço, alumínio e ferro.",
+      "alumínio, cobre-aço e ferro.",
+      "cobre-aço, ferro e alumínio.",
+      "alumínio, ferro e cobre-aço.",
+      "ferro, alumínio e cobre-aço."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1725,13 +1725,13 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Circuito equivalente de pilhas",
-    "text": "/g101/g3/g83/g82/g86/g86/g116/g89/g72/g79/g3/g79/g76/g74/g68/g85/g3/g68/g83/g68/g85/g72/g79/g75/g82/g86/g3/g72/g79/g112/g87/g85/g76/g70/g82/g86/g3/g71/g72/g3/g69/g68/g76/g91/g68/g3/g70/g82/g85/g85/g72/g81/g87/g72/g3/g88/g87/g76/g79/g76/g93/g68/g81/g71/g82/g3/g80/g68/g87/g72/g85/g76/g68/g76/g86/g3/g70/g82/g80/g88/g81/g86/g3/g71/g72/g3/g79/g68/g69/g82/g85/g68/g87/g121/g85/g76/g82/g3/g81/g82/g3/g79/g88/g74/g68/g85/g3/g71/g68/g86/g3 /g87/g85/g68/g71/g76/g70/g76/g82/g81/g68/g76/g86/g3/g83/g76/g79/g75/g68/g86/g17/g3/g36/g3/g76/g79/g88/g86/g87/g85/g68/g111/g109/g82/g3/g68/g83/g85/g72/g86/g72/g81/g87/g68/g3/g88/g80/g68/g3/g80/g82/g81/g87/g68/g74/g72/g80/g3/g84/g88/g72/g3/g73/g68/g93/g3/g73/g88/g81/g70/g76/g82/g81/g68/g85/g3/g88/g80/g3/g70/g85/g82/g81/g123/g80/g72/g87/g85/g82/g3/g71/g76/g74/g76/g87/g68/g79/g17 Voltímetro 2,20 v00:0652 Cronômetro Zn(s) ZnSO4(aq)CuSO4(aq)ZnSO4(aq)CuSO4(aq) Zn(s) Cu(s)Cu(s) Papel umedecido com Na SO (aq)2 4 Papel umedecido com Na SO (aq)2 4 /g56/g87/g76/g79/g76/g93/g68/g81/g71/g82/g3/g68/g3/g85/g72/g83/g85/g72/g86/g72/g81/g87/g68/g111/g109/g82/g3/g71/g72/g3/g83/g85/g82/g77/g72/g87/g82/g86/g3/g72/g79/g112/g87/g85/g76/g70/g82/g86/g15/g3/g82/g3/g70/g76/g85/g70/g88/g76/g87/g82/g3/g72/g84/g88/g76/g89/g68/g79/g72/g81/g87/g72/g3/g68/g3/g72/g86/g86/g72/g3/g86/g76/g86/g87/g72/g80/g68/g3/g112 A v D v B v E v C v Amarelo CN MT 2 Dia P1.indb 14 09/09/2021 18:52:",
+    "text": "É possível ligar aparelhos elétricos de baixa corrente utilizando materiais comuns de laboratório no lugar das tradicionais pilhas. A ilustração apresenta uma montagem que faz funcionar um cronômetro digital. Utilizando a representação de projetos elétricos, o circuito equivalente a esse sistema é",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[circuito gráfico: malha única com uma pilha, um resistor e um voltímetro (V) todos em série]",
+      "[circuito gráfico: resistor ligado a duas pilhas em série, com um voltímetro (V) em paralelo com o resistor]",
+      "[circuito gráfico: resistor ligado a duas pilhas em oposição, com um voltímetro (V) em paralelo com o resistor]",
+      "[circuito gráfico: resistor com um voltímetro (V) em paralelo, ligado a uma pilha em série com quatro resistores (dois de cada lado da pilha)]",
+      "[circuito gráfico: malha única com quatro pilhas em série, um resistor e um voltímetro (V) todos em série]"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -1755,7 +1755,7 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Lançamento oblíquo no jogo Bang!",
-    "text": "/g36/g3 /g191/g74/g88/g85/g68/g3 /g73/g82/g76/g3 /g72/g91/g87/g85/g68/g116/g71/g68/g3 /g71/g72/g3 /g88/g80/g3 /g68/g81/g87/g76/g74/g82/g3 /g77/g82/g74/g82/g3 /g83/g68/g85/g68/g3 computadores, chamado Bang! Bang! θ 0υ P A 35 m 120 m 10 m /g1859 B No jogo, dois competidores controlam os canhões A e B, disparando balas alternadamente com o objetivo /g71/g72/g3 /g68/g87/g76/g81/g74/g76/g85/g3 /g82/g3 /g70/g68/g81/g75/g109/g82/g3 /g71/g82/g3 /g68/g71/g89/g72/g85/g86/g105/g85/g76/g82/g30/g3 /g83/g68/g85/g68/g3 /g76/g86/g86/g82/g15/g3 /g68/g87/g85/g76/g69/g88/g72/g80/g3 valores estimados para o módulo da velocidade inicial de disparo (/g2029/g882) e para o ângulo de disparo (/g84). Em determinado momento de uma partida, o competidor B deve disparar; ele sabe que a bala disparada anteriormente, /g84/g3/g32 53/g113, passou tangenciando o ponto P. No jogo, /g1859 é igual a 10 m/s2. Considere sen 53/g113 /g32 0,8, cos 53/g113 /g32/g3/g19/g15/g25/g3/g72/g3/g71/g72/g86/g83/g85/g72/g93/g116/g89/g72/g79/g3/g68/g3/g68/g111/g109/g82/g3/g71/g72/g3/g73/g82/g85/g111/g68/g86/g3/g71/g76/g86/g86/g76/g83/g68/g87/g76/g89/g68/g86/g17/g3 Disponível em: http://mebdownloads.butzke.net.br. Acesso em: 18 abr. 2015 (adaptado). Com base nas distâncias dadas e mantendo o último ângulo de disparo, qual deveria ser, aproximadamente, o menor valor de /g2029/g882 que permitiria ao disparo efetuado /g83/g72/g79/g82/g3/g70/g68/g81/g75/g109/g82/g3B/g3/g68/g87/g76/g81/g74/g76/g85/g3/g82/g3/g70/g68/g81/g75/g109/g82/g3A/g34",
+    "text": "A figura foi extraída de um antigo jogo para computadores, chamado Bang! Bang! No jogo, dois competidores controlam os canhões A e B, disparando balas alternadamente com o objetivo de atingir o canhão do adversário; para isso, atribuem valores estimados para o módulo da velocidade inicial de disparo (|v⃗₀|) e para o ângulo de disparo (θ). Em determinado momento de uma partida, o competidor B deve disparar; ele sabe que a bala disparada anteriormente, θ = 53°, passou tangenciando o ponto P. No jogo, |g⃗| é igual a 10 m/s². Considere sen 53° = 0,8, cos 53° = 0,6 e desprezível a ação de forças dissipativas. Disponível em: http://mebdownloads.butzke.net.br. Acesso em: 18 abr. 2015 (adaptado). Com base nas distâncias dadas e mantendo o último ângulo de disparo, qual deveria ser, aproximadamente, o menor valor de |v⃗₀| que permitiria ao disparo efetuado pelo canhão B atingir o canhão A?",
     "options": [
       "30 m/s.",
       "35 m/s.",
@@ -1785,13 +1785,13 @@ export const enemQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "Frequência do sino dos ventos",
-    "text": "O sino dos ventos é composto por várias barras metálicas de mesmo material e espessura, mas de /g70/g82/g80/g83/g85/g76/g80/g72/g81/g87/g82/g86/g3/g71/g76/g73/g72/g85/g72/g81/g87/g72/g86/g15/g3/g70/g82/g81/g73/g82/g85/g80/g72/g3/g68/g3/g191 /g3/g74/g88/g85/g68/g17 Comprimento 1 Comprimento 2 Considere f1 e v1, respectivamente, como a frequência /g73/g88/g81/g71/g68/g80/g72/g81/g87/g68/g79/g3/g72/g3/g68/g3/g89/g72/g79/g82/g70/g76/g71/g68/g71/g72/g3/g71/g72/g3/g83/g85/g82/g83/g68/g74/g68/g111/g109/g82/g3/g71/g82/g3/g86/g82/g80/g3/g72/g80/g76/g87/g76/g71/g82/g3 pela barra de menor comprimento, e f 2 e v 2/g3 /g86/g109/g82/g3 /g72/g86/g86/g68/g86/g3 mesmas grandezas para o som emitido pela barra de maior comprimento. As relações entre as frequências fundamentais e entre as /g89/g72/g79/g82/g70/g76/g71/g68/g71/g72/g86/g3/g71/g72/g3/g83/g85/g82/g83/g68/g74/g68/g111/g109/g82/g3/g86/g109/g82/g15/g3/g85/g72/g86/g83/g72/g70/g87/g76/g89/g68/g80/g72/g81/g87/g72/g15",
+    "text": "O sino dos ventos é composto por várias barras metálicas de mesmo material e espessura, mas de comprimentos diferentes, conforme a figura. Considere f₁ e v₁, respectivamente, como a frequência fundamental e a velocidade de propagação do som emitido pela barra de menor comprimento, e f₂ e v₂ são essas mesmas grandezas para o som emitido pela barra de maior comprimento. As relações entre as frequências fundamentais e entre as velocidades de propagação são, respectivamente,",
     "options": [
-      "f1 /g31 f2 e v 1 /g31 v2.",
-      "f1 /g31 f2 e v 1 /g32 v2.",
-      "f1 /g31 f2 e v 1 /g33 v2.",
-      "f1 /g33 f2 e v 1 /g32 v2.",
-      "f1 /g33 f2 e v 1 /g33 v2."
+      "f₁ < f₂ e v₁ < v₂.",
+      "f₁ < f₂ e v₁ = v₂.",
+      "f₁ < f₂ e v₁ > v₂.",
+      "f₁ > f₂ e v₁ = v₂.",
+      "f₁ > f₂ e v₁ > v₂."
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2745,12 +2745,12 @@ export const enemQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Etiqueta RFID sem bateria",
-    "text": "$\u0003 WHFQRORJLD\u0003 GH\u0003 FRPXQLFDomR\u0003 GD\u0003 HWLTXHWD\u0003 5),'\u0003 (chamada de etiqueta inteligente) é usada há anos para rastrear gado, vagões de trem, bagagem aérea e carros nos pedágios. Um modelo mais barato dessas etiquetas pode funcionar sem baterias e é constituído por três componentes: um microprocessador de silício; uma bobina de metal, feita de cobre ou de alumínio, que p\u0003HQURODGD\u0003HP\u0003XP\u0003SDGUmR\u0003FLUFXODU \u0003H\u0003XP\u0003HQFDSVXODGRU\u000f\u0003 que é um material de vidro ou polímero envolvendo o microprocessador e a bobina. Na presença de um campo de radiofrequência gerado pelo leitor, a etiqueta transmite sinais. A distância de leitura é determinada pelo tamanho da bobina e pela potência da onda de rádio emitida pelo leitor. 'LVSRQtYHO\u0003HP \u0003KWWS \u0012\u0012HOHWURQLFRV\u0011KVZ\u0011XRO\u0011FRP\u0011EU\u0011\u0003$FHVVR\u0003HP \u0003\u0015\u001a\u0003IHY\u0011\u0003\u0015\u0013\u0014\u0015\u0003 DGDSWDGR \u0011 A etiqueta funciona sem pilhas porque o campo",
+    "text": "A tecnologia de comunicação da etiqueta RFID (chamada de etiqueta inteligente) é usada há anos para rastrear gado, vagões de trem, bagagem aérea e carros nos pedágios. Um modelo mais barato dessas etiquetas pode funcionar sem baterias e é constituído por três componentes: um microprocessador de silício; uma bobina de metal, feita de cobre ou de alumínio, que é enrolada em um padrão circular; e um encapsulador, que é um material de vidro ou polímero envolvendo o microprocessador e a bobina. Na presença de um campo de radiofrequência gerado pelo leitor, a etiqueta transmite sinais. A distância de leitura é determinada pelo tamanho da bobina e pela potência da onda de rádio emitida pelo leitor. Disponível em: http://eletronicos.hsw.uol.com.br. Acesso em: 27 fev. 2012 (adaptado). A etiqueta funciona sem pilhas porque o campo",
     "options": [
       "elétrico da onda de rádio agita elétrons da bobina.",
-      "HOpWULFR\u0003GD\u0003RQGD\u0003GH\u0003UiGLR\u0003FULD\u0003XPD\u0003WHQVmR\u0003QD\u0003ERELQD\u0011",
+      "elétrico da onda de rádio cria uma tensão na bobina.",
       "magnético da onda de rádio induz corrente na bobina.",
-      "PDJQpWLFR\u0003GD\u0003RQGD\u0003GH\u0003UiGLR\u0003DTXHFH\u0003RV\u0003¿RV\u0003GD\u0003ERELQD\u0011",
+      "magnético da onda de rádio aquece os fios da bobina.",
       "magnético da onda de rádio diminui a ressonância no interior da bobina."
     ],
     "answer": 2,
@@ -2775,13 +2775,13 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Lançador com mola",
-    "text": "Um projetista deseja construir um brinquedo que lance um pequeno cubo ao longo de um trilho horizontal, H\u0003 R\u0003 GLVSRVLWLYR\u0003 SUHFLVD\u0003 RIHUHFHU\u0003 D\u0003 RSomR\u0003 GH\u0003 PXGDU\u0003 D\u0003 velocidade de lançamento. Para isso, ele utiliza uma mola e um trilho onde o atrito pode ser desprezado, conforme D\u0003¿JXUD\u0011 Para que a velocidade de lançamento do cubo seja aumentada quatro vezes, o projetista deve",
+    "text": "Um projetista deseja construir um brinquedo que lance um pequeno cubo ao longo de um trilho horizontal, e o dispositivo precisa oferecer a opção de mudar a velocidade de lançamento. Para isso, ele utiliza uma mola e um trilho onde o atrito pode ser desprezado, conforme a figura. Para que a velocidade de lançamento do cubo seja aumentada quatro vezes, o projetista deve",
     "options": [
-      "manter a mesma mola e aumentar duas vezes a sua GHIRUPDomR\u0011",
-      "manter a mesma mola e aumentar quatro vezes a sua GHIRUPDomR\u0011",
-      "manter a mesma mola e aumentar dezesseis vezes a VXD\u0003GHIRUPDomR\u0011",
-      "trocar a mola por outra de constante elástica duas YH]HV\u0003PDLRU\u0003H\u0003PDQWHU\u0003D\u0003GHIRUPDomR\u0011",
-      "trocar a mola por outra de constante elástica quatro YH]HV\u0003PDLRU\u0003H\u0003PDQWHU\u0003D\u0003GHIRUPDomR\u0011"
+      "manter a mesma mola e aumentar duas vezes a sua deformação.",
+      "manter a mesma mola e aumentar quatro vezes a sua deformação.",
+      "manter a mesma mola e aumentar dezesseis vezes a sua deformação.",
+      "trocar a mola por outra de constante elástica duas vezes maior e manter a deformação.",
+      "trocar a mola por outra de constante elástica quatro vezes maior e manter a deformação."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -2805,13 +2805,13 @@ export const enemQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Médio",
     "title": "Canudos e pressão atmosférica",
-    "text": "Talvez você já tenha bebido suco usando dois FDQXGLQKRV\u0003 LJXDLV\u0011\u0003 (QWUHWDQWR\u000f\u0003 SRGH\u0010VH\u0003 YHUL¿FDU\u0003 TXH\u000f\u0003 VH\u0003 colocar um canudo imerso no suco e outro do lado de IRUD\u0003 GR\u0003 OtTXLGR\u000f\u0003 ID]HQGR\u0003 D\u0003 VXFomR\u0003 VLPXOWDQHDPHQWH\u0003 HP\u0003 DPERV\u000f\u0003YRFr\u0003WHUi\u0003GL¿FXOGDGH\u0003HP\u0003EHEr\u0010OR\u0011 (VVD\u0003GL¿FXOGDGH\u0003RFRUUH\u0003SRUTXH\u0003R D",
+    "text": "Talvez você já tenha bebido suco usando dois canudinhos iguais. Entretanto, pode-se verificar que, se colocar um canudo imerso no suco e outro do lado de fora do líquido, fazendo a sucção simultaneamente em ambos, você terá dificuldade em bebê-lo. Essa dificuldade ocorre porque o(a)",
     "options": [
-      "IRUoD\u0003 QHFHVViULD\u0003 SDUD\u0003 D\u0003 VXFomR\u0003 GR\u0003 DU\u0003 H\u0003 GR\u0003 VXFR\u0003 simultaneamente dobra de valor.",
+      "força necessária para a sucção do ar e do suco simultaneamente dobra de valor.",
       "densidade do ar é menor que a do suco, portanto, o volume de ar aspirado é muito maior que o volume de suco.",
       "velocidade com que o suco sobe deve ser constante nos dois canudos, o que é impossível com um dos canudos de fora.",
-      "peso da coluna de suco é consideravelmente maior TXH\u0003R\u0003SHVR\u0003GD\u0003FROXQD\u0003GH\u0003DU\u000f\u0003R\u0003TXH\u0003GL¿FXOWD\u0003D\u0003VXFomR\u0003 do líquido.",
-      "SUHVVmR\u0003 QR\u0003 LQWHULRU\u0003 GD\u0003 ERFD\u0003 DVVXPH\u0003 SUDWLFDPHQWH\u0003 R\u0003 mesmo valor daquela que atua sobre o suco."
+      "peso da coluna de suco é consideravelmente maior que o peso da coluna de ar, o que dificulta a sucção do líquido.",
+      "pressão no interior da boca assume praticamente o mesmo valor daquela que atua sobre o suco."
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -2835,13 +2835,13 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Tela resistiva de smartphone",
-    "text": "Muitos smartphones e tablets\u0003 QmR\u0003 SUHFLVDP\u0003 PDLV\u0003 de teclas, uma vez que todos os comandos podem ser GDGRV\u0003 DR\u0003 VH\u0003 SUHVVLRQDU\u0003 D\u0003 SUySULD\u0003 WHOD\u0011\u0003,QLFLDOPHQWH\u0003 essa tecnologia foi proporcionada por meio das telas resistivas, formadas basicamente por duas camadas de PDWHULDO\u0003FRQGXWRU\u0003WUDQVSDUHQWH\u0003TXH\u0003QmR\u0003VH\u0003HQFRVWDP\u0003DWp\u0003 TXH\u0003DOJXpP\u0003DV\u0003SUHVVLRQH\u000f\u0003PRGL¿FDQGR\u0003D\u0003UHVLVWrQFLD\u0003WRWDO\u0003 do circuito de acordo com o ponto onde ocorre o toque. $\u0003LPDJHP\u0003p\u0003XPD\u0003VLPSOL¿FDomR\u0003GR\u0003FLUFXLWR\u0003IRUPDGR\u0003SHODV\u0003 placas, em que A e B representam pontos onde o circuito pode ser fechado por meio do toque. \u0017\u0003Nȍ A \u0017\u0003Nȍ \u0017\u0003Nȍ \u0017\u0003Nȍ + - B H Qual é a resistência equivalente no circuito provocada por um toque que fecha o circuito no ponto A?",
+    "text": "Muitos smartphones e tablets não precisam mais de teclas, uma vez que todos os comandos podem ser dados ao se pressionar a própria tela. Inicialmente essa tecnologia foi proporcionada por meio das telas resistivas, formadas basicamente por duas camadas de material condutor transparente que não se encostam até que alguém as pressione, modificando a resistência total do circuito de acordo com o ponto onde ocorre o toque. A imagem é uma simplificação do circuito formado pelas placas, em que A e B representam pontos onde o circuito pode ser fechado por meio do toque. Qual é a resistência equivalente no circuito provocada por um toque que fecha o circuito no ponto A?",
     "options": [
-      "\u0014\u000f\u0016\u0003Nȍ",
-      "\u0017\u000f\u0013\u0003Nȍ",
-      "\u0019\u000f\u0013\u0003Nȍ",
-      "\u0019\u000f\u001a\u0003Nȍ",
-      "\u0014\u0015\u000f\u0013\u0003Nȍ"
+      "1,3 kΩ",
+      "4,0 kΩ",
+      "6,0 kΩ",
+      "6,7 kΩ",
+      "12,0 kΩ"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -2865,7 +2865,7 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Potência elétrica do poraquê",
-    "text": "$OJXQV\u0003SHL[HV\u000f\u0003FRPR\u0003R\u0003SRUDTXr\u000f\u0003D\u0003HQJXLD\u0010HOpWULFD\u0003GD\u0003 Amazônia, podem produzir uma corrente elétrica quando se encontram em perigo. Um poraquê de 1 metro de comprimento, em perigo, produz uma corrente em torno GH\u0003\u0015\u0003DPSqUHV\u0003H\u0003XPD\u0003YROWDJHP\u0003GH\u0003\u0019\u0013\u0013\u0003YROWV\u0011 O quadro apresenta a potência aproximada de equipamentos elétricos. Equipamento elétrico Potê ncia aproximada (watt) Exaustor 150 Computador 300 Aspirador de pó 600 Churrasqueira elétrica \u0014\u0003\u0015\u0013\u0013 Secadora de roupas 3 600 O equipamento elétrico que tem potência similar àquela produzida por esse peixe em perigo é o(a)",
+    "text": "Alguns peixes, como o poraquê, a enguia-elétrica da Amazônia, podem produzir uma corrente elétrica quando se encontram em perigo. Um poraquê de 1 metro de comprimento, em perigo, produz uma corrente em torno de 2 ampères e uma voltagem de 600 volts. O quadro apresenta a potência aproximada de equipamentos elétricos. Equipamento elétrico — Potência aproximada (watt): Exaustor — 150; Computador — 300; Aspirador de pó — 600; Churrasqueira elétrica — 1 200; Secadora de roupas — 3 600. O equipamento elétrico que tem potência similar àquela produzida por esse peixe em perigo é o(a)",
     "options": [
       "exaustor.",
       "computador.",
@@ -2895,13 +2895,13 @@ export const enemQuestions: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Resistor não ôhmico",
-    "text": "Ao pesquisar um resistor feito de um novo tipo de material, um cientista observou o comportamento PRVWUDGR\u0003QR\u0003JUi¿FR\u0003WHQVmR\u0003versus corrente. 120 100 80 60 40 20 0 1234567 Tensão (V) Corrente (A) $SyV\u0003D\u0003DQiOLVH\u0003GR\u0003JUi¿FR\u000f\u0003HOH\u0003FRQFOXLX\u0003TXH\u0003D\u0003WHQVmR\u0003 HP\u0003IXQomR\u0003GD\u0003FRUUHQWH\u0003p\u0003GDGD\u0003SHOD\u0003HTXDomR\u00039\u0003 \u0003\u0014\u0013\u0003i + i \u0015. 2\u0003JUi¿FR\u0003GD\u0003UHVLVWrQFLD\u0003HOpWULFD\u0003 R \u0003GR\u0003UHVLVWRU\u0003HP\u0003IXQomR\u0003 da corrente (i) é",
+    "text": "Ao pesquisar um resistor feito de um novo tipo de material, um cientista observou o comportamento mostrado no gráfico tensão versus corrente. Após a análise do gráfico, ele concluiu que a tensão em função da corrente é dada pela equação V = 10 i + i². O gráfico da resistência elétrica (R) do resistor em função da corrente (i) é",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[gráfico de R (Ω) em função de i (A), com i de 0 a 7: reta horizontal em R = 10 Ω]",
+      "[gráfico de R (Ω) em função de i (A), com i de 0 a 7 e R de 10 a 30 Ω: reta horizontal em aproximadamente 16,7 Ω]",
+      "[gráfico de R (Ω) em função de i (A), com i de 0 a 7 e R de 0 a 8 Ω: reta crescente partindo da origem e atingindo cerca de 7 Ω em i = 7 A]",
+      "[gráfico de R (Ω) em função de i (A), com i de 0 a 7 e R de 8 a 18 Ω: reta crescente de 10 Ω em i = 0 até cerca de 17 Ω em i = 7 A]",
+      "[gráfico de R (Ω) em função de i (A), com i de 0 a 7 e R de 0 a 60 Ω: curva crescente, côncava para cima, de cerca de 10 Ω em i = 0 até 60 Ω em i = 7 A]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2925,13 +2925,13 @@ export const enemQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "Frequência do sonorizador rodoviário",
-    "text": "O sonorizador é um dispositivo físico implantado sobre a superfície de uma rodovia de modo que provoque XPD\u0003 WUHSLGDomR\u0003 H\u0003 UXtGR\u0003 TXDQGR\u0003 GD\u0003 SDVVDJHP\u0003 GH\u0003 XP\u0003 YHtFXOR\u0003 VREUH\u0003 HOH\u000f\u0003 DOHUWDQGR\u0003 SDUD\u0003 XPD\u0003 VLWXDomR\u0003 DWtSLFD\u0003 j\u0003 frente, como obras, pedágios ou travessia de pedestres. $R\u0003SDVVDU\u0003VREUH\u0003RV\u0003VRQRUL]DGRUHV\u000f\u0003D\u0003VXVSHQVmR\u0003GR\u0003YHtFXOR\u0003 sofre vibrações que produzem ondas sonoras, resultando em um barulho peculiar. Considere um veículo que passe com velocidade constante igual a 108 km h sobre um sonorizador FXMDV\u0003IDL[DV\u0003VmR\u0003VHSDUDGDV\u0003SRU\u0003XPD\u0003GLVWkQFLD de 8 cm. 'LVSRQtYHO\u0003HP \u0003ZZZ\u0011GHQDWUDQ\u0011JRY\u0011EU\u0011\u0003$FHVVR\u0003HP \u0003\u0015\u0003VHW\u0011\u0003\u0015\u0013\u0014\u0018\u0003 DGDSWDGR \u0011 $\u0003 IUHTXrQFLD\u0003 GD\u0003 YLEUDomR\u0003 GR\u0003 DXWRPyYHO\u0003 SHUFHELGD\u0003 SHOR\u0003 condutor durante a passagem nesse sonorizador é mais próxima de",
+    "text": "O sonorizador é um dispositivo físico implantado sobre a superfície de uma rodovia de modo que provoque uma trepidação e ruído quando da passagem de um veículo sobre ele, alertando para uma situação atípica à frente, como obras, pedágios ou travessia de pedestres. Ao passar sobre os sonorizadores, a suspensão do veículo sofre vibrações que produzem ondas sonoras, resultando em um barulho peculiar. Considere um veículo que passe com velocidade constante igual a 108 km/h sobre um sonorizador cujas faixas são separadas por uma distância de 8 cm. Disponível em: www.denatran.gov.br. Acesso em: 2 set. 2015 (adaptado). A frequência da vibração do automóvel percebida pelo condutor durante a passagem nesse sonorizador é mais próxima de",
     "options": [
       "8,6 hertz.",
       "13,5 hertz.",
-      "\u0016\u001a\u0018\u0003KHUW]\u0011",
+      "375 hertz.",
       "1 350 hertz.",
-      "\u0017\u0003\u001b\u0019\u0013\u0003Kertz."
+      "4 860 hertz."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -2955,12 +2955,12 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Funcionamento de alavancas",
-    "text": "As pessoas que utilizam objetos cujo princípio de funcionamento é o mesmo do das alavancas aplicam uma força, chamada de força potente, em um dado ponto da barra, para superar ou equilibrar uma segunda força, chamada de resistente, em outro ponto da barra. Por causa GDV\u0003GLIHUHQWHV\u0003GLVWkQFLDV\u0003HQWUH\u0003RV\u0003SRQWRV\u0003GH\u0003DSOLFDomR\u0003GDV\u0003 IRUoDV\u000f\u0003 SRWHQWH\u0003 H\u0003 UHVLVWHQWH\u000f\u0003 RV\u0003 VHXV\u0003 HIHLWRV\u0003 WDPEpP\u0003 VmR\u0003 GLIHUHQWHV\u0011\u0003 $\u0003¿JXUD\u0003PRVWUD\u0003DOJXQV\u0003H[HPSORV\u0003GHVVHV\u0003REMHWRV\u0011 Em qual dos objetos a força potente é maior que a força resistente?",
+    "text": "As pessoas que utilizam objetos cujo princípio de funcionamento é o mesmo do das alavancas aplicam uma força, chamada de força potente, em um dado ponto da barra, para superar ou equilibrar uma segunda força, chamada de resistente, em outro ponto da barra. Por causa das diferentes distâncias entre os pontos de aplicação das forças, potente e resistente, os seus efeitos também são diferentes. A figura mostra alguns exemplos desses objetos. Em qual dos objetos a força potente é maior que a força resistente?",
     "options": [
       "Pinça.",
       "Alicate.",
-      "4XHEUD\u0010QR]HV\u0011",
-      "&DUULQKR\u0003GH\u0003PmR\u0011",
+      "Quebra-nozes.",
+      "Carrinho de mão.",
       "Abridor de garrafa."
     ],
     "answer": 0,
@@ -2985,13 +2985,13 @@ export const enemQuestions: Question[] = [
     "topic": "Termologia",
     "level": "Médio",
     "title": "Dilatação térmica de um sólido",
-    "text": "$OJXQV\u0003 PDWHULDLV\u0003 VyOLGRV\u0003 VmR\u0003 FRPSRVWRV\u0003 SRU\u0003 iWRPRV\u0003 que interagem entre si formando ligações que podem VHU\u0003 FRYDOHQWHV\u000f\u0003 L{QLFDV\u0003 RX\u0003 PHWiOLFDV\u0011\u0003 $\u0003 ¿JXUD\u0003 DSUHVHQWD\u0003 D\u0003 HQHUJLD\u0003 SRWHQFLDO\u0003 GH\u0003 OLJDomR\u0003 HP\u0003 IXQomR\u0003 GD\u0003 GLVWkQFLD\u0003 interatômica em um sólido cristalino. Analisando essa ¿JXUD\u000f\u0003 REVHUYD\u0010VH\u0003 TXH\u000f\u0003 QD\u0003 WHPSHUDWXUD\u0003 GH\u0003 ]HUR\u0003 NHOYLQ\u000f\u0003 D\u0003 GLVWkQFLD\u0003 GH\u0003 HTXLOtEULR\u0003 GD\u0003 OLJDomR\u0003 HQWUH\u0003 RV\u0003 iWRPRV\u0003 R 0) corresponde ao valor mínimo de energia potencial. Acima dessa temperatura, a energia térmica fornecida aos átomos aumenta sua energia cinética e faz com que eles oscilem HP\u0003 WRUQR\u0003 GH\u0003 XPD\u0003 SRVLomR\u0003 GH\u0003 HTXLOtEULR\u0003 PpGLD\u0003 FtUFXORV\u0003 cheios), que é diferente para cada temperatura. A distância GH\u0003 OLJDomR\u0003 SRGH\u0003 YDULDU\u0003 VREUH\u0003 WRGD\u0003 D\u0003 H[WHQVmR\u0003 GDV\u0003 OLQKDV\u0003 KRUL]RQWDLV\u000f\u0003 LGHQWL¿FDGDV\u0003 FRP\u0003 R\u0003 YDORU\u0003 GD\u0003 WHPSHUDWXUD\u000f\u0003 GH\u0003 T 1 a T\u0017 (temperaturas crescentes). T = 0 K 0 Energia de ligação Distância interatômica T T T T 1 2 3 0 4 R O deslocamento observado na distância média revela o fenômeno da",
+    "text": "Alguns materiais sólidos são compostos por átomos que interagem entre si formando ligações que podem ser covalentes, iônicas ou metálicas. A figura apresenta a energia potencial de ligação em função da distância interatômica em um sólido cristalino. Analisando essa figura, observa-se que, na temperatura de zero kelvin, a distância de equilíbrio da ligação entre os átomos (R₀) corresponde ao valor mínimo de energia potencial. Acima dessa temperatura, a energia térmica fornecida aos átomos aumenta sua energia cinética e faz com que eles oscilem em torno de uma posição de equilíbrio média (círculos cheios), que é diferente para cada temperatura. A distância de ligação pode variar sobre toda a extensão das linhas horizontais, identificadas com o valor da temperatura, de T₁ a T₄ (temperaturas crescentes). O deslocamento observado na distância média revela o fenômeno da",
     "options": [
-      "LRQL]DomR\u0011",
-      "GLODWDomR\u0011",
-      "GLVVRFLDomR\u0011",
+      "ionização.",
+      "dilatação.",
+      "dissociação.",
       "quebra de ligações covalentes.",
-      "IRUPDomR\u0003GH\u0003OLJDo}HV\u0003PHWiOLFDV\u0011"
+      "formação de ligações metálicas."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3015,13 +3015,13 @@ export const enemQuestions: Question[] = [
     "topic": "Ondulatória",
     "level": "Médio",
     "title": "Polaridade de caixas de som",
-    "text": "1RV\u0003PDQXDLV\u0003GH\u0003LQVWDODomR\u0003GH\u0003HTXLSDPHQWRV\u0003GH\u0003VRP\u0003 há o alerta aos usuários para que observem a correta SRODULGDGH\u0003GRV\u0003¿RV\u0003DR\u0003UHDOL]DUHP\u0003DV\u0003FRQH[}HV\u0003GDV\u0003FDL[DV\u0003 GH\u0003VRP\u0011\u0003$V\u0003¿JXUDV\u0003LOXVWUDP\u0003R\u0003HVTXHPD\u0003GH\u0003FRQH[mR\u0003GDV\u0003 caixas de som de um equipamento de som mono, no qual RV\u0003 DOWR\u0010IDODQWHV\u0003 HPLWHP\u0003 DV\u0003 PHVPDV\u0003 RQGDV\u0011\u0003 1R\u0003 SULPHLUR\u0003 FDVR\u000f\u0003D\u0003OLJDomR\u0003REHGHFH\u0003jV\u0003HVSHFL¿FDo}HV\u0003GR\u0003IDEULFDQWH\u0003 H\u0003 QR\u0003 VHJXQGR\u0003 PRVWUD\u0003 XPD\u0003 OLJDomR\u0003 QD\u0003 TXDO\u0003 D\u0003 SRODULGDGH\u0003 está invertida. E Saídas do equipamento de som Caixa de som Caixa de som E D D Polaridade correta E E D D Saídas do equipamento de som Caixa de som Caixa de som Polaridade invertida 2\u0003 TXH\u0003 RFRUUH\u0003 FRP\u0003 RV\u0003 DOWR\u0010IDODQWHV\u0003E e D se forem conectados de acordo com o segundo esquema?",
+    "text": "Nos manuais de instalação de equipamentos de som há o alerta aos usuários para que observem a correta polaridade dos fios ao realizarem as conexões das caixas de som. As figuras ilustram o esquema de conexão das caixas de som de um equipamento de som mono, no qual os alto-falantes emitem as mesmas ondas. No primeiro caso, a ligação obedece às especificações do fabricante e no segundo mostra uma ligação na qual a polaridade está invertida. O que ocorre com os alto-falantes E e D se forem conectados de acordo com o segundo esquema?",
     "options": [
-      "2\u0003DOWR\u0010IDODQWH\u0003E funciona normalmente e o D entra em FXUWR\u0010FLUFXLWR\u0003H\u0003QmR\u0003HPLWH\u0003VRP\u0011",
-      "2\u0003DOWR\u0010IDODQWH\u0003E emite ondas sonoras com frequências OLJHLUDPHQWH\u0003GLIHUHQWHV\u0003GR\u0003DOWR\u0010IDODQWH\u0003D provocando o fenômeno de batimento.",
-      "2\u0003DOWR\u0010IDODQWH\u0003E emite ondas sonoras com frequências H\u0003 IDVHV\u0003 GLIHUHQWHV\u0003 GR\u0003 DOWR\u0010IDODQWH\u0003D provocando o fenômeno conhecido como ruído.",
-      "2\u0003DOWR\u0010IDODQWH\u0003E emite ondas sonoras que apresentam XP\u0003ODSVR\u0003GH\u0003WHPSR\u0003HP\u0003UHODomR\u0003jV\u0003HPLWLGDV\u0003SHOR\u0003DOWR\u0010 \u0010IDODQWH\u0003D\u0003SURYRFDQGR\u0003R\u0003IHQ{PHQR\u0003GH\u0003UHYHUEHUDomR\u0011",
-      "2\u0003 DOWR\u0010IDODQWH\u0003E\u0003 HPLWH\u0003 RQGDV\u0003 VRQRUDV\u0003 HP\u0003 RSRVLomR\u0003 GH\u0003 IDVH\u0003 jV\u0003 HPLWLGDV\u0003 SHOR\u0003 DOWR\u0010IDODQWH\u0003D provocando o fenômeno de interferência destrutiva nos pontos equidistantes aos\u0003DOWR\u0010IDODQWHV\u0011"
+      "O alto-falante E funciona normalmente e o D entra em curto-circuito e não emite som.",
+      "O alto-falante E emite ondas sonoras com frequências ligeiramente diferentes do alto-falante D provocando o fenômeno de batimento.",
+      "O alto-falante E emite ondas sonoras com frequências e fases diferentes do alto-falante D provocando o fenômeno conhecido como ruído.",
+      "O alto-falante E emite ondas sonoras que apresentam um lapso de tempo em relação às emitidas pelo alto-falante D provocando o fenômeno de reverberação.",
+      "O alto-falante E emite ondas sonoras em oposição de fase às emitidas pelo alto-falante D provocando o fenômeno de interferência destrutiva nos pontos equidistantes aos alto-falantes."
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -3045,13 +3045,13 @@ export const enemQuestions: Question[] = [
     "topic": "Fluidos",
     "level": "Médio",
     "title": "Leitura de densímetro",
-    "text": "8VDQGR\u0003XP\u0003GHQVtPHWUR\u0003FXMD\u0003PHQRU\u0003GLYLVmR\u0003GD\u0003HVFDOD\u000f\u0003 isto é, a diferença entre duas marcações consecutivas, é de 5,0 × 10 í\u0015 g cm í3, um estudante realizou um teste de densidade: colocou este instrumento na água pura e REVHUYRX\u0003TXH\u0003HOH\u0003DWLQJLX\u0003R\u0003UHSRXVR\u0003QD\u0003SRVLomR\u0003PRVWUDGD\u0011 Densímetro Legenda: Água Em dois outros recipientes A e B\u0003FRQWHQGR\u0003\u0015\u0003OLWURV\u0003GH\u0003 iJXD\u0003SXUD\u000f\u0003HP\u0003FDGD\u0003XP\u000f\u0003HOH\u0003DGLFLRQRX\u0003\u0014\u0013\u0013\u0003J\u0003H\u0003\u0015\u0013\u0013\u0003J\u0003GH\u0003 NaCl, respectivamente. Quando o cloreto de sódio é adicionado à água SXUD\u0003 RFRUUH\u0003 VXD\u0003 GLVVRFLDomR\u0003 IRUPDQGR\u0003 RV\u0003 tRQV\u0003 1D + e Clí. Considere que esses íons ocupam os espaços LQWHUPROHFXODUHV\u0003QD\u0003VROXomR\u0011 1HVWHV\u0003UHFLSLHQWHV\u000f\u0003D\u0003SRVLomR\u0003GH\u0003HTXLOtEULR\u0003GR\u0003GHQVtPHWUR\u0003 está representada em:",
+    "text": "Usando um densímetro cuja menor divisão da escala, isto é, a diferença entre duas marcações consecutivas, é de 5,0 × 10⁻² g cm⁻³, um estudante realizou um teste de densidade: colocou este instrumento na água pura e observou que ele atingiu o repouso na posição mostrada. Em dois outros recipientes A e B contendo 2 litros de água pura, em cada um, ele adicionou 100 g e 200 g de NaCl, respectivamente. Quando o cloreto de sódio é adicionado à água pura ocorre sua dissociação formando os íons Na⁺ e Cl⁻. Considere que esses íons ocupam os espaços intermoleculares na solução. Nestes recipientes, a posição de equilíbrio do densímetro está representada em:",
     "options": [
-      "AB",
-      "AB",
-      "AB",
-      "AB",
-      "AB"
+      "[figura: densímetro na mesma posição observada na água pura nos recipientes A e B]",
+      "[figura: densímetro mais submerso do que na água pura no recipiente A e ainda mais submerso no recipiente B]",
+      "[figura: densímetro na mesma posição observada na água pura no recipiente A e mais submerso no recipiente B]",
+      "[figura: densímetro menos submerso (mais emergido) do que na água pura no recipiente A e ainda menos submerso no recipiente B]",
+      "[figura: densímetro bem menos submerso do que na água pura, na mesma posição nos recipientes A e B]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -3075,7 +3075,7 @@ export const enemQuestions: Question[] = [
     "topic": "Óptica",
     "level": "Médio",
     "title": "Dispersão em prisma",
-    "text": "$\u0003¿JXUD\u0003UHSUHVHQWD\u0003XP\u0003SULVPD\u0003ySWLFR\u000f\u0003FRQVWLWXtGR\u0003GH\u0003XP\u0003PDWHULDO\u0003WUDQVSDUHQWH\u000f\u0003FXMR\u0003tQGLFH\u0003GH\u0003UHIUDomR\u0003p\u0003FUHVFHQWH\u0003FRP\u0003 a frequência da luz que sobre ele incide. Um feixe luminoso, composto por luzes vermelha, azul e verde, incide na face A, HPHUJH\u0003QD\u0003IDFH\u0003%\u0003H\u000f\u0003DSyV\u0003VHU\u0003UHÀHWLGR\u0003SRU\u0003XP\u0003HVSHOKR\u000f\u0003LQFLGH\u0003QXP\u0003¿OPH\u0003SDUD\u0003IRWRJUD¿D\u0003FRORULGD\u000f\u0003UHYHODQGR\u0003WUrV\u0003SRQWRV\u0011Face A Face B Feixe incidente Espelho Perfil do filme 400 450 500 550 600 650 700 750 (nm) Violeta Azul Verde AmareloLaranja Vermelho Prisma 2EVHUYDQGR\u0003RV\u0003SRQWRV\u0003OXPLQRVRV\u0003UHYHODGRV\u0003QR\u0003¿OPH\u000f\u0003GH\u0003EDL[R\u0003SDUD\u0003FLPD\u000f\u0003FRQVWDWDP\u0010VH\u0003DV\u0003VHJXLQWHV\u0003FRUHV",
+    "text": "A figura representa um prisma óptico, constituído de um material transparente, cujo índice de refração é crescente com a frequência da luz que sobre ele incide. Um feixe luminoso, composto por luzes vermelha, azul e verde, incide na face A, emerge na face B e, após ser refletido por um espelho, incide num filme para fotografia colorida, revelando três pontos. Observando os pontos luminosos revelados no filme, de baixo para cima, constatam-se as seguintes cores:",
     "options": [
       "Vermelha, verde, azul.",
       "Verde, vermelha, azul.",
@@ -3105,13 +3105,13 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Barco impulsionado por ventilador",
-    "text": "Em desenhos animados é comum vermos a personagem tentando impulsionar um barco soprando ar contra a vela para compensar a falta de vento. Algumas vezes usam o próprio fôlego, foles ou ventiladores. Estudantes de um laboratório didático resolveram investigar essa possibilidade. Para isso, usaram dois pequenos carros de plástico, A e B\u000f\u0003LQVWDODUDP\u0003VREUH\u0003HVWHV\u0003SHTXHQDV\u0003YHQWRLQKDV\u0003H\u0003¿[DUDP\u0003YHUWLFDOPHQWH\u0003XPD\u0003FDUWROLQD\u0003GH\u0003FXUYDWXUD\u0003 SDUDEyOLFD\u0003 SDUD\u0003 GHVHPSHQKDU\u0003 XPD\u0003 IXQomR\u0003 DQiORJD\u0003 j\u0003 YHOD\u0003 GH\u0003 XP\u0003 EDUFR\u0011\u0003 1R\u0003 FDUUR\u0003B\u0003 LQYHUWHX\u0010VH\u0003 R\u0003 VHQWLGR\u0003 GD\u0003 YHQWRLQKD\u0003H\u0003PDQWHYH\u0010VH\u0003D\u0003YHOD\u000f\u0003D\u0003¿P\u0003GH\u0003PDQWHU\u0003DV\u0003FDUDFWHUtVWLFDV\u0003ItVLFDV\u0003GR\u0003EDUFR\u000f\u0003PDVVD\u0003H\u0003IRUPDWR\u0003GD\u0003FDUWROLQD\u0011\u0003 $V\u0003 ¿JXUDV\u0003 UHSUHVHQWDP\u0003 RV\u0003 FDUURV\u0003 SURGX]LGRV\u0011\u0003$\u0003 PRQWDJHP\u0003 GR\u0003 FDUUR\u0003A\u0003 EXVFD\u0003 VLPXODU\u0003 D\u0003 VLWXDomR\u0003 GRV\u0003 GHVHQKRV\u0003 animados, pois a ventoinha está direcionada para a vela. Carro A Carro B &RP\u0003RV\u0003FDUURV\u0003RULHQWDGRV\u0003GH\u0003DFRUGR\u0003FRP\u0003DV\u0003¿JXUDV\u000f\u0003RV\u0003HVWXGDQWHV\u0003OLJDUDP\u0003DV\u0003YHQWRLQKDV\u000f\u0003DJXDUGDUDP\u0003R\u0003ÀX[R\u0003GH\u0003 DU\u0003¿FDU\u0003SHUPDQHQWH\u0003H\u0003GHWHUPLQDUDP\u0003RV\u0003PyGXORV\u0003GDV\u0003YHORFLGDGHV\u0003PpGLDV\u0003GRV\u0003FDUURV\u0003A (V A) e B (VB) para o mesmo intervalo de tempo. A respeito das intensidades das velocidades médias e do sentido de movimento do carro A, os estudantes observaram que:",
+    "text": "Em desenhos animados é comum vermos a personagem tentando impulsionar um barco soprando ar contra a vela para compensar a falta de vento. Algumas vezes usam o próprio fôlego, foles ou ventiladores. Estudantes de um laboratório didático resolveram investigar essa possibilidade. Para isso, usaram dois pequenos carros de plástico, A e B, instalaram sobre estes pequenas ventoinhas e fixaram verticalmente uma cartolina de curvatura parabólica para desempenhar uma função análoga à vela de um barco. No carro B inverteu-se o sentido da ventoinha e manteve-se a vela, a fim de manter as características físicas do barco, massa e formato da cartolina. As figuras representam os carros produzidos. A montagem do carro A busca simular a situação dos desenhos animados, pois a ventoinha está direcionada para a vela. Com os carros orientados de acordo com as figuras, os estudantes ligaram as ventoinhas, aguardaram o fluxo de ar ficar permanente e determinaram os módulos das velocidades médias dos carros A (V_A) e B (V_B) para o mesmo intervalo de tempo. A respeito das intensidades das velocidades médias e do sentido de movimento do carro A, os estudantes observaram que:",
     "options": [
-      "VA 0; VB! 0; o carro A\u0003QmR\u0003Ve move.",
-      "0 VA VB; o carro A se move para a direita.",
-      "0 VA VB; o carro A se move para a esquerda.",
-      "0 VB VA; o carro A se move para a direita.",
-      "0 VB VA; o carro A se move para a esquerda."
+      "V_A = 0; V_B > 0; o carro A não se move.",
+      "0 < V_A < V_B; o carro A se move para a direita.",
+      "0 < V_A < V_B; o carro A se move para a esquerda.",
+      "0 < V_B < V_A; o carro A se move para a direita.",
+      "0 < V_B < V_A; o carro A se move para a esquerda."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3135,13 +3135,13 @@ export const enemQuestions: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Rodas maiores e velocímetro",
-    "text": "Visando a melhoria estética de um veículo, o vendedor de uma loja sugere ao consumidor que ele troque as rodas de seu automóvel de aro 15 polegadas SDUD\u0003DUR\u0003\u0014\u001a\u0003SROHJDGDV\u000f\u0003R\u0003TXH\u0003FRUUHVSRQGH\u0003D\u0003XP\u0003GLkPHWUR\u0003 maior do conjunto roda e pneu. Duas consequências provocadas por essa troca de DUR\u0003VmR",
+    "text": "Visando a melhoria estética de um veículo, o vendedor de uma loja sugere ao consumidor que ele troque as rodas de seu automóvel de aro 15 polegadas para aro 17 polegadas, o que corresponde a um diâmetro maior do conjunto roda e pneu. Duas consequências provocadas por essa troca de aro são:",
     "options": [
-      "(OHYDU\u0003 D\u0003 SRVLomR\u0003 GR\u0003 FHQWUR\u0003 GH\u0003 PDVVD\u0003 GR\u0003 YHtFXOR\u0003 WRUQDQGR\u0010R\u0003PDLV\u0003LQVWiYHO\u0003H\u0003DXPHQWDU\u0003D\u0003YHORFLGDGH\u0003GR\u0003 DXWRPyYHO\u0003HP\u0003UHODomR\u0003j\u0003LQGLFDGD\u0003QR\u0003YHORFtPHWUR\u0011",
-      "$EDL[DU\u0003 D\u0003 SRVLomR\u0003 GR\u0003 FHQWUR\u0003 GH\u0003 PDVVD\u0003 GR\u0003 YHtFXOR\u0003 WRUQDQGR\u0010R\u0003 PDLV\u0003 LQVWiYHO\u0003 H\u0003 GLPLQXLU\u0003 D\u0003 YHORFLGDGH\u0003 GR\u0003 DXWRPyYHO\u0003HP\u0003UHODomR\u0003j\u0003LQGLFDGD\u0003QR\u0003YHORFtPHWUR\u0011",
-      "(OHYDU\u0003 D\u0003 SRVLomR\u0003 GR\u0003 FHQWUR\u0003 GH\u0003 PDVVD\u0003 GR\u0003 YHtFXOR\u0003 WRUQDQGR\u0010R\u0003PDLV\u0003HVWiYHO\u0003H\u0003DXPHQWDU\u0003D\u0003YHORFLGDGH\u0003GR\u0003 DXWRPyYHO\u0003HP\u0003UHODomR\u0003j\u0003LQGLFDGD\u0003QR\u0003YHORFtPHWUR\u0011",
-      "$EDL[DU\u0003 D\u0003 SRVLomR\u0003 GR\u0003 FHQWUR\u0003 GH\u0003 PDVVD\u0003 GR\u0003 YHtFXOR\u0003 WRUQDQGR\u0010R\u0003 PDLV\u0003 HVWiYHO\u0003 H\u0003 GLPLQXLU\u0003 D\u0003 YHORFLGDGH\u0003 GR\u0003 DXWRPyYHO\u0003HP\u0003UHODomR\u0003j\u0003LQGLFDGD\u0003QR\u0003YHORFtPHWUR\u0011",
-      "(OHYDU\u0003 D\u0003 SRVLomR\u0003 GR\u0003 FHQWUR\u0003 GH\u0003 PDVVD\u0003 GR\u0003 YHtFXOR\u0003 WRUQDQGR\u0010R\u0003 PDLV\u0003 HVWiYHO\u0003 H\u0003 GLPLQXLU\u0003 D\u0003 YHORFLGDGH\u0003 GR\u0003 DXWRPyYHO\u0003HP\u0003UHODomR\u0003j\u0003LQGLFDGa no velocímetro."
+      "Elevar a posição do centro de massa do veículo tornando-o mais instável e aumentar a velocidade do automóvel em relação à indicada no velocímetro.",
+      "Abaixar a posição do centro de massa do veículo tornando-o mais instável e diminuir a velocidade do automóvel em relação à indicada no velocímetro.",
+      "Elevar a posição do centro de massa do veículo tornando-o mais estável e aumentar a velocidade do automóvel em relação à indicada no velocímetro.",
+      "Abaixar a posição do centro de massa do veículo tornando-o mais estável e diminuir a velocidade do automóvel em relação à indicada no velocímetro.",
+      "Elevar a posição do centro de massa do veículo tornando-o mais estável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
     ],
     "answer": 0,
     "answerLabel": "A",
