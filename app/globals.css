@@ -14,3 +14,8 @@
   .filters{position:static;height:auto;overflow:visible}
   .question{height:auto;overflow:visible}
 }
+
+/* Discursivas de treino: selo próprio e figuras no palco/prova. */
+.chips .discursive{background:#e8eef7;color:#31527a}
+.figure-panel img{margin-bottom:12px}
+.paper-figure{display:block;max-width:100%;height:auto;margin:10px 0}

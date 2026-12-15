@@ -1,6 +1,7 @@
 import { enemQuestions } from './enem-questions';
 import { simuladaoQuestions } from './simuladao-questions';
 import { kuadroPhysicsQuestions } from './kuadro-physics-questions';
+import { kuadroDiscursiveQuestions } from './kuadro-discursive-questions';
 
 export type Institution = string;
 
@@ -26,6 +27,7 @@ export type Question = {
   sourcePage: number;
   sourceFile: string;
   sourceImage: string;
+  sourceImages?: string[];
   essentialFigure: boolean;
   bnccCodes?: string[];
   computingSkillCodes?: string[];
@@ -40,6 +42,7 @@ export const importedQuestions: Question[] = [
   ...simuladaoQuestions,
   ...enemQuestions,
   ...kuadroPhysicsQuestions,
+  ...kuadroDiscursiveQuestions,
   {
     "id": 2026013,
     "code": "ITA 2026 · Q13",

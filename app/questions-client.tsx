@@ -11,6 +11,19 @@ import type { QuestionCuration, SafeUser, TeacherSchool } from '@/lib/user-types
 type View = 'questoes' | 'prova' | 'cadastro' | 'roteiros';
 type InstitutionFilter = 'Todas' | Question['institution'];
 type DifficultyFilter = 'Todas' | 'Fácil' | 'Médio' | 'Difícil';
+type TypeFilter = 'Todas' | 'Objetivas' | 'Discursivas';
+
+function isDiscursive(question: Question) {
+  return question.status.startsWith('Discursiva');
+}
+
+function questionImages(question: Question) {
+  return question.sourceImages?.length
+    ? question.sourceImages
+    : question.sourceImage
+      ? [question.sourceImage]
+      : [];
+}
 
 const topicIcons: Record<string, string> = {
   'Mecânica': '↗',
@@ -39,6 +52,7 @@ const institutions: InstitutionFilter[] = [
   ...Array.from(new Set(importedQuestions.map((question) => question.institution))).sort(),
 ];
 const difficultyLevels: DifficultyFilter[] = ['Todas', 'Fácil', 'Médio', 'Difícil'];
+const typeLevels: TypeFilter[] = ['Todas', 'Objetivas', 'Discursivas'];
 
 function examKey(question: Question) {
   return question.institution + '|' + question.edition;
@@ -97,6 +111,7 @@ export default function QuestionsClient({
   const [institution, setInstitution] = useState<InstitutionFilter>('Todas');
   const [edition, setEdition] = useState('Todas');
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('Todas');
+  const [questionType, setQuestionType] = useState<TypeFilter>('Todas');
   const [bncc, setBncc] = useState('Todas');
   const [query, setQuery] = useState('');
   const [view, setView] = useState<View>('questoes');
@@ -162,9 +177,11 @@ export default function QuestionsClient({
       questions.filter(
         (question) =>
           (institution === 'Todas' || question.institution === institution) &&
-          (edition === 'Todas' || examKey(question) === edition),
+          (edition === 'Todas' || examKey(question) === edition) &&
+          (questionType === 'Todas' ||
+            (questionType === 'Discursivas') === isDiscursive(question)),
       ),
-    [questions, institution, edition],
+    [questions, institution, edition, questionType],
   );
 
   const topics = useMemo(
@@ -197,19 +214,22 @@ export default function QuestionsClient({
           (edition === 'Todas' || examKey(question) === edition) &&
           (topic === 'Todos' || question.topic === topic) &&
           (difficulty === 'Todas' || normalizedLevel(question) === difficulty) &&
+          (questionType === 'Todas' ||
+            (questionType === 'Discursivas') === isDiscursive(question)) &&
           (bncc === 'Todas' ||
             bnccForQuestion(question).some((skill) => skill.code === bncc)) &&
           (
             question.title +
             question.text +
             question.code +
+            question.status +
             question.sourceFile +
             bnccForQuestion(question).map(bnccLabel).join(' ')
           )
             .toLowerCase()
             .includes(query.toLowerCase()),
       ),
-    [questions, institution, edition, topic, difficulty, bncc, query],
+    [questions, institution, edition, topic, difficulty, questionType, bncc, query],
   );
 
   const roteiro =
@@ -351,7 +371,11 @@ export default function QuestionsClient({
   }
 
   function roteiroText(question: Question) {
-    const resposta = question.answerLabel ?? 'Questão anulada';
+    const resposta =
+      question.answerLabel ??
+      (isDiscursive(question)
+        ? 'Questão discursiva, sem gabarito objetivo'
+        : 'Questão anulada');
     const schoolHeader = activeSchool
       ? [
           activeSchool.name,
@@ -397,9 +421,11 @@ export default function QuestionsClient({
       '• Compare o resultado com as alternativas.',
       '',
       '5. RESPOSTA (5:00–5:20)',
-      'Gabarito oficial: ' +
-        resposta +
-        '. Explique por que esta alternativa é compatível com o resultado.',
+      (isDiscursive(question)
+        ? 'Resolução discursiva: apresente o resultado de cada item e as justificativas.'
+        : 'Gabarito oficial: ' +
+          resposta +
+          '. Explique por que esta alternativa é compatível com o resultado.'),
       '',
       '6. FECHAMENTO (5:20–5:35)',
       'Se esta resolução ajudou, salve a questão e pratique outros itens de ' +
@@ -563,6 +589,28 @@ export default function QuestionsClient({
               ))}
             </div>
 
+            <p className="label">TIPO</p>
+            <div className="difficulty-row">
+              {typeLevels.map((item) => (
+                <button
+                  key={item}
+                  className={questionType === item ? 'difficulty active' : 'difficulty'}
+                  onClick={() => setQuestionType(item)}
+                >
+                  <span>{item}</span>
+                  <b>
+                    {
+                      questions.filter(
+                        (question) =>
+                          item === 'Todas' ||
+                          (item === 'Discursivas') === isDiscursive(question),
+                      ).length
+                    }
+                  </b>
+                </button>
+              ))}
+            </div>
+
             <p className="label">EDIÇÃO</p>
             <select
               className="year-select"
@@ -650,8 +698,8 @@ export default function QuestionsClient({
               <span>✦</span>
               <h3>{questions.length} questões importadas</h3>
               <p>
-                ITA, IME, ENEM e Simuladão com gabaritos, marcação de origem e
-                páginas para conferência.
+                Objetivas com gabarito e discursivas de treino, com marcação
+                de origem e figuras para conferência.
               </p>
               <button onClick={() => navigate('prova')}>
                 Criar atividade →
@@ -688,19 +736,45 @@ export default function QuestionsClient({
               ))}
               <span
                 className={
-                  active.status === 'Anulada' ? 'annulled' : 'imported'
+                  active.status === 'Anulada' ||
+                  active.status === 'Discursiva anulada'
+                    ? 'annulled'
+                    : isDiscursive(active)
+                      ? 'discursive'
+                      : 'imported'
                 }
               >
                 {active.status === 'Anulada'
                   ? 'ANULADA'
-                  : active.status === 'Adaptada'
-                    ? 'ADAPTADA · GABARITO CONFERIDO'
-                    : '✓ GABARITO CONFERIDO'}
+                  : active.status === 'Discursiva anulada'
+                    ? 'DISCURSIVA ANULADA'
+                    : isDiscursive(active)
+                      ? 'DISCURSIVA · SEM GABARITO OBJETIVO'
+                      : active.status === 'Adaptada'
+                        ? 'ADAPTADA · GABARITO CONFERIDO'
+                        : '✓ GABARITO CONFERIDO'}
               </span>
             </div>
             <h1>{active.title}</h1>
             <p className="statement"><MathText text={active.text} /></p>
-            {active.sourceImage && (
+            {isDiscursive(active) && questionImages(active).length > 0 && (
+              <div className="source-panel figure-panel">
+                {questionImages(active).map((image, index) => (
+                  <img
+                    key={image}
+                    src={image}
+                    alt={
+                      'Figura ' +
+                      (index + 1) +
+                      ' da questão ' +
+                      active.code
+                    }
+                  />
+                ))}
+                <p>Figura da questão, recuperada da fonte original.</p>
+              </div>
+            )}
+            {!isDiscursive(active) && active.sourceImage && (
               <button
                 className="source-toggle"
                 onClick={() => setShowSource((current) => !current)}
@@ -709,7 +783,7 @@ export default function QuestionsClient({
                 <small>p. {active.sourcePage}</small>
               </button>
             )}
-            {showSource && (
+            {!isDiscursive(active) && showSource && (
               <div className="source-panel">
                 <img
                   src={active.sourceImage}
@@ -770,7 +844,9 @@ export default function QuestionsClient({
                 }}
               >
                 {active.answer === null
-                  ? 'Ver situação oficial'
+                  ? isDiscursive(active)
+                    ? 'Ver orientação'
+                    : 'Ver situação oficial'
                   : 'Verificar resposta'}
               </button>
               <button onClick={() => downloadQuestion(active)}>
@@ -803,18 +879,26 @@ export default function QuestionsClient({
               >
                 <strong>
                   {active.answer === null
-                    ? active.status === 'Anulada'
-                      ? 'Questão anulada pelo gabarito oficial.'
-                      : 'Questão sem alternativa objetiva extraída.'
+                    ? active.status === 'Discursiva anulada'
+                      ? 'Questão discursiva anulada pela banca.'
+                      : isDiscursive(active)
+                        ? 'Questão discursiva de treino.'
+                        : active.status === 'Anulada'
+                          ? 'Questão anulada pelo gabarito oficial.'
+                          : 'Questão sem alternativa objetiva extraída.'
                     : choice === active.answer
                       ? 'Muito bem! Resposta correta.'
                       : 'Ainda não. Revise a estratégia.'}
                 </strong>
                 <span>
                   {active.answer === null
-                    ? active.status === 'Anulada'
-                      ? 'A banca considerou a questão correta para todos os candidatos.'
-                      : 'Consulte a página original e use a resolução como referência de correção.'
+                    ? active.status === 'Discursiva anulada'
+                      ? 'Mantida marcada para curadoria; não use como treino avaliado.'
+                      : isDiscursive(active)
+                        ? 'Resolva por escrito, item a item. Não há alternativa nem gabarito objetivo nesta questão.'
+                        : active.status === 'Anulada'
+                          ? 'A banca considerou a questão correta para todos os candidatos.'
+                          : 'Consulte a página original e use a resolução como referência de correção.'
                     : 'Gabarito oficial: alternativa ' +
                       active.answerLabel +
                       '.'}
@@ -893,6 +977,17 @@ export default function QuestionsClient({
                   ))}
                 </select>
                 <select
+                  aria-label="Tipo de questão no gerador"
+                  value={questionType}
+                  onChange={(event) =>
+                    setQuestionType(event.target.value as TypeFilter)
+                  }
+                >
+                  <option value="Todas">Objetivas e discursivas</option>
+                  <option value="Objetivas">Só objetivas</option>
+                  <option value="Discursivas">Só discursivas</option>
+                </select>
+                <select
                   aria-label="Habilidade BNCC no gerador"
                   value={bncc}
                   onChange={(event) => setBncc(event.target.value)}
@@ -921,6 +1016,7 @@ export default function QuestionsClient({
                   <div>
                     <small>
                       {question.code} · {question.topic}
+                      {isDiscursive(question) ? ' · Discursiva' : ''}
                     </small>
                     <strong>{question.title}</strong>
                   </div>
@@ -945,6 +1041,20 @@ export default function QuestionsClient({
                     <div>
                       <small>{question.code}</small>
                       <p><MathText text={question.text} /></p>
+                      {isDiscursive(question) &&
+                        questionImages(question).map((image, imageIndex) => (
+                          <img
+                            key={image}
+                            className="paper-figure"
+                            src={image}
+                            alt={
+                              'Figura ' +
+                              (imageIndex + 1) +
+                              ' da questão ' +
+                              question.code
+                            }
+                          />
+                        ))}
                       {question.options.map((option, optionIndex) => (
                         <span key={optionIndex + '-' + option}>
                           ({String.fromCharCode(65 + optionIndex)}) <MathText text={option} />
