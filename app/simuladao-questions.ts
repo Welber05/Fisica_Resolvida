@@ -1,8 +1,8 @@
 import type { Question } from './questions';
 
 // Questões extraídas do volume de Física do Simuladão, com fonte original vinculada por página.
-// Lote fechado com o PDF do livro: 677 objetivas com gabarito (657 com alternativas
-// completas e 20 gráficas com placeholder honesto) e 242 discursivas de treino.
+// Lote fechado com o PDF do livro: 677 objetivas com gabarito (655 com alternativas
+// completas e 22 gráficas com placeholder honesto) e 242 discursivas de treino.
 export const simuladaoQuestions: Question[] = [
   {
     "id": 80000001,
