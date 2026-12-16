@@ -1,4 +1,4 @@
-// Resoluções textuais do ITA: 2026-2023 (48 de 325 questões; levas por ano,
+// Resoluções textuais do ITA: 2026-2019 (105 de 325 questões; levas por ano,
 // dos mais recentes para trás).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
@@ -365,5 +365,400 @@ export const itaResolutions: Record<number, string[]> = {
     "No referencial da Terra, o tempo de vida vira $\\gamma\\times2{,}2\\ \\mu\\mathrm{s}\\approx156\\ \\mu\\mathrm{s}$, e nesse tempo, a praticamente $c$, o múon desce cerca de $3\\times10^8\\times156\\times10^{-6}\\approx47\\ \\mathrm{km}$.",
     "Criado a $100\\ \\mathrm{km}$ de altitude, ele atinge no mínimo $100-47\\approx53\\ \\mathrm{km}$ antes de decair. Note que $46\\ \\mathrm{km}$ é a distância percorrida, não a altitude restante.",
     "Logo, a mínima altitude é de aproximadamente $53\\ \\mathrm{km}$: **alternativa D**."
+  ],
+  "2022015": [
+      "Primeiro, a potência total do Sol. A cada segundo, $4{,}3$ milhões de toneladas viram radiação: $\\Delta m = 4{,}3\\times 10^9\\ \\text{kg/s}$. Por $E = mc^2$, a potência irradiada é $P = \\Delta m\\,c^2 = 4{,}3\\times 10^9\\cdot (3{,}0\\times 10^8)^2 \\approx 3{,}9\\times 10^{26}\\ \\text{W}$.",
+      "Essa potência se espalha pela esfera de raio igual à distância Terra–Sol, $1\\ \\text{UA} = 1{,}5\\times 10^{11}\\ \\text{m}$. A intensidade que chega aqui é $I = \\dfrac{P}{4\\pi d^2} \\approx \\dfrac{3{,}9\\times 10^{26}}{4\\pi(1{,}5\\times 10^{11})^2} \\approx 1{,}4\\times 10^3\\ \\text{W/m}^2$.",
+      "Mas o consumo de $54\\ \\text{GW}$ é uma potência média, dia e noite, enquanto o painel só recebe Sol durante metade do tempo. Em média, a intensidade aproveitável cai pela metade, para cerca de $0{,}7\\times 10^3\\ \\text{W/m}^2$, e com rendimento de $25\\%$ cada metro quadrado de painel entrega em média $\\approx 170\\ \\text{W}$ elétricos.",
+      "A área necessária é a potência pedida dividida pelo que cada metro quadrado entrega: $A \\approx \\dfrac{54\\times 10^9\\ \\text{W}}{170\\ \\text{W/m}^2} \\approx 3{,}2\\times 10^8\\ \\text{m}^2$.",
+      "Convertendo, $3{,}2\\times 10^8\\ \\text{m}^2 = 320\\ \\text{km}^2$: **alternativa B**."
+  ],
+  "2022014": [
+      "Dentro do solenoide interno longo, o campo é uniforme, $B = \\mu_0 n_1 I$, e fora dele é aproximadamente nulo. Como a corrente cresce linearmente, $I = I_0 t$, o campo cresce à taxa $\\dfrac{dB}{dt} = \\mu_0 n_1 I_0$.",
+      "O fluxo através de cada volta do solenoide externo é só o do campo interno, que ocupa a área $\\pi a^2$ — e não $\\pi b^2$, pois fora do raio $a$ não há campo. Com $N_2 = n_2 L$ voltas, a força eletromotriz induzida total é $|\\varepsilon| = n_2 L\\,\\pi a^2\\,\\mu_0 n_1 I_0$.",
+      "Agora a resistência do fio externo: o comprimento total do fio é o número de voltas vezes o perímetro de cada uma, $n_2 L\\cdot 2\\pi b$. Metade tem resistividade $\\rho_1$ e metade $\\rho_2$, em série, logo $R = \\dfrac{n_2 L\\,\\pi b\\,(\\rho_1 + \\rho_2)}{A}$, com $A$ a área transversal do fio.",
+      "A corrente induzida é $i = \\dfrac{|\\varepsilon|}{R} = \\dfrac{n_1 n_2 L\\,\\pi a^2\\,\\mu_0 I_0}{n_2 L\\,\\pi b\\,(\\rho_1 + \\rho_2)/A}$. Repare nos cancelamentos: $n_2$, $L$ e $\\pi$ somem — mais voltas aumentam a fem e a resistência na mesma proporção.",
+      "Resta $i = \\dfrac{n_1\\mu_0 I_0 a^2 A}{b(\\rho_1 + \\rho_2)}$: **alternativa A**."
+  ],
+  "2022013": [
+      "São 6 vértices e cada par está ligado por um capacitor $C$ — inclusive os pares opostos, que não são vizinhos no sólido. Para a rede elétrica, o que importa é essa ligação completa entre todos os vértices.",
+      "Aplique uma tensão $V$ entre os dois vértices vizinhos $A$ e $B$. Os outros quatro vértices são todos equivalentes entre si: cada um se liga a $A$, a $B$ e aos demais exatamente do mesmo jeito. Por simetria, os quatro ficam no mesmo potencial, e pela simetria entre $A$ e $B$ esse potencial é $V/2$.",
+      "Como os quatro estão no mesmo potencial, os capacitores entre eles não carregam carga e podem ser ignorados. Cada um deles forma um caminho de $A$ até $B$ com dois capacitores $C$ em série, valendo $C/2$.",
+      "São quatro caminhos desses em paralelo, somando $4\\cdot\\dfrac{C}{2} = 2C$, mais o capacitor direto entre $A$ e $B$, de capacitância $C$, também em paralelo.",
+      "A capacitância equivalente é $2C + C = 3C$: **alternativa C**."
+  ],
+  "2022012": [
+      "Só interessa o movimento vertical, ao longo de $z$. A força magnética é sempre perpendicular a $\\vec{B}$, que aponta em $z$, logo ela nunca tem componente vertical; a componente perpendicular do campo elétrico também não empurra em $z$. Quem decide a subida são apenas a componente $E_z$ e o peso.",
+      "A força elétrica vertical é $qE_z = 20{,}0\\times 10^{-6}\\cdot 800 = 1{,}6\\times 10^{-2}\\ \\text{N}$ para cima, e o peso é $mg = 1{,}0\\times 10^{-3}\\cdot 10 = 1{,}0\\times 10^{-2}\\ \\text{N}$ para baixo. Sobram $0{,}6\\times 10^{-2}\\ \\text{N}$ para cima sobre $1{,}0\\ \\text{g}$: aceleração vertical $a_z = 6{,}0\\ \\text{m/s}^2$.",
+      "A partícula parte da origem com velocidade vertical $v_{\\parallel} = 2{,}0\\ \\text{m/s}$, então $z(t) = 2{,}0\\,t + \\tfrac{1}{2}\\cdot 6{,}0\\,t^2 = 2t + 3t^2$ (em metros e segundos).",
+      "Para atingir $z = 1{,}0\\ \\text{m}$: $3t^2 + 2t - 1 = 0$, cuja raiz positiva é $t = \\dfrac{-2 + \\sqrt{4 + 12}}{6} = \\dfrac{1}{3}\\ \\text{s} \\approx 0{,}33\\ \\text{s}$.",
+      "O tempo necessário é de aproximadamente $0{,}33\\ \\text{s}$: **alternativa A**."
+  ],
+  "2022011": [
+      "A armadilha é pensar na mistura de tintas: azul com amarelo dá verde no papel, mas aqui são luzes se somando, e somar luz não cria um comprimento de onda novo. Os fótons continuam sendo azuis ($480\\ \\text{nm}$) e amarelos ($600\\ \\text{nm}$); nenhum fóton verde é produzido pelo arranjo.",
+      "Cada cor forma seu próprio padrão de franjas, com espaçamento $\\Delta y = \\dfrac{\\lambda L}{d}$: para o azul, $\\dfrac{480\\ \\text{nm}\\cdot 5{,}0\\ \\text{m}}{2{,}0\\ \\text{mm}} = 1{,}2\\ \\text{mm}$; para o amarelo, $1{,}5\\ \\text{mm}$.",
+      "Os máximos das duas cores coincidem pela primeira vez em $6{,}0\\ \\text{mm}$ (5 franjas azuis e 4 amarelas), mas ali o que se vê é a soma das duas luzes, não uma franja verde.",
+      "Como não há luz verde no experimento, não é possível observar uma franja verde nesse arranjo: **alternativa E**."
+  ],
+  "2022010": [
+      "A luz do objeto pode seguir dois caminhos: direto para a lente, à direita, ou primeiro para o espelho, à esquerda, e depois de refletida atravessar a lente. Para nenhuma imagem se formar em $x > 8\\ \\text{cm}$, os dois caminhos precisam ser controlados.",
+      "No caminho direto, o objeto está a $p = 8 - x$ da lente convergente de foco $5\\ \\text{cm}$. Se $p > 5\\ \\text{cm}$, a lente forma imagem real do outro lado, em $x > 8\\ \\text{cm}$; se $p = 5\\ \\text{cm}$, a imagem vai para o infinito; se $p < 5\\ \\text{cm}$, a imagem é virtual, do mesmo lado do objeto. Para evitar imagem à direita, é preciso $8 - x \\le 5$, ou seja, $x \\ge 3\\ \\text{cm}$.",
+      "No caminho do espelho, o objeto está a $x$ do espelho côncavo de foco $2\\ \\text{cm}$, que forma imagem em $x_m = \\dfrac{2x}{x - 2}$ (para $x \\ge 3\\ \\text{cm}$, imagem real entre os elementos ou além da lente). Essa imagem funciona como objeto para a lente.",
+      "A lente só não forma imagem real à direita se esse objeto estiver a no máximo $5\\ \\text{cm}$ dela e não além dela: $3\\ \\text{cm} \\le x_m \\le 8\\ \\text{cm}$. Se $x_m > 8\\ \\text{cm}$, os raios chegam à lente convergindo para um ponto atrás dela, e a lente convergente só aumenta essa convergência, formando imagem real em $x > 8\\ \\text{cm}$; se $x_m < 3\\ \\text{cm}$, o objeto está a mais de $5\\ \\text{cm}$ da lente, com o mesmo problema.",
+      "A condição $x_m \\le 8\\ \\text{cm}$ dá $x \\ge \\dfrac{8}{3}\\ \\text{cm}$, já garantida por $x \\ge 3\\ \\text{cm}$. A condição $x_m \\ge 3\\ \\text{cm}$, isto é, $\\dfrac{2x}{x-2} \\ge 3$, dá $x \\le 6\\ \\text{cm}$. Nos extremos, uma das imagens vai para o infinito, sem se formar na região proibida.",
+      "Portanto, as posições permitidas são $3\\ \\text{cm} \\le x \\le 6\\ \\text{cm}$: **alternativa B**."
+  ],
+  "2022009": [
+      "Os cinco picos do gráfico são os parciais (harmônicos) de uma única corda: ao ser percutida, ela vibra ao mesmo tempo no modo fundamental e nos modos superiores, e é essa mistura que dá o timbre do piano. Não é preciso acionar 5 teclas — a sentença I é falsa.",
+      "A sentença II também é falsa: no ar, a velocidade do som depende do meio (e da temperatura), não da frequência da nota. Notas mais agudas têm comprimento de onda menor, pois $\\lambda = v/f$, mas propagam-se com a mesma velocidade.",
+      "Para a sentença III, lembre a frequência fundamental da corda fixa nas duas extremidades: $f_1 = \\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$, onde $\\mu$ é a densidade linear de massa. Ela é inversamente proporcional à raiz quadrada de $\\mu$, não a $\\mu$ — falsa também.",
+      "As sentenças I, II e III são todas falsas: **alternativa A**."
+  ],
+  "2022008": [
+      "Na forma adaptada do acervo, use $d = 20{,}0\\ \\text{cm}$ para a distância da lâmina à parede. O laser chega horizontalmente e volta inclinado, atingindo a parede $L = 11{,}4\\ \\text{cm}$ acima do ponto de entrada: o raio refletido faz um ângulo $2\\theta$ com a horizontal, com $\\tan(2\\theta) = \\dfrac{L}{d} = \\dfrac{11{,}4}{20{,}0} = 0{,}57$.",
+      "Daí $2\\theta \\approx 29{,}7^{\\circ}$ e $\\theta \\approx 14{,}9^{\\circ} \\approx 0{,}26\\ \\text{rad}$. Esse $\\theta$ é a inclinação da extremidade superior da lâmina: como a base fica vertical, a lâmina se curvou de um ângulo total $\\theta$ ao longo dos seus $5\\ \\text{cm}$ de comprimento.",
+      "Por que ela curva? O latão dilata mais que o ferro. Se a lâmina se curva com raio $R$, a face externa fica mais longa que a interna numa fração aproximadamente $e/R$, onde $e = 0{,}3\\ \\text{mm}$ é a espessura total. Essa diferença de comprimento relativo é justamente a diferença de dilatação: $(\\alpha_1 - \\alpha_2)\\Delta T \\approx \\dfrac{e}{R}$.",
+      "Como o ângulo de curvatura é $\\theta = \\dfrac{\\ell}{R}$, com $\\ell = 5\\ \\text{cm}$, temos $\\dfrac{e}{R} = \\dfrac{e\\theta}{\\ell}$ e portanto $\\Delta T \\approx \\dfrac{e\\theta}{\\ell(\\alpha_1 - \\alpha_2)} = \\dfrac{0{,}3\\ \\text{mm}\\cdot 0{,}26}{50\\ \\text{mm}\\cdot 16\\times 10^{-6}\\ \\text{K}^{-1}} \\approx 97\\ \\text{K}$.",
+      "Somando aos $20\\ ^{\\circ}\\text{C}$ em que a lâmina era plana, $T \\approx 20 + 97 \\approx 117\\ ^{\\circ}\\text{C}$, dentro do intervalo de $80\\ ^{\\circ}\\text{C}$ a $130\\ ^{\\circ}\\text{C}$: **alternativa B**."
+  ],
+  "2022007": [
+      "Separe o movimento em duas fases. Na primeira, a mola comprimida empurra o carrinho $2M$ contra a parede, então ele fica parado e só o carrinho $M$ se move, como se a mola estivesse presa numa extremidade fixa.",
+      "Essa fase termina quando a mola volta ao comprimento natural: toda a energia elástica $\\tfrac{1}{2}k\\ell^2$ virou energia cinética do carrinho $M$, que sai com $v_M = \\ell\\sqrt{k/M}$, enquanto o $2M$ ainda está parado e só então se descola da parede.",
+      "Daí em diante não há força externa horizontal, e a velocidade do centro de massa fica constante, igual à desse instante: $V_{\\text{CM}} = \\dfrac{M v_M + 2M\\cdot 0}{3M} = \\dfrac{\\ell}{3}\\sqrt{\\dfrac{k}{M}}$. Antes disso ela só crescia, pois $v_M$ estava aumentando; logo esse é o máximo.",
+      "Falta trocar $k$ pelo período $T$ da oscilação livre dos dois carrinhos. Nesse movimento, quem oscila é a massa reduzida $\\mu = \\dfrac{M\\cdot 2M}{3M} = \\dfrac{2M}{3}$, e $T = 2\\pi\\sqrt{\\mu/k}$ dá $\\sqrt{\\dfrac{k}{M}} = \\dfrac{2\\pi}{T}\\sqrt{\\dfrac{2}{3}}$.",
+      "Substituindo: $V_{\\text{CM,máx}} = \\dfrac{\\ell}{3}\\cdot\\dfrac{2\\pi}{T}\\sqrt{\\dfrac{2}{3}} = \\sqrt{\\dfrac{8}{27}}\\,\\pi\\dfrac{\\ell}{T}$: **alternativa E**."
+  ],
+  "2022006": [
+      "O tubo é horizontal, então não há diferença de altura entre entrada e saída; a diferença de pressão vem só da mudança de velocidade do fluido ao passar pelo estreitamento.",
+      "Como o fluido é incompressível, a vazão se conserva: o que entra por segundo sai por segundo, $A_1 v_1 = A_2 v_2$. Com $A_2 = kA_1$, a velocidade na saída é $v_2 = \\dfrac{v_1}{k}$ — maior que $v_1$, pois $k < 1$ e a seção diminuiu.",
+      "Por Bernoulli ao longo de uma linha de corrente, pressão e energia cinética por volume se compensam: $p_1 + \\tfrac{1}{2}\\rho v_1^2 = p_2 + \\tfrac{1}{2}\\rho v_2^2$. Onde o fluido corre mais rápido, a pressão é menor.",
+      "Logo $p_1 - p_2 = \\tfrac{1}{2}\\rho\\left(v_2^2 - v_1^2\\right) = \\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1}{k^2} - 1\\right)$.",
+      "Escrevendo de forma compacta, a diferença de pressão entre entrada e saída é $\\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1 - k^2}{k^2}\\right)$: **alternativa C**."
+  ],
+  "2022005": [
+      "No equilíbrio da balança, o torque gravitacional que gira a haste é equilibrado pelo torque restaurador do fio torcido, de módulo $k\\,\\Delta\\phi$. Basta igualar os dois.",
+      "Cada massa $m$ é atraída pela massa $M$ vizinha, a uma distância $b$, com força $F = \\dfrac{GMm}{b^2}$ (a atração da massa $M$ distante é desprezada nesta aproximação).",
+      "Cada força atua numa extremidade da haste, a $L/2$ do fio central, e aproximadamente perpendicular à haste, pois a deflexão $\\Delta\\phi$ é pequena. O torque de cada uma é $F\\cdot\\dfrac{L}{2}$, e as duas giram no mesmo sentido: torque total $= 2\\cdot\\dfrac{GMm}{b^2}\\cdot\\dfrac{L}{2} = \\dfrac{GMmL}{b^2}$.",
+      "Igualando ao torque do fio: $\\dfrac{GMmL}{b^2} = k\\,\\Delta\\phi$.",
+      "Isolando $G$, vem $G = \\dfrac{b^2 k\\,\\Delta\\phi}{LMm}$: **alternativa C**."
+  ],
+  "2022004": [
+      "A rampa é lisa, então a energia mecânica se conserva: descendo a altura $H$ a partir do repouso, o garoto chega embaixo com $mgH = \\tfrac{1}{2}mv^2$, isto é, $v^2 = 2gH$.",
+      "No instante final, o movimento é aproximadamente horizontal e a trajetória curva para cima com raio $R$: o centro de curvatura está acima dele, e a resultante vertical precisa apontar para cima, fornecendo a força centrípeta $mv^2/R$.",
+      "Quem empurra para cima é a normal $N$; quem puxa para baixo é o peso $mg$. Logo $N - mg = \\dfrac{mv^2}{R}$.",
+      "Substituindo $v^2 = 2gH$: $N = mg + \\dfrac{2mgH}{R} = mg\\left(1 + \\dfrac{2H}{R}\\right)$ — a rampa precisa sustentar o peso e ainda 'segurar' a curva, por isso a normal passa de $mg$.",
+      "Portanto, a reação normal é $mg\\left(1 + \\dfrac{2H}{R}\\right)$: **alternativa A**."
+  ],
+  "2022003": [
+      "Na forma adaptada do acervo, o equilíbrio é de torques em torno da articulação $A$. Todas as forças são verticais (peso da ponte, peso do homem e tensão da corda), então o que importa é a distância horizontal de cada uma até $A$ — e o fator $\\cos\\theta$ aparece em todos os torques e cancela.",
+      "O peso $P$ da ponte uniforme atua no seu centro, a $L/2$ de $A$ ao longo da ponte; o homem, de peso $P_h$, está a uma distância $x$ de $A$; a tensão $T$ atua na extremidade $B$, a $L$ de $A$.",
+      "Igualando o torque da tensão aos torques dos pesos: $T\\,L\\cos\\theta = P\\,\\dfrac{L}{2}\\cos\\theta + P_h\\,x\\cos\\theta$, donde $T = \\dfrac{P}{2} + \\dfrac{P_h x}{L}$. Repare que, sem o homem, a corda já sustenta metade do peso da ponte.",
+      "A corda rompe quando a tensão atinge o máximo, $T = 1{,}5P$: $1{,}5P = \\dfrac{P}{2} + \\dfrac{P_h x}{L}$, ou seja, $\\dfrac{P_h x}{L} = P$.",
+      "Isolando a distância percorrida, $x = \\dfrac{PL}{P_h}$: **alternativa A**."
+  ],
+  "2022002": [
+      "Escolha o sentido para cima como positivo e chame de $v$ a velocidade de B no instante do choque. Como A tem o dobro da velocidade e sentido oposto, $v_B = v$ e $v_A = -2v$.",
+      "No choque curto, o impulso do peso é desprezível e a quantidade de movimento se conserva: $m v_A' + 3m v_B' = m(-2v) + 3m(v) = mv$, ou seja, $v_A' + 3v_B' = v$.",
+      "O coeficiente de restituição compara a velocidade de afastamento com a de aproximação. Antes, elas se aproximam a $3v$; depois, afastam-se a $e\\cdot 3v = 0{,}5\\cdot 3v = 1{,}5v$, isto é, $v_A' - v_B' = 1{,}5v$.",
+      "Resolvendo as duas equações: subtraindo a segunda da primeira, $4v_B' = -0{,}5v$, logo $v_B' = -v/8$ (B passa a descer devagar) e $v_A' = 1{,}5v + v_B' = 11v/8$ (A rebate para cima).",
+      "A razão dos módulos é $\\left|\\dfrac{v_A'}{v_B'}\\right| = \\dfrac{11v/8}{v/8} = 11$: **alternativa D**."
+  ],
+  "2022001": [
+      "A redefinição de 2019 trocou os padrões materiais por constantes com valores exatos fixados por definição. São sete constantes definidoras: $\\Delta\\nu_{\\text{Cs}}$, $c$, $h$, $e$, $k_B$, $N_A$ e $K_{\\text{cd}}$.",
+      "Na afirmação 1, a lista está completa e a frequência associada a $K_{\\text{cd}}$ é mesmo $540\\ \\text{THz}$: verdadeira. Na 2, falta a frequência do césio e o número $683$ foi colocado no lugar errado — $683\\ \\text{lm/W}$ é o valor da eficácia luminosa, não uma frequência em THz: falsa.",
+      "A afirmação 4 é verdadeira: o protótipo de platina e irídio deixou de definir o quilograma, que passou a ser definido a partir de constantes exatas, em particular a constante de Planck $h$.",
+      "A afirmação 8 é falsa porque troca uma unidade básica: as sete são segundo, metro, quilograma, ampère, mol, kelvin e candela. O coulomb é unidade derivada ($1\\ \\text{C} = 1\\ \\text{A}\\cdot\\text{s}$), não básica.",
+      "Somando os números das afirmações verdadeiras, $1 + 4 = 5$: **alternativa B**."
+  ],
+  "2021015": [
+      "Pense no fluxo magnético através da bobina. No início, o plano da espira é paralelo ao campo, ou seja, a normal à espira é perpendicular a $\\vec{B}$ e o fluxo é zero.",
+      "Após um quarto de volta, o plano da espira fica perpendicular ao campo e o fluxo por volta é máximo: $\\Phi = B\\cdot\\pi r^2$. Com as 200 voltas, a variação total de fluxo é $\\Delta\\Phi = 200\\cdot1{,}25\\cdot\\pi\\cdot(0{,}050)^2 \\approx 1{,}96\\ \\text{Wb}$ (contando as voltas).",
+      "Pela lei de Faraday, a força eletromotriz média é a variação de fluxo dividida pelo tempo do giro: $\\varepsilon_{\\text{méd}} = \\dfrac{\\Delta\\Phi}{\\Delta t} = \\dfrac{1{,}96}{0{,}015} \\approx 130\\ \\text{V}$.",
+      "Portanto a fem média induzida é de aproximadamente $130\\ \\text{V}$: **alternativa E**."
+  ],
+  "2021014": [
+      "Use a lei de Ampère com uma circunferência de raio $r$ em torno do eixo: pela simetria, $B$ é tangencial e constante sobre ela, e $B\\cdot2\\pi r = \\mu_0 I_{\\text{int}}$, onde $I_{\\text{int}}$ é a corrente que atravessa a circunferência.",
+      "Na cavidade, $r < R/2$: nenhuma corrente é abraçada, $I_{\\text{int}} = 0$, e o campo é nulo. Isso já elimina os gráficos com campo não nulo perto do eixo.",
+      "Dentro do material, $R/2 < r < R$: a corrente abraçada cresce com a área da coroa, $I_{\\text{int}} = J\\pi\\left(r^2 - \\tfrac{R^2}{4}\\right)$, e $B = \\dfrac{\\mu_0 J}{2}\\left(r - \\dfrac{R^2}{4r}\\right)$, que cresce de zero em $r = R/2$ até o máximo em $r = R$ — crescendo de forma curva, não em linha reta nem em patamar.",
+      "Fora do cilindro, $r > R$: a corrente abraçada é a total, constante, e $B = \\dfrac{\\mu_0 I_{\\text{total}}}{2\\pi r}$ decai com $1/r$.",
+      "O gráfico com campo nulo até $R/2$, crescente e curvo entre $R/2$ e $R$ e decrescente depois é o da **alternativa A**."
+  ],
+  "2021013": [
+      "A duração do flash precisa ser da ordem do tempo que o projétil leva para atravessar a maçã. Uma maçã tem uns $8\\ \\text{cm}$ de diâmetro, então $\\Delta t \\approx \\dfrac{0{,}08\\ \\text{m}}{500\\ \\text{m/s}} \\approx 1{,}6\\times10^{-4}\\ \\text{s}$.",
+      "Numa descarga de capacitor por um resistor, a intensidade cai com a constante de tempo $\\tau = RC$: é ela que fixa a duração efetiva do flash. Logo, queremos $RC \\approx \\Delta t$.",
+      "Isolando a capacitância: $C \\approx \\dfrac{\\Delta t}{R} = \\dfrac{1{,}6\\times10^{-4}}{10} \\approx 1{,}6\\times10^{-5}\\ \\text{F} = 16\\ \\mu\\text{F}$.",
+      "Como as alternativas estão espaçadas por fatores grandes, a estimativa do tamanho da maçã não precisa ser precisa: o valor adequado é $15\\ \\mu\\text{F}$: **alternativa D**."
+  ],
+  "2021012": [
+      "Num gráfico corrente × tensão, a inclinação de cada reta é $\\dfrac{I}{V} = \\dfrac{1}{R}$: reta mais inclinada, resistência menor. Contando os quadradinhos da grade, para uma mesma tensão as correntes de A, B, C e D estão na razão $8:4:3:2$.",
+      "Como $R = V/I$, as resistências estão na razão inversa: $R_A : R_B : R_C : R_D = \\dfrac{1}{8} : \\dfrac{1}{4} : \\dfrac{1}{3} : \\dfrac{1}{2} = 3 : 6 : 8 : 12$ (numa unidade comum).",
+      "Agora é só testar as relações com esses números. O paralelo de $R_C$ e $R_D$ vale $\\dfrac{8\\cdot12}{8+12} = 4{,}8$, que não é nem $R_B = 6$ (alternativa A) nem $R_A = 3$ (alternativa C).",
+      "A série de $R_A$ e $R_B$ vale $3 + 6 = 9 \\neq R_D = 12$ (alternativa B), e a série de $R_B$ e $R_C$ vale $6 + 8 = 14 \\neq R_A = 3$ (alternativa D).",
+      "Sobra a relação $R_D = 12 = 2\\cdot6 = 2R_B$: **alternativa E**."
+  ],
+  "2021011": [
+      "Quando duas esferas condutoras são ligadas, as cargas se repartem até os potenciais se igualarem. O potencial de uma esfera é $V = \\dfrac{KQ}{R}$, então, com o mesmo $V$, a carga de cada uma é proporcional ao seu raio: $Q \\propto R$.",
+      "Chame de $Q$ a carga inicial de $E_1$. No contato $E_1$–$E_2$, ela se divide na razão dos raios: $E_1$ fica com $Q\\dfrac{R_1}{R_1+R_2}$ e $E_2$ com $Q\\dfrac{R_2}{R_1+R_2}$.",
+      "No contato seguinte, é a carga de $E_2$ que se reparte entre $E_2$ e $E_3$, também na razão dos raios. Como no final $E_2$ e $E_3$ têm cargas iguais, os raios são iguais: $R_2 = R_3$, e cada uma fica com metade do que $E_2$ tinha.",
+      "Impondo que $E_1$ termine com a mesma carga que $E_3$: $Q\\dfrac{R_1}{R_1+R_2} = \\dfrac{1}{2}Q\\dfrac{R_2}{R_1+R_2}$, donde $R_1 = \\dfrac{R_2}{2}$. Os raios estão na razão $1:2:2$.",
+      "Como as esferas são maciças e do mesmo material, a massa vai com o cubo do raio: $1^3 : 2^3 : 2^3 = 1:8:8$: **alternativa E**."
+  ],
+  "2021010": [
+      "No padrão de Young, há máximo de interferência quando a diferença de caminho entre as duas fendas é um número inteiro de comprimentos de onda: $d\\,\\operatorname{sen}\\theta = m\\lambda$, com $m = 0, \\pm1, \\pm2, \\dots$",
+      "A faixa vai até $\\theta = 30^{\\circ}$, onde $\\operatorname{sen}30^{\\circ} = 0{,}5$. A maior ordem possível é $|m|_{\\text{máx}} = \\dfrac{d\\,\\operatorname{sen}30^{\\circ}}{\\lambda} = \\dfrac{16\\ \\mu\\text{m}\\cdot0{,}5}{500\\ \\text{nm}} = \\dfrac{8\\ \\mu\\text{m}}{0{,}5\\ \\mu\\text{m}} = 16$.",
+      "Ou seja, cabem as ordens $m = -16, -15, \\dots, 0, \\dots, +15, +16$ — não esqueça o máximo central ($m = 0$) nem os dois extremos, que estão incluídos na faixa.",
+      "Contando: $16 + 1 + 16 = 33$ máximos: **alternativa E**."
+  ],
+  "2021009": [
+      "O ponto decisivo: a lente está imersa num meio mais refringente que ela ($n_{\\text{água}} = 1{,}3 > n_{\\text{lente}} = 1{,}2$). Uma lente biconvexa, que no ar convergiria, dentro da água passa a divergir — o comportamento se inverte.",
+      "Pela equação dos fabricantes de lentes, $\\dfrac{1}{f} = \\left(\\dfrac{n_{\\text{lente}}}{n_{\\text{água}}} - 1\\right)\\left(\\dfrac{1}{R_1} + \\dfrac{1}{R_2}\\right) = \\left(\\dfrac{1{,}2}{1{,}3} - 1\\right)\\left(\\dfrac{1}{5{,}0} + \\dfrac{1}{2{,}0}\\right)\\ \\text{cm}^{-1} \\approx -0{,}054\\ \\text{cm}^{-1}$, ou seja, $f \\approx -19\\ \\text{cm}$: foco negativo, lente divergente.",
+      "Com objeto a $p = 100\\ \\text{cm}$, a equação de Gauss dá $\\dfrac{1}{p'} = \\dfrac{1}{f} - \\dfrac{1}{p} \\approx -0{,}054 - 0{,}010 = -0{,}064\\ \\text{cm}^{-1}$, logo $p' \\approx -16\\ \\text{cm}$: imagem virtual, do mesmo lado do objeto.",
+      "O aumento é $-\\dfrac{p'}{p} \\approx \\dfrac{16}{100} = 0{,}16$, e a altura da imagem é $0{,}16\\cdot80 \\approx 13\\ \\text{cm}$ — não 31 cm de distância nem 25 cm de altura.",
+      "Portanto I é falsa, II é verdadeira e III é falsa (F, V, F): **alternativa B**."
+  ],
+  "2021008": [
+      "Tudo sai da frequência fundamental da corda fixa nas duas pontas: $f = \\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$, onde $L$ é o comprimento, $T$ a tensão e $\\mu$ a massa por unidade de comprimento.",
+      "I é verdadeira: corda mais fina tem $\\mu$ menor; com $L$ e $T$ iguais, $\\sqrt{T/\\mu}$ cresce e a nota fica mais aguda.",
+      "II é falsa: a frequência depende da raiz quadrada da tensão, $f \\propto \\sqrt{T}$. Aumentar $T$ de $1{,}00\\%$ aumenta $f$ de apenas cerca de $0{,}50\\%$.",
+      "III é verdadeira: o timbre é a 'assinatura' dos harmônicos que acompanham a fundamental; nylon e aço têm rigidez e amortecimento diferentes, logo misturas de harmônicos diferentes, mesmo com a mesma nota.",
+      "IV é verdadeira: pressionar a corda encurta o comprimento efetivo $L$; como $f \\propto 1/L$, a frequência sobe, e o comprimento de onda fundamental na corda, $\\lambda = 2L$, diminui. Sequência V, F, V, V: **alternativa C**."
+  ],
+  "2021007": [
+      "A frequência de um oscilador massa–mola é $f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{M}}$. Ao fixar a massa extra $m$, a nova frequência é $f - \\Delta f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{M+m}}$: a mola é a mesma, só a massa aumentou.",
+      "Dividindo uma pela outra, $k$ e $2\\pi$ somem: $\\dfrac{f - \\Delta f}{f} = \\sqrt{\\dfrac{M}{M+m}} = \\left(1 + \\dfrac{m}{M}\\right)^{-1/2}$.",
+      "Como $\\Delta f \\ll f$, a massa acrescentada é pequena diante de $M$, e vale a aproximação dada: $\\left(1 + \\dfrac{m}{M}\\right)^{-1/2} \\approx 1 - \\dfrac{1}{2}\\dfrac{m}{M}$. Ou seja, a frequência cai da fração $\\dfrac{m}{2M}$ de si mesma.",
+      "Então $\\dfrac{\\Delta f}{f} = \\dfrac{m}{2M}$, e isolando $f$: $f = \\dfrac{2M\\Delta f}{m}$.",
+      "Portanto $f = \\dfrac{2M\\Delta f}{m}$: **alternativa E**."
+  ],
+  "2021006": [
+      "É a expansão livre: o gás se espalha para o vácuo dentro de um recipiente rígido e isolado. Pense no que pode mudar a energia interna dele: calor trocado e trabalho realizado.",
+      "Não há troca de calor, pois o recipiente é isolado: $Q = 0$. E não há trabalho, porque o gás expande contra o vácuo — não empurra pistão nenhum, e o volume total do recipiente é fixo: $W = 0$.",
+      "Pela primeira lei, $\\Delta U = Q - W = 0$: a energia interna não muda. Para um gás ideal, a energia interna só depende da temperatura.",
+      "Logo a temperatura final é a mesma do início, $T_A$ (o que cai é a pressão, para um terço, já que o volume triplica): **alternativa C**."
+  ],
+  "2021005": [
+      "O pistão pesado funciona como uma 'tampa' que aperta o líquido: sobre a superfície, além da pressão atmosférica, há a pressão extra $\\dfrac{Mg}{A}$ do peso do pistão.",
+      "Aplique Bernoulli entre a superfície do líquido (altura $H$, velocidade praticamente nula) e o furo (altura $h$, velocidade $v$ do jato, pressão atmosférica): $\\dfrac{Mg}{A} + \\rho gH = \\rho gh + \\tfrac{1}{2}\\rho v^2$.",
+      "Isolando a velocidade de saída: $v = \\sqrt{2g\\left(H - h + \\dfrac{M}{\\rho A}\\right)}$. Repare que $\\dfrac{M}{\\rho A}$ é uma altura equivalente: é como se a coluna de líquido fosse mais alta por causa do pistão.",
+      "O jato sai na horizontal de uma altura $h$, então o tempo de queda é $t = \\sqrt{\\dfrac{2h}{g}}$ e o alcance é $D = vt$.",
+      "Multiplicando, o $g$ cancela: $D = 2\\sqrt{h\\left(H - h + \\dfrac{M}{\\rho A}\\right)}$ (nas alternativas, a massa do pistão aparece escrita como $m$): **alternativa C**."
+  ],
+  "2021004": [
+      "Cada satélite é atraído pelos outros dois. Cada atração vale $\\dfrac{Gm^2}{d^2}$ e aponta ao longo de um lado do triângulo; somando as duas, as componentes tangenciais se cancelam e sobra a componente radial, com fator $\\cos 30^{\\circ} = \\tfrac{\\sqrt{3}}{2}$ de cada uma.",
+      "A força resultante sobre um satélite, apontando para o centro do triângulo, é $F = 2\\cdot\\dfrac{Gm^2}{d^2}\\cdot\\dfrac{\\sqrt{3}}{2} = \\sqrt{3}\\,\\dfrac{Gm^2}{d^2}$.",
+      "Para o triângulo girar sem deformar, essa resultante faz o papel de força centrípeta. O raio da órbita é a distância do vértice ao centro do triângulo equilátero: $r = \\dfrac{d}{\\sqrt{3}}$.",
+      "Igualando: $\\dfrac{mv^2}{r} = F$, isto é, $\\dfrac{mv^2}{d/\\sqrt{3}} = \\sqrt{3}\\,\\dfrac{Gm^2}{d^2}$. Os fatores $\\sqrt{3}$ se cancelam e sobra $v^2 = \\dfrac{Gm}{d}$.",
+      "Logo $v = \\sqrt{\\dfrac{Gm}{d}}$: **alternativa B**."
+  ],
+  "2021003": [
+      "Leia a figura: a bola de basquete está encostada na parede e a de gude, encostada nela, as duas chegando com velocidade $v$ em direção à parede. A sequência é: primeiro a de basquete bate na parede e volta com velocidade $v$; em seguida ela colide com a de gude, que ainda vem com velocidade $v$ em sentido contrário.",
+      "Na colisão entre as bolas, a de basquete é muito mais massiva que a de gude, então ela praticamente não muda de velocidade — funciona como uma 'parede móvel' andando a $v$. No referencial dela, a bolinha chega a $2v$ e, sem perda de energia, sai a $2v$ no sentido oposto.",
+      "Voltando ao referencial do solo, some a velocidade da 'parede móvel': a bolinha sai com $v + 2v = 3v$ na horizontal. É o famoso efeito de estilingue da bola grande com a pequena.",
+      "Agora é só o lançamento horizontal: o centro da bolinha cai de $h$ até $r$ (quando ela toca o solo), uma queda de $h - r$. O tempo de queda é $t = \\sqrt{\\dfrac{2(h-r)}{g}}$.",
+      "O deslocamento horizontal é velocidade vezes tempo: $\\Delta S = 3v\\sqrt{\\dfrac{2(h-r)}{g}}$: **alternativa B**."
+  ],
+  "2021002": [
+      "Primeiro converta a velocidade: $72\\ \\text{km/h} = 20\\ \\text{m/s}$. Como a aceleração é constante, a distância até atingi-la sai de $v^2 = 2a\\,\\Delta S$, ou seja, $\\Delta S = \\dfrac{20^2}{2\\cdot0{,}50} = 400\\ \\text{m}$.",
+      "A energia cinética ganha por $1{,}0$ tonelada ($1000\\ \\text{kg}$) é $\\Delta K = \\tfrac{1}{2}mv^2 = \\tfrac{1}{2}\\cdot1000\\cdot20^2 = 2{,}0\\times10^5\\ \\text{J}$.",
+      "Cuidado com os 5,0%: eles são 5,0% da energia fornecida, não da energia útil. Se $W$ é o trabalho da locomotiva, só $0{,}95\\,W$ vira energia cinética: $0{,}95\\,W = 2{,}0\\times10^5\\ \\text{J}$, logo $W \\approx 2{,}1\\times10^5\\ \\text{J}$.",
+      "O esforço médio é o trabalho dividido pela distância: $F = \\dfrac{W}{\\Delta S} = \\dfrac{2{,}1\\times10^5}{400} \\approx 5{,}3\\times10^2\\ \\text{N}$.",
+      "Portanto o esforço médio é $5{,}3\\times10^2\\ \\text{N}$: **alternativa D**."
+  ],
+  "2021001": [
+      "A ideia é montar, com as constantes que valem 1, a unidade de velocidade do sistema. A combinação $v_0 = \\dfrac{K_0e^2}{\\hbar}$ tem dimensão de velocidade: $K_0e^2$ é energia vezes comprimento, e dividindo por $\\hbar$ (energia vezes tempo) sobra comprimento por tempo. É a velocidade típica do elétron no átomo de Bohr.",
+      "Com os valores do cabeçalho da prova: $v_0 = \\dfrac{9{,}0\\times10^9\\cdot(1{,}6\\times10^{-19})^2}{1{,}05\\times10^{-34}} \\approx 2{,}2\\times10^6\\ \\text{m/s}$.",
+      "Nas unidades atômicas, $K_0 = e = \\hbar = 1$, ou seja, essa velocidade $v_0$ vale numericamente 1. Então o valor numérico de qualquer velocidade é ela dividida por $v_0$.",
+      "Para a luz: $c_{\\text{at}} = \\dfrac{c}{v_0} = \\dfrac{3{,}0\\times10^8}{2{,}2\\times10^6} \\approx 137$ (é o inverso da constante de estrutura fina, $1/\\alpha$).",
+      "137 está na ordem de grandeza de $10^2$: **alternativa B**."
+  ],
+  "2020015": [
+      "Faça primeiro a contabilidade de energia da cadeia. A máquina $M_1$ recebe $800\\ \\text{kJ}$ e rejeita $600\\ \\text{kJ}$, logo realiza $W_1=200\\ \\text{kJ}$ de trabalho, com rendimento de $200/800=25\\%$.",
+      "Dos $600\\ \\text{kJ}$ rejeitados por $M_1$ e aproveitados por $M_2$, $150\\ \\text{kJ}$ viram trabalho, $W_2=150\\ \\text{kJ}$, e $M_2$ rejeita $600-150=450\\ \\text{kJ}$ para $M_3$. Esta descarta $360\\ \\text{kJ}$ na fonte fria, de modo que $W_3=450-360=90\\ \\text{kJ}$.",
+      "O trabalho total é $200+150+90=440\\ \\text{kJ}$ para $800\\ \\text{kJ}$ de calor fornecido: o rendimento do sistema é $440/800=55\\%$. A afirmação II está correta.",
+      "Para a afirmação I, compare $M_1$ com a máquina de Carnot entre $300\\ \\text{K}$ e a temperatura $T_f$ da sua fonte fria: nenhum rendimento pode passar de $1-\\dfrac{T_f}{300}$. Como o rendimento de $M_1$ é $25\\%$, vale $0{,}25\\leq1-\\dfrac{T_f}{300}$, ou seja, $T_f\\leq225\\ \\text{K}$. O limite é $225\\ \\text{K}$, atingido se $M_1$ for reversível; afirmar que $T_f$ é inferior a $225\\ \\text{K}$ vai além do que os dados garantem, e a afirmação I está incorreta.",
+      "Para a afirmação III, uma máquina de Carnot entre as temperaturas extremas do sistema, $300\\ \\text{K}$ e $6\\ \\text{K}$, teria rendimento $1-\\dfrac{6}{300}=98\\%$. O rendimento de $55\\%$ corresponde a cerca de $56\\%$ desse valor, e não a $80\\%$ dele (que seriam $78{,}4\\%$). A afirmação III também está incorreta.",
+      "Estão incorretas as afirmações I e III: **alternativa E**."
+  ],
+  "2020014": [
+      "Os dois raios chegam paralelos ao eixo, cada um a $1\\ \\text{mm}$ dele. A lente de distância focal $1\\ \\text{mm}$ os desvia em direção ao foco: cada raio sai fazendo com o eixo um ângulo cuja tangente é $\\dfrac{1\\ \\text{mm}}{1\\ \\text{mm}}=1$, ou seja, $45^{\\circ}$. Aqui não vale aproximação paraxial; é geometria exata.",
+      "Viajando a $45^{\\circ}$, o raio desce em direção ao eixo na mesma proporção em que avança. Ao atingir a superfície do bloco, a uma distância $L$ da lente, sua altura em relação ao eixo é $h=1-L$, em milímetros.",
+      "Na superfície plana do bloco o raio refrata: $\\operatorname{sen}45^{\\circ}=n\\operatorname{sen}\\theta_2$, com $n=\\sqrt{2}$. Logo $\\operatorname{sen}\\theta_2=\\dfrac{\\sqrt{2}/2}{\\sqrt{2}}=\\dfrac{1}{2}$ e $\\theta_2=30^{\\circ}$ — dentro do bloco o raio se aproxima da normal e desce mais devagar em direção ao eixo.",
+      "Para acertar o ponto $P$, que está sobre o eixo a $1\\ \\text{mm}$ de profundidade, o raio precisa vencer a altura $h$ nesse $1\\ \\text{mm}$ de avanço: $\\operatorname{tg}30^{\\circ}=\\dfrac{h}{1\\ \\text{mm}}$, ou seja, $h=\\dfrac{1}{\\sqrt{3}}\\ \\text{mm}=\\dfrac{\\sqrt{3}}{3}\\ \\text{mm}$.",
+      "Igualando $1-L=\\dfrac{\\sqrt{3}}{3}$, obtém-se $L=\\left(1-\\dfrac{\\sqrt{3}}{3}\\right)\\ \\text{mm}$: **alternativa E**."
+  ],
+  "2020013": [
+      "Por simetria, as três esferas ficam à mesma altura, formando um triângulo equilátero horizontal, com cada fio fazendo ângulo $\\theta$ com a vertical. A distância de cada esfera ao eixo vertical é $l\\operatorname{sen}\\theta$, que é o raio da circunferência que passa pelas três.",
+      "Num triângulo equilátero, o lado vale $\\sqrt{3}$ vezes o raio da circunferência circunscrita, então a distância entre duas esferas quaisquer é $s=\\sqrt{3}\\,l\\operatorname{sen}\\theta$. Cada esfera é repelida pelas outras duas com força $F_e=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q^2}{s^2}$.",
+      "As duas repulsões sobre uma esfera se somam na direção horizontal, para fora do eixo: as componentes tangenciais se cancelam e sobra $F_h=2F_e\\cos30^{\\circ}=\\sqrt{3}\\,F_e$.",
+      "No equilíbrio, a resultante horizontal e o peso se relacionam pelo ângulo do fio: $\\operatorname{tg}\\theta=\\dfrac{F_h}{mg}$. Substituindo $s$, $mg\\operatorname{tg}\\theta=\\sqrt{3}\\cdot\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q^2}{3l^2\\operatorname{sen}^2\\theta}=\\dfrac{Q^2}{4\\pi\\varepsilon_0\\sqrt{3}\\,l^2\\operatorname{sen}^2\\theta}$.",
+      "Isolando $Q^2=4\\pi\\varepsilon_0\\sqrt{3}\\,l^2\\operatorname{sen}^2\\theta\\,mg\\operatorname{tg}\\theta$, vem $Q=l\\operatorname{sen}\\theta\\sqrt{4\\pi\\varepsilon_0mg\\operatorname{tg}\\theta\\sqrt{3}}$: **alternativa C**."
+  ],
+  "2020012": [
+      "Na forma adaptada do acervo, leia o circuito na figura: o capacitor está ligado entre a extremidade superior do reostato e o cursor, ou seja, em paralelo com o trecho de comprimento $x$ do reostato. No regime estacionário não passa corrente pelo ramo do capacitor; a corrente da fonte atravessa o reostato inteiro, e o reostato funciona como um divisor de tensão.",
+      "O gráfico mostra a resistência do trecho de comprimento $x$ crescendo linearmente até $60\\ \\Omega$ nos $20\\ \\text{cm}$ totais: são $3\\ \\Omega$ por centímetro, $R(x)=3x\\ \\Omega$ com $x$ em centímetros, e a resistência total do reostato é $60\\ \\Omega$.",
+      "A fração da tensão da fonte que cai no trecho em paralelo com o capacitor é a fração da resistência: $V_C=V\\dfrac{R(x)}{R_{\\text{total}}}=1{,}5\\cdot\\dfrac{3x}{60}=0{,}075x\\ \\text{V}$, com $x$ em centímetros.",
+      "A carga do capacitor é $Q=CV_C=10\\ \\mu\\text{F}\\cdot0{,}075x\\ \\text{V}=0{,}75x\\ \\mu\\text{C}$, com $x$ medido em centímetros.",
+      "Portanto, a carga é $Q=0{,}75x\\ \\mu\\text{C}$ ($x$ em cm): **alternativa C**."
+  ],
+  "2020011": [
+      "O som chega ao microfone por dois caminhos e as duas ondas interferem: há máximo quando a diferença de caminho é um número inteiro de comprimentos de onda, e mínimo quando é um número ímpar de meios comprimentos de onda. Passar de máximo a mínimo significa mudar a diferença de caminho de $\\lambda/2$.",
+      "O cuidado está na figura: a seção deslizante é um tubo em U, como o de um trombone. Puxá-la para fora de $0{,}025\\ \\text{m}$ alonga os dois trechos horizontais do caminho $FYM$, então esse caminho aumenta de $2\\cdot0{,}025=0{,}050\\ \\text{m}$, enquanto o caminho $FXM$ fica fixo.",
+      "Essa variação é exatamente a que leva do máximo ao mínimo: $\\dfrac{\\lambda}{2}=0{,}050\\ \\text{m}$, logo $\\lambda=0{,}10\\ \\text{m}$.",
+      "Com frequência de $10\\ \\text{kHz}$, a velocidade do som é $v=f\\lambda=10\\,000\\cdot0{,}10=1{,}0\\times10^{3}\\ \\text{m/s}$.",
+      "O módulo da velocidade do som no tubo é $1{,}0\\times10^{3}\\ \\text{m/s}$: **alternativa C**."
+  ],
+  "2020010": [
+      "Leia a geometria na figura: o cilindro está sobre o plano inclinado de ângulo $\\theta$, com o eixo perpendicular ao plano da página, e as $N$ espiras enroladas longitudinalmente têm seus planos paralelos ao plano inclinado. Cada espira abraça o cilindro ao longo do comprimento $b$ e da largura $2a$, o diâmetro, de modo que sua área é $2ab$.",
+      "Um conjunto de espiras com corrente se comporta como um ímã de momento magnético $\\mu=Ni\\cdot(2ab)$, perpendicular ao plano das espiras, ou seja, perpendicular ao plano inclinado. Como o campo $\\vec{B}$ é vertical, o ângulo entre $\\vec{\\mu}$ e $\\vec{B}$ é o próprio $\\theta$, e o torque magnético sobre o conjunto vale $\\tau_{\\text{mag}}=\\mu B\\operatorname{sen}\\theta=2abNiB\\operatorname{sen}\\theta$, no sentido de segurar o cilindro contra a descida, conforme o sentido da corrente na figura.",
+      "Sem esse torque, o cilindro rolaria plano abaixo. Em torno do ponto de contato com o plano, atrito e normal não produzem torque, e quem tenta girar o cilindro é a componente do peso ao longo do plano, $mg\\operatorname{sen}\\theta$, aplicada a uma distância $a$ do contato: $\\tau_{\\text{peso}}=mga\\operatorname{sen}\\theta$.",
+      "No equilíbrio, os torques se igualam: $2abNiB\\operatorname{sen}\\theta=mga\\operatorname{sen}\\theta$. O $\\operatorname{sen}\\theta$ e o raio $a$ cancelam — o resultado não depende da inclinação, desde que ela exista.",
+      "Isolando a corrente, $i=\\dfrac{mg}{2bBN}$: **alternativa E**."
+  ],
+  "2020009": [
+      "Nos dois aquecimentos o fio de platina entrega a mesma quantidade de calor $Q$ ao gás, pois a corrente e o intervalo $\\Delta t$ são os mesmos. O que muda é como o gás responde: a volume constante ele só esquenta; a pressão constante ele esquenta e ainda se expande, fazendo trabalho.",
+      "A volume constante, todo o calor vira energia interna: $Q=C_V\\Delta T_V$. Como o volume não muda, a pressão acompanha a temperatura, $\\dfrac{\\Delta T_V}{T_0}=\\dfrac{P_1}{P_0}-1$, e portanto $Q=C_VT_0\\left(\\dfrac{P_1}{P_0}-1\\right)$.",
+      "A pressão constante, o calor fornecido é $Q=C_P\\Delta T_P$, e agora é o volume que acompanha a temperatura: $\\dfrac{\\Delta T_P}{T_0}=\\dfrac{V_1}{V_0}-1$, logo $Q=C_PT_0\\left(\\dfrac{V_1}{V_0}-1\\right)$.",
+      "Igualando as duas expressões do mesmo $Q$ e cancelando $T_0$: $C_V\\left(\\dfrac{P_1}{P_0}-1\\right)=C_P\\left(\\dfrac{V_1}{V_0}-1\\right)$.",
+      "Isolando a razão pedida, $\\dfrac{C_P}{C_V}=\\dfrac{\\dfrac{P_1}{P_0}-1}{\\dfrac{V_1}{V_0}-1}$: **alternativa B**."
+  ],
+  "2020008": [
+      "O período do pêndulo simples é $T=2\\pi\\sqrt{\\dfrac{L}{g}}$: ele cresce com a raiz quadrada do comprimento do fio. Aquecer o fio o alonga, então o período aumenta — a pergunta é de quanto.",
+      "Com $\\alpha=2\\times10^{-4}\\ ^{\\circ}\\text{C}^{-1}$ e aumento de $10\\ ^{\\circ}\\text{C}$, o comprimento cresce da fração $\\alpha\\Delta T=2\\times10^{-4}\\cdot10=2\\times10^{-3}$, isto é, $L'=L(1+0{,}002)$.",
+      "O período novo é $T'=T\\sqrt{1+0{,}002}$. Pela aproximação binomial, $\\sqrt{1+x}=(1+x)^{1/2}\\approx1+\\dfrac{x}{2}$, logo $T'\\approx T(1+0{,}001)$: a variação relativa do período é metade da variação relativa do comprimento.",
+      "Portanto, o período aumenta de $0{,}1\\%$: **alternativa A**."
+  ],
+  "2020007": [
+      "Pela figura, a fonte $F$ fica acima da placa $B$, do lado esquerdo da plataforma, e a placa $A$, positiva, fica do lado direito. O intervalo $\\Delta t$ reúne a viagem da luz de $F$ até $A$ e a viagem dos elétrons de $A$ até $B$, tudo medido pelo observador externo.",
+      "Diminuir $\\lambda$ aumenta a energia de cada fóton, $E=hc/\\lambda$, e os elétrons saem de $A$ com energia cinética maior, $E_c=hc/\\lambda-\\phi$. Elétrons mais rápidos atravessam até $B$ em menos tempo: diminuir $\\lambda$ encurta $\\Delta t$.",
+      "No caminho de $A$ para $B$ os elétrons são desacelerados pela diferença de potencial, perdendo energia $eV_{AB}$. Diminuir $V_{AB}$ freia menos, mantém os elétrons mais rápidos durante a travessia e também encurta $\\Delta t$.",
+      "Já a velocidade $v$ da plataforma entra pela dilatação do tempo: o processo interno, que no referencial da plataforma dura um certo $\\Delta t'$, é visto de fora durando mais, pelo fator $\\gamma=1/\\sqrt{1-v^2/c^2}$ — note que a emissão em $F$ e a chegada em $B$ ocorrem no mesmo ponto da plataforma, uma acima da outra. Diminuir $v$ aproxima $\\gamma$ de 1 e encurta o $\\Delta t$ medido.",
+      "As três variações que, independentemente, diminuem $\\Delta t$ são: diminuição de $\\lambda$, diminuição de $V_{AB}$ e diminuição de $v$: **alternativa B**."
+  ],
+  "2020006": [
+      "Pense no balanço de energia do começo ao fim: a esfera parte do solo com energia cinética $\\tfrac{1}{2}mV_0^2$ e, depois de muitas reflexões, termina praticamente em repouso no solo. As reflexões são elásticas, então o solo não rouba energia.",
+      "O peso também não rouba no total: a esfera começa e termina na mesma altura, e o trabalho da gravidade nas subidas cancela o das descidas. Quem dissipa toda a energia inicial é só a resistência do ar.",
+      "Como essa força tem módulo constante $F$ e sempre se opõe ao movimento, o trabalho dela em módulo é $F$ vezes a distância total percorrida $D$, somando subidas e descidas. Igualando à energia inicial: $FD=\\tfrac{1}{2}mV_0^2$.",
+      "O peso é $P=mg$, ou seja, $m=P/g$. Substituindo, $D=\\dfrac{V_0^2P}{2gF}$.",
+      "A distância total aproximada é $\\dfrac{V_0^2P}{2gF}$: **alternativa D**."
+  ],
+  "2020005": [
+      "A trajetória parabólica é a fronteira do escape: nela a energia mecânica total do satélite é zero. À distância $d$ do planeta, isso significa $\\tfrac{1}{2}mv_p^2-\\dfrac{GMm}{d}=0$, ou seja, $v_p^2=\\dfrac{2GM}{d}$, com $M$ a massa do planeta.",
+      "Na órbita elíptica de semieixo maior $a$, a energia total é $E=-\\dfrac{GMm}{2a}$, um valor que só depende de $a$, não do ponto da órbita. No instante da manobra o satélite continua à distância $d$, então a energia cinética nova satisfaz $\\tfrac{1}{2}mv_e^2-\\dfrac{GMm}{d}=-\\dfrac{GMm}{2a}$.",
+      "Daí $v_e^2=GM\\left(\\dfrac{2}{d}-\\dfrac{1}{a}\\right)$: é a velocidade de escape um pouco reduzida, como deve ser para o satélite ficar preso numa elipse.",
+      "Dividindo as duas expressões, $GM$ e $d$ se organizam: $\\dfrac{v_e^2}{v_p^2}=\\dfrac{GM\\left(\\dfrac{2}{d}-\\dfrac{1}{a}\\right)}{\\dfrac{2GM}{d}}=1-\\dfrac{d}{2a}$.",
+      "Logo, $\\dfrac{v_e}{v_p}=\\sqrt{1-\\dfrac{d}{2a}}$: **alternativa C**."
+  ],
+  "2020004": [
+      "A água que entra tem de sair: a vazão da mangueira principal se reparte igualmente entre as 30 mangueiras menores. Se $v_2$ é a velocidade de saída em cada uma, a continuidade dá $A_1v_1=30A_2v_2$, ou seja, $v_2=\\dfrac{v_1}{30}\\left(\\dfrac{D_1}{D_2}\\right)^2$ — o quadrado vem das áreas, proporcionais aos diâmetros ao quadrado.",
+      "A velocidade de entrada é $360\\ \\text{m/min}=6\\ \\text{m/s}$. Falta descobrir que $v_2$ produz alcance horizontal máximo de $40\\ \\text{m}$: no lançamento a $45^{\\circ}$, com saída e chegada no mesmo nível, o alcance máximo é $R_{\\text{max}}=\\dfrac{v_2^2}{g}$.",
+      "Com $g=10\\ \\text{m/s}^2$, $40=\\dfrac{v_2^2}{10}$ dá $v_2=20\\ \\text{m/s}$: os jatos precisam sair bem mais rápido do que a água entra, e é o estreitamento que acelera o fluxo.",
+      "Substituindo na continuidade: $20=\\dfrac{6}{30}\\left(\\dfrac{D_1}{D_2}\\right)^2=\\dfrac{1}{5}\\left(\\dfrac{D_1}{D_2}\\right)^2$, logo $\\left(\\dfrac{D_1}{D_2}\\right)^2=100$ e $\\dfrac{D_1}{D_2}=10$.",
+      "Assim, $\\dfrac{D_2}{D_1}=\\dfrac{1}{10}$: **alternativa A**."
+  ],
+  "2020003": [
+      "Descendo com velocidade constante, o bloco está em equilíbrio: as duas molas em paralelo já estão esticadas o bastante para sustentar o peso. Juntas, elas se comportam como uma única mola de constante $k_{\\text{eq}}=2k$, com esticamento inicial $mg/(2k)$ e tração no cabo igual a $mg$.",
+      "Quando o motor trava, o topo das molas fica fixo e o bloco continua descendo com velocidade $v$ a partir da posição de equilíbrio. É como soltar um oscilador do equilíbrio com velocidade inicial: ele desce um tanto extra $A$ até parar por um instante.",
+      "Em torno do equilíbrio, peso e força elástica inicial se cancelam, então a energia cinética inicial vira energia elástica extra do deslocamento $A$: $\\tfrac{1}{2}mv^2=\\tfrac{1}{2}k_{\\text{eq}}A^2=\\tfrac{1}{2}(2k)A^2$, donde $A=v\\sqrt{\\dfrac{m}{2k}}$.",
+      "No ponto mais baixo, a força das molas — que é a tração no cabo — é o peso mais o acréscimo $k_{\\text{eq}}A$: $T_{\\text{max}}=mg+2k\\cdot v\\sqrt{\\dfrac{m}{2k}}=mg+\\sqrt{2km}\\,v$.",
+      "Portanto, $T_{\\text{max}}=mg+\\sqrt{2kmv^2}$: **alternativa C**."
+  ],
+  "2020002": [
+      "Pela figura, no disparo o alvo está na origem e sobe pelo eixo $y$ com velocidade $v_a$, enquanto o míssil parte de $(d,0)$. Chame de $u>v_a$ o módulo comum da velocidade dos mísseis.",
+      "O míssil 1 vai em linha reta até o eixo $y$. Para encontrar o alvo, ele precisa acompanhar o alvo na direção $y$ durante todo o voo: a componente $y$ da sua velocidade tem de ser exatamente $v_a$. A afirmação II é verdadeira, e o tempo de voo é o de fechar a distância $d$ com a componente horizontal $\\sqrt{u^2-v_a^2}$: $t_1=\\dfrac{d}{\\sqrt{u^2-v_a^2}}$.",
+      "Para o míssil 2, seja $s$ a distância até o alvo e $\\eta$ a separação em $y$ entre alvo e míssil. Se $c$ é a componente $y$ do versor que aponta do míssil para o alvo, a perseguição dá $\\dfrac{ds}{dt}=-u+v_ac$ e $\\dfrac{d\\eta}{dt}=v_a-uc$: o míssil fecha a distância a taxa $u$, mas o alvo foge com a componente dele ao longo da linha de visada.",
+      "Combinando as duas taxas com pesos $u$ e $v_a$, o termo em $c$ some: $u\\dfrac{ds}{dt}+v_a\\dfrac{d\\eta}{dt}=-(u^2-v_a^2)$. Integrando do disparo à colisão, $s$ vai de $d$ a $0$ e $\\eta$ começa e termina em $0$, logo $t_2=\\dfrac{ud}{u^2-v_a^2}$.",
+      "Comparando, $\\dfrac{t_2}{t_1}=\\dfrac{u}{\\sqrt{u^2-v_a^2}}>1$: o míssil que persegue sempre demora mais, e os tempos nunca são iguais. A afirmação I é falsa.",
+      "Na trajetória do míssil 2, a direção da velocidade gira da horizontal, apontando para a esquerda, até ficar cada vez mais alinhada com $+y$. Como curva $y(x)$, a inclinação começa nula em $x=d$ e fica cada vez mais negativa para $x$ menores, ou seja, a inclinação cresce com $x$: concavidade positiva. A afirmação III é verdadeira. Logo, I, II e III são F, V e V: **alternativa E**."
+  ],
+  "2020001": [
+      "A ideia é usar a terceira força como ponte: ela liga o polo $p$ a grandezas conhecidas, e depois as duas primeiras forças entregam $\\kappa$ e $\\mu$. Com massa, comprimento, tempo e corrente como fundamentais, $[F]=MLT^{-2}$ e a carga, sendo corrente vezes tempo, tem $[q]=IT$.",
+      "Da força entre cargas, $\\kappa$ fica isolado como $\\kappa=\\dfrac{q_1q_2}{F_e r^{N-1}}$. Dimensionalmente, $[\\kappa]=\\dfrac{(IT)^2}{(MLT^{-2})L^{N-1}}=\\dfrac{I^2T^4}{ML^{N}}$.",
+      "Na força entre polo e corrente, $F=\\dfrac{ip}{r^{N-2}}$, logo $p=\\dfrac{Fr^{N-2}}{i}$ e $[p]=\\dfrac{(MLT^{-2})L^{N-2}}{I}=ML^{N-1}T^{-2}I^{-1}$.",
+      "Da força entre polos, $\\mu=\\dfrac{p_1p_2}{F_m r^{N-1}}$, donde $[\\mu]=\\dfrac{\\left(ML^{N-1}T^{-2}I^{-1}\\right)^2}{(MLT^{-2})L^{N-1}}=ML^{N-2}T^{-2}I^{-2}$.",
+      "Multiplicando, massa, corrente e a dependência em $N$ se cancelam: $[\\kappa\\mu]=\\dfrac{I^2T^4}{ML^{N}}\\cdot ML^{N-2}T^{-2}I^{-2}=L^{-2}T^{2}$, o inverso do quadrado de uma velocidade: **alternativa B**."
+  ],
+  "2019012": [
+      "O campo de um solenoide muito longo fica confinado no seu interior: dentro, $B = \\mu_0 n I$ ao longo do eixo; fora, é praticamente nulo. Por isso, embora a espira tenha raio $a > b$, o fluxo magnético através dela só atravessa a área do solenoide, $\\pi b^2$ — o raio $a$ da espira não entra na conta.",
+      "A espira oscila em torno da posição em que seu plano é perpendicular ao eixo, com $\\theta = \\theta_{\\text{max}}\\operatorname{sen}(\\omega t)$. Na aproximação de pequenas oscilações, $\\cos\\theta \\approx 1$ em primeira ordem (a correção é de segunda ordem em $\\theta_{\\text{max}}$), e o fluxo é $\\Phi \\approx B\\cdot\\pi b^2 = \\mu_0 n I\\pi b^2$.",
+      "Como a corrente do solenoide cresce linearmente, $I = Kt$, o fluxo também cresce linearmente: $\\Phi = \\mu_0 n K\\pi b^2\\,t$.",
+      "Pela lei de Faraday, a força eletromotriz induzida é a taxa de variação do fluxo, que aqui é constante: $|\\varepsilon| = \\dfrac{d\\Phi}{dt} = \\mu_0 n K\\pi b^2$.",
+      "Dividindo pela resistência da espira, a corrente induzida é $i = \\dfrac{\\mu_0 n K\\pi b^2}{R}$: **alternativa B**."
+  ],
+  "2019011": [
+      "Entenda o aparelho pela figura: a radiação do filamento $F$ atinge o eletrodo $E_1$, que emite elétrons por efeito fotoelétrico; $E_2$ é o coletor, e o obstáculo $O$ impede que a radiação chegue a ele. Com $V_2 > 0$, $E_2$ fica positivo em relação a $E_1$ e atrai os fotoelétrons.",
+      "A I é verdadeira: aumentando $V_2$, cada vez mais dos elétrons emitidos são coletados, até que todos sejam — a corrente satura num valor máximo $I_{\\text{max}}$, determinado pela emissão em $E_1$, e não cresce mais.",
+      "A II é falsa: nem toda radiação arranca elétrons. Só fótons com energia $hf$ maior que a função trabalho do metal de $E_1$ causam ejeção; a radiação térmica do filamento tem muita componente infravermelha, de baixa frequência, que não ejeta elétron nenhum por mais intensa que seja.",
+      "A III é falsa: com $V_2 < 0$, $E_2$ repele os fotoelétrons e a corrente diminui até zerar no potencial de corte — mas não inverte, porque $E_2$, protegido pelo obstáculo, não emite elétrons que pudessem fazer o caminho contrário.",
+      "A IV é verdadeira: mesmo com $V_2 = 0$, parte dos fotoelétrons sai de $E_1$ com energia cinética suficiente para alcançar $E_2$ por conta própria. E essa corrente depende de $V_1$, pois é $V_1$ que aquece o filamento e controla a intensidade e o espectro da radiação emitida.",
+      "Estão corretas apenas I e IV: **alternativa C**."
+  ],
+  "2019010": [
+      "Decomponha a velocidade em relação ao campo: a componente paralela, $v\\cos\\theta$, não sente força magnética (força é sempre perpendicular a $\\vec{B}$) e segue constante; a componente perpendicular, $v\\operatorname{sen}\\theta$, descreve um círculo. O resultado é o movimento helicoidal em torno das linhas de campo.",
+      "O círculo da componente perpendicular tem raio $\\dfrac{mv\\operatorname{sen}\\theta}{qB}$ e é percorrido com período $T = \\dfrac{2\\pi m}{qB}$ — repare que o período não depende nem de $v$ nem de $\\theta$.",
+      "A velocidade só readquire direção e sentido iniciais depois de uma volta completa desse giro, ou seja, após um período $T$ (para $\\theta$ genérico, diferente de $0$ e de $\\pi$).",
+      "Cuidado com a armadilha: a distância percorrida não é o comprimento da circunferência projetada, $2\\pi\\dfrac{mv\\operatorname{sen}\\theta}{qB}$, porque a partícula também avança ao longo de $\\vec{B}$. Como a força magnética não realiza trabalho, o módulo da velocidade fica sempre $v$, e a distância é simplesmente velocidade vezes tempo: $vT = v\\cdot\\dfrac{2\\pi m}{qB}$.",
+      "A distância mínima percorrida é $2\\pi\\dfrac{mv}{qB}$: **alternativa E**."
+  ],
+  "2019009": [
+      "Leia as posições na figura: $P$ está a leste da origem ($50\\ \\text{V}$), $R$ a oeste ($130\\ \\text{V}$), $Q$ ao norte ($60\\ \\text{V}$) e $S$ ao sul ($120\\ \\text{V}$), todos a $5{,}0\\ \\text{m}$ de $O$. Como o campo é uniforme, o potencial varia linearmente e dá para tirar cada componente do campo de um par de pontos opostos.",
+      "Na direção leste–oeste: de $R$ até $P$ são $10\\ \\text{m}$ e o potencial cai de $130$ para $50\\ \\text{V}$, uma queda de $80\\ \\text{V}$. O campo aponta para onde o potencial diminui, com componente $E_x = \\dfrac{80}{10} = 8{,}0\\ \\text{V/m}$ para leste.",
+      "Na direção norte–sul: de $S$ até $Q$ são $10\\ \\text{m}$ e o potencial cai de $120$ para $60\\ \\text{V}$, queda de $60\\ \\text{V}$. Logo $E_y = \\dfrac{60}{10} = 6{,}0\\ \\text{V/m}$ para o norte.",
+      "As duas componentes são perpendiculares, então a magnitude do campo é a hipotenusa do triângulo $6$–$8$–$10$: $|\\vec{E}| = \\sqrt{8{,}0^2 + 6{,}0^2} = 10{,}0\\ \\text{V/m}$: **alternativa D**."
+  ],
+  "2019008": [
+      "Em equilíbrio térmico, a energia cinética média de translação é a mesma para qualquer gás: $\\tfrac{3}{2}kT$ por partícula. Mas atenção à afirmação I: ela fala da energia cinética total. A molécula de oxigênio, diatômica, também gira, e a rotação guarda em média mais $kT$; o átomo de hélio, monoatômico, não tem esse grau de liberdade. No total, $\\tfrac{5}{2}kT$ para o $\\text{O}_2$ contra $\\tfrac{3}{2}kT$ para o hélio — a I é verdadeira.",
+      "A II também é verdadeira: com a mesma energia cinética de translação $\\tfrac{1}{2}mv^2$, quem tem massa menor se move mais rápido. O hélio ($4\\ \\text{u}$) é bem mais leve que o oxigênio ($32\\ \\text{u}$), e a razão entre as velocidades médias é $\\sqrt{32/4} = \\sqrt{8} \\approx 2{,}8$.",
+      "É essa diferença que derruba a III. Como o orifício é muito menor que o livre caminho médio, as partículas escapam uma a uma (efusão), e a taxa de escape é proporcional à velocidade média de cada espécie: o hélio vaza cerca de $2{,}8$ vezes mais rápido que o oxigênio.",
+      "Portanto o gás que vaza é mais rico em hélio, e o que permanece vai ficando mais pobre em hélio — as frações molares não são as mesmas. A III é falsa.",
+      "Apenas a afirmação III é falsa: **alternativa C**."
+  ],
+  "2019007": [
+      "Uma bola girando no ar sofre o efeito Magnus: a rotação arrasta o ar ao redor e cria uma diferença de pressão lateral, gerando uma força perpendicular tanto ao eixo de rotação quanto à velocidade de queda. Já cai a afirmação I — nem todas as forças são verticais.",
+      "Para achar o sentido, imagine o escoamento relativo: como a bola cai, o ar sobe em relação a ela. Girando no sentido anti-horário para quem olha do leste, a superfície do lado norte da bola se move para cima, a favor desse escoamento, e a do lado sul se move para baixo, contra ele.",
+      "Onde a superfície acompanha o escoamento, o ar passa mais rápido e a pressão é menor; onde vai contra, o ar passa mais devagar e a pressão é maior. Pressão maior no sul e menor no norte empurram a bola para o norte — é a afirmação II, verdadeira (e a III, que fala em leste ou sul, é falsa).",
+      "A força de Magnus cresce com a velocidade angular: quanto maior $\\omega$, maior o empurrão lateral e mais a bola se afasta do ponto $C$, logo abaixo do ponto de partida. A afirmação IV também é verdadeira.",
+      "Corretas apenas II e IV: **alternativa B**."
+  ],
+  "2019006": [
+      "Desenhe as três forças da figura: o peso $mg$ aplicado no centro de gravidade, a tração $T$ horizontal na extremidade superior e a normal $N$ na quina. Como não há atrito, a normal é perpendicular à barra.",
+      "Equilíbrio de forças: na vertical, $N\\cos\\theta = mg$; na horizontal, a componente da normal equilibra a tração, $T = N\\operatorname{sen}\\theta$. Juntando as duas, $T = mg\\operatorname{tg}\\theta$.",
+      "Agora o equilíbrio de torques em torno da quina (assim a normal, aplicada nela, não entra). O CG está a uma distância $d$ da quina ao longo da barra, logo a distância horizontal entre eles é $d\\cos\\theta$ e o torque do peso é $mg\\,d\\cos\\theta$.",
+      "A extremidade superior está a $\\dfrac{\\ell}{2} - d$ da quina ao longo da barra (o CG é o ponto médio), ou seja, a uma altura $\\left(\\dfrac{\\ell}{2} - d\\right)\\operatorname{sen}\\theta$ acima dela. O torque da tração horizontal é $T\\left(\\dfrac{\\ell}{2} - d\\right)\\operatorname{sen}\\theta$, em sentido oposto ao do peso.",
+      "Igualando os torques e usando $T = mg\\operatorname{tg}\\theta$: $d\\cos\\theta = \\operatorname{tg}\\theta\\,\\operatorname{sen}\\theta\\left(\\dfrac{\\ell}{2} - d\\right) = \\dfrac{\\operatorname{sen}^2\\theta}{\\cos\\theta}\\left(\\dfrac{\\ell}{2} - d\\right)$, ou seja, $d\\cos^2\\theta = \\operatorname{sen}^2\\theta\\left(\\dfrac{\\ell}{2} - d\\right)$.",
+      "Passando o termo em $d$ para a esquerda, $d\\left(\\cos^2\\theta + \\operatorname{sen}^2\\theta\\right) = \\dfrac{\\ell}{2}\\operatorname{sen}^2\\theta$, donde $\\dfrac{d}{\\ell} = \\dfrac{\\operatorname{sen}^2\\theta}{2}$: **alternativa E**."
+  ],
+  "2019005": [
+      "Carregar a bateria é empurrar corrente 'morro acima': a fonte de $220\\ \\text{V}$ precisa vencer a força eletromotriz das células, que se opõe ao carregamento, e ainda as quedas de tensão nas resistências do circuito.",
+      "As 50 células em série somam suas f.e.m.: $50\\cdot 2{,}30 = 115\\ \\text{V}$ contra a fonte. As resistências internas também se somam: $50\\cdot 0{,}100 = 5{,}00\\ \\Omega$, que com a corrente de $6{,}00\\ \\text{A}$ consomem $5{,}00\\cdot 6{,}00 = 30{,}0\\ \\text{V}$.",
+      "Sobram para a resistência extra $220 - 115 - 30{,}0 = 75{,}0\\ \\text{V}$, sempre com a mesma corrente de $6{,}00\\ \\text{A}$ (tudo em série).",
+      "Pela lei de Ohm, $R = \\dfrac{75{,}0}{6{,}00} = 12{,}5\\ \\Omega$: **alternativa C**."
+  ],
+  "2019004": [
+      "Trabalhe com os módulos do aumento: $|A| = \\dfrac{p'}{p}$, a razão entre a distância da imagem e a do objeto. No início a imagem tem metade do tamanho, logo $p' = \\dfrac{p}{2}$.",
+      "Pela equação de Gauss, $\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'} = \\dfrac{1}{p} + \\dfrac{2}{p} = \\dfrac{3}{p}$, ou seja, o objeto está a $p = 3f$ do espelho.",
+      "Depois de aproximar o objeto de $15\\ \\text{cm}$, a imagem passa a ter o dobro do tamanho: $p'' = 2p_{\\text{novo}}$. Gauss de novo: $\\dfrac{1}{f} = \\dfrac{1}{p_{\\text{novo}}} + \\dfrac{1}{2p_{\\text{novo}}} = \\dfrac{3}{2p_{\\text{novo}}}$, donde $p_{\\text{novo}} = \\dfrac{3f}{2}$.",
+      "A diferença entre as duas posições é o deslocamento: $3f - \\dfrac{3f}{2} = 15\\ \\text{cm}$, isto é, $\\dfrac{3f}{2} = 15\\ \\text{cm}$.",
+      "Portanto $f = 10\\ \\text{cm}$ (conferindo: objeto a $30\\ \\text{cm}$ gera imagem a $15\\ \\text{cm}$; objeto a $15\\ \\text{cm}$ gera imagem a $30\\ \\text{cm}$): **alternativa D**."
+  ],
+  "2019003": [
+      "Dentro de uma esfera homogênea, a gravidade num ponto a uma distância $r$ do centro só depende da massa interior a esse raio — as camadas externas se cancelam. Como a massa interior cresce com $r^3$, o campo cresce linearmente com $r$: $g(r) = \\dfrac{GM}{R^3}\\,r$, sempre apontando para o centro.",
+      "Isso é exatamente a cara de um movimento harmônico simples: uma força restauradora proporcional ao deslocamento, $F = -\\dfrac{GMm}{R^3}\\,r$, como uma mola de constante $GMm/R^3$.",
+      "A frequência angular dessa oscilação é $\\omega = \\sqrt{\\dfrac{GM}{R^3}}$, e o período completo (polo a polo e de volta) é $T = 2\\pi\\sqrt{\\dfrac{R^3}{GM}}$.",
+      "Sair de um polo e chegar ao outro é meia oscilação — o objeto acelera até o centro, onde a velocidade é máxima, e desacelera até parar no polo oposto. O tempo é metade do período: $\\dfrac{T}{2} = \\pi\\sqrt{\\dfrac{R^3}{GM}}$: **alternativa B**."
+  ],
+  "2019002": [
+      "Leia a figura com calma: a corda tem comprimento $\\ell$, com $r$ sobre a mesa e $\\ell - r$ suspenso, inclinado de $\\theta$ em relação à vertical. A partícula suspensa gira num círculo de raio $(\\ell - r)\\operatorname{sen}\\theta$, e é esse também o comprimento da mola (presa no eixo, com comprimento natural desprezível), que puxa a partícula para o eixo com força $k(\\ell - r)\\operatorname{sen}\\theta$.",
+      "Comece pela vertical da partícula suspensa: ela não sobe nem desce, então a componente vertical da tração equilibra o peso, $T\\cos\\theta = mg$, ou seja, $T = \\dfrac{mg}{\\cos\\theta}$.",
+      "Sobre a mesa, quem faz o papel de força centrípeta é a própria tração: $T = m\\omega_1^2 r$. Substituindo o $T$ acima, $\\omega_1^2 = \\dfrac{g}{r\\cos\\theta}$.",
+      "Na horizontal, a partícula suspensa recebe duas puxadas para o eixo: a componente horizontal da tração, $T\\operatorname{sen}\\theta$, e a força da mola, $k(\\ell - r)\\operatorname{sen}\\theta$. Juntas, elas são a centrípeta: $\\left[T + k(\\ell - r)\\right]\\operatorname{sen}\\theta = m\\omega_2^2(\\ell - r)\\operatorname{sen}\\theta$. O $\\operatorname{sen}\\theta$ cancela dos dois lados.",
+      "Logo $\\omega_2^2 = \\dfrac{T + k(\\ell - r)}{m(\\ell - r)} = \\dfrac{mg + k(\\ell - r)\\cos\\theta}{m(\\ell - r)\\cos\\theta}$.",
+      "Dividindo por $\\omega_1^2 = \\dfrac{g}{r\\cos\\theta}$, o $\\cos\\theta$ do denominador cancela e sobra $\\left(\\dfrac{\\omega_2}{\\omega_1}\\right)^2 = \\dfrac{r\\left[mg + k(\\ell - r)\\cos\\theta\\right]}{mg(\\ell - r)}$: **alternativa A**."
+  ],
+  "2019001": [
+      "A observação I é verdadeira: a luz solar é uma onda eletromagnética (logo, transversal), mistura muitos comprimentos de onda (policromática) e vibra em todos os planos transversais sem preferência (não polarizada).",
+      "A II é falsa, e o motivo é a direção da travessia: reflexão total só acontece quando a luz vai do meio mais refringente para o menos refringente, acima do ângulo limite. A luz do Sol faz o caminho contrário, do ar para a água, então sempre há uma parte refratada que entra no mar — por mais rasante que seja o Sol no fim da tarde.",
+      "É verdade que, com o Sol baixo, a fração refletida na superfície aumenta muito (é o brilho no mar no pôr do sol), mas ela nunca chega a ser total.",
+      "A III é verdadeira: a areia tem calor específico menor que o da água, aquece mais rápido durante o dia, o ar sobre ela sobe e o ar mais frio do mar vem ocupar o lugar — é a brisa marítima.",
+      "Só a observação II é falsa: **alternativa C**."
   ]
 };
