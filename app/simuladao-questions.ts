@@ -16999,14 +16999,14 @@ export const simuladaoQuestions: Question[] = [
     "title": "PUC-MG - problema 568",
     "text": "A figura mostra duas cordas idênticas, de comprimento 1,8 m, e submetidas à mesma\nforça de tração. A razão (quociente) entre o comprimento de onda estabelecido na segunda corda rho e\n2\no comprimento de onda produzido na primeira rho é:\n1",
     "options": [
-      "0,4 1,8",
+      "0,4",
       "0,5",
       "0,25",
       "2,5",
       "4"
     ],
-    "answer": 0,
-    "answerLabel": "A",
+    "answer": 1,
+    "answerLabel": "B",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -17016,7 +17016,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-568.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido A→B em 16/12/2026 seguindo a derivação registrada (λ2/λ1 = 0,9/1,8 = 0,5); alternativa A retranscrita da página-fonte (0,4)."
   },
   {
     "id": 80000569,
@@ -17645,7 +17646,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 94,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-094.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Sem alternativa válida: f = v/(4L) = 3,3×10³ Hz, ausente das alternativas (gabarito E é o dobro); candidata a adaptação ao final."
   },
   {
     "id": 80000590,
