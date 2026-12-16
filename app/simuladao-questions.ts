@@ -12720,15 +12720,16 @@ export const simuladaoQuestions: Question[] = [
       "21",
       "34"
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 4,
+    "answerLabel": "E",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 70,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-070.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido B→E em 16/12/2026 seguindo a derivação registrada (ΔU = Q + trabalho sobre o sistema = 21 + 13 = 34 J; 8 J seria trabalho pelo sistema)."
   },
   {
     "id": 80000428,
@@ -13708,8 +13709,8 @@ export const simuladaoQuestions: Question[] = [
       "D",
       "E"
     ],
-    "answer": 3,
-    "answerLabel": "D",
+    "answer": 1,
+    "answerLabel": "B",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -13719,7 +13720,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-460.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido D→B em 16/12/2026 seguindo a derivação registrada (imagem dos sapatos no espelho a 45° fica acima do nível dos olhos; a direção do olhar é a flecha B)."
   },
   {
     "id": 80000461,
@@ -14754,11 +14756,11 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "Vunesp-SP - problema 495",
-    "text": "Um prisma de vidro tem os três\nlados iguais e índice de refração n = 2 em relação ao ar, para um determinado comprimento de\nonda rho. Um raio luminoso de comprimento de onda\nrho incide no prisma formando um ângulo de 45° com\na normal. Calcule o ângulo de desvio do raio que\nemerge do prisma, em relação ao raio incidente.",
+    "text": "Um prisma de vidro tem os três\nlados iguais e índice de refração n = $\\sqrt{2}$ em relação ao ar, para um determinado comprimento de\nonda $\\lambda$. Um raio luminoso de comprimento de onda\n$\\lambda$ incide no prisma formando um ângulo de 45° com\na normal. Calcule o ângulo de desvio do raio que\nemerge do prisma, em relação ao raio incidente.",
     "options": [
       "60°",
       "45°",
-      "0° 45° rho",
+      "0°",
       "30°",
       "15°"
     ],
@@ -14773,7 +14775,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-495.svg"
-    ]
+    ],
+    "curationNotes": "Enunciado corrigido em 16/12/2026 a partir da página-fonte: n = √2 (não 2) e λ (não \"rho\"); alternativa C é 0°."
   },
   {
     "id": 80000496,
@@ -14787,7 +14790,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "PUCC-SP - problema 496",
-    "text": "Os raios de luz provenientes de uma\nestrela (",
+    "text": "Os raios de luz provenientes de uma estrela (E), ao atravessar a atmosfera, sofrem desvios, dando-nos a impressão de que a estrela está mais alta (E') do que realmente está (Figura 1). Também, por isso, pode-se observar a imagem do Sol (S') mesmo depois que ele (S) se pôs no horizonte ou antes de nascer (Figura 2).\nEsses fatos ocorrem, principalmente, devido à:",
     "options": [
       "variação de índice de refração do ar com a altitude",
       "variação de índice de refração do ar com a longitude",
@@ -14807,7 +14810,8 @@ export const simuladaoQuestions: Question[] = [
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-496-1.svg",
       "/sources/simuladao-fisica/figures/q-496-2.svg"
-    ]
+    ],
+    "curationNotes": "Enunciado truncado na importação, completado em 16/12/2026 a partir da página-fonte."
   },
   {
     "id": 80000497,
@@ -14821,7 +14825,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "UEPI - problema 497",
-    "text": "Com relação às propriedades geométricas da propagação do raio luminoso através de lentes, são feitas as afirmações seguintes:\nIII – Todo raio de luz que atravessa a lente, passando\npelo seu centro óptico, não sofre desvio.\nIII – Todo raio luminoso que incide na lente, passando por um foco principal, por meio de prolongamento, emerge da lente, passando pelo foco secundário.\nIII – Qualquer raio luminoso que incide na lente, passando por um foco secundário ao emergir da lente,\npassará pelo foco principal.\nIV – Se um raio luminoso incide em uma lente paralelamente ao eixo principal, ao emergir da lente ele\no fará de modo que ele ou seu prolongamento passe por um foco principal.\nSão corretas:",
+    "text": "Com relação às propriedades geométricas da propagação do raio luminoso através de lentes, são feitas as afirmações seguintes:\nI – Todo raio de luz que atravessa a lente, passando\npelo seu centro óptico, não sofre desvio.\nII – Todo raio luminoso que incide na lente, passando por um foco principal, por meio de prolongamento, emerge da lente, passando pelo foco secundário.\nIII – Qualquer raio luminoso que incide na lente, passando por um foco secundário ao emergir da lente,\npassará pelo foco principal.\nIV – Se um raio luminoso incide em uma lente paralelamente ao eixo principal, ao emergir da lente ele\no fará de modo que ele ou seu prolongamento passe por um foco principal.\nSão corretas:",
     "options": [
       "todas as afirmações",
       "apenas uma das afirmações é correta",
@@ -14837,7 +14841,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 81,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-081.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Numeração das afirmações corrigida em 16/12/2026 (I, II, III, IV; a importação trazia três \"III\")."
   },
   {
     "id": 80000498,
@@ -15295,13 +15300,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "UMC-SP - problema 513",
-    "text": "Uma lente divergente possui 10 cm\nde distância focal. A convergência da lente é de:\n1 1",
+    "text": "Uma lente divergente possui 10 cm\nde distância focal. A convergência da lente é de:",
     "options": [
-      "di",
+      "$\\dfrac{1}{10}$ di",
       "10 di",
-      "- di",
+      "$-\\dfrac{1}{10}$ di",
       "-10 di",
-      "20 di 10 10"
+      "20 di"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -15311,7 +15316,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 83,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-083.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Alternativas retranscritas em 16/12/2026 a partir da página-fonte (frações 1/10 e -1/10 di)."
   },
   {
     "id": 80000514,
@@ -15565,7 +15571,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Óptica Geométrica",
     "level": "Médio",
     "title": "Uniube-MG - problema 522",
-    "text": "Se a distância focal da objetiva\nde uma máquina fotográfica é de 4 cm, para termos\numa imagem nítida de um objeto colocado a 20 cm\nda objetiva, a distância entre esta e o filme, em centímetros, deverá ser de:\n1 10\na) b)",
+    "text": "Se a distância focal da objetiva\nde uma máquina fotográfica é de 4 cm, para termos\numa imagem nítida de um objeto colocado a 20 cm\nda objetiva, a distância entre esta e o filme, em centímetros, deverá ser de:",
     "options": [
       "$\\frac{1}{5}$",
       "$\\frac{10}{3}$",
@@ -15581,7 +15587,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 84,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-084.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Resíduo de OCR removido do enunciado em 16/12/2026."
   },
   {
     "id": 80000523,

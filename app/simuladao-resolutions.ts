@@ -1,5 +1,5 @@
-// Resoluções textuais do Simuladão (FTD): objetivas Q1 a Q420
-// (304 de 677 objetivas; discursivas ficam para depois).
+// Resoluções textuais do Simuladão (FTD): objetivas Q1 a Q525
+// (385 de 677 objetivas; discursivas ficam para depois).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -1751,5 +1751,434 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Contamos os mols do bujão: $13\\ \\text{kg}=13\\,000\\ \\text{g}$, e cada mol tem cerca de $52\\ \\text{g}$, logo $n=\\dfrac{13\\,000}{52}=250\\ \\text{mol}$.",
     "Solto no balão a $1\\ \\text{atm}$ e $300\\ \\text{K}$, esse gás obedece a $pV=nRT$: $V=\\dfrac{nRT}{p}=\\dfrac{250\\times0{,}082\\times300}{1}=6\\,150\\ \\ell$.",
     "Como $1\\ \\text{m}^3=1\\,000\\ \\ell$, o balão fica com aproximadamente $6{,}2\\ \\text{m}^3$: **alternativa B**.",
+  ],
+  "80000421": [
+    "O recipiente é rígido e a válvula mantém a pressão: $p$ e $V$ não mudam. Na equação $pV=nRT$, se escapa gás ($n$ diminui), a temperatura tem de subir na mesma proporção para compensar.",
+    "Nas CNTP, $T_1=0\\ ^\\circ\\text{C}=273\\ \\text{K}$. Escapam $9\\%$ da massa, logo restam $91\\%$ dos mols: $n_2=0{,}91\\,n_1$. Como $nT$ é constante, $T_2=\\dfrac{273}{0{,}91}=300\\ \\text{K}$.",
+    "Voltando para Celsius: $300-273=27\\ ^\\circ\\text{C}$: **alternativa E (27 °C)**.",
+  ],
+  "80000422": [
+    "Primeiro contamos os mols com a equação de Clapeyron, $pV=nRT$, colocando tudo em unidades que combinam: $p=30\\ \\text{cmHg}=\\dfrac{30}{76}\\ \\text{atm}$, $V=5{,}0\\ \\text{m}^3=5\\,000\\ \\ell$ e $T=-23+273=250\\ \\text{K}$.",
+    "Então $n=\\dfrac{pV}{RT}=\\dfrac{(30/76)\\times5\\,000}{0{,}082\\times250}\\approx96\\ \\text{mol}$ de hélio.",
+    "Cada mol de hélio tem $4{,}0\\ \\text{g}$, logo a massa é $m=96\\times4{,}0\\approx385\\ \\text{g}$: **alternativa E (385 g)**.",
+  ],
+  "80000424": [
+    "No diagrama $p\\times V$, o trabalho é a área sob a curva — mas só conta onde o volume muda. Lendo a figura: $A$ está em $V=2{,}0\\ \\text{m}^3$ e $p=5{,}0\\times10^5\\ \\text{N/m}^2$, $B$ em $V=5{,}0\\ \\text{m}^3$ com a mesma pressão, e $C$ logo abaixo de $B$.",
+    "De $A$ para $B$ o gás expande à pressão constante: $\\tau_{AB}=p\\,\\Delta V=5{,}0\\times10^5\\times(5{,}0-2{,}0)=1{,}5\\times10^6\\ \\text{J}$. De $B$ para $C$ o volume não muda, então o trabalho é zero.",
+    "Somando os dois trechos, $\\tau=1{,}5\\times10^6\\ \\text{J}$: **alternativa C ($1{,}5\\times10^6$ J)**.",
+  ],
+  "80000425": [
+    "A energia mecânica que o gás entrega é o trabalho de empurrar o pistão. Como a pressão se mantém constante durante a expansão, esse trabalho é simplesmente $\\tau=p\\,\\Delta V$ — pressão vezes quanto o volume cresceu.",
+    "Convertendo as unidades: $p=5{,}00\\ \\text{N/cm}^2=5{,}00\\times10^4\\ \\text{N/m}^2$ e $\\Delta V=7{,}50-5{,}00=2{,}50\\ \\ell=2{,}50\\times10^{-3}\\ \\text{m}^3$.",
+    "Multiplicando: $\\tau=5{,}00\\times10^4\\times2{,}50\\times10^{-3}=125\\ \\text{J}$: **alternativa B (125 J)**.",
+  ],
+  "80000427": [
+    "Pense na energia interna como um saldo: entra calor, o saldo sobe; fazem trabalho sobre o sistema (comprimindo, por exemplo), o saldo também sobe. Aqui as duas coisas acontecem a favor do sistema.",
+    "O calor recebido é $Q=5{,}0\\ \\text{cal}=5{,}0\\times4{,}2=21\\ \\text{J}$, e o trabalho realizado sobre ele é de $13\\ \\text{J}$. Pela primeira lei, $\\Delta U=Q+\\tau_{\\text{sobre}}=21+13=34\\ \\text{J}$.",
+    "Repare: o valor $8\\ \\text{J}$ só sairia se os $13\\ \\text{J}$ fossem trabalho feito pelo sistema, mas o enunciado diz que o trabalho é realizado sobre ele: **alternativa E (34 J)**.",
+  ],
+  "80000428": [
+    "Adiabática é a transformação em que o gás está termicamente isolado: por definição, ele não troca calor com a vizinhança, $Q=0$.",
+    "Mas ele se expande, ou seja, realiza trabalho empurrando o que está ao redor. Sem receber calor, essa energia só pode sair do próprio gás: a energia interna diminui, $\\Delta U=-\\tau$.",
+    "Energia interna menor, para um gás ideal, é temperatura menor. Logo: não troca calor e a temperatura final é menor que a inicial: **alternativa A**.",
+  ],
+  "80000429": [
+    "De novo o saldo da energia interna: entra trabalho feito sobre o sistema, sai calor que ele fornece. O que sobra é a variação de energia interna.",
+    "O calor fornecido é $500\\ \\text{cal}=500\\times4{,}2=2\\,100\\ \\text{J}$ saindo, contra $3\\,000\\ \\text{J}$ de trabalho entrando: $\\Delta U=3\\,000-2\\,100=+900\\ \\text{J}$.",
+    "O sistema termina com $900\\ \\text{J}$ a mais de energia interna: **alternativa C (+900 J)**.",
+  ],
+  "80000430": [
+    "Lendo a figura: em $A$ o volume é $1{,}0\\ \\text{m}^3$ e em $B$ é $2{,}0\\ \\text{m}^3$, com a pressão constante de $4\\ \\text{N/m}^2$. Expandindo, o gás realiza trabalho $\\tau=p\\,\\Delta V=4\\times(2{,}0-1{,}0)=4\\ \\text{J}$.",
+    "Ele recebeu $Q=20\\ \\text{J}$ de calor, mas gastou $4\\ \\text{J}$ empurrando o ambiente. Pela primeira lei, $\\Delta U=Q-\\tau=20-4=16\\ \\text{J}$.",
+    "A energia interna aumenta de $16\\ \\text{J}$ entre $A$ e $B$: **alternativa B (16 J)**.",
+  ],
+  "80000434": [
+    "Em cada ciclo a máquina retira $800\\ \\text{J}$ da fonte quente e devolve $400\\ \\text{J}$ à fonte fria: a diferença, $400\\ \\text{J}$, é o trabalho útil. O rendimento é o que se aproveita do que se retira: $\\eta=\\dfrac{400}{800}=0{,}50$, ou seja, $50\\%$ (os 10 ciclos por segundo não mudam o rendimento, só a potência).",
+    "Tratando a máquina pelo limite de Carnot — é esse o pressuposto do enunciado ao pedir a temperatura da fonte quente —, vale $\\eta=1-\\dfrac{T_f}{T_q}$, com as temperaturas em kelvin: $T_f=27+273=300\\ \\text{K}$.",
+    "Então $0{,}50=1-\\dfrac{300}{T_q}$, donde $\\dfrac{300}{T_q}=0{,}50$ e $T_q=600\\ \\text{K}$.",
+    "Rendimento de $50\\%$ e fonte quente a $600\\ \\text{K}$: **alternativa B (50%, 600 K)**.",
+  ],
+  "80000435": [
+    "O refrigerador faz o caminho contrário ao da máquina térmica: ele arranca calor de onde está frio e joga onde está quente. Isso não acontece sozinho — é preciso gastar trabalho externo (o motor da geladeira).",
+    "Num ciclo: retira-se $Q_1$ da fonte fria, a $T_1$; recebe-se o trabalho $W$; e rejeita-se $Q_2=Q_1+W$ para a fonte quente, a $T_2$, com $T_1<T_2$.",
+    "É exatamente a descrição da terceira alternativa: **alternativa C**.",
+  ],
+  "80000436": [
+    "Primeiro o teto teórico: uma máquina de Carnot entre $127\\ ^\\circ\\text{C}=400\\ \\text{K}$ e $-33\\ ^\\circ\\text{C}=240\\ \\text{K}$ rende $\\eta_{\\text{Carnot}}=1-\\dfrac{T_f}{T_q}=1-\\dfrac{240}{400}=0{,}40$, isto é, $40\\%$.",
+    "A turbina real alcança $80\\%$ desse limite: $\\eta=0{,}80\\times40\\%=32\\%$.",
+    "Portanto o rendimento da turbina é de $32\\%$: **alternativa E (32%)**.",
+  ],
+  "80000437": [
+    "O ciclo de Carnot é o desenho mais simples de máquina ideal: o gás recebe calor da fonte quente sem mudar de temperatura, depois expande isolado até esfriar até a temperatura da fonte fria, devolve calor a ela também sem mudar de temperatura e, por fim, é comprimido isolado de volta ao início.",
+    "Ou seja, são duas transformações isotérmicas (receber e devolver calor) alternadas com duas adiabáticas (esfriar e esquentar sem trocar calor).",
+    "Duas isotérmicas e duas adiabáticas: **alternativa A**.",
+  ],
+  "80000438": [
+    "Numa máquina de Carnot, os calores trocados são proporcionais às temperaturas absolutas das fontes: $\\dfrac{Q_f}{Q_q}=\\dfrac{T_f}{T_q}$. É como se cada kelvin da fonte quente 'carregasse' a mesma quantidade de calor.",
+    "Aqui $Q_q=1\\,200\\ \\text{cal}$, $T_q=400\\ \\text{K}$ e $T_f=300\\ \\text{K}$: $Q_f=1\\,200\\times\\dfrac{300}{400}=900\\ \\text{cal}$.",
+    "O calor rejeitado à fonte fria é de $900\\ \\text{cal}$ por ciclo: **alternativa E (900 cal)**.",
+  ],
+  "80000439": [
+    "O máximo de trabalho vem do limite de Carnot. Convertendo: fonte quente a $227+273=500\\ \\text{K}$ e fonte fria a $27+273=300\\ \\text{K}$.",
+    "O rendimento máximo é $\\eta_{\\text{máx}}=1-\\dfrac{T_f}{T_q}=1-\\dfrac{300}{500}=0{,}40$, ou seja, no máximo $40\\%$ do calor recebido vira trabalho.",
+    "De $1\\,000\\ \\text{cal}$ recebidas, o trabalho máximo é $0{,}40\\times1\\,000=400\\ \\text{cal}$: **alternativa D (400 cal)**.",
+  ],
+  "80000441": [
+    "Se o Sol fosse um ponto de luz, a sombra seria sempre um desenho nítido, só mudando de tamanho. Mas o Sol tem tamanho aparente: cada ponto dele projeta a sombra da esfera num lugar ligeiramente diferente.",
+    "Perto do chão, essas sombras quase coincidem e o contorno é nítido. Longe do chão, elas se espalham: sobra uma região de penumbra larga ao redor de uma sombra cada vez menor e mais borrada.",
+    "A causa principal é o Sol ser uma fonte extensa de luz: **alternativa A**.",
+  ],
+  "80000442": [
+    "Levantar o lápis espalha a penumbra dos dois lados: a sombra propriamente dita encolhe até as penumbras se encontrarem e ela desaparecer. Isso acontece quando o 'borrão' causado pelo tamanho aparente do Sol iguala o diâmetro do lápis.",
+    "O tamanho aparente do Sol é a razão $\\dfrac{D}{L}=\\dfrac{14\\times10^8}{15\\times10^{10}}$. A uma altura $h$, o borrão vale $h\\times\\dfrac{D}{L}$; igualando ao diâmetro do lápis, $d=7{,}0\\times10^{-3}\\ \\text{m}$, vem $h=\\dfrac{d\\,L}{D}$.",
+    "Calculando: $h=\\dfrac{7{,}0\\times10^{-3}\\times15\\times10^{10}}{14\\times10^8}=0{,}75\\ \\text{m}$.",
+    "A sombra desaparece com o lápis a $0{,}75\\ \\text{m}$ do solo: **alternativa C (0,75 m)**.",
+  ],
+  "80000443": [
+    "Na câmara escura, o tamanho da imagem é proporcional ao tamanho aparente do astro: diâmetro dividido pela distância. Se as imagens do Sol e da Lua têm o mesmo diâmetro na parede, os dois astros têm o mesmo tamanho aparente vistos da Terra.",
+    "Então $\\dfrac{D_{\\text{Lua}}}{d_{\\text{Lua}}}=\\dfrac{D_{\\text{Sol}}}{d_{\\text{Sol}}}$. Como $D_{\\text{Sol}}\\approx400\\,D_{\\text{Lua}}$, a Lua está 400 vezes mais perto: $d_{\\text{Lua}}=\\dfrac{d_{\\text{Sol}}}{400}$.",
+    "Com $d_{\\text{Sol}}=1\\ \\text{uA}$, vem $d_{\\text{Lua}}=\\dfrac{1}{400}\\ \\text{uA}=2{,}5\\times10^{-3}\\ \\text{uA}$: **alternativa B ($2{,}5\\times10^{-3}$ uA)**.",
+  ],
+  "80000444": [
+    "Desenhe os raios: o topo do $P$ manda luz pelo orifício $F$ e atinge a parte de baixo do vidro fosco; a base do $P$ atinge a parte de cima. A imagem nasce de cabeça para baixo.",
+    "O mesmo acontece com os lados: o lado direito do objeto aparece no lado esquerdo da imagem. Juntando as duas inversões, é como girar a letra $P$ de $180^\\circ$ — ela fica parecida com um 'd', que é o desenho da alternativa B.",
+    "A imagem é invertida em relação ao objeto: **alternativa B**.",
+  ],
+  "80000445": [
+    "Olhe o cone de sombra da figura: no meio dele (ponto III) o observador está quase na sombra total da Lua, e os pontos II e V estão nas bordas opostas da penumbra, onde o eclipse é só parcial.",
+    "A primeira foto mostra só um filete do Sol, quase eclipse total: é o observador III. As outras duas mostram eclipses parciais, com a 'mordida' da Lua em lados opostos.",
+    "A segunda foto, com a mordida embaixo à esquerda, corresponde a quem está na borda inferior da penumbra, o ponto V; a terceira, com a mordida do lado oposto, a quem está na borda superior, o ponto II.",
+    "As fotos correspondem, respectivamente, a III, V e II: **alternativa A (III, V e II)**.",
+  ],
+  "80000446": [
+    "Ano-luz é distância, não tempo: é o caminho que a luz percorre em um ano. Dizer que a radiação viajou 1 bilhão de anos-luz é dizer que ela passou 1 bilhão de anos viajando.",
+    "Logo, a luz que o telescópio capta hoje saiu da estrela há 1 bilhão de anos — vemos a estrela como ela era naquela época, não como ela está agora.",
+    "A radiação recebida hoje foi emitida há 1 bilhão de anos: **alternativa C**.",
+  ],
+  "80000447": [
+    "Penumbra é a região que recebe luz de só uma parte da fonte. Para isso existir, a fonte precisa ter tamanho: de um lado dela o pilar bloqueia a luz, do outro lado a luz ainda passa tangenciando o pilar.",
+    "Se a fonte fosse pontual, haveria só sombra bem definida e região iluminada, sem faixa intermediária.",
+    "A penumbra se deve ao fato de a fonte luminosa não ser pontual: **alternativa C**.",
+  ],
+  "80000448": [
+    "A cor de um objeto é a cor da luz que ele devolve por reflexão difusa; o resto ele absorve. Sob luz vermelha ele se mostra vermelho, ou seja, reflete o vermelho. Sob luz azul ele fica preto: absorve o azul, não devolve nada.",
+    "À luz do dia, que mistura todas as cores, ele absorve as demais e devolve só a componente vermelha.",
+    "Portanto, à luz do dia o papel se apresenta vermelho: **alternativa D (vermelha)**.",
+  ],
+  "80000449": [
+    "Na figura, os três feixes se cruzam em $A$: ali se somam vermelho, verde e azul com a mesma intensidade — e a mistura das três cores primárias da luz é o branco.",
+    "Depois do cruzamento, cada feixe segue reto até o anteparo: o feixe 3 (azul), que vem da direita, atinge a região $B$; o feixe 2 (verde) desce reto até $C$; e o feixe 1 (vermelho), que vem da esquerda, chega a $D$.",
+    "As cores em $A$, $B$, $C$ e $D$ são, respectivamente, branco, azul, verde e vermelho: **alternativa A**.",
+  ],
+  "80000450": [
+    "A luz do Sol contém todas as cores. O objeto absorve a maioria delas e devolve, por reflexão difusa, justamente a componente azul — é essa luz refletida que chega aos nossos olhos.",
+    "Ele não emite luz própria (não irradia), nem desvia a luz ao atravessá-lo (refração) ou ao contornar bordas (difração).",
+    "Vemos o objeto azul porque ele reflete luz azul: **alternativa C**.",
+  ],
+  "80000451": [
+    "O caminho da luz entre dois pontos é o mesmo nos dois sentidos: se um raio sai do passageiro, reflete no espelho e chega ao motorista, o caminho inverso também é possível.",
+    "Por isso, quem é visto no espelho também vê quem o está olhando — é o princípio da reversibilidade dos raios luminosos.",
+    "O fato se explica pela reversibilidade: **alternativa E**.",
+  ],
+  "80000452": [
+    "No espelho plano, a imagem se forma atrás do espelho, à mesma distância que o objeto está na frente dele — como um 'outro lápis' simétrico, do outro lado do vidro.",
+    "Como essa imagem não é formada por raios de verdade se cruzando (são os prolongamentos deles que se cruzam), ela é virtual e não pode ser projetada num anteparo.",
+    "A imagem é virtual e fica a $20\\ \\text{cm}$ do espelho: **alternativa B**.",
+  ],
+  "80000453": [
+    "No espelho $A$ (o horizontal), o raio chega fazendo $20^\\circ$ com a normal e sai fazendo $20^\\circ$ do outro lado dela, subindo em direção ao espelho $B$. Repare que ele sobe bem 'em pé': só $20^\\circ$ afastado da vertical.",
+    "A normal ao espelho $B$ (vertical) é horizontal. Um raio a $20^\\circ$ da vertical está a $90^\\circ-20^\\circ=70^\\circ$ da horizontal, ou seja, chega a $B$ com ângulo de incidência de $70^\\circ$.",
+    "Na reflexão, o ângulo de saída é igual ao de chegada: $\\theta=70^\\circ$.",
+    "O raio refletido faz $70^\\circ$ com a perpendicular ao espelho $B$: **alternativa E (70°)**.",
+  ],
+  "80000454": [
+    "Cuidado com a leitura da figura: os $20^\\circ$ marcados são entre o raio incidente e a superfície do espelho $OA$, não com a normal. Com a normal (horizontal), o raio faz $90^\\circ-20^\\circ=70^\\circ$.",
+    "Refletindo em $OA$, ele sai simétrico, subindo em direção a $OB$ e fazendo $20^\\circ$ com a vertical — que é justamente a direção da normal ao espelho $OB$ (horizontal).",
+    "Chegando a $OB$ com $20^\\circ$ em relação à normal, ele reflete saindo também a $20^\\circ$ dela: $\\theta=20^\\circ$.",
+    "O ângulo com a normal a $OB$ vale $20^\\circ$: **alternativa C (20°)**.",
+  ],
+  "80000455": [
+    "O espelho plano troca esquerda e direita: o que está do lado esquerdo da camisa aparece do lado direito da imagem, e cada algarismo aparece espelhado, como carimbo ao contrário.",
+    "No número $54$, o $4$ passa para a esquerda já espelhado, e o $5$, espelhado, vai para a direita. É o desenho da alternativa D; as demais ou mantêm o número igual, ou espelham só um dos algarismos, ou só invertem a ordem.",
+    "A imagem do número é a da alternativa D: **alternativa D**.",
+  ],
+  "80000456": [
+    "Desenhe a sala de lado: o espelho está no chão e a lâmpada está pendurada a $80\\ \\text{cm}$ do teto de $2{,}40\\ \\text{m}$. Logo, a altura da lâmpada sobre o espelho é $2{,}40-0{,}80=1{,}60\\ \\text{m}$.",
+    "No espelho plano, a imagem fica simétrica: $1{,}60\\ \\text{m}$ abaixo do espelho, como se houvesse outra lâmpada embaixo do piso.",
+    "A distância entre lâmpada e imagem é a soma dos dois lados: $1{,}60+1{,}60=3{,}20\\ \\text{m}$: **alternativa D (3,20 m)**.",
+  ],
+  "80000457": [
+    "Acompanhe a luz em duas reflexões. Primeiro, o espelhinho atrás da cabeça: a flor está a $15\\ \\text{cm}$ dele, então a imagem da flor nesse espelho fica $15\\ \\text{cm}$ atrás dele.",
+    "Essa imagem está a $40+15+15=70\\ \\text{cm}$ do espelho de parede (flor a $40\\ \\text{cm}$ da parede, espelhinho $15\\ \\text{cm}$ atrás da flor e imagem outros $15\\ \\text{cm}$ atrás).",
+    "Para o espelho de parede, essa imagem funciona como objeto a $70\\ \\text{cm}$; a imagem final aparece $70\\ \\text{cm}$ atrás da parede.",
+    "A flor real está $40\\ \\text{cm}$ à frente da parede, então a distância dela até a imagem final é $40+70=110\\ \\text{cm}$: **alternativa D (110 cm)**.",
+  ],
+  "80000460": [
+    "Não olhe para onde os sapatos estão; olhe para onde está a imagem deles. No espelho plano, a imagem é o simétrico do objeto em relação ao plano do espelho.",
+    "Como o espelho faz $45^\\circ$ com o chão, o segmento horizontal do chão, dos sapatos até a base do espelho, tem como imagem um segmento vertical acima dessa base, do mesmo comprimento.",
+    "Pela figura, a distância da pessoa à base do espelho é maior que a altura dos olhos; portanto, a imagem dos sapatos fica acima do nível dos olhos, atrás do espelho.",
+    "A reta dos olhos até essa imagem sobe suavemente e cruza o espelho na direção da flecha B — é olhar um pouco para cima para ver os pés, por causa da inclinação: **alternativa B**.",
+  ],
+  "80000463": [
+    "No espelho plano, objeto e imagem ficam à mesma distância do espelho, um de cada lado. Se a distância entre eles é $3{,}20\\ \\text{m}$, o objeto está a $1{,}60\\ \\text{m}$ do espelho.",
+    "Deslocando o objeto $40\\ \\text{cm}$ de encontro ao espelho, ele passa a ficar a $1{,}60-0{,}40=1{,}20\\ \\text{m}$ dele — e a imagem acompanha, também a $1{,}20\\ \\text{m}$ do outro lado.",
+    "A nova distância objeto–imagem é $1{,}20+1{,}20=2{,}40\\ \\text{m}$: **alternativa A (2,40 m)**.",
+  ],
+  "80000464": [
+    "Dois espelhos planos formando um ângulo $\\theta$ multiplicam as imagens como fatias de uma volta completa: o número de imagens é $N=\\dfrac{360^\\circ}{\\theta}-1$ (o $-1$ desconta o próprio objeto).",
+    "Com $N=11$: $11=\\dfrac{360^\\circ}{\\theta}-1$, ou seja, $\\dfrac{360^\\circ}{\\theta}=12$.",
+    "Logo, $\\theta=\\dfrac{360^\\circ}{12}=30^\\circ$: **alternativa C (30°)**.",
+  ],
+  "80000466": [
+    "Olhe o tamanho das imagens na figura: em A a vela aparece menor e direita; em B, maior e direita, com a vela real à mesma distância dos dois espelhos.",
+    "Imagem sempre menor e direita é a assinatura do espelho convexo — ele abre o campo visual encolhendo tudo. Logo, A é convexo.",
+    "Imagem maior e direita só o espelho côncavo faz, com o objeto entre o foco e o vértice (imagem virtual, como a de um espelho de maquiagem). Logo, B é côncavo — e, sendo virtuais, nenhuma das duas se projeta num anteparo.",
+    "Portanto, A é convexo e B é côncavo: **alternativa B**.",
+  ],
+  "80000467": [
+    "Leia a tabela como um mapa: o convexo sempre entrega imagem virtual, menor e direita — ótimo para enxergar muito espaço, péssimo para ampliar o rosto na barba.",
+    "O côncavo só amplia com imagem direita numa região: entre o foco e o vértice, onde a imagem é virtual, maior e direita.",
+    "Entre o foco e o centro de curvatura, a imagem do côncavo já é real e invertida — não serve para se barbear olhando para ela.",
+    "Logo, o côncavo serve para a barba desde que o rosto fique, confortavelmente, entre o foco e o vértice: **alternativa E**.",
+  ],
+  "80000470": [
+    "Primeiro, localize o objeto: o raio de curvatura é $60{,}0\\ \\text{cm}$, então o foco está na metade, $f=30{,}0\\ \\text{cm}$. O objeto, a $20{,}0\\ \\text{cm}$ do vértice, está entre o foco e o espelho — região de imagem virtual, direita e ampliada.",
+    "A equação de Gauss confirma: $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}$, ou seja, $\\dfrac{1}{30}=\\dfrac{1}{20}+\\dfrac{1}{p'}$, donde $\\dfrac{1}{p'}=-\\dfrac{1}{60}$ e $p'=-60\\ \\text{cm}$ (sinal negativo: imagem atrás do espelho, virtual).",
+    "O aumento é $A=-\\dfrac{p'}{p}=-\\dfrac{-60}{20}=3$: imagem três vezes mais alta que o objeto.",
+    "Portanto, imagem virtual e três vezes mais alta: **alternativa C**.",
+  ],
+  "80000471": [
+    "Imagem invertida e $5$ vezes maior significa aumento $A=-5$. Como $A=-\\dfrac{p'}{p}$ e $p=6\\ \\text{cm}$, temos $p'=5\\times6=30\\ \\text{cm}$.",
+    "O sinal positivo de $p'$ diz que a imagem é real (na frente do espelho): a afirmação I, que diz virtual, é falsa; a II, que coloca a imagem a $30\\ \\text{cm}$, é verdadeira.",
+    "A distância focal sai de Gauss: $\\dfrac{1}{f}=\\dfrac{1}{6}+\\dfrac{1}{30}=\\dfrac{6}{30}$, logo $f=5\\ \\text{cm}$, e não $2{,}5\\ \\text{cm}$ — a III é falsa.",
+    "Somente a afirmação II está correta: **alternativa B**.",
+  ],
+  "80000472": [
+    "A imagem tem metade da altura do objeto ($7{,}5\\ \\text{cm}$ contra $15\\ \\text{cm}$). Num espelho côncavo, imagem menor só pode ser real e invertida, com o objeto além do centro de curvatura; o aumento é $A=-0{,}5$.",
+    "De $A=-\\dfrac{p'}{p}=-0{,}5$ vem $p=2p'$: o objeto está ao dobro da distância da imagem.",
+    "Gauss: $\\dfrac{1}{50}=\\dfrac{1}{2p'}+\\dfrac{1}{p'}=\\dfrac{3}{2p'}$, donde $p'=75\\ \\text{cm}$ e $p=2\\times75=150\\ \\text{cm}$.",
+    "O objeto está a $150\\ \\text{cm}$ do vértice: **alternativa D (150 cm)**.",
+  ],
+  "80000473": [
+    "Imagem projetada num anteparo é imagem real — e, sendo maior, o espelho é côncavo, com o objeto entre o foco e o centro. O aumento é $A=-4$, logo $p'=4p$.",
+    "A distância entre lâmpada e imagem é $p'-p=30\\ \\text{cm}$; com $p'=4p$, fica $3p=30$, ou seja, $p=10\\ \\text{cm}$ e $p'=40\\ \\text{cm}$.",
+    "Gauss: $\\dfrac{1}{f}=\\dfrac{1}{10}+\\dfrac{1}{40}=\\dfrac{5}{40}$, donde $f=8\\ \\text{cm}$.",
+    "O raio de curvatura é o dobro do foco: $R=2f=16\\ \\text{cm}$: **alternativa E (16 cm)**.",
+  ],
+  "80000475": [
+    "O índice de refração mede quantas vezes a luz freia ao entrar no material: $n=\\dfrac{c}{v}$. Se $n=1{,}3$, a velocidade cai para $c$ dividido por $1{,}3$.",
+    "Então $v=\\dfrac{3{,}0\\times10^{8}}{1{,}3}\\approx2{,}3\\times10^{8}\\ \\text{m/s}$.",
+    "Portanto, a velocidade no material é cerca de $2{,}3\\times10^{8}\\ \\text{m/s}$: **alternativa B**.",
+  ],
+  "80000476": [
+    "O índice de refração do líquido compara a velocidade no vácuo com a velocidade nele: $n=\\dfrac{c}{v}$.",
+    "Substituindo: $n=\\dfrac{3\\times10^{8}}{2{,}4\\times10^{8}}=\\dfrac{3}{2{,}4}=1{,}25$.",
+    "Logo, o índice de refração do líquido é $1{,}25$: **alternativa B**.",
+  ],
+  "80000477": [
+    "Na figura, o raio I chega pelo ar e entra no líquido da cuba semicircular pelo centro da face plana. Lendo o transferidor: ele faz $45^\\circ$ com a normal, e o raio refratado R faz $30^\\circ$ com a normal — aproxima-se dela, como esperado ao entrar num meio mais refringente.",
+    "A lei de Snell iguala os produtos: $n_{\\text{ar}}\\,\\text{sen}\\,45^\\circ=n_{\\text{líq}}\\,\\text{sen}\\,30^\\circ$.",
+    "Com os valores dados, $1\\times0{,}70=n_{\\text{líq}}\\times0{,}50$, donde $n_{\\text{líq}}=\\dfrac{0{,}70}{0{,}50}=1{,}4$: **alternativa C (1,4)**.",
+  ],
+  "80000478": [
+    "Na figura, o raio está na substância X fazendo $30^\\circ$ com a normal e, ao passar para o ar, afasta-se da normal, fazendo $48^\\circ$ — sinal de que X é mais refringente que o ar.",
+    "A lei de Snell: $n_X\\,\\text{sen}\\,30^\\circ=n_{\\text{ar}}\\,\\text{sen}\\,48^\\circ$. Da tabela, $\\text{sen}\\,48^\\circ=0{,}74$ e $\\text{sen}\\,30^\\circ=0{,}50$.",
+    "Logo, $n_X\\times0{,}50=1\\times0{,}74$, ou seja, $n_X=\\dfrac{0{,}74}{0{,}50}=1{,}48$ em relação ao ar: **alternativa E (1,48)**.",
+  ],
+  "80000479": [
+    "Cuidado: os ângulos da figura são medidos com a superfície, não com a normal. No meio A, o raio faz $50^\\circ$ com a superfície, ou seja, $40^\\circ$ com a normal; no meio B, $70^\\circ$ com a superfície, ou seja, $20^\\circ$ com a normal.",
+    "Ao passar de A para B, o raio se aproxima da normal (de $40^\\circ$ para $20^\\circ$): B é o meio mais refringente, onde a luz anda mais devagar.",
+    "Portanto, a velocidade da luz em A é maior que em B: **alternativa E**.",
+  ],
+  "80000480": [
+    "O raio incide a $45^\\circ$ da normal. A parte refletida sai simétrica, também a $45^\\circ$ da normal, do outro lado dela.",
+    "A parte refratada entra no líquido de índice $\\sqrt{2}$ e se aproxima da normal. Por Snell: $1\\times\\text{sen}\\,45^\\circ=\\sqrt{2}\\,\\text{sen}\\,r$, ou seja, $\\text{sen}\\,r=\\dfrac{\\sqrt{2}/2}{\\sqrt{2}}=\\dfrac{1}{2}$, donde $r=30^\\circ$.",
+    "O ângulo $\\theta$ do esquema, entre o raio refletido e o refratado, é o que sobra da meia-volta: $\\theta=180^\\circ-45^\\circ-30^\\circ=105^\\circ$: **alternativa D (105°)**.",
+  ],
+  "80000481": [
+    "A figura desenha um círculo de raio $R$ centrado no ponto de incidência: é um truque geométrico para ler os senos. O segmento $OP$ é o cateto oposto ao ângulo de incidência num triângulo de hipotenusa $R$, logo $\\text{sen}\\,i=\\dfrac{OP}{R}=\\dfrac{10}{R}$.",
+    "Do mesmo jeito, no meio 2, $\\text{sen}\\,r=\\dfrac{RS}{R}=\\dfrac{8}{R}$.",
+    "Por Snell, o índice do meio 2 em relação ao ar é $\\dfrac{n_2}{n_1}=\\dfrac{\\text{sen}\\,i}{\\text{sen}\\,r}=\\dfrac{10/R}{8/R}=\\dfrac{10}{8}=1{,}25$ — o raio $R$ cancela: **alternativa A (1,25)**.",
+  ],
+  "80000484": [
+    "Reflexão total é o raio que tenta sair para um meio menos refringente e não consegue: ele bate na superfície e volta inteiro para o meio de onde veio.",
+    "Isso só acontece indo do meio mais refringente para o menos refringente — logo, A é mais refringente que B.",
+    "E só acontece quando a incidência é rasante o bastante: ângulo de incidência maior que o ângulo limite do par de meios.",
+    "Portanto, A é mais refringente que B e o ângulo de incidência é maior que o limite: **alternativa B**.",
+  ],
+  "80000485": [
+    "O ângulo limite é a incidência que faz o raio refratado sair raspando a superfície, a $90^\\circ$ da normal, como mostra a figura.",
+    "Aplicando Snell nessa situação-limite, do líquido para o ar: $n\\,\\text{sen}\\,30^\\circ=1\\times\\text{sen}\\,90^\\circ$.",
+    "Como $\\text{sen}\\,30^\\circ=\\dfrac{1}{2}$ e $\\text{sen}\\,90^\\circ=1$, fica $\\dfrac{n}{2}=1$, ou seja, $n=2$: **alternativa D (2)**.",
+  ],
+  "80000486": [
+    "Separe os dois casos. O peixe e o mergulhador estão ambos dentro da água: a luz do peixe não atravessa superfície nenhuma até o olho, então não há desvio — a posição vista é a real, V.",
+    "Já a luz do pássaro atravessa a superfície água–ar. Para quem está no meio mais refringente (a água) olhando um objeto no ar, a imagem aparece mais afastada da superfície do que o objeto real — o pássaro parece mais alto do que está.",
+    "Se ele é visto na posição II, a posição real é mais baixa, mais perto da água: a posição III.",
+    "Logo, pássaro real em III e peixe real em V: **alternativa E (III e V)**.",
+  ],
+  "80000488": [
+    "Numa lâmina de faces paralelas, o raio desvia ao entrar e desvia de volta, na mesma medida, ao sair — porque as duas faces têm normais paralelas e os meios de fora são os mesmos (ar dos dois lados).",
+    "O efeito da lâmina é só deslocar o raio lateralmente; a direção de saída é paralela à de entrada.",
+    "Se ele incide a $45^\\circ$ da normal, emerge também a $45^\\circ$ da normal, qualquer que seja a espessura ou o índice da lâmina: **alternativa B (45°)**.",
+  ],
+  "80000489": [
+    "Siga o raio I: ele entra pela face plana a $45^\\circ$ da normal e, dentro do plástico, segue até a superfície cilíndrica saindo dela sem desvio — porque qualquer raio que parte do centro C atinge a superfície cilíndrica perpendicularmente. Logo, o ângulo de refração dentro do plástico é o próprio ângulo de saída, $30^\\circ$ com OC.",
+    "Por Snell na face plana: $1\\times\\text{sen}\\,45^\\circ=n\\,\\text{sen}\\,30^\\circ$, donde $n=\\dfrac{\\text{sen}\\,45^\\circ}{\\text{sen}\\,30^\\circ}=\\sqrt{2}$.",
+    "O raio II entra perpendicular à superfície cilíndrica (sem desvio, apontando para C) e emerge raspando a face plana: ele chega à face plana exatamente no ângulo limite, $\\text{sen}\\,L=\\dfrac{1}{n}=\\dfrac{1}{\\sqrt{2}}$, ou seja, $L=45^\\circ$.",
+    "Esse ângulo com OC é o $\\theta$ pedido: $\\theta=45^\\circ$: **alternativa C (θ = 45°)**.",
+  ],
+  "80000490": [
+    "Compare cada desvio com a normal. No dioptro 1, o raio se afasta da normal ao passar de $n_1$ para $n_2$: quem se afasta está entrando num meio menos refringente, logo $n_2<n_1$.",
+    "No dioptro 2, o raio se aproxima da normal ao passar de $n_2$ para $n_3$: está entrando num meio mais refringente, logo $n_3>n_2$.",
+    "Juntando: $n_2$ é o menor dos três, ou seja, $n_1>n_2<n_3$: **alternativa E**.",
+  ],
+  "80000492": [
+    "No desvio mínimo o raio atravessa o prisma de forma simétrica: entra e sai com o mesmo ângulo em relação às normais, e dentro do prisma ele faz o mesmo ângulo $r$ com as duas faces. Como os dois ângulos internos somam o ângulo de refringência, $2r=46^\\circ$, ou seja, $r=23^\\circ$.",
+    "O desvio total é a soma dos desvios nas duas faces. Na simetria, cada face desvia o raio de $i-r$, logo $\\delta_{\\text{mín}}=2(i-r)$, donde $i=r+\\dfrac{\\delta_{\\text{mín}}}{2}=23^\\circ+16^\\circ=39^\\circ$.",
+    "Agora é só aplicar Snell na primeira face, do ar para o prisma: $1\\cdot\\text{sen}\\,39^\\circ=n\\,\\text{sen}\\,23^\\circ$, isto é, $n=\\dfrac{0{,}629}{0{,}390}\\approx1{,}61$.",
+    "O índice de refração do material é aproximadamente $1{,}61$: **alternativa C**.",
+  ],
+  "80000493": [
+    "Olhe a figura: o prisma é retângulo e isósceles, com ângulo de $45^\\circ$ no topo, e o raio $r$ entra perpendicular à primeira face. Quem entra pela normal não desvia, então dentro do prisma ele segue reto, na horizontal.",
+    "Ao chegar à segunda face (a hipotenusa, inclinada de $45^\\circ$), o raio incide fazendo $45^\\circ$ com a normal dessa face. O ângulo limite para sair para o ar é $41^\\circ$: como $45^\\circ>41^\\circ$, não há refração possível.",
+    "Passou do limite, acontece reflexão total interna: o raio reflete na segunda face com ângulo de reflexão igual ao de incidência, $45^\\circ$: **alternativa B**.",
+  ],
+  "80000495": [
+    "O prisma tem os três lados iguais, logo o ângulo de refringência é $A=60^\\circ$. O raio entra com $i=45^\\circ$ num material de índice $n=\\sqrt{2}$ em relação ao ar.",
+    "Snell na primeira face: $\\text{sen}\\,45^\\circ=\\sqrt{2}\\,\\text{sen}\\,r$, ou seja, $\\text{sen}\\,r=\\dfrac{\\sqrt{2}/2}{\\sqrt{2}}=\\dfrac{1}{2}$, donde $r=30^\\circ$. Dentro do prisma, os ângulos com as duas faces somam $A$: $r'=60^\\circ-30^\\circ=30^\\circ$.",
+    "Na saída, Snell de novo: $\\sqrt{2}\\,\\text{sen}\\,30^\\circ=\\text{sen}\\,i'$, isto é, $\\text{sen}\\,i'=\\dfrac{\\sqrt{2}}{2}$ e $i'=45^\\circ$. O caminho é simétrico, como no desvio mínimo.",
+    "O desvio é a soma dos desvios nas duas faces: $\\delta=(45^\\circ-30^\\circ)+(45^\\circ-30^\\circ)=30^\\circ$: **alternativa D ($30^\\circ$)**.",
+  ],
+  "80000496": [
+    "Pense na atmosfera como uma pilha de camadas de ar: perto do chão o ar é mais denso e tem índice de refração maior; conforme subimos, o ar rarefaz e o índice diminui até praticamente $1$ no espaço.",
+    "O raio da estrela, ao descer por essas camadas, vai entrando em meios cada vez mais refringentes e se curva aos poucos, aproximando-se da vertical. A trajetória deixa de ser reta, como mostra a figura.",
+    "Nosso olho não percebe a curva: ele prolonga em linha reta a direção com que o raio chega, e por isso enxerga a estrela (e o Sol, logo após o pôr do sol) mais alta do que ela realmente está.",
+    "O fenômeno é a refração atmosférica, causada pela variação do índice de refração do ar com a altitude: **alternativa A**.",
+  ],
+  "80000497": [
+    "Os raios notáveis da lente são três: o que passa pelo centro óptico segue reto, sem desvio (I, verdadeira); o que entra paralelo ao eixo principal sai passando pelo foco principal imagem, ele ou seu prolongamento (IV, verdadeira); e o que passa pelo foco principal objeto sai paralelo ao eixo.",
+    "As afirmações II e III trocam os papéis: quem passa pelo foco principal não emerge pelo foco secundário — emerge paralelo ao eixo. Foco secundário é ponto do plano focal fora do eixo, ligado a feixes paralelos oblíquos, não a esse caminho.",
+    "Logo, são corretas apenas as afirmações I e IV: **alternativa C**.",
+  ],
+  "80000498": [
+    "Para concentrar a luz do Sol num ponto do papel, a lente precisa ser convergente: é ela que junta os raios paralelos do Sol no foco, onde o papel esquenta até queimar.",
+    "No ar, lente convergente é a de bordos finos (centro mais espesso que as bordas). Na figura, I é biconvexa e III é plano-convexa: bordos finos, convergentes.",
+    "Já II (bicôncava) e IV (plano-côncava) têm bordos espessos: são divergentes e espalham a luz em vez de concentrar. Servem, portanto, as lentes I ou III: **alternativa B**.",
+  ],
+  "80000499": [
+    "Lente divergente, para objeto real, sempre forma imagem virtual, direita e menor, do mesmo lado do objeto e entre a lente e o foco desse lado. É como olhar por um olho mágico: tudo aparece encolhido e mais perto da lente.",
+    "Na figura, o objeto está à esquerda; do lado dele, entre o foco marcado e a lente, está o ponto $B$. O ponto $A$ ficou para lá do foco, e $C$, $D$ e $E$ estão do outro lado da lente, onde imagem virtual de lente divergente não se forma.",
+    "A imagem se forma aproximadamente no ponto $B$: **alternativa B**.",
+  ],
+  "80000500": [
+    "Na figura, objeto $O$ e imagem $I$ estão do mesmo lado do instrumento $X$, com a imagem direita e maior que o objeto, e mais afastada de $X$ do que ele.",
+    "Espelho plano daria imagem do mesmo tamanho; espelho convexo e lente divergente dariam imagem menor; espelho côncavo, com imagem virtual maior, a colocaria atrás do espelho, do outro lado de $X$. Nada disso combina com o desenho.",
+    "Quem forma imagem virtual, direita e ampliada do mesmo lado do objeto é a lente convergente usada como lupa, com o objeto entre a lente e o foco. Logo, $X$ é uma lente convergente: **alternativa D**.",
+  ],
+  "80000501": [
+    "Use o raio que passa pelo centro óptico: ele atravessa a lente sem desvio, então o topo do objeto, o topo da imagem e o centro da lente estão sobre a mesma reta.",
+    "Na figura, $O$ é maior que $I$ e está à esquerda. A reta que liga os topos desce para a direita e só encontra o eixo principal depois de $I$: é ali que está o centro da lente, ou seja, a lente está à direita de $I$.",
+    "Com a lente à direita, objeto e imagem virtual estão do mesmo lado dela, e a imagem é direita e menor que o objeto. Imagem virtual reduzida é assinatura de lente divergente (a convergente, como lupa, ampliaria).",
+    "Portanto a lente é divergente e está à direita de $I$: **alternativa E**.",
+  ],
+  "80000504": [
+    "O comportamento da lente depende do contraste entre o índice do vidro e o do meio em volta. No ar, o vidro é bem mais refringente, e quem manda é o formato: bordos mais espessos que o centro espalham os raios, ou seja, a lente é divergente.",
+    "Mas isso não é uma sentença absoluta: mergulhada num líquido mais refringente que o vidro, a mesma lente passaria a convergir. Por isso o deve ser divergente, sem dizer onde, está errado — e o mesmo vale para afirmar que num líquido ela torna-se divergente.",
+    "A afirmação segura é a que fixa o meio: no ar, é sempre divergente: **alternativa C**.",
+  ],
+  "80000505": [
+    "O aumento linear transversal é $A=-\\dfrac{p'}{p}$, com $p>0$ para objeto real. Imagem virtual significa $p'<0$ (ela se forma do mesmo lado do objeto, para a lente, ou atrás do espelho).",
+    "Com $p'$ negativo, o sinal de menos da fórmula torna $A$ positivo — e aumento positivo quer dizer imagem direita, na mesma orientação do objeto. O tamanho pode ser maior ou menor, conforme o instrumento, mas a orientação não muda.",
+    "Portanto, imagens virtuais de objetos reais são sempre diretas: **alternativa D**.",
+  ],
+  "80000506": [
+    "Desenhe a situação: lente convergente de $f=10{,}0\\ \\text{cm}$ e objeto real a $20{,}0\\ \\text{cm}$ do foco objeto, do lado de fora. A distância do objeto à lente é $p=f+20{,}0=30{,}0\\ \\text{cm}$.",
+    "Equação de Gauss: $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}$, ou seja, $\\dfrac{1}{10{,}0}=\\dfrac{1}{30{,}0}+\\dfrac{1}{p'}$, donde $\\dfrac{1}{p'}=\\dfrac{2}{30{,}0}$ e $p'=15{,}0\\ \\text{cm}$.",
+    "A imagem está a $15{,}0\\ \\text{cm}$ da lente e o foco imagem a $10{,}0\\ \\text{cm}$: a distância entre imagem e foco imagem é $15{,}0-10{,}0=5{,}0\\ \\text{cm}$. Como $p'>0$, a imagem é real, e real de lente é invertida.",
+    "Distância de $5{,}0\\ \\text{cm}$, imagem real e invertida: **alternativa A**.",
+  ],
+  "80000507": [
+    "A vela está a $p=20\\ \\text{cm}$ da lente e a tela a $80\\ \\text{cm}$ da vela, do outro lado. Logo a imagem se forma a $p'=80-20=60\\ \\text{cm}$ da lente.",
+    "Gauss: $\\dfrac{1}{f}=\\dfrac{1}{20}+\\dfrac{1}{60}=\\dfrac{3+1}{60}=\\dfrac{4}{60}$, donde $f=15\\ \\text{cm}$ (positivo, lente convergente, como tinha de ser para projetar numa tela).",
+    "O aumento é $A=-\\dfrac{p'}{p}=-\\dfrac{60}{20}=-3$: imagem três vezes maior e invertida, o sinal negativo denunciando a inversão.",
+    "Distância focal de $15\\ \\text{cm}$ e aumento $-3$: **alternativa B**.",
+  ],
+  "80000508": [
+    "Objeto e anteparo estão fixos a $40\\ \\text{cm}$ um do outro; se a lente está a $p$ do objeto, a imagem no anteparo está a $p'=40-p$ da lente. As duas posições da lente correspondem a trocar $p$ e $p'$ de lugar.",
+    "Gauss com $f=7{,}5\\ \\text{cm}$: $\\dfrac{1}{7{,}5}=\\dfrac{1}{p}+\\dfrac{1}{40-p}=\\dfrac{40}{p(40-p)}$, donde $p(40-p)=300$, ou seja, $p^2-40p+300=0$.",
+    "Resolvendo: $p=\\dfrac{40\\pm\\sqrt{1600-1200}}{2}=\\dfrac{40\\pm20}{2}$, isto é, $p=10\\ \\text{cm}$ ou $p=30\\ \\text{cm}$ — numa posição a imagem é ampliada, na outra, reduzida, como manda a simetria.",
+    "As distâncias do objeto às posições da lente são $10$ e $30\\ \\text{cm}$: **alternativa C**.",
+  ],
+  "80000509": [
+    "Lente divergente tem distância focal negativa: $f=-25\\ \\text{cm}$, com o objeto a $p=25\\ \\text{cm}$. Já dá para desconfiar do resultado: divergente sempre dá imagem virtual, direita e menor.",
+    "Gauss: $\\dfrac{1}{-25}=\\dfrac{1}{25}+\\dfrac{1}{p'}$, donde $\\dfrac{1}{p'}=-\\dfrac{2}{25}$ e $p'=-12{,}5\\ \\text{cm}$. O sinal negativo confirma: imagem virtual, do mesmo lado do objeto, a $12{,}5\\ \\text{cm}$ da lente.",
+    "O aumento é $A=-\\dfrac{p'}{p}=\\dfrac{12{,}5}{25}=0{,}5$: direita e com metade do tamanho. E como o objeto está a $25\\ \\text{cm}$ da lente e a imagem a $12{,}5\\ \\text{cm}$, a distância entre objeto e imagem é $25-12{,}5=12{,}5\\ \\text{cm}$.",
+    "Imagem virtual, direita e reduzida, a $12{,}5\\ \\text{cm}$ do objeto: **alternativa A**.",
+  ],
+  "80000512": [
+    "A imagem se forma sobre um anteparo: é real, logo invertida, e tem metade do tamanho da lâmpada. O aumento é, portanto, $A=-\\dfrac{1}{2}$.",
+    "Como $A=-\\dfrac{p'}{p}$ e $p'=60\\ \\text{cm}$, temos $\\dfrac{60}{p}=\\dfrac{1}{2}$, ou seja, o objeto está a $p=120\\ \\text{cm}$ da lente — imagem menor que o objeto pede objeto bem afastado, além do dobro do foco.",
+    "Gauss: $\\dfrac{1}{f}=\\dfrac{1}{120}+\\dfrac{1}{60}=\\dfrac{1+2}{120}=\\dfrac{3}{120}$, donde $f=40\\ \\text{cm}$: **alternativa B ($40\\ \\text{cm}$)**.",
+  ],
+  "80000513": [
+    "Convergência é o inverso da distância focal em metros, com sinal: lente divergente tem $f$ negativo e convergência negativa. Aqui, $|f|=10\\ \\text{cm}=0{,}10\\ \\text{m}$, logo $f=-0{,}10\\ \\text{m}$.",
+    "Então $C=\\dfrac{1}{f}=\\dfrac{1}{-0{,}10}=-10\\ \\text{di}$. Repare que o $10\\ \\text{cm}$ precisa virar metro antes de inverter; sem isso aparece o $\\dfrac{1}{10}$ das alternativas erradas.",
+    "A convergência é $-10$ dioptrias: **alternativa D**.",
+  ],
+  "80000514": [
+    "Lentes delgadas justapostas funcionam como uma lente só, e o que se soma são as convergências, cada uma com seu sinal: é por isso que óculos com duas lentes coladas têm grau igual à soma dos graus.",
+    "Aqui, $C_{\\text{eq}}=C_1+C_2=2{,}0+3{,}0=5{,}0\\ \\text{di}$.",
+    "A convergência da associação é $5{,}0$ dioptrias: **alternativa E**.",
+  ],
+  "80000515": [
+    "Primeiro traduza a convergência para distância focal: $C=10\\ \\text{di}$ significa $f=\\dfrac{1}{10}=0{,}10\\ \\text{m}=10\\ \\text{cm}$.",
+    "O objeto está a $p=20\\ \\text{cm}=2f$, exatamente sobre o ponto antiprincipal. Nesse ponto especial, a imagem se forma também a $2f$ do outro lado, do mesmo tamanho.",
+    "Imagem do outro lado da lente é imagem real, e imagem real de lente convergente é invertida: **alternativa A**.",
+  ],
+  "80000516": [
+    "Justapostas, as convergências se somam: $\\dfrac{1}{f_{\\text{eq}}}=\\dfrac{1}{f_1}+\\dfrac{1}{f_2}$, com $f_{\\text{eq}}=30\\ \\text{cm}$. Como o conjunto é convergente, a lente convergente precisa vencer a divergente.",
+    "Teste a combinação $f_1=10\\ \\text{cm}$ e $f_2=-15\\ \\text{cm}$: $\\dfrac{1}{10}-\\dfrac{1}{15}=\\dfrac{3-2}{30}=\\dfrac{1}{30}$, exatamente o inverso de $30\\ \\text{cm}$. As demais dão $0$, $\\dfrac{1}{120}$, $\\dfrac{1}{60}$ ou $\\dfrac{1}{15}$, nenhuma fecha.",
+    "As distâncias focais podem ser $10$ e $-15\\ \\text{cm}$: **alternativa E**.",
+  ],
+  "80000517": [
+    "Projetor forma imagem real e invertida na tela, com ampliação em módulo de $200$ vezes. Como a imagem é enorme, o filme fica quase sobre o foco da objetiva e a tela, muito longe: vale a aproximação $p'\\approx|A|\\cdot f$.",
+    "Assim, $p'\\approx200\\times10\\ \\text{cm}=2\\,000\\ \\text{cm}=20\\ \\text{m}$. Fazendo a conta exata, $p$ fica um fio além de $f$ e $p'\\approx20{,}1\\ \\text{m}$, o que não muda a ordem de grandeza.",
+    "A sala de projeção deve ter aproximadamente $20\\ \\text{m}$ de comprimento: **alternativa A**.",
+  ],
+  "80000518": [
+    "A tela está a $p'=5{,}25\\ \\text{m}$ da lente e a imagem é $20$ vezes maior (e invertida, pois é real): $|A|=\\dfrac{p'}{p}=20$, donde o objeto está a $p=\\dfrac{5{,}25}{20}=0{,}2625\\ \\text{m}$ da lente.",
+    "Gauss: $\\dfrac{1}{f}=\\dfrac{1}{0{,}2625}+\\dfrac{1}{5{,}25}=4{,}0\\ \\text{m}^{-1}$. Repare que esse inverso já é a convergência, pois $C=\\dfrac{1}{f}$ com $f$ em metros (aqui $f=0{,}25\\ \\text{m}$).",
+    "A convergência da lente do projetor é $4{,}0$ dioptrias: **alternativa C**.",
+  ],
+  "80000519": [
+    "Compare os tamanhos: o slide tem $2\\ \\text{cm}\\times3\\ \\text{cm}$ e a imagem, $100\\ \\text{cm}\\times150\\ \\text{cm}$. A ampliação em módulo é $\\dfrac{100}{2}=50$ vezes.",
+    "Com a tela a $p'=5\\ \\text{m}=500\\ \\text{cm}$, o slide está a $p=\\dfrac{p'}{50}=10\\ \\text{cm}$ da lente, praticamente sobre o foco — é assim que projetor trabalha.",
+    "Gauss: $\\dfrac{1}{f}=\\dfrac{1}{10}+\\dfrac{1}{500}\\approx\\dfrac{1}{10}$, donde $f\\approx9{,}8\\ \\text{cm}$, aproximadamente $10\\ \\text{cm}$: **alternativa A**.",
+  ],
+  "80000520": [
+    "Objeto muito distante manda raios praticamente paralelos para a objetiva. Raios paralelos ao eixo convergem para o foco imagem: a imagem de objeto no infinito se forma no plano focal.",
+    "Logo, o filme deve ficar a uma distância da objetiva da ordem da distância focal, $10\\ \\text{cm}$ — é por isso que câmera focada no infinito tem a objetiva encostada na posição mais recuada.",
+    "A distância da objetiva ao filme é da ordem de $10\\ \\text{cm}$: **alternativa C**.",
+  ],
+  "80000521": [
+    "Numa máquina fotográfica, a objetiva é uma lente convergente e, para objetos distantes, a imagem se forma praticamente no plano focal. Se o filme está a $25\\ \\text{mm}$ da objetiva, a distância focal é da ordem de $f\\approx25\\ \\text{mm}=0{,}025\\ \\text{m}$.",
+    "A convergência é $C=\\dfrac{1}{f}=\\dfrac{1}{0{,}025}=+40\\ \\text{di}$, positiva porque a lente é convergente. Divergente nem projetaria imagem real no filme.",
+    "A objetiva pode ser convergente, de convergência $+40$ dioptrias: **alternativa C**.",
+  ],
+  "80000522": [
+    "O filme precisa ficar onde a imagem se forma. Com $f=4\\ \\text{cm}$ e objeto a $p=20\\ \\text{cm}$ da objetiva, Gauss dá a posição da imagem: $\\dfrac{1}{4}=\\dfrac{1}{20}+\\dfrac{1}{p'}$.",
+    "Então $\\dfrac{1}{p'}=\\dfrac{1}{4}-\\dfrac{1}{20}=\\dfrac{5-1}{20}=\\dfrac{4}{20}$, donde $p'=5\\ \\text{cm}$ — um pouco além do foco, como sempre acontece com objeto a distância finita.",
+    "A distância entre a objetiva e o filme deve ser de $5\\ \\text{cm}$: **alternativa C**.",
+  ],
+  "80000523": [
+    "Lupa é lente de aumento: ela forma imagem virtual, direita e ampliada do objeto colocado entre a lente e o foco. Quem faz isso é a lente convergente; a divergente só reduz.",
+    "No ar, convergente é a lente de bordos finos. Entre as opções, bicôncava, plano-côncava e convexo-côncava têm bordos espessos (divergentes), enquanto a plano-convexa tem bordos finos.",
+    "A lupa pode ser uma lente plano-convexa: **alternativa D**.",
+  ],
+  "80000524": [
+    "O microscópio composto trabalha em duas etapas. A objetiva, lente convergente, forma uma imagem real, invertida e ampliada do objeto, dentro do tubo.",
+    "Essa imagem intermediária vira objeto para a ocular, que funciona como uma lupa: forma dela uma imagem virtual e ampliada, sem inverter de novo — a orientação continua a da imagem intermediária.",
+    "Juntando as duas etapas: a imagem final observada é virtual (não se projeta numa tela) e invertida em relação ao objeto: **alternativa E**.",
   ],
 };
