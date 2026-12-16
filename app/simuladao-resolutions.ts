@@ -1,5 +1,5 @@
-// Resoluções textuais do Simuladão (FTD): objetivas Q1 a Q918
-// (677 de 677 objetivas — completo; discursivas ficam para depois).
+// Resoluções textuais do Simuladão (FTD): 677 de 677 objetivas (completo)
+// e discursivas Q22 a Q287 (80 de 242, em ordem de numeração).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -132,6 +132,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Queremos $x=-30\\ \\text{m}$: $-30=20-2t$ dá $2t=50$, $t=25\\ \\text{s}$.",
     "Logo, em $25\\ \\text{s}$: **alternativa D**.",
   ],
+  "80000022": [
+    "O gráfico $x\\times t$ é feito de dois trechos retos, como duas rampas: de $0$ a $1{,}0\\,\\text{s}$ a posição sobe de $0$ a $30\\,\\text{m}$; de $1{,}0$ a $2{,}0\\,\\text{s}$, sobe de $30$ a $40\\,\\text{m}$. A inclinação de cada rampa é a velocidade naquele trecho.",
+    "No primeiro trecho, $v_1=\\dfrac{30-0}{1{,}0-0}=30\\,\\text{m/s}$; no segundo, $v_2=\\dfrac{40-30}{2{,}0-1{,}0}=10\\,\\text{m/s}$. O corpo anda rápido no começo e depois 'alivia o pé'.",
+    "a) Entre $0{,}5\\,\\text{s}$ e $1{,}0\\,\\text{s}$ ele percorre $30\\times0{,}5=15\\,\\text{m}$; entre $1{,}0\\,\\text{s}$ e $1{,}5\\,\\text{s}$, percorre $10\\times0{,}5=5\\,\\text{m}$. Somando os dois pedaços: $15+5=20\\,\\text{m}$. **Resposta (a): $20\\,\\text{m}$.**",
+    "b) Velocidade média só olha o início e o fim, como uma seta do ponto de partida ao de chegada: $v_m=\\dfrac{\\Delta x}{\\Delta t}=\\dfrac{40-0}{2{,}0-0}=20\\,\\text{m/s}$. **Resposta (b): $20\\,\\text{m/s}$.**",
+    "c) Em $t=2{,}0\\,\\text{s}$ o corpo ainda está no segundo trecho reto, cuja inclinação já calculamos: a velocidade instantânea é a do trecho, $10\\,\\text{m/s}$. **Resposta (c): $10\\,\\text{m/s}$.**",
+  ],
   "80000023": [
     "Num gráfico $v\\times t$, o deslocamento é a área embaixo da curva: cada fatiazinha de velocidade vezes tempo é um pedacinho de caminho, como somar os passos.",
     "Aqui a velocidade é constante, $10\\ \\text{m/s}$, e o intervalo de $2{,}0$ a $3{,}0\\ \\text{s}$ dura $1{,}0\\ \\text{s}$: a área é um retângulo de $10\\times 1{,}0=10\\ \\text{m}$.",
@@ -184,6 +191,18 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Ritmo que não muda é velocidade constante: $v=\\dfrac{10\\ \\text{km}}{5\\ \\text{min}}=2\\ \\text{km/min}$, sem aceleração.",
     "Portanto, velocidade constante de $2\\ \\text{km/min}$: **alternativa E**.",
   ],
+  "80000032": [
+    "Frear com aceleração constante é como descer uma rampa de velocidade em linha reta: a velocidade cai sempre no mesmo ritmo, então a velocidade média da freada é simplesmente a média entre a velocidade inicial e a final.",
+    "Primeiro, a velocidade média durante a freada: $v_m=\\dfrac{\\Delta s}{\\Delta t}=\\dfrac{160\\,\\text{m}}{4\\,\\text{s}}=40\\,\\text{m/s}$.",
+    "Como $v_m=\\dfrac{v_0+v}{2}$, temos $40=\\dfrac{v_0+30}{2}$, ou seja, $v_0+30=80$.",
+    "Logo, $v_0=50\\,\\text{m/s}$ (equivalente a $180\\,\\text{km/h}$): o carro vinha bem rápido antes de frear. Conferindo: a aceleração seria $a=\\dfrac{30-50}{4}=-5\\,\\text{m/s}^2$, e $50\\times4-\\dfrac{5\\times4^2}{2}=200-40=160\\,\\text{m}$, como dado. **Resposta: $50\\,\\text{m/s}$.**",
+  ],
+  "80000033": [
+    "Antes de qualquer ação, o carro continua andando 'no automático' durante o tempo de reação: em $0{,}5\\,\\text{s}$ a $12\\,\\text{m/s}$, ele avança $12\\times0{,}5=6\\,\\text{m}$. Sobram, portanto, $30-6=24\\,\\text{m}$ até o cruzamento para frear ou acelerar.",
+    "a) Para parar exatamente no cruzamento, a velocidade precisa zerar nesses $24\\,\\text{m}$. Pela relação de Torricelli, $v^2=v_0^2+2a\\Delta s$: $0=12^2+2a\\times24$, isto é, $48a=-144$ e $a=-3{,}0\\,\\text{m/s}^2$. O sinal negativo indica freada; em módulo, é preciso frear com pelo menos $3{,}0\\,\\text{m/s}^2$. **Resposta (a): aceleração de $-3{,}0\\,\\text{m/s}^2$ (freada de módulo mínimo $3{,}0\\,\\text{m/s}^2$).**",
+    "b) Para atravessar, o tempo útil é o do amarelo menos o de reação: $2{,}2-0{,}5=1{,}7\\,\\text{s}$, nos quais ele precisa cobrir os $24\\,\\text{m}$ restantes acelerando a partir de $12\\,\\text{m/s}$.",
+    "Usando $\\Delta s=v_0t+\\dfrac{at^2}{2}$ com a aproximação indicada, $(1{,}7)^2\\approx3{,}0$: $24=12\\times1{,}7+\\dfrac{a\\times3{,}0}{2}=20{,}4+1{,}5a$. Daí $1{,}5a=3{,}6$ e $a=2{,}4\\,\\text{m/s}^2$. **Resposta (b): aceleração mínima de $2{,}4\\,\\text{m/s}^2$.**",
+  ],
   "80000034": [
     "Desenhe a cena: o carro parte do repouso numa extremidade do trecho de $2\\,000\\ \\text{m}$ e o trem, de $480\\ \\text{m}$, vem ao encontro a $79{,}2\\ \\text{km/h}=22\\ \\text{m/s}$. O cruzamento termina quando o carro encontra a traseira do trem, que parte a $2\\,000+480=2\\,480\\ \\text{m}$ dele.",
     "O carro, acelerando a $2\\ \\text{m/s}^2$ do repouso, está em $s_{\\text{carro}}=\\dfrac{1}{2}\\times 2\\,t^2=t^2$. A traseira do trem avança ao encontro: $s_{\\text{traseira}}=2\\,480-22t$.",
@@ -208,11 +227,51 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Área maior significa mais centímetros acumulados, ou seja, altura final maior para $B$.",
     "Portanto: **alternativa B**.",
   ],
+  "80000038": [
+    "Leia o gráfico $v\\times t$ como a história da corrida: o velocista sai do repouso, chega a $12\\,\\text{m/s}$ em $2\\,\\text{s}$ e depois vai 'perdendo o fôlego' devagar, até $8\\,\\text{m/s}$ em $18\\,\\text{s}$. A aceleração em cada trecho é a inclinação da reta.",
+    "a) Nos dois primeiros segundos: $a_1=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{12-0}{2-0}=6\\,\\text{m/s}^2$, uma arrancada forte. **Resposta (a), trecho inicial: $6\\,\\text{m/s}^2$.**",
+    "No trecho seguinte, de $2\\,\\text{s}$ a $18\\,\\text{s}$: $a_2=\\dfrac{8-12}{18-2}=\\dfrac{-4}{16}=-0{,}25\\,\\text{m/s}^2$. É uma desaceleração bem suave, como o gráfico sugere. **Resposta (a), trecho subsequente: $-0{,}25\\,\\text{m/s}^2$.**",
+    "b) A distância percorrida é a área sob o gráfico $v\\times t$. De $0$ a $2\\,\\text{s}$, um triângulo: $\\dfrac{2\\times12}{2}=12\\,\\text{m}$. De $2\\,\\text{s}$ a $10\\,\\text{s}$, a velocidade cai de $12$ para $12-0{,}25\\times8=10\\,\\text{m/s}$; a área é o trapézio $\\dfrac{(12+10)\\times8}{2}=88\\,\\text{m}$.",
+    "Total nos primeiros $10\\,\\text{s}$: $12+88=100\\,\\text{m}$. A velocidade média é $v_m=\\dfrac{100\\,\\text{m}}{10\\,\\text{s}}=10\\,\\text{m/s}$. **Resposta (b): $10\\,\\text{m/s}$.**",
+  ],
+  "80000039": [
+    "Num gráfico $v\\times t$, o deslocamento é a área entre a curva e o eixo do tempo — com sinal: área acima do eixo conta positiva (anda para frente) e abaixo conta negativa (anda para trás).",
+    "Lendo o gráfico: a velocidade fica em $10\\,\\text{m/s}$ até $10\\,\\text{s}$, cai em linha reta, cruza o zero em $15\\,\\text{s}$, chega a $-10\\,\\text{m/s}$ em $20\\,\\text{s}$ e volta a zero em $25\\,\\text{s}$.",
+    "Parte positiva, de $0$ a $15\\,\\text{s}$: é um trapézio de bases $15\\,\\text{s}$ e $10\\,\\text{s}$ e altura $10\\,\\text{m/s}$, área $\\dfrac{(15+10)\\times10}{2}=125\\,\\text{m}$ para frente.",
+    "Parte negativa, de $15\\,\\text{s}$ a $25\\,\\text{s}$: um triângulo de base $10\\,\\text{s}$ e altura $10\\,\\text{m/s}$ abaixo do eixo, área $-\\dfrac{10\\times10}{2}=-50\\,\\text{m}$, ou seja, $50\\,\\text{m}$ para trás.",
+    "Saldo final: $\\Delta s=125-50=75\\,\\text{m}$. Como ele partiu da origem, termina a $75\\,\\text{m}$ dela, no sentido positivo. **Resposta: $75\\,\\text{m}$.**",
+  ],
+  "80000040": [
+    "a) Velocidade média é a distância total repartida pelo tempo total, sem se importar com acelerações no meio do caminho: $v_m=\\dfrac{2{,}52\\,\\text{km}}{3\\,\\text{min}}=\\dfrac{2\\,520\\,\\text{m}}{180\\,\\text{s}}=14\\,\\text{m/s}$. **Resposta (a): $14\\,\\text{m/s}$.**",
+    "b) O gráfico $v\\times t$ tem forma de trapézio, como o tampo de uma mesa: sobe em linha reta de $0$ até $16\\,\\text{m/s}$, fica horizontal no topo e desce em linha reta até $0$ em $180\\,\\text{s}$. Se $t_a$ é o tempo de aceleração (igual ao de frenagem), o topo do trapézio dura $180-2t_a$.",
+    "A área do trapézio é o deslocamento: $\\dfrac{(180+(180-2t_a))\\times16}{2}=2\\,520$. Simplificando, $(360-2t_a)\\times8=2\\,520$, ou seja, $360-2t_a=315$.",
+    "Logo, $2t_a=45$ e $t_a=22{,}5\\,\\text{s}$. O esboço fica assim: reta crescente de $(0,0)$ a $(22{,}5\\,\\text{s},\\,16\\,\\text{m/s})$, trecho horizontal até $157{,}5\\,\\text{s}$ e reta decrescente até $(180\\,\\text{s},\\,0)$. **Resposta (b): gráfico trapezoidal descrito acima, com $22{,}5\\,\\text{s}$ para atingir a velocidade máxima.**",
+  ],
+  "80000041": [
+    "Primeiro, um cuidado de leitura: o eixo vertical do gráfico do fabricante é o da velocidade (o enunciado diz que a velocidade varia conforme o gráfico, de $0$ a $30\\,\\text{m/s}$ em $10\\,\\text{s}$), embora a figura o rotule como $x\\,(\\text{m})$. A curva sobe depressa no início e depois 'deita', chegando a $30\\,\\text{m/s}$ com inclinação quase nula.",
+    "a) Com aceleração constante, a velocidade cresce em linha reta: $a=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{30-0}{10}=3\\,\\text{m/s}^2$. **Resposta (a): $3\\,\\text{m/s}^2$.**",
+    "b) A distância percorrida é a área sob o gráfico $v\\times t$. Com aceleração constante, o gráfico é a reta de $(0,0)$ a $(10\\,\\text{s},\\,30\\,\\text{m/s})$ e a área é o triângulo $d'=\\dfrac{10\\times30}{2}=150\\,\\text{m}$.",
+    "Na situação do fabricante, a curva fica acima dessa reta durante todo o intervalo (o carro ganha velocidade mais cedo), logo a área sob a curva, que é $d$, é maior que a área do triângulo. Portanto $d'$ é menor que $d$: com aceleração constante o carro percorre menos distância nesses $10\\,\\text{s}$. **Resposta (b): $d'<d$ (a distância com aceleração constante, $150\\,\\text{m}$, é menor).**",
+  ],
   "80000042": [
     "O gráfico $x\\times t$ é uma parábola com a 'boca' para baixo, como o voo de uma bola: sobe, atinge o topo e desce. A velocidade é a inclinação da curva em cada instante.",
     "No topo da parábola, em $t=2\\ \\text{s}$ e $x=2{,}5\\ \\text{m}$, a tangente fica horizontal: é o instante da virada, em que o ponto para de avançar e começa a voltar.",
     "Inclinação horizontal significa velocidade nula nesse instante. Antes disso ela é positiva e depois, negativa, com aceleração negativa o tempo todo.",
     "Logo, em $2$ segundos a velocidade é nula: **alternativa D**.",
+  ],
+  "80000043": [
+    "No gráfico $s\\times t$, a velocidade é a inclinação da curva: subindo, $v>0$; descendo, $v<0$; no topo e no vale, $v=0$. E o movimento é acelerado quando o módulo da velocidade cresce (curva cada vez mais inclinada) e retardado quando ele diminui (curva 'deitando').",
+    "De $0$ a $t_1$ a curva sobe, mas vai deitando até o topo: $v>0$ com módulo diminuindo, ou seja, movimento retardado. Logo, a afirmação a) é falsa.",
+    "De $t_1$ a $t_2$ a curva desce cada vez mais inclinada: $v<0$ com módulo crescendo, movimento acelerado. A afirmação b) é verdadeira.",
+    "De $t_2$ a $t_3$ a curva continua descendo, mas vai deitando até o vale: $v<0$ com módulo diminuindo, movimento retardado. A afirmação c) é verdadeira.",
+    "Como a velocidade só é positiva de $0$ a $t_1$ (depois do topo ela já é negativa), a afirmação d), que fala em velocidade positiva de $0$ a $t_2$, é falsa. E de $t_1$ a $t_3$ a curva só desce, com $v<0$ o tempo todo: a afirmação e) é verdadeira.",
+    "**Resposta: a) F; b) V; c) V; d) F; e) V.**",
+  ],
+  "80000044": [
+    "Num gráfico $a\\times t$, a área sob a curva é a variação da velocidade — cada 'degrau' de aceleração vai empurrando a velocidade para cima. Aqui são dois degraus: $a=4\\,\\text{m/s}^2$ de $0$ a $2\\,\\text{s}$ e $a=2\\,\\text{m/s}^2$ de $2\\,\\text{s}$ a $4\\,\\text{s}$, partindo de $v_0=2\\,\\text{m/s}$.",
+    "No primeiro degrau, a velocidade ganha $\\Delta v_1=4\\times2=8\\,\\text{m/s}$ e chega a $2+8=10\\,\\text{m/s}$ em $t=2\\,\\text{s}$.",
+    "a) No segundo degrau, ganha mais $\\Delta v_2=2\\times2=4\\,\\text{m/s}$. Em $t=4\\,\\text{s}$: $v=10+4=14\\,\\text{m/s}$. **Resposta (a): $14\\,\\text{m/s}$.**",
+    "b) Como a aceleração é constante em cada trecho, a velocidade cresce em linha reta em cada um: o gráfico $v\\times t$ é formado por dois segmentos — de $(0,\\,2\\,\\text{m/s})$ a $(2\\,\\text{s},\\,10\\,\\text{m/s})$, mais inclinado (inclinação $4\\,\\text{m/s}^2$), e de $(2\\,\\text{s},\\,10\\,\\text{m/s})$ a $(4\\,\\text{s},\\,14\\,\\text{m/s})$, menos inclinado (inclinação $2\\,\\text{m/s}^2$). **Resposta (b): gráfico $v\\times t$ em dois segmentos retos ligando $(0,2)$, $(2,10)$ e $(4,14)$, com $t$ em segundos e $v$ em $\\text{m/s}$.**",
   ],
   "80000045": [
     "Na queda livre, a gravidade vai 'empurrando' o corpo e a velocidade cresce com a altura caída. Sem o tempo, Torricelli resolve: $v^2=v_0^2+2g\\Delta s$.",
@@ -249,6 +308,18 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Logo $20\\Delta s=2\\,400$ e $\\Delta s=120\\ \\text{m}$.",
     "Portanto: **alternativa B**.",
   ],
+  "80000051": [
+    "Pense no lançamento vertical como um filme que sobe e depois volta pelo mesmo caminho: a gravidade puxa para baixo o tempo todo, com a mesma aceleração $g$, freando a subida e acelerando a descida.",
+    "01. Verdadeira: no ponto mais alto o corpo inverte o sentido do movimento, e nesse instante a velocidade é zero. 02. Falsa: a velocidade muda continuamente — diminui na subida e aumenta na descida; o movimento é uniformemente variado.",
+    "04. Verdadeira: com a mesma aceleração $g$ nos dois trechos e voltando ao mesmo ponto, o tempo de subida é igual ao de descida. 08. Falsa: a aceleração é sempre $g$, a mesma na subida e na descida (só a velocidade muda de sentido).",
+    "16. Verdadeira: ao passar pelo mesmo ponto, na subida e na descida, a velocidade tem o mesmo módulo, apenas sentidos opostos — é a simetria do filme rodando para frente e para trás.",
+    "Somando os itens verdadeiros: $01+04+16=21$. **Resposta: proposições 01, 04 e 16 verdadeiras; soma $21$.**",
+  ],
+  "80000052": [
+    "O gráfico mostra a velocidade caindo em linha reta de $20\\,\\text{m/s}$ até zero em $5\\,\\text{s}$: é a subida do projétil sendo freada pela gravidade daquele lugar (que nem precisamos conhecer). A altura máxima é atingida quando $v=0$, em $t=5\\,\\text{s}$.",
+    "A altura subida é a área sob o gráfico $v\\times t$ até esse instante: um triângulo de base $5\\,\\text{s}$ e altura $20\\,\\text{m/s}$.",
+    "Calculando: $h_{\\text{máx}}=\\dfrac{5\\times20}{2}=50\\,\\text{m}$. (De quebra, a inclinação do gráfico dá a gravidade local: $g=\\dfrac{20}{5}=4\\,\\text{m/s}^2$, bem menor que a da Terra.) **Resposta: $50\\,\\text{m}$.**",
+  ],
   "80000053": [
     "O comercial supõe que o rapaz, mais pesado, cai mais rápido e alcança o biscoito que caiu antes. É a ideia antiga de que corpos pesados caem mais depressa.",
     "Para Galileu, em queda livre todos os corpos têm a mesma aceleração $g$, independentemente da massa: partindo do repouso do mesmo lugar, biscoito e rapaz caem lado a lado, mantendo a distância inicial — ele nunca alcança o biscoito.",
@@ -267,11 +338,22 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Descendo a $10\\ \\text{m/s}$, são $\\Delta t=\\dfrac{300}{10}=30\\ \\text{s}$ a partir da abertura do paraquedas.",
     "Portanto: **alternativa D**.",
   ],
+  "80000056": [
+    "Cada bola faz um lançamento vertical comum: sobe até $2{,}5\\,\\text{m}$ e desce de volta à altura das mãos. O número de bolas (cinco) só garante o ritmo do malabarismo; o tempo de voo de uma bola depende apenas da altura que ela atinge. Adotamos $g=10\\,\\text{m/s}^2$.",
+    "Na subida, a velocidade zera no topo. Por Torricelli, $0=v_0^2-2g h_{\\text{máx}}$, ou seja, $v_0^2=2\\times10\\times2{,}5=50$ e $v_0=\\sqrt{50}\\,\\text{m/s}\\approx7{,}1\\,\\text{m/s}$.",
+    "O tempo de subida é o tempo para a gravidade 'gastar' essa velocidade: $t_{\\text{subida}}=\\dfrac{v_0}{g}=\\dfrac{\\sqrt{50}}{10}\\approx0{,}71\\,\\text{s}$.",
+    "A descida leva o mesmo tempo, então o voo completo, de uma mão à outra, dura $t=2\\times0{,}71\\approx1{,}4\\,\\text{s}$ (exatamente $\\sqrt{2}\\,\\text{s}$). **Resposta: aproximadamente $1{,}4\\,\\text{s}$.**",
+  ],
   "80000057": [
     "Ao se desprender, o objeto não parte do repouso: ele herda a velocidade do balão, $10\\ \\text{m/s}$ para cima, como uma pedra solta de um elevador subindo — primeiro ela ainda sobe um pouco, depois a gravidade vence.",
     "Com o sentido para cima positivo e o solo em $y=0$: $y=75+10t-5t^2$. Chegar ao solo é $y=0$: $5t^2-10t-75=0$, ou $t^2-2t-15=0$.",
     "Resolvendo: $t=\\dfrac{2+\\sqrt{4+60}}{2}=\\dfrac{2+8}{2}=5\\ \\text{s}$ (a raiz negativa não serve).",
     "Logo, $5\\ \\text{s}$: **alternativa E**.",
+  ],
+  "80000058": [
+    "Sem resistência do ar, o paraquedista está em queda livre: a gravidade aumenta sua velocidade em $10\\,\\text{m/s}$ a cada segundo, como um velocímetro subindo em ritmo constante a partir do zero.",
+    "a) Para chegar a $300\\,\\text{m/s}$ ganhando $10\\,\\text{m/s}$ por segundo: $v=gt$, ou seja, $300=10t$ e $t=30\\,\\text{s}$. **Resposta (a): $30\\,\\text{s}$.**",
+    "b) Nesse intervalo, a velocidade média é a média entre $0$ e $300\\,\\text{m/s}$, isto é, $150\\,\\text{m/s}$. A distância percorrida é $150\\times30=4\\,500\\,\\text{m}$. Conferindo pela fórmula da queda, $\\Delta s=\\dfrac{gt^2}{2}=\\dfrac{10\\times30^2}{2}=4\\,500\\,\\text{m}$. **Resposta (b): $4\\,500\\,\\text{m}$ (ou $4{,}5\\,\\text{km}$).**",
   ],
   "80000059": [
     "O caminho em escadinha engana: o deslocamento vetorial é a seta reta de $P$ até $Q$, sem seguir as ruas.",
@@ -291,6 +373,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O vetor $\\vec{X}$ avança $8$ quadradinhos na horizontal e $4$ na vertical. O vetor $\\vec{a}$ avança $6$ na horizontal e nada na vertical, enquanto $\\vec{b}$ avança $2$ na horizontal e $4$ na vertical.",
     "Somando componente a componente, $\\vec{a}+\\vec{b}$ avança $6+2=8$ na horizontal e $0+4=4$ na vertical, exatamente como $\\vec{X}$.",
     "Portanto, $\\vec{X}=\\vec{a}+\\vec{b}$, **alternativa A**.",
+  ],
+  "80000062": [
+    "Pense em como a chuva aparece para quem está dentro do trem em movimento: é como olhar pela janela de um carro andando — a chuva, que cai reta para quem está na calçada, parece vir inclinada, 'de frente' para o veículo.",
+    "Vetorialmente, a velocidade da gota em relação ao passageiro é a velocidade da gota em relação ao solo menos a velocidade do trem em relação ao solo: $\\vec v_{\\text{rel}}=\\vec v_{\\text{chuva}}-\\vec v_{\\text{trem}}$.",
+    "A parcela $\\vec v_{\\text{chuva}}$ é vertical, para baixo; a parcela $-\\vec v_{\\text{trem}}$ é horizontal, apontando para trás, no sentido oposto ao do movimento do trem (para a esquerda, na figura).",
+    "Somando as duas, o vetor resultante é diagonal, inclinado para baixo e para trás: as gotas parecem cair obliquamente, vindo da frente do trem em direção à traseira, como na chuva vista da janela de um carro em movimento. **Resposta: vetor diagonal para baixo e no sentido oposto ao do trem, resultante da soma da queda vertical com a componente horizontal contrária ao movimento.**",
   ],
   "80000063": [
     "Observe os sentidos na figura: o ônibus vai de $A$ para $B$, mas o passageiro caminha de $P$ para $Q$, ou seja, em sentido contrário ao do ônibus.",
@@ -340,10 +428,35 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "A gravidade reduz essa componente até zero; usando $v_y^2=v_{0y}^2-2gH$, temos $0=10^2-2\\cdot 10\\cdot H$, donde $H=\\dfrac{100}{20}=5{,}0\\ \\text{m}$.",
     "A altura máxima é $5{,}0\\ \\text{m}$, **alternativa A**.",
   ],
+  "80000071": [
+    "Separe o lançamento em dois movimentos independentes, como dois filmes rodando ao mesmo tempo: na horizontal, a bola anda com velocidade constante; na vertical, sobe freada pela gravidade (adotamos $g=10\\,\\text{m/s}^2$). Com $v_0=8{,}0\\,\\text{m/s}$ a $60^\\circ$: $v_{0x}=8{,}0\\cos60^\\circ=4{,}0\\,\\text{m/s}$ e $v_{0y}=8{,}0\\,\\text{sen}\\,60^\\circ\\approx6{,}9\\,\\text{m/s}$.",
+    "01. Falsa: o tempo até o topo é o tempo para a gravidade zerar $v_{0y}$: $t=\\dfrac{6{,}9}{10}\\approx0{,}69\\,\\text{s}$, e não $0{,}5\\,\\text{s}$. 02. Verdadeira: no topo só resta a componente horizontal, que nunca muda: $v=v_{0x}=4{,}0\\,\\text{m/s}$.",
+    "04. Verdadeira: desprezado o ar, a única aceleração é a da gravidade, constante em módulo, direção e sentido durante todo o voo. 08. Falsa: a altura máxima é $h_{\\text{máx}}=\\dfrac{v_{0y}^2}{2g}\\approx\\dfrac{(6{,}9)^2}{20}\\approx2{,}4\\,\\text{m}$, e não $1{,}8\\,\\text{m}$.",
+    "16. Verdadeira: combinando o avanço horizontal uniforme com a subida e descida verticais, a trajetória é uma parábola.",
+    "Somando os itens verdadeiros: $02+04+16=22$. **Resposta: proposições 02, 04 e 16 verdadeiras; soma $22$.**",
+  ],
+  "80000072": [
+    "Separe a velocidade inicial nas duas direções: com $v_0=10\\,\\text{m/s}$ a $60^\\circ$, a componente horizontal é $v_x=10\\cos60^\\circ=5\\,\\text{m/s}$ e fica constante durante todo o voo; a vertical começa com $v_{0y}=10\\,\\text{sen}\\,60^\\circ=5\\sqrt{3}\\,\\text{m/s}\\approx8{,}7\\,\\text{m/s}$ e é alterada pela gravidade. A massa da bola não entra na conta.",
+    "No ponto $P$, a $2\\,\\text{m}$ de altura, a componente vertical já foi parcialmente 'gasta' pela subida. Por Torricelli na vertical: $v_y^2=v_{0y}^2-2gh=(5\\sqrt{3})^2-2\\times10\\times2=75-40=35$, logo $|v_y|=\\sqrt{35}\\,\\text{m/s}\\approx5{,}9\\,\\text{m/s}$ (para baixo, pois na figura a bola já está descendo).",
+    "A velocidade total é a resultante das duas componentes perpendiculares, por Pitágoras: $v=\\sqrt{v_x^2+v_y^2}=\\sqrt{25+35}=\\sqrt{60}\\approx7{,}7\\,\\text{m/s}$.",
+    "**Resposta: aproximadamente $7{,}7\\,\\text{m/s}$ (componentes $5\\,\\text{m/s}$ na horizontal e cerca de $5{,}9\\,\\text{m/s}$ na vertical, para baixo).**",
+  ],
+  "80000073": [
+    "A altura que a água alcança depende só da componente vertical da velocidade de saída: é ela que a gravidade precisa 'gastar' até o topo do jato. Os dois bocais lançam com a mesma velocidade $v_0$, mas em direções diferentes.",
+    "No bocal $A$, perpendicular ao solo, toda a velocidade é vertical: $v_{0yA}=v_0$, e a altura máxima é $h_A=\\dfrac{v_0^2}{2g}$.",
+    "O bocal $B$ está inclinado de $60^\\circ$ em relação à direção de $A$ (a vertical), ou seja, forma $30^\\circ$ com a horizontal. Sua componente vertical é $v_{0yB}=v_0\\,\\text{sen}\\,30^\\circ=\\dfrac{v_0}{2}$, e a altura máxima é $h_B=\\dfrac{(v_0/2)^2}{2g}=\\dfrac{v_0^2}{8g}$.",
+    "Comparando: $\\dfrac{h_A}{h_B}=\\dfrac{v_0^2/(2g)}{v_0^2/(8g)}=4$. O jato vertical sobe quatro vezes mais alto — metade da velocidade vertical significa um quarto da altura, pois a altura cresce com o quadrado da velocidade. **Resposta: $h_A/h_B=4$ (o bocal $B$ atinge um quarto da altura do bocal $A$).**",
+  ],
   "80000074": [
     "Com a mesma velocidade de lançamento, quem tem maior ângulo tem maior componente vertical, fica mais tempo no ar e sobe mais alto. Assim, $A$ ($30^\\circ$) fica menos tempo no ar e $C$ ($60^\\circ$) atinge a maior altura: I e III são verdadeiras.",
     "O alcance horizontal depende do produto das componentes horizontal e vertical, e é máximo para o ângulo de $45^\\circ$, justamente o da seta $B$. Logo, II também é verdadeira.",
     "As três afirmativas estão corretas, **alternativa E**.",
+  ],
+  "80000075": [
+    "Ao deixar a rampa, a moto vira um projétil lançado a $10^\\circ$ acima da horizontal. Para atravessar o fosso no limite, ela precisa voltar à altura da rampa exatamente após avançar $L=7{,}0\\,\\text{m}$ na horizontal. Separe o movimento: na horizontal, velocidade constante $v_{0x}=v_0\\cos10^\\circ\\approx0{,}98v_0$; na vertical, sobe e desce com $v_{0y}=v_0\\,\\text{sen}\\,10^\\circ\\approx0{,}17v_0$ e $g=10\\,\\text{m/s}^2$.",
+    "O tempo de voo até voltar à mesma altura é o dobro do tempo de subida: $t=\\dfrac{2v_{0y}}{g}=\\dfrac{2\\times0{,}17v_0}{10}=0{,}034v_0$ (com $v_0$ em $\\text{m/s}$ e $t$ em segundos).",
+    "Nesse tempo, o avanço horizontal é $L=v_{0x}t=0{,}98v_0\\times0{,}034v_0\\approx0{,}0333v_0^2$. Igualando a $7{,}0\\,\\text{m}$: $v_0^2\\approx\\dfrac{7{,}0}{0{,}0333}\\approx210$.",
+    "Logo, $v_0\\approx\\sqrt{210}\\approx14{,}5\\,\\text{m/s}$ (cerca de $52\\,\\text{km/h}$). **Resposta: velocidade mínima de aproximadamente $14{,}5\\,\\text{m/s}$.**",
   ],
   "80000076": [
     "Ao deixar a rampa em $A$, o motociclista sai com velocidade horizontal de $10\\ \\text{m/s}$ e passa a cair sob a gravidade, como num lançamento horizontal. Adotando $g=10\\ \\text{m/s}^2$, na horizontal ele avança $D=10t$.",
@@ -380,6 +493,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Para percorrer $200\\ \\text{m}$, o tempo é $t=\\dfrac{200}{50{,}3}\\approx 3{,}98\\ \\text{min}$.",
     "Portanto, **alternativa C**.",
   ],
+  "80000082": [
+    "Imagine a roda como a soma de dois movimentos: o centro da roda avança com o carro, a $90\\,\\text{km/h}=25\\,\\text{m/s}$, e a pedra gira em torno do centro. Como o pneu rola sem patinar, a velocidade tangencial da pedra em relação ao centro também vale $25\\,\\text{m/s}$ — é o que faz o ponto de contato com o solo ficar instantaneamente parado.",
+    "Quando a pedra está no topo da roda, os dois movimentos apontam para a frente e se somam: $v_{\\text{máx}}=25+25=50\\,\\text{m/s}=180\\,\\text{km/h}$, o dobro da velocidade do carro.",
+    "Quando a pedra está embaixo, em contato com o solo, o movimento de rotação aponta para trás e cancela exatamente o avanço do centro: $v_{\\text{mín}}=25-25=0$. Nesse instante a pedra está parada em relação ao solo, como acontece com cada ponto do pneu ao tocar o asfalto.",
+    "Entre esses extremos, a velocidade da pedra oscila entre os dois valores. **Resposta: velocidade máxima de $180\\,\\text{km/h}$ (no topo da roda) e mínima nula (no contato com o solo).**",
+  ],
   "80000083": [
     "Item I: no movimento circular uniforme, a velocidade é tangente à circunferência, no sentido do movimento, e a aceleração é centrípeta, apontando para o centro. É isso que mostra a figura da alternativa A.",
     "Item II: a velocidade é definida como a taxa de variação da posição, $\\vec{v}=\\dfrac{d\\vec{r}}{dt}$, por isso é tangente à trajetória. A aceleração, $\\vec{a}=\\dfrac{d\\vec{v}}{dt}$, mede a variação do vetor velocidade; como só a direção de $\\vec{v}$ muda, $\\vec{a}$ aponta para o centro, perpendicularmente a $\\vec{v}$.",
@@ -398,6 +517,18 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Mesmo com velocidade escalar constante, há aceleração centrípeta: $a=\\dfrac{v^2}{R}=\\dfrac{20^2}{10}=40\\ \\text{m/s}^2$.",
     "Período $\\pi\\ \\text{s}$ e aceleração $40\\ \\text{m/s}^2$, **alternativa E**.",
   ],
+  "80000086": [
+    "No monociclo, cada pedalada corresponde a uma volta completa da roda (pedal e roda giram juntos). Então o problema vira: quantas voltas a roda dá para percorrer $24\\pi\\,\\text{m}$, e em quanto tempo?",
+    "Cada volta faz o monociclo avançar o comprimento da circunferência da roda: $C=2\\pi R=2\\pi\\times0{,}20\\,\\text{m}=0{,}40\\pi\\,\\text{m}$, pois $R=20\\,\\text{cm}=0{,}20\\,\\text{m}$.",
+    "O número de voltas no percurso é $\\dfrac{24\\pi}{0{,}40\\pi}=60$ voltas, ou seja, $60$ pedaladas.",
+    "Como o movimento é uniforme e o percurso leva $30\\,\\text{s}$, são $\\dfrac{60}{30}=2$ pedaladas por segundo. **Resposta: $2$ pedaladas por segundo.**",
+  ],
+  "80000087": [
+    "Imagine o velocímetro subindo sempre no mesmo ritmo: o monociclo parte do repouso e ganha $0{,}50\\ \\text{m/s}$ de velocidade a cada segundo, durante $6{,}0\\ \\text{s}$.",
+    "Ao fim desse tempo, a velocidade é $v=v_0+a\\,t=0+0{,}50\\times 6{,}0=3{,}0\\ \\text{m/s}$.",
+    "Como a velocidade cresceu de forma uniforme, a média no trajeto é a média entre o valor inicial e o final, como repartir o ganho igualmente pelo tempo: $v_m=\\dfrac{v_0+v}{2}=\\dfrac{0+3{,}0}{2}=1{,}5\\ \\text{m/s}$. Conferindo pela distância: $\\Delta s=\\dfrac{1}{2}a t^2=\\dfrac{1}{2}\\times0{,}50\\times6{,}0^2=9{,}0\\ \\text{m}$, e $9{,}0/6{,}0=1{,}5\\ \\text{m/s}$.",
+    "**Resposta: $v_m=1{,}5\\ \\text{m/s}$.**",
+  ],
   "80000088": [
     "A placa gira meia circunferência, ou seja, um ângulo de $\\pi\\ \\text{rad}$. Com velocidade angular $\\omega$, isso leva um tempo $\\Delta t=\\dfrac{\\pi}{\\omega}$.",
     "Nesse mesmo tempo, o projétil atravessa o disco de uma borda à outra, percorrendo o diâmetro $2r$ em linha reta.",
@@ -415,6 +546,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Igualando as velocidades: $\\dfrac{2\\pi\\cdot 24}{1}=\\dfrac{2\\pi\\cdot 16}{T}$, com os raios em centímetros.",
     "Cancelando $2\\pi$, fica $24=\\dfrac{16}{T}$, donde $T=\\dfrac{16}{24}=\\dfrac{2}{3}\\ \\text{s}$. A roda menor precisa girar mais depressa para acompanhar o mesmo avanço.",
     "As rodas traseiras completam uma volta em $\\dfrac{2}{3}\\ \\text{s}$, **alternativa B**.",
+  ],
+  "80000091": [
+    "Leia o quadriculado como um mapa de setas: cada lado de quadrícula vale $1\\ \\text{N}$. A força $\\vec a$ aponta para cima com $2$ quadrículas, ou seja, $\\vec a=(0,\\,2)\\ \\text{N}$; a força $\\vec b$ avança $3$ quadrículas para a direita e desce $2$, ou seja, $\\vec b=(3,\\,-2)\\ \\text{N}$.",
+    "a) Somar vetores é somar separadamente o que anda na horizontal e o que anda na vertical: $\\vec R=\\vec a+\\vec b=(0+3,\\ 2-2)=(3,\\,0)\\ \\text{N}$. No desenho, $\\vec R$ é uma seta horizontal de $3$ quadrículas para a direita, a partir de $P$ — o empurrão para cima de $\\vec a$ cancela exatamente a descida de $\\vec b$.",
+    "**Resposta (a): $|\\vec R|=3\\ \\text{N}$, na horizontal, para a direita.**",
+    "b) Para a soma total dar zero, $\\vec c$ precisa desfazer o que $\\vec R$ fez: $\\vec c=-\\vec R=(-3,\\,0)\\ \\text{N}$, isto é, uma seta horizontal de $3$ quadrículas para a esquerda, a partir de $P$.",
+    "**Resposta (b): $\\vec c$ horizontal, para a esquerda, com módulo $3\\ \\text{N}$.**",
   ],
   "80000092": [
     "Duas forças com ângulo entre elas não se somam como números comuns: imagine colocar uma seta na ponta da outra e fechar o triângulo — a resultante é o lado que fecha esse desenho, e a lei dos cossenos dá o seu tamanho.",
@@ -444,6 +582,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O coeficiente de $t^2$ é $\\dfrac{a}{2} = 4$, logo a aceleração vale $a = 8\\ \\text{m/s}^2$ (não confunda: o $4$ da equação é metade da aceleração).",
     "Com massa de $4\\ \\text{kg}$, a força resultante é $F_R = m\\,a = 4 \\cdot 8 = 32\\ \\text{N}$: **alternativa E**",
   ],
+  "80000097": [
+    "Pense no freio: uma força contrária ao movimento de $9{,}0\\ \\text{N}$ sobre $3{,}0\\ \\text{kg}$ produz uma desaceleração de $a=\\dfrac{F}{m}=\\dfrac{9{,}0}{3{,}0}=3{,}0\\ \\text{m/s}^2$, ou seja, o corpo perde $3{,}0\\ \\text{m/s}$ de velocidade a cada segundo.",
+    "Ele leva $9{,}0\\ \\text{s}$ perdendo velocidade nesse ritmo até parar, logo a velocidade que ele tinha para perder era $v_0=a\\,t=3{,}0\\times9{,}0=27\\ \\text{m/s}$.",
+    "Escrevendo com sinal, tomando o sentido inicial como positivo: $v=v_0-a\\,t\\Rightarrow 0=v_0-3{,}0\\times9{,}0\\Rightarrow v_0=27\\ \\text{m/s}$.",
+    "**Resposta: $v_0=27\\ \\text{m/s}$.**",
+  ],
   "80000098": [
     "No gráfico força × aceleração, cada reta obedece a $F = m\\,a$: a inclinação da reta é a massa do corpo, como a inclinação de uma rampa denuncia o esforço para subir.",
     "Para uma mesma força, o corpo 1 é o que menos acelera (sua reta é a mais inclinada, mais 'em pé'); o corpo 3 é o que mais acelera. Quem menos acelera sob a mesma força é quem tem maior massa.",
@@ -454,11 +598,55 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Na Lua, a gravidade é bem menor que na Terra (cerca de um sexto), então o peso da caixa diminui, embora a massa continue a mesma.",
     "Carregar a caixa é vencer o peso dela; com peso menor, o esforço do astronauta na Lua é menor que na Terra: **alternativa E**",
   ],
+  "80000100": [
+    "Os dois blocos andam grudados, como um bloco só de $4+1=5\\ \\text{kg}$ empurrado por $10\\ \\text{N}$: a aceleração do conjunto é $a=\\dfrac{F}{m_1+m_2}=\\dfrac{10}{5}=2\\ \\text{m/s}^2$, no sentido de $\\vec F$.",
+    "a) Quem acelera o bloco 2 é só o empurrão do bloco 1, pois não há atrito com o chão. Para dar $2\\ \\text{m/s}^2$ a $1\\ \\text{kg}$, esse empurrão vale $F_{1,2}=m_2 a=1\\times2=2\\ \\text{N}$, na horizontal e no sentido do movimento (o bloco 1 empurra o 2 para a frente).",
+    "**Resposta (a): $\\vec F_{1,2}$ horizontal, no sentido de $\\vec F$, com módulo $2\\ \\text{N}$.**",
+    "b) Pela ação e reação, o bloco 2 empurra o bloco 1 de volta com a mesma intensidade, na mesma direção, mas em sentido contrário: é esse empurrão para trás que 'segura' o bloco 1, fazendo os $10\\ \\text{N}$ renderem só $2\\ \\text{m/s}^2$ nele.",
+    "**Resposta (b): $\\vec F_{2,1}$ horizontal, em sentido contrário ao de $\\vec F$, com módulo $2\\ \\text{N}$.**",
+  ],
+  "80000101": [
+    "Olhe para o engate entre o primeiro e o segundo vagões e pergunte: quem está atrás dele? Os vagões 2 e 3, somando $2\\times10=20$ toneladas $=20\\times10^{3}\\ \\text{kg}$. É essa massa que a tensão nesse engate precisa acelerar.",
+    "Para acelerar $20\\times10^{3}\\ \\text{kg}$ a $2{,}0\\ \\text{m/s}^2$, a força necessária é $T=m\\,a=20\\times10^{3}\\times2{,}0=40\\times10^{3}\\ \\text{N}$.",
+    "Repare que a locomotiva nem entra na conta: o engate só 'enxerga' a massa que ele arrasta atrás de si.",
+    "**Resposta: $T=40\\times10^{3}\\ \\text{N}$, ou seja, $40$ em unidades de $10^{3}\\ \\text{N}$.**",
+  ],
   "80000102": [
     "Do diagrama velocidade × tempo do corpo A, a velocidade cresce de $0$ a $24\\ \\text{m/s}$ em $6\\ \\text{s}$; a inclinação dessa reta é a aceleração do conjunto: $a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{24}{6} = 4\\ \\text{m/s}^2$.",
     "Pense no conjunto inteiro: quem puxa tudo é o peso de A, $P_A = m_A g$, e quem precisa ser acelerado é a massa total $m_A + m_B$ (B desliza sem atrito, só 'pega carona' na tração).",
     "Então $m_A g = (m_A + m_B)\\,a$, ou seja, $10\\,m_A = 4\\,(m_A + m_B)$, o que dá $6\\,m_A = 4\\,m_B$.",
     "Isolando: $m_B = \\dfrac{6}{4}\\,m_A = 1{,}5\\,m_A$ — B é uma vez e meia mais pesado que A: **alternativa A**",
+  ],
+  "80000103": [
+    "a) A caixa tem $500\\ \\text{kg}$, peso $P_c=500\\times10=5\\,000\\ \\text{N}$ para baixo. Para ela subir acelerando a $0{,}5\\ \\text{m/s}^2$, a força para cima da empilhadeira precisa vencer o peso e ainda sobrar o empurrão da aceleração: $F-P_c=m_c a$.",
+    "Então $F=m_c(g+a)=500\\times(10+0{,}5)=500\\times10{,}5=5\\,250\\ \\text{N}$, vertical para cima.",
+    "**Resposta (a): $F=5\\,250\\ \\text{N}$, para cima.**",
+    "b) Agora olhe para a empilhadeira, parada sobre o chão: o chão precisa sustentar o peso dela, $1\\,000\\times10=10\\,000\\ \\text{N}$, mais a reação da caixa sobre ela — se a empilhadeira empurra a caixa para cima com $5\\,250\\ \\text{N}$, a caixa empurra a empilhadeira para baixo com os mesmos $5\\,250\\ \\text{N}$.",
+    "Logo, a força do chão é $N=10\\,000+5\\,250=15\\,250\\ \\text{N}$, vertical para cima. Repare que ela é maior que o peso total parado ($15\\,000\\ \\text{N}$): acelerar a caixa para cima 'pesa' extra no chão.",
+    "**Resposta (b): $N=15\\,250\\ \\text{N}$, para cima.**",
+  ],
+  "80000104": [
+    "Primeiro o desenho mental das cordas: o corpo B pende de uma polia móvel sustentada por dois trechos de fio, então ele é segurado por $2T$, enquanto A é segurado por um único trecho, com tração $T$. E como há dois trechos encurtando/alongando do lado de B, quando B desce um tanto, A sobe o dobro: $a_A=2a_B$.",
+    "a) Escrevendo a segunda lei para cada corpo, com B descendo e A subindo: para A, $T-P_A=m_A a_A$, isto é, $T-45=4{,}5\\times2a_B$; para B, $P_B-2T=m_B a_B$, isto é, $120-2T=12a_B$.",
+    "Da primeira, $T=45+9a_B$. Substituindo na segunda: $120-2(45+9a_B)=12a_B\\Rightarrow 30=30a_B\\Rightarrow a_B=1\\ \\text{m/s}^2$, e portanto $a_A=2\\ \\text{m/s}^2$.",
+    "**Resposta (a): B desce com $a_B=1\\ \\text{m/s}^2$ e A sobe com $a_A=2\\ \\text{m/s}^2$.**",
+    "b) Voltando à equação de A: $T=45+9\\times1=54\\ \\text{N}$. Confira pelo lado de B: o peso de $120\\ \\text{N}$ menos $2T=108\\ \\text{N}$ deixa $12\\ \\text{N}$ de resultante, que acelera $12\\ \\text{kg}$ a $1\\ \\text{m/s}^2$ — fecha.",
+    "**Resposta (b): $T=54\\ \\text{N}$.**",
+  ],
+  "80000105": [
+    "a) A bóia cai em queda livre, ganhando $10\\ \\text{m/s}$ de velocidade a cada segundo. Em $2{,}0\\ \\text{s}$ de queda a partir do repouso: $v=g\\,t=10\\times2{,}0=20\\ \\text{m/s}$, para baixo.",
+    "**Resposta (a): $v=20\\ \\text{m/s}$.**",
+    "b) Ao içar o homem, o cabo precisa vencer o peso dele, $P=120\\times10=1\\,200\\ \\text{N}$, e ainda fornecer a resultante que o acelera para cima a $0{,}5\\ \\text{m/s}^2$: $T-P=m\\,a$.",
+    "Logo $T=m(g+a)=120\\times(10+0{,}5)=120\\times10{,}5=1\\,260\\ \\text{N}$ — um pouco acima do peso, como num elevador que arranca para cima.",
+    "**Resposta (b): $T=1\\,260\\ \\text{N}$.**",
+  ],
+  "80000106": [
+    "Leia o gráfico como a história da descida: a carga parte do repouso, acelera até $3\\ \\text{m/s}$ em $6\\ \\text{s}$, desce com velocidade constante até $12\\ \\text{s}$ e freia até parar em $14\\ \\text{s}$. A aceleração em cada trecho é a inclinação da reta, $\\Delta v/\\Delta t$, tomando o sentido da descida como positivo.",
+    "a) De $0$ a $6\\ \\text{s}$: $a=\\dfrac{3-0}{6-0}=0{,}5\\ \\text{m/s}^2$. De $6$ a $12\\ \\text{s}$: velocidade constante, $a=0$. De $12$ a $14\\ \\text{s}$: $a=\\dfrac{0-3}{14-12}=-1{,}5\\ \\text{m/s}^2$ (o sinal negativo indica aceleração para cima, freando a descida). O gráfico de $a\\times t$ é formado por três patamares horizontais: $+0{,}5$, $0$ e $-1{,}5\\ \\text{m/s}^2$ nesses intervalos.",
+    "**Resposta (a): $a=+0{,}5\\ \\text{m/s}^2$ ($0$ a $6\\ \\text{s}$), $a=0$ ($6$ a $12\\ \\text{s}$) e $a=-1{,}5\\ \\text{m/s}^2$ ($12$ a $14\\ \\text{s}$), com o sentido da descida como positivo.**",
+    "b) A carga pesa $P=m g=10\\times10^{3}\\times10=1{,}0\\times10^{5}\\ \\text{N}$. Em cada trecho, $P-T=m\\,a$: o cabo segura um pouco menos que o peso quando a carga acelera para baixo, exatamente o peso quando ela desce em velocidade constante, e mais que o peso quando ela freia.",
+    "Assim: $T_1=m(g-0{,}5)=10^{4}\\times9{,}5=9{,}5\\times10^{4}\\ \\text{N}$; $T_2=P=1{,}0\\times10^{5}\\ \\text{N}$; $T_3=m(g+1{,}5)=10^{4}\\times11{,}5=1{,}15\\times10^{5}\\ \\text{N}$.",
+    "**Resposta (b): $T_1=9{,}5\\times10^{4}\\ \\text{N}$, $T_2=1{,}0\\times10^{5}\\ \\text{N}$ e $T_3=1{,}15\\times10^{5}\\ \\text{N}$.**",
   ],
   "80000107": [
     "Uma balança não mede diretamente o peso: ela mede a força com que o piso empurra a pessoa, a normal. Em repouso, essa força iguala o peso: $600\\ \\text{N}$, logo a massa de Chiquinho é $m = \\dfrac{600}{10} = 60\\ \\text{kg}$.",
@@ -485,6 +673,28 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Trecho CD: altura $0{,}6\\ \\text{m}$ e projeção $0{,}45\\ \\text{m}$ dão comprimento $0{,}75\\ \\text{m}$ e o mesmo $\\text{sen}\\,\\theta = \\dfrac{0{,}6}{0{,}75} = 0{,}8$; mas agora é subida, contra o movimento: $a = -8{,}0\\ \\text{m/s}^2$, de $x = 2{,}5\\ \\text{m}$ a $x = 3{,}25\\ \\text{m}$. No trecho final DE, horizontal, $a = 0$ de novo.",
     "O gráfico $a \\times x$ é, portanto, feito de degraus: $+8{,}0$, depois zero, depois $-8{,}0$ e zero outra vez, como na figura a: **alternativa A**",
   ],
+  "80000111": [
+    "As duas esferas partem do repouso da mesma altura $h$, mas a da rampa tem um caminho mais longo e uma aceleração menor — é essa combinação que decide os tempos.",
+    "Esfera (1), em queda livre: $h=\\dfrac{1}{2}g t_1^2$, logo $t_1=\\sqrt{\\dfrac{2h}{g}}$.",
+    "Esfera (2): a rampa de $30^\\circ$ que desce $h$ tem comprimento $L=\\dfrac{h}{\\text{sen}\\,30^\\circ}=\\dfrac{h}{0{,}5}=2h$, e ao longo dela só a componente do peso acelera: $a=g\\,\\text{sen}\\,30^\\circ=\\dfrac{g}{2}$. Então $L=\\dfrac{1}{2}a t_2^2\\Rightarrow 2h=\\dfrac{1}{2}\\cdot\\dfrac{g}{2}t_2^2\\Rightarrow t_2=\\sqrt{\\dfrac{8h}{g}}=2\\sqrt{\\dfrac{2h}{g}}=2t_1$.",
+    "Ou seja, a esfera da rampa leva o dobro do tempo: caminho duas vezes maior com metade da aceleração cobra esse preço.",
+    "**Resposta: $\\dfrac{t_1}{t_2}=\\dfrac{1}{2}$.**",
+  ],
+  "80000112": [
+    "a) Sobre a parte móvel atuam quatro forças: o peso $\\vec P$, vertical para baixo (que decompomos em $P\\,\\text{sen}\\,60^\\circ$ ao longo do plano, para baixo, e $P\\cos60^\\circ$ perpendicular ao plano); a normal $\\vec N$, perpendicular ao plano, para fora; a força $\\vec F$ da pessoa, ao longo do plano, para cima; e o atrito dinâmico $\\vec f_{at}$, ao longo do plano, para baixo, porque ele se opõe ao deslizamento para cima.",
+    "**Resposta (a): peso (vertical, para baixo), normal (perpendicular ao plano), força da pessoa (paralela ao plano, para cima) e atrito dinâmico (paralela ao plano, para baixo).**",
+    "b) A velocidade é constante, então a resultante é zero: a força da pessoa só precisa empatar com o que puxa a parte móvel para baixo ao longo do plano — a componente do peso mais o atrito.",
+    "Componente do peso: $P\\,\\text{sen}\\,60^\\circ=100\\times10\\times0{,}86=860\\ \\text{N}$. Atrito: $f_{at}=\\mu N=\\mu P\\cos60^\\circ=0{,}10\\times100\\times10\\times0{,}50=50\\ \\text{N}$.",
+    "Somando: $F=860+50=910\\ \\text{N}$, paralela ao plano e para cima. Quase tudo é 'levantar' o peso ao longo da rampa íngreme; o atrito é só um acréscimo pequeno.",
+    "**Resposta (b): $F=910\\ \\text{N}$.**",
+  ],
+  "80000113": [
+    "a) Corpo I, sobre o plano inclinado de $30^\\circ$: o peso $\\vec P_I$, vertical para baixo (decomposto em $P_I\\,\\text{sen}\\,30^\\circ$ ao longo do plano, para baixo, e $P_I\\cos30^\\circ$ perpendicular ao plano); a normal $\\vec N$, perpendicular ao plano; e a tração $\\vec T$ da corda, ao longo do plano, para cima. Corpo II, pendurado: o peso $\\vec P_{II}$, para baixo, e a tração $\\vec T$, para cima — a mesma tração nos dois, pois a corda e a roldana são ideais.",
+    "**Resposta (a): em I, peso, normal e tração ao longo do plano para cima; em II, peso para baixo e tração para cima.**",
+    "b) Olhe só para o corpo II descendo com $a=4\\ \\text{m/s}^2$: o peso dele, $P_{II}=3\\times10=30\\ \\text{N}$ (com $g=10\\ \\text{m/s}^2$), vence a tração e o que sobra acelera os $3\\ \\text{kg}$: $P_{II}-T=m_{II}a\\Rightarrow 30-T=3\\times4=12$.",
+    "Logo $T=18\\ \\text{N}$. Confira pelo corpo I, que sobe o plano com a mesma aceleração: $T-P_I\\,\\text{sen}\\,30^\\circ=m_I a\\Rightarrow 18-20\\times0{,}5=8=2\\times4$ — fecha dos dois lados.",
+    "**Resposta (b): $T=18\\ \\text{N}$.**",
+  ],
   "80000114": [
     "Imagine a 'cabo de guerra': de um lado, o peso de C, $P_C = 10 \\cdot 10 = 100\\ \\text{N}$, puxando o conjunto para cima do plano; do outro, as componentes dos pesos de A e B ao longo do plano, $(60 + 40) \\cdot \\text{sen}\\,\\alpha = 100 \\cdot 0{,}6 = 60\\ \\text{N}$, puxando para baixo.",
     "A resultante de $100 - 60 = 40\\ \\text{N}$ acelera a massa total de $6{,}0 + 4{,}0 + 10 = 20\\ \\text{kg}$: $a = \\dfrac{40}{20} = 2\\ \\text{m/s}^2$, com A e B subindo o plano e C descendo.",
@@ -498,11 +708,31 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Afirmação III: falsa — atrito estático nunca é a causa do movimento; ele apenas reage a uma tendência de deslizar. Sem outra força ao longo de X, não há tendência e o corpo permanece em repouso.",
     "Afirmação IV: verdadeira — é exatamente na iminência de movimento, com força externa aplicada ao longo de X, que o atrito estático atinge seu valor máximo de $60\\ \\text{N}$. Corretas: I e IV: **alternativa C**",
   ],
+  "80000116": [
+    "No plano liso não há força horizontal, então o corpo mantém a velocidade que tinha: percorrer $100\\ \\text{m}$ em $10\\ \\text{s}$ significa $v=\\dfrac{100}{10}=10\\ \\text{m/s}$. É com essa velocidade que ele entra no plano áspero.",
+    "No plano áspero, só o atrito freia o corpo, parando-o em $20\\ \\text{m}$. Pela relação $v^2=v_0^2+2a\\Delta s$: $0=10^2-2|a|\\times20\\Rightarrow |a|=\\dfrac{100}{40}=2{,}5\\ \\text{m/s}^2$.",
+    "A força que produz essa desaceleração em $5{,}0\\ \\text{kg}$ é $f_{at}=m|a|=5{,}0\\times2{,}5=12{,}5\\ \\text{N}$, contrária ao movimento.",
+    "**Resposta: $f_{at}=12{,}5\\ \\text{N}$.**",
+  ],
+  "80000117": [
+    "Leia o gráfico da freada: o caminhão anda a $10\\ \\text{m/s}$ até $1{,}0\\ \\text{s}$ e depois a velocidade cai em linha reta até zero em $3{,}5\\ \\text{s}$. A desaceleração na freada é a inclinação dessa reta: $|a|=\\dfrac{10-0}{3{,}5-1{,}0}=\\dfrac{10}{2{,}5}=4\\ \\text{m/s}^2$.",
+    "Para a caixa acompanhar o caminhão sem deslizar, quem precisa freá-la junto é o atrito estático com o piso da carroceria. O máximo que ele consegue é $f_{at}^{\\text{máx}}=\\mu_e N=\\mu_e m g=0{,}30\\times100\\times10=300\\ \\text{N}$, o que daria à caixa uma desaceleração máxima de $\\dfrac{300}{100}=3\\ \\text{m/s}^2$.",
+    "Mas acompanhar a freada exigiria $4\\ \\text{m/s}^2$, ou seja, $400\\ \\text{N}$ de atrito — mais do que os $300\\ \\text{N}$ disponíveis. O atrito não dá conta de segurar a caixa, e ela desliza para a frente em relação à carroceria.",
+    "**Resposta: a caixa desliza sobre o piso da carroceria durante a freada.**",
+  ],
   "80000118": [
     "Pelo enunciado, A é o bloco apoiado sobre a mesa (massa $3{,}0\\ \\text{kg}$, com atrito) e B é o bloco suspenso (massa $2{,}0\\ \\text{kg}$), cujo peso puxa o sistema. Atenção: na figura os rótulos A e B aparecem trocados em relação ao texto; vale o enunciado.",
     "Quem move o conjunto é o peso de B, $P_B = 2{,}0 \\cdot 10 = 20\\ \\text{N}$; quem freia é o atrito sobre A, $f_{at} = \\mu N_A = 0{,}5 \\cdot 3{,}0 \\cdot 10 = 15\\ \\text{N}$.",
     "A resultante de $20 - 15 = 5\\ \\text{N}$ acelera a massa total de $5{,}0\\ \\text{kg}$: $a = \\dfrac{5}{5{,}0} = 1\\ \\text{m/s}^2$.",
     "Partindo do repouso, em $2{,}0\\ \\text{s}$ o deslocamento é $\\Delta s = \\dfrac{1}{2} a t^2 = \\dfrac{1}{2} \\cdot 1 \\cdot (2{,}0)^2 = 2{,}0\\ \\text{m}$: **alternativa C**",
+  ],
+  "80000119": [
+    "Desenhe as forças com calma: B desce e puxa A para a direita pelo fio; A desliza sobre o carrinho, então o atrito sobre A aponta para a esquerda, com $f_{at}=0{,}2\\,m g$. Pela ação e reação, A empurra o carrinho para a direita com esse mesmo atrito — é só ele que acelera o carrinho, pois o chão não oferece resistência.",
+    "a) Para o carrinho, de massa $4m$: $f_{at}=4m\\,a_{\\text{carrinho}}\\Rightarrow 0{,}2\\,m\\times10=4m\\,a_{\\text{carrinho}}\\Rightarrow a_{\\text{carrinho}}=\\dfrac{2}{4}=0{,}5\\ \\text{m/s}^2$, para a direita.",
+    "**Resposta (a): $a_{\\text{carrinho}}=0{,}5\\ \\text{m/s}^2$.**",
+    "b) Para A e B, o fio impõe a mesma aceleração $a$ (A para a direita, B para baixo). Em A: $T-f_{at}=m a$. Em B: $m g-T=m a$. Somando as duas, a tração some: $m g-f_{at}=2m a$.",
+    "Com $f_{at}=0{,}2\\,m g$: $0{,}8\\,m g=2m a\\Rightarrow a=0{,}4\\,g=0{,}4\\times10=4\\ \\text{m/s}^2$. Repare que A acelera bem mais que o carrinho ($4$ contra $0{,}5\\ \\text{m/s}^2$), confirmando que ele realmente desliza sobre o carrinho.",
+    "**Resposta (b): $a=4\\ \\text{m/s}^2$ para o sistema A–B.**",
   ],
   "80000120": [
     "Analise bloco por bloco, lembrando que o atrito estático se ajusta ao necessário até um teto dado por $\\mu N$, com $\\mu = 0{,}5$. Comece pelo bloco A, no topo: a única força horizontal que pode atuar nele é o atrito vindo de B; como A está em equilíbrio, esse atrito tem de ser nulo — se fosse diferente de zero, A aceleraria sozinho.",
@@ -532,11 +762,23 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Isolando a velocidade limite, $v=\\sqrt{\\dfrac{mg}{k}}$: ela cresce só com a raiz quadrada da massa, porque a resistência depende de $v^2$.",
     "Como $m_A=2m_B$ e $k$ é o mesmo (mesmo raio), $\\dfrac{V_A}{V_B}=\\sqrt{\\dfrac{m_A}{m_B}}=\\sqrt{2}$, **alternativa C**.",
   ],
+  "80000125": [
+    "Pense no que a roda faz com o chão: ao girar para empurrar o carro para a frente, o pneu 'agarra' o solo e o empurra para trás — é o atrito estático entre pneu e pista. Com areia solta, dá para ver esse empurrão: os grãos são jogados para trás.",
+    "Pela terceira lei de Newton, se a roda exerce sobre o solo uma força para trás, o solo exerce sobre a roda uma força de mesmo módulo e sentido contrário, isto é, para a frente. É essa reação do solo — o atrito apontando para a frente — que acelera o automóvel.",
+    "Não há contradição: a força que a roda faz no chão e a que o chão faz na roda atuam em corpos diferentes. Quem move o carro é a força externa sobre ele, a do solo para a frente; sem atrito (gelo, areia solta demais), a roda gira em falso e o carro não sai do lugar.",
+    "**Resposta: o automóvel avança porque o solo reage ao empurrão das rodas para trás exercendo sobre elas uma força de atrito para a frente.**",
+  ],
   "80000126": [
     "As gotas caem em intervalos de tempo iguais, então o espaçamento entre elas no chão é um retrato da velocidade: espaçamento igual, velocidade igual; espaçamento diminuindo, velocidade diminuindo.",
     "No plano inclinado o espaçamento é constante, logo o carro desce com velocidade constante. Mas, sem frear, a componente do peso ao longo da rampa o aceleraria: ele já vinha freando na descida, equilibrando essa componente.",
     "No plano horizontal o espaçamento diminui gradualmente, ou seja, ele continua perdendo velocidade, ainda freando até o choque.",
     "Portanto o carro vinha freando desde o trecho no plano inclinado, **alternativa C**.",
+  ],
+  "80000127": [
+    "Numa rampa, quem tenta fazer a pessoa escorregar é a componente do peso ao longo do plano, $P\\,\\text{sen}\\,\\theta$, e quem segura é o atrito estático máximo, $\\mu_e N=\\mu_e P\\cos\\theta$. Para não escorregar, é preciso $\\mu_e P\\cos\\theta\\geq P\\,\\text{sen}\\,\\theta$, ou seja, $\\mu_e\\geq\\text{tg}\\,\\theta$: o coeficiente precisa pelo menos empatar com a inclinação da rampa.",
+    "Da figura, a rampa sobe $4{,}0\\ \\text{m}$ em $12{,}0\\ \\text{m}$ de base, logo $\\text{tg}\\,\\theta=\\dfrac{4{,}0}{12{,}0}=\\dfrac{1}{3}\\approx0{,}33$.",
+    "Comparando com a tabela: os pisos 1 ($\\mu=0{,}2$) e 2 ($\\mu=0{,}3$) ficam abaixo de $0{,}33$ e a pessoa escorregaria; o piso 3 ($\\mu=0{,}4$) já segura, e os pisos 4 e 5 seguram com folga, mas custam mais, pois o custo cresce com o coeficiente.",
+    "**Resposta: o piso 3 ($\\mu_e=0{,}4$), o mais barato entre os que não deixam escorregar.**",
   ],
   "80000128": [
     "Subindo com velocidade constante, a resultante ao longo do plano é nula: $F$ equilibra a componente do peso rampa abaixo mais o atrito, que aponta para baixo porque se opõe à subida.",
@@ -573,6 +815,21 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O esquema esperado, portanto, traz $\\vec{v}$ tangente e $\\vec{a}$ e $\\vec{R}$ radiais, para dentro. Observação de curadoria: na figura impressa, as letras a e b aparecem idênticas, com a aceleração desenhada tangente, o que não corresponde a esse esquema; o gabarito aponta a letra b como a pretendida.",
     "Pelo esquema pretendido pela questão, **alternativa B**.",
   ],
+  "80000134": [
+    "a) Enquanto o fio existe, ele puxa a pedra para o centro e a obriga a fazer a curva; a velocidade da pedra, em cada instante, é tangente à circunferência. No instante em que o fio rompe, some a força para o centro — e a pedra simplesmente continua na direção em que já estava indo: pela reta tangente à circunferência no ponto do rompimento. Na figura C, a pedra está no ponto mais à direita e o fio está horizontal, logo a trajetória após o rompimento é a reta vertical tangente à circunferência nesse ponto, no sentido do movimento naquele instante.",
+    "**Resposta (a): trajetória retilínea, tangente à circunferência no ponto em que o fio se rompe (reta vertical tangente no ponto mais à direita da figura C).**",
+    "b) Sobre a superfície horizontal sem atrito, peso e normal se cancelam e não sobra nenhuma força horizontal sobre a pedra. Sem força resultante, pela primeira lei de Newton, a velocidade não muda nem em módulo nem em direção.",
+    "**Resposta (b): movimento retilíneo uniforme (MRU), pois, sem força resultante, a pedra mantém a velocidade tangencial que tinha ao romper o fio.**",
+  ],
+  "80000135": [
+    "Primeiro localize o prego: ele está no centro de uma pá de $0{,}50\\ \\text{m}$ encaixada num rotor de raio $0{,}10\\ \\text{m}$, logo gira a $r=0{,}10+0{,}25=0{,}35\\ \\text{m}$ do eixo. A rotação de $60$ rotações por minuto é $1$ volta por segundo, ou seja, $\\omega=2\\pi\\times1\\approx6\\ \\text{rad/s}$ (com $\\pi\\approx3$).",
+    "a) Para o prego descrever o círculo, a pá precisa puxá-lo para o centro com a força centrípeta $F=m_p\\omega^2 r=0{,}020\\times6^2\\times0{,}35=0{,}020\\times36\\times0{,}35\\approx0{,}25\\ \\text{N}$. Pela ação e reação, o prego exerce sobre a pá (e, através dela, sobre o rotor) uma força radial para fora, de mesma intensidade — é esse empurrão girante que desequilibra o ventilador.",
+    "**Resposta (a): $F\\approx0{,}25\\ \\text{N}$, radial e para fora.**",
+    "b) As três pás iguais já se equilibram entre si; falta equilibrar o empurrão do prego. Um contrapeso $M_0$ na borda do rotor, a $R=0{,}10\\ \\text{m}$ do eixo, produz um empurrão para fora de $M_0\\omega^2 R$. Igualando os dois: $M_0\\omega^2 R=m_p\\omega^2 r\\Rightarrow M_0=m_p\\dfrac{r}{R}=0{,}020\\times\\dfrac{0{,}35}{0{,}10}=0{,}070\\ \\text{kg}$.",
+    "**Resposta (b): $M_0=0{,}070\\ \\text{kg}$.**",
+    "c) Para os dois empurrões se cancelarem, eles precisam apontar em sentidos opostos: $D_0$ fica sobre a borda do rotor, diametralmente oposto ao prego, isto é, alinhado com o eixo e com a pá do prego, do lado contrário a ela.",
+    "**Resposta (c): $D_0$ na borda do rotor, no prolongamento da pá que contém o prego, do lado oposto ao prego.**",
+  ],
   "80000136": [
     "Numa curva, quem faz o papel de força centrípeta precisa valer $F_{cp}=\\dfrac{mv^2}{R}$. A condição pedida é que isso seja numericamente igual ao peso, $mg$.",
     "Igualando, $\\dfrac{mv^2}{R}=mg$: a massa cancela e sobra $v=\\sqrt{Rg}$.",
@@ -589,6 +846,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Com $30$ voltas por segundo, a frequência é $f=30\\ \\text{Hz}$ e $\\omega=2\\pi f=60\\pi\\ \\text{rad/s}$. A deformação é $x=2{,}0\\ \\text{cm}=0{,}020\\ \\text{m}$.",
     "Então $k=\\dfrac{m\\omega^2 R}{x}=\\dfrac{1{,}0\\cdot (60\\pi)^2\\cdot 1{,}0}{0{,}020}=\\dfrac{3600\\pi^2}{0{,}020}=1{,}8\\pi^2\\times 10^{5}\\ \\text{N/m}$, **alternativa E**.",
   ],
+  "80000139": [
+    "A balança mede a força normal que ela exerce sobre o passageiro. No ponto mais alto, peso e normal apontam em sentidos opostos e a resultante, para o centro da roda (para baixo), é $P-N_{\\text{alto}}=\\dfrac{m v^2}{R}$. No ponto mais baixo, a resultante aponta para o centro (para cima): $N_{\\text{baixo}}-P=\\dfrac{m v^2}{R}$.",
+    "Como a velocidade angular é constante, o termo centrípeto é o mesmo nos dois pontos. Somando as duas equações, ele se cancela com o sinal trocado e sobra só o peso: $N_{\\text{baixo}}+N_{\\text{alto}}=2P$.",
+    "Substituindo as leituras da balança: $954+234=2\\times60\\times g\\Rightarrow 1\\,188=120\\,g\\Rightarrow g=9{,}9\\ \\text{m/s}^2$. Confira: o peso é $60\\times9{,}9=594\\ \\text{N}$ e a resultante centrípeta vale $954-594=360\\ \\text{N}$ embaixo e $594-234=360\\ \\text{N}$ em cima — o mesmo valor, como devia ser.",
+    "**Resposta: $g=9{,}9\\ \\text{m/s}^2$.**",
+  ],
   "80000140": [
     "No ponto $A$, o fundo do vale, o centro de curvatura da pista fica acima do carrinho: a resultante centrípeta aponta para cima, não para baixo. A afirmação I é falsa.",
     "Sem atrito, o carrinho chega a $A$ mais rápido que a $B$, porque $A$ está mais baixo e ele trocou altura por velocidade. Com raios de curvatura iguais, $F_{cp}=\\dfrac{mv^2}{R}$ é maior onde a velocidade é maior: em $A$. A afirmação II é verdadeira.",
@@ -601,6 +864,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Na figura 02, no ponto mais baixo do pêndulo, a esfera descreve um arco e precisa de resultante centrípeta para cima: $T_2-P_2=\\dfrac{mv^2}{L}$, ou seja, $T_2$ é maior que o peso.",
     "Portanto $T_1<T_2$ e $P_1=P_2$, **alternativa E**.",
   ],
+  "80000142": [
+    "Imagine o mesmo pêndulo, com o mesmo comprimento $L$, balançando em dois lugares: só muda a gravidade que puxa o peso de volta. Gravidade maior puxa com mais força, então o vai e vem fica mais rápido e o período diminui.",
+    "No planeta hipotético, $g_{\\text{planeta}}=4g_{\\text{Terra}}$. Escrevendo o período nos dois lugares: $T_{\\text{Terra}}=2\\pi\\sqrt{\\dfrac{L}{g_{\\text{Terra}}}}$ e $T_{\\text{planeta}}=2\\pi\\sqrt{\\dfrac{L}{4g_{\\text{Terra}}}}$.",
+    "Na razão, $2\\pi$ e $L$ se cancelam, como cortar os fatores iguais de uma fração: $\\dfrac{T_{\\text{Terra}}}{T_{\\text{planeta}}}=\\sqrt{\\dfrac{4g_{\\text{Terra}}}{g_{\\text{Terra}}}}=\\sqrt{4}=2$. Repare que a raiz 'amortece' o efeito: gravidade $4$ vezes maior encurta o período só pela metade.",
+    "**Resposta: $\\dfrac{T_{\\text{Terra}}}{T_{\\text{planeta}}}=2$, ou seja, na Terra o período é o dobro do período no planeta.**",
+  ],
   "80000143": [
     "O período de um pêndulo simples, $T=2\\pi\\sqrt{\\dfrac{L}{g}}$, depende do comprimento do fio e da gravidade, mas não da massa pendurada.",
     "Os pêndulos $A$ e $C$ têm fio de $10\\ \\text{cm}$; $B$ e $D$, de $15\\ \\text{cm}$. Fio mais longo significa período maior, oscilação mais lenta.",
@@ -611,6 +880,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Num dia quente, o fio de cobre do pêndulo dilata e fica um pouco mais comprido que no dia frio em que o relógio foi regulado.",
     "Como o período é $T=2\\pi\\sqrt{\\dfrac{L}{g}}$, fio mais longo significa período maior: cada oscilação demora mais, e a frequência diminui.",
     "Oscilando mais devagar, o relógio marca menos tempo que o real, ou seja, atrasa, **alternativa C**.",
+  ],
+  "80000145": [
+    "A fórmula $T=k\\sqrt{\\dfrac{L}{g}}$ é a régua para julgar cada item: o período cresce com a raiz do comprimento e diminui com a raiz da gravidade. Item 01: comparando com $T=2\\pi\\sqrt{\\dfrac{L}{g}}$, temos $k=2\\pi$, um número puro, sem unidade — verdadeira.",
+    "Item 02: se $g$ aumenta, o denominador dentro da raiz aumenta e $T$ diminui, não aumenta — falsa. Item 04: com $L$ reduzido à metade, $T'=k\\sqrt{\\dfrac{L/2}{g}}=\\dfrac{1}{\\sqrt{2}}\\,k\\sqrt{\\dfrac{L}{g}}=\\dfrac{T}{\\sqrt{2}}$ — verdadeira.",
+    "Item 08: para oscilações pequenas, o período não depende da amplitude, só de $L$ e de $g$ — verdadeira. Item 16: frequência é o inverso do período, $f=\\dfrac{1}{T}=\\dfrac{1}{5}=0{,}2\\ \\text{Hz}$, e não $5\\ \\text{Hz}$ — falsa.",
+    "Item 32: pense no balanço passando pelo ponto mais baixo duas vezes em cada ciclo completo, uma na ida e outra na volta. Se entre duas passagens consecutivas vão $2\\ \\text{s}$, isso é meio período: $\\dfrac{T}{2}=2\\ \\text{s}$, logo $T=4\\ \\text{s}$ — verdadeira.",
+    "Somando os itens verdadeiros: $01+04+08+32=45$. **Resposta: soma $45$ (verdadeiras: 01, 04, 08 e 32).**",
   ],
   "80000146": [
     "Trabalho é força vezes deslocamento na direção dela: só realiza trabalho a força que tem componente ao longo do deslocamento horizontal $d$.",
@@ -655,6 +931,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O trabalho é força vezes caminho: $W=F\\times 10=300\\times 10=3{,}0\\times 10^3\\ \\text{J}$, o mesmo que $mgh=50\\times 10\\times 6{,}0$.",
     "Logo, $3{,}0\\times 10^2\\ \\text{N}$ e $3{,}0\\times 10^3\\ \\text{J}$: **alternativa E**.",
   ],
+  "80000154": [
+    "Leia o gráfico como uma foto da mola: sem carga ela tem $20\\ \\text{cm}$ (é onde a reta cruza o eixo, com força zero) e, esticada até $40\\ \\text{cm}$, ela puxa o balde para cima com $100\\ \\text{N}$. No equilíbrio, essa puxada segura exatamente o peso do balde com a água.",
+    "Item a) Igualando força da mola e peso total: $100=(0{,}50+m_{\\text{água}})\\times 10$, ou seja, a massa total é $10\\ \\text{kg}$. Descontando o balde vazio: $m_{\\text{água}}=10-0{,}50=9{,}5\\ \\text{kg}$. **Resposta a: $9{,}5\\ \\text{kg}$ de água.**",
+    "Item b) A deformação final é $x=40-20=20\\ \\text{cm}=0{,}20\\ \\text{m}$. Da reta do gráfico, a constante da mola é $k=\\dfrac{F}{x}=\\dfrac{100}{0{,}20}=500\\ \\text{N/m}$: cada metro de esticamento 'custaria' $500\\ \\text{N}$ de força.",
+    "O trabalho da força elástica é a área do triângulo sob a reta (base $0{,}20\\ \\text{m}$, altura $100\\ \\text{N}$), com sinal negativo, porque a mola puxa para cima enquanto o balde desce: $\\tau_{\\text{el}}=-\\dfrac{0{,}20\\times 100}{2}=-10\\ \\text{J}$. É a energia que ficou guardada na mola esticada. **Resposta b: $-10\\ \\text{J}$ (módulo de $10\\ \\text{J}$).**",
+  ],
   "80000155": [
     "O dano por benefício é área alagada dividida pela potência: quanto maior essa razão, mais área se inundou para cada megawatt gerado.",
     "Calculando: Tucuruí $\\dfrac{2430}{4240}\\approx 0{,}57$, Sobradinho $\\dfrac{4214}{1050}\\approx 4{,}0$, Itaipu $\\dfrac{1350}{12600}\\approx 0{,}11$, Ilha Solteira $\\dfrac{1077}{3230}\\approx 0{,}33$ e Furnas $\\dfrac{1450}{1312}\\approx 1{,}1$, em $\\text{km}^2/\\text{MW}$.",
@@ -667,6 +949,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O maior valor é o do teste I, mesmo ele não tendo nem a maior massa nem a maior altura: ele faz o serviço rápido demais.",
     "Logo, maior potência no teste I: **alternativa C**.",
   ],
+  "80000157": [
+    "Item 1: para comparar com $\\text{km/h}$, multiplique por $3{,}6$: $5{,}58\\times 3{,}6\\approx 20{,}1\\ \\text{km/h}$, acima de $20{,}00\\ \\text{km/h}$ — certa (C).",
+    "Item 2: o corpo é como um motor que queima combustível: a energia química dos alimentos vira movimento (energia mecânica) e, como em qualquer motor real, uma parte escapa em forma de calor — certa (C).",
+    "Item 3: o suor funciona como o radiador do carro: ao evaporar, a água carrega calor para fora e impede que a temperatura do corpo suba demais durante o esforço — certa (C).",
+    "Item 4: potência é energia por tempo, então energia é potência vezes tempo. O tempo de prova é $2\\text{h}06\\text{min}05\\text{s}=7\\,565\\ \\text{s}$, logo $E=800\\times 7\\,565=6\\,052\\,000\\ \\text{J}=6\\,052\\ \\text{kJ}$, acima de $6\\,000\\ \\text{kJ}$ — certa (C).",
+    "**Resposta: 1-C, 2-C, 3-C e 4-C (todas certas).**",
+  ],
   "80000158": [
     "O gráfico mostra o carro saindo do repouso e chegando a $30\\ \\text{m/s}$ em $10\\ \\text{s}$. A potência média é a energia cinética ganha dividida pelo tempo.",
     "A energia final é $E_c=\\dfrac{1}{2}mv^2=\\dfrac{1}{2}\\times 1000\\times 30^2=450\\,000\\ \\text{J}$.",
@@ -678,6 +967,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O trabalho da bomba é o ganho de energia potencial: $W=mgh=6000\\times 10\\times 4=240\\,000\\ \\text{J}=240\\ \\text{kJ}$.",
     "Isso em $10\\ \\text{min}=600\\ \\text{s}$ dá $P=\\dfrac{240\\,000}{600}=400\\ \\text{W}=0{,}4\\ \\text{kW}$.",
     "Logo, $0{,}4\\ \\text{kW}$ e $240\\ \\text{kJ}$: **alternativa D**.",
+  ],
+  "80000160": [
+    "Num gráfico de força por posição, o trabalho é a área sob a curva: é como somar pedacinhos de 'força vezes distância' ao longo do caminho. A massa do automóvel é só um distrator aqui.",
+    "Divida a figura em pedaços conhecidos: de $0$ a $5\\ \\text{m}$, um trapézio de bases $2$ e $4\\ \\text{N}$: $\\dfrac{(2+4)\\times 5}{2}=15\\ \\text{J}$; de $5$ a $10\\ \\text{m}$, um retângulo $4\\times 5=20\\ \\text{J}$; de $10$ a $15\\ \\text{m}$, outro trapézio igual ao primeiro, $15\\ \\text{J}$; e de $15$ a $20\\ \\text{m}$, um retângulo $2\\times 5=10\\ \\text{J}$.",
+    "Somando as áreas: $\\tau=15+20+15+10=60\\ \\text{J}$ de trabalho nos $20\\ \\text{m}$.",
+    "Potência média é esse trabalho espalhado pelo tempo de $1\\ \\text{min}=60\\ \\text{s}$: $P_m=\\dfrac{\\tau}{\\Delta t}=\\dfrac{60}{60}=1\\ \\text{W}$. **Resposta: $1\\ \\text{W}$.**",
   ],
   "80000161": [
     "No gráfico, a altura sobe em linha reta e chega a $6{,}0\\ \\text{m}$ em $20\\ \\text{s}$: a empilhadeira levanta o pacote em ritmo constante, e a potência é o trabalho total dividido por esse tempo.",
@@ -696,6 +991,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O rendimento é a fração aproveitada: $\\eta=\\dfrac{600}{800}=0{,}75=75\\%$.",
     "Portanto, $75\\%$: **alternativa A**.",
   ],
+  "80000164": [
+    "Desenhe a escada como a hipotenusa de um triângulo: o que importa para o trabalho contra a gravidade é só a altura subida, não o caminho inclinado. Com comprimento $15\\ \\text{m}$ e inclinação de $30^\\circ$, a altura é $h=15\\times \\text{sen}\\,30^\\circ=15\\times 0{,}5=7{,}5\\ \\text{m}$.",
+    "Item a) Como o passageiro sobe com velocidade constante, sua energia cinética não muda: tudo o que o motor entrega vira energia potencial gravitacional. $\\tau_{\\text{motor}}=mgh=80\\times 10\\times 7{,}5=6\\,000\\ \\text{J}$ (o trabalho do peso é o oposto, $-6\\,000\\ \\text{J}$). **Resposta a: $6\\,000\\ \\text{J}$.**",
+    "Item b) Potência é trabalho por tempo: espalhando os $6\\,000\\ \\text{J}$ pelos $30\\ \\text{s}$ de transporte, $P=\\dfrac{6\\,000}{30}=200\\ \\text{W}$ de potência útil. **Resposta b: $200\\ \\text{W}$.**",
+    "Item c) O rendimento compara o que foi aproveitado com o total que o motor consome: $\\eta=\\dfrac{P_{\\text{útil}}}{P_{\\text{total}}}=\\dfrac{200}{400}=0{,}50$. **Resposta c: $50\\%$.**",
+  ],
   "80000165": [
     "No esquema, entram $71\\ \\text{kW}$ no motor de combustão (dos $72\\ \\text{kW}$ do tanque, $1\\ \\text{kW}$ já se perdeu por evaporação) e $58{,}8\\ \\text{kW}$ saem como energia térmica dos gases e dos hidrocarbonetos não queimados.",
     "A fração perdida no motor é $\\dfrac{58{,}8}{71}\\approx 0{,}83$, ou seja, cerca de $83\\%$ do que entrou nele.",
@@ -706,6 +1007,24 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Essa área é um trapézio: o patamar de $2\\ \\text{L/min}$ dura de $3$ a $12$ minutos, com subidas e descidas de $1$ minuto nas pontas. O excesso vale $9\\times 1+\\dfrac{1}{2}+\\dfrac{1}{2}=10\\ \\text{L}$ de oxigênio a mais.",
     "Cada litro corresponde a $20\\ \\text{kJ}$ (pois $1\\ \\text{L/min}$ fornece $20\\ \\text{kJ/min}$), logo o gasto extra é $10\\times 20=200\\ \\text{kJ}$.",
     "Portanto, aproximadamente $200\\ \\text{kJ}$: **alternativa C**.",
+  ],
+  "80000167": [
+    "Item a) A cor que enxergamos numa folha é justamente a luz que ela devolve aos nossos olhos, em vez de absorver. Se a folha parece verde sob a luz do Sol, é porque ela reflete/difunde o verde e absorve preferencialmente as outras cores.",
+    "Pela tabela, o verde corresponde às frequências de $5{,}2\\times 10^{14}\\ \\text{Hz}$ a $6{,}1\\times 10^{14}\\ \\text{Hz}$: é nessa faixa que a absorção para a fotossíntese é menor. **Resposta a: a faixa do verde, de $5{,}2\\times 10^{14}$ a $6{,}1\\times 10^{14}\\ \\text{Hz}$.**",
+    "Item b) Primeiro converta a área da folha: $50\\ \\text{cm}^2=50\\times 10^{-4}\\ \\text{m}^2=5{,}0\\times 10^{-3}\\ \\text{m}^2$. A potência solar que chega nela é $1\\,000\\times 5{,}0\\times 10^{-3}=5\\ \\text{W}$, como uma lâmpadinha de $5\\ \\text{W}$ acesa sobre a folha.",
+    "Só $20\\%$ disso é aproveitado: $P=0{,}20\\times 5=1\\ \\text{W}$. Em $10\\ \\text{min}=600\\ \\text{s}$, a energia absorvida é $E=P\\,\\Delta t=1\\times 600=600\\ \\text{J}$. **Resposta b: $600\\ \\text{J}$.**",
+  ],
+  "80000168": [
+    "Item a) Num gráfico velocidade por tempo, a aceleração é a inclinação da curva. Logo após parar de pedalar, trace a reta tangente à curva em $t_0$: ela cai de $5\\ \\text{m/s}$ para cerca de $4{,}5\\ \\text{m/s}$ em $2\\ \\text{s}$, ou seja, $A=\\dfrac{\\Delta V}{\\Delta t}=\\dfrac{4{,}5-5}{2}=-0{,}25\\ \\text{m/s}^2$. O sinal negativo indica freada. **Resposta a: $A=-0{,}25\\ \\text{m/s}^2$.**",
+    "Item b) Sem pedalar, a única força horizontal é a resistência (atrito dos pneus e ar), e é ela que produz essa desaceleração. Pela segunda lei de Newton: $F_R=M|A|=90\\times 0{,}25=22{,}5\\ \\text{N}$, em sentido contrário ao movimento. **Resposta b: $F_R=22{,}5\\ \\text{N}$.**",
+    "Item c) Pedalando a $V_0$ constante, o ciclista precisa vencer exatamente essa resistência de $22{,}5\\ \\text{N}$. Em meia hora ($1\\,800\\ \\text{s}$) ele percorre $\\Delta s=5{,}0\\times 1\\,800=9\\,000\\ \\text{m}$, e o trabalho mecânico é $\\tau=22{,}5\\times 9\\,000=202\\,500\\ \\text{J}=202{,}5\\ \\text{kJ}$.",
+    "Mas o corpo é um motor de baixo rendimento: só $22{,}5\\%$ da energia metabolizada vira trabalho de pedalar. Então a energia 'queimada' é $E=\\dfrac{202{,}5}{0{,}225}=900\\ \\text{kJ}$. **Resposta c: $E=900\\ \\text{kJ}$.**",
+  ],
+  "80000169": [
+    "Pense em cada segundo como um 'pacote' de água que cai: o volume é $10^3\\ \\text{m}^3$ e, com densidade $10^3\\ \\text{kg/m}^3$, a massa que desce por segundo é $m=10^3\\times 10^3=10^6\\ \\text{kg}$ — mil toneladas a cada segundo.",
+    "A energia potencial que esse pacote entrega ao cair $100\\ \\text{m}$ é $mgh=10^6\\times 10\\times 100=10^9\\ \\text{J}$ por segundo, ou seja, uma potência de entrada de $10^9\\ \\text{W}=1\\,000\\,000\\ \\text{kW}$.",
+    "A turbina aproveita $700\\,000\\ \\text{kW}$ disso; o restante, $1\\,000\\,000-700\\,000=300\\,000\\ \\text{kW}$, se perde (turbulência, atrito, calor).",
+    "Comparando a perda com o total que entra: $\\dfrac{300\\,000}{1\\,000\\,000}=0{,}30$. **Resposta: perda de $30\\%$ da energia.**",
   ],
   "80000170": [
     "A energia cinética cresce com o quadrado da velocidade: dobrar a velocidade não dobra a energia, quadruplica, como uma receita em que o ingrediente entra ao quadrado.",
@@ -754,6 +1073,18 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "No lançamento, a energia mecânica é só cinética, pois a potencial inicial é nula: $E_m=\\dfrac{1}{2}mv^2=\\dfrac{1}{2}\\times 0{,}5\\times 10^2=25\\ \\text{J}$.",
     "Sem resistência do ar, essa energia se conserva: no topo, ela está toda guardada como energia potencial, mas o total continua o mesmo.",
     "Logo, a energia mecânica total no topo é $25\\ \\text{J}$: **alternativa B**.",
+  ],
+  "80000179": [
+    "Sem atrito, a energia mecânica é como um dinheiro que só troca de bolso: o que sai da energia potencial gravitacional entra na energia cinética, sem sumir nada. Tomando o bloco partindo do repouso em $A$, em $A$ ele só tem energia potencial; em $B$, tem potencial (mais baixa) e cinética.",
+    "Igualando as energias em $A$ e em $B$: $Mgh_1=Mgh_2+\\dfrac{1}{2}Mv^2$. A massa $M=10\\ \\text{kg}$ aparece dos dois lados e se cancela — o resultado não depende dela.",
+    "Isolando a velocidade: $v^2=2g(h_1-h_2)=2\\times 10\\times(10-5)=100$, logo $v=10\\ \\text{m/s}$. É como se o bloco tivesse caído, em queda livre, apenas a diferença de altura de $5\\ \\text{m}$.",
+    "**Resposta: $v_B=10\\ \\text{m/s}$.**",
+  ],
+  "80000180": [
+    "Sem atrito, a energia mecânica se conserva: o esquiador troca altura por velocidade conforme desce. Ele parte do repouso na altura $h$ e, no ponto $A$, já desceu até a altura $h/2$, ou seja, perdeu metade da altura inicial.",
+    "Escrevendo a conservação entre a partida e o ponto $A$: $mgh=\\dfrac{1}{2}mv_A^2+mg\\dfrac{h}{2}$. A massa se cancela dos dois lados.",
+    "Com $v_A=20\\ \\text{m/s}$ e $g=10\\ \\text{m/s}^2$: $10h=\\dfrac{20^2}{2}+5h$, ou seja, $5h=200$. Repare que só a metade 'gasta' da altura, $h/2$, virou velocidade.",
+    "**Resposta: $h=40\\ \\text{m}$.**",
   ],
   "80000181": [
     "Pense na energia como um orçamento: a pedra sai com $40\\ \\text{J}$ de energia cinética, mas o atrito com o ar 'gasta' $15\\ \\text{J}$ virando calor durante a subida.",
@@ -815,6 +1146,30 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "A diferença entre o que ele tinha e o que restou foi dissipada pelo atrito com o ar ao longo do balanço: $110\\,000-42\\,000=68\\,000\\ \\text{J}$.",
     "Logo, a energia dissipada de $1$ até $3$ é $68\\,000\\ \\text{J}$: **alternativa B**.",
   ],
+  "80000191": [
+    "Item a) Sem atrito, a descida é uma troca completa de altura por velocidade: a energia potencial no ponto $C$ vira energia cinética na base $A$. Com $g=10\\ \\text{m/s}^2$: $mgh=\\dfrac{1}{2}mv_A^2$, e a massa de $90\\ \\text{kg}$ se cancela.",
+    "Logo, $v_A=\\sqrt{2gh}=\\sqrt{2\\times 10\\times 20}=\\sqrt{400}=20\\ \\text{m/s}$, a mesma velocidade de uma queda livre de $20\\ \\text{m}$. **Resposta a: $20\\ \\text{m/s}$.**",
+    "Item b) No trecho horizontal $AB$ a velocidade não muda, então o conjunto chega à barreira com $20\\ \\text{m/s}$ e para deformando-a por $1{,}5\\ \\text{m}$. A energia cinética a dissipar é $\\dfrac{1}{2}\\times 90\\times 20^2=18\\,000\\ \\text{J}$.",
+    "Essa energia é retirada pelo trabalho da força média da barreira ao longo da deformação: $F_m\\times 1{,}5=18\\,000$, donde $F_m=12\\,000\\ \\text{N}$, em sentido contrário ao movimento. **Resposta b: $12\\,000\\ \\text{N}$.**",
+  ],
+  "80000192": [
+    "Item a) Faça a 'contabilidade' da energia mecânica nos dois pontos, tomando o plano horizontal como referência. Em $A$: $E_A=\\dfrac{1}{2}\\times 0{,}20\\times 2{,}0^2+0{,}20\\times 10\\times 0{,}60=0{,}4+1{,}2=1{,}6\\ \\text{J}$. Em $B$, já no plano: $E_B=\\dfrac{1}{2}\\times 0{,}20\\times 3{,}0^2=0{,}9\\ \\text{J}$.",
+    "Como $E_B<E_A$, sumiram $0{,}7\\ \\text{J}$ de energia mecânica no caminho: sem atrito, ela teria se conservado. Essa perda é a assinatura do atrito entre o bloco e a superfície. **Resposta a: há atrito, pois a energia mecânica diminui de $1{,}6\\ \\text{J}$ para $0{,}9\\ \\text{J}$.**",
+    "Item b) O trabalho do atrito é exatamente essa variação da energia mecânica: $\\tau_{\\text{at}}=E_B-E_A=0{,}9-1{,}6=-0{,}7\\ \\text{J}$. O sinal negativo mostra que o atrito retira energia do bloco. **Resposta b: $-0{,}7\\ \\text{J}$.**",
+    "Item c) No trecho horizontal $BC$, o atrito precisa dissipar os $0{,}9\\ \\text{J}$ restantes em $0{,}90\\ \\text{m}$: $\\mu mgd=0{,}9$, ou seja, $\\mu\\times 0{,}20\\times 10\\times 0{,}90=0{,}9$, donde $\\mu=\\dfrac{0{,}9}{1{,}8}=0{,}5$. **Resposta c: $\\mu=0{,}5$.**",
+  ],
+  "80000193": [
+    "Item a) Sem atrito entre $x=0$ e $x=7\\ \\text{m}$, a energia mecânica total é a mesma em qualquer ponto desse trecho: basta somar as parcelas num ponto conhecido. Em $x=2\\ \\text{m}$, o gráfico dá $E_{\\text{pot}}=12\\ \\text{J}$ e o enunciado dá $E_{\\text{cin}}=2\\ \\text{J}$: $E_M=12+2=14\\ \\text{J}$. **Resposta a: $14\\ \\text{J}$.**",
+    "Item b) Em $x=7\\ \\text{m}$, o gráfico mostra $E_{\\text{pot}}=6\\ \\text{J}$. Como o total continua $14\\ \\text{J}$, o restante está em movimento: $E_{\\text{cin}}=14-6=8\\ \\text{J}$. **Resposta b: $E_{\\text{pot}}=6\\ \\text{J}$ e $E_{\\text{cin}}=8\\ \\text{J}$.**",
+    "Item c) A partir de $x=7\\ \\text{m}$ a energia potencial fica constante (trecho horizontal do gráfico), então o atrito só precisa 'comer' os $8\\ \\text{J}$ de energia cinética ao longo de $5\\ \\text{m}$ até o repouso.",
+    "Pelo trabalho do atrito: $F_{\\text{at}}\\times 5=8$, logo $F_{\\text{at}}=1{,}6\\ \\text{N}$, em sentido contrário ao movimento. **Resposta c: $1{,}6\\ \\text{N}$.**",
+  ],
+  "80000194": [
+    "Item a) Na parte curva, sem atrito, atuam só duas forças sobre o bloco: o peso $\\vec P$, vertical para baixo, e a normal $\\vec N$, perpendicular à superfície no ponto de contato. Na parte plana, somam-se a normal e o peso (verticais, que se equilibram) e a força de atrito cinético, horizontal e contrária à velocidade. **Resposta a: curva — peso e normal; plana — peso, normal e atrito contrário ao movimento.**",
+    "Item b) A energia inicial é $E=mgh_0=5\\times 10\\times 10=500\\ \\text{J}$. Ao atravessar o plano de $10\\ \\text{m}$ com atrito, o bloco perde $\\tau_{\\text{at}}=\\mu mgd=0{,}1\\times 5\\times 10\\times 10=50\\ \\text{J}$, restando $450\\ \\text{J}$ para subir a curva da direita.",
+    "Convertendo o restante em altura: $mgh=450$, ou seja, $5\\times 10\\times h=450$ e $h=9\\ \\text{m}$ — ele sobe $1\\ \\text{m}$ a menos que a altura de partida. **Resposta b: $9\\ \\text{m}$.**",
+    "Item c) Cada travessia do plano 'cobra' os mesmos $50\\ \\text{J}$ de atrito, derrubando a altura máxima em $1\\ \\text{m}$ a cada passagem. Para gastar os $500\\ \\text{J}$ iniciais são necessárias $\\dfrac{500}{50}=10$ travessias, até parar definitivamente no plano. **Resposta c: $10$ passagens pelo plano.**",
+  ],
   "80000195": [
     "Primeiro, coloque a velocidade em metros por segundo: $72\\ \\text{km/h}=\\dfrac{72}{3{,}6}=20\\ \\text{m/s}$. A energia cinética do bloco é $E_C=\\dfrac{1}{2}\\times 0{,}2\\times 20^2=40\\ \\text{J}$.",
     "A constante da mola também precisa estar no SI: $20\\ \\text{N/cm}=20\\times 100=2\\,000\\ \\text{N/m}$.",
@@ -838,6 +1193,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Descendo do topo (altura $2R$) até a base, a energia se conserva: a energia cinética na base paga a subida de $2R$ e ainda sobra a do topo, $\\dfrac{1}{2}mv_{base}^2=mg(2R)+\\dfrac{1}{2}mgR=\\dfrac{5}{2}mgR$.",
     "Quem fornece essa energia é a mola comprimida de $25\\ \\text{cm}=0{,}25\\ \\text{m}$: $\\dfrac{1}{2}K(0{,}25)^2=\\dfrac{5}{2}mgR$, com $m=0{,}250\\ \\text{kg}$, $R=0{,}50\\ \\text{m}$ e $g=10\\ \\text{m/s}^2$.",
     "Então $K=\\dfrac{5mgR}{(0{,}25)^2}=\\dfrac{5\\times 0{,}25\\times 10\\times 0{,}50}{0{,}0625}=\\dfrac{6{,}25}{0{,}0625}=100\\ \\text{kg/s}^2$: **alternativa A**.",
+  ],
+  "80000199": [
+    "Item a) No ponto $A$ o bloco está parado, a $h=1{,}0\\ \\text{m}$ do nível de referência e comprimindo a mola de $x=10\\ \\text{cm}=0{,}10\\ \\text{m}$. Energia potencial gravitacional: $mgh=2{,}0\\times 10\\times 1{,}0=20\\ \\text{J}$. Energia potencial elástica: $\\dfrac{1}{2}kx^2=\\dfrac{1}{2}\\times 3\\,200\\times 0{,}10^2=16\\ \\text{J}$. Cinética: zero. Total em $A$: $36\\ \\text{J}$.",
+    "No ponto $B$, ainda na altura $h$ mas já livre da mola, a energia elástica acabou e, sem atrito entre $A$ e $C$, o total continua $36\\ \\text{J}$: potencial gravitacional $20\\ \\text{J}$, elástica $0$ e cinética $36-20=16\\ \\text{J}$ — a mola entregou seus $16\\ \\text{J}$ ao movimento. **Resposta a: $A$ — gravitacional $20\\ \\text{J}$, elástica $16\\ \\text{J}$, cinética $0$, total $36\\ \\text{J}$; $B$ — gravitacional $20\\ \\text{J}$, elástica $0$, cinética $16\\ \\text{J}$, total $36\\ \\text{J}$.**",
+    "Item b) Em $C$, no nível de referência, toda a energia mecânica virou cinética: $\\dfrac{1}{2}mv_C^2=36$, ou seja, $\\dfrac{1}{2}\\times 2{,}0\\times v_C^2=36$ e $v_C=6\\ \\text{m/s}$. **Resposta b: $6\\ \\text{m/s}$.**",
+    "Item c) Na colisão perfeitamente inelástica, os blocos grudam e a quantidade de movimento se conserva: $2{,}0\\times 6=(2{,}0+4{,}0)V$, logo o conjunto sai com $V=2\\ \\text{m/s}$ e energia cinética $\\dfrac{1}{2}\\times 6{,}0\\times 2^2=12\\ \\text{J}$.",
+    "Esse restante é dissipado pelo atrito ao longo de $L=2{,}0\\ \\text{m}$: $\\mu(m+M)gL=12$, isto é, $\\mu\\times 6{,}0\\times 10\\times 2{,}0=12$, donde $\\mu=0{,}10$. **Resposta c: $\\mu=0{,}10$.**",
   ],
   "80000200": [
     "Quantidade de movimento é massa vezes velocidade, $Q=mv$. Para a partícula $B$, a velocidade em metros por segundo é $90\\ \\text{km/h}=\\dfrac{90}{3{,}6}=25\\ \\text{m/s}$.",
@@ -873,6 +1235,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Num gráfico força × tempo, o impulso é a área embaixo da curva — e impulso é exatamente a variação da quantidade de movimento.",
     "O gráfico é um triângulo de base $10\\ \\text{s}$ e altura $100\\ \\text{N}$: a área vale $\\dfrac{10\\times 100}{2}=500\\ \\text{N}\\cdot\\text{s}$.",
     "Portanto, $\\Delta Q=5\\times 10^2\\ \\text{kg}\\cdot\\text{m/s}$: **alternativa B**.",
+  ],
+  "80000206": [
+    "Item a) Compare a energia mecânica no topo da queda e no topo do retorno: a esfera sai de $5{,}0\\ \\text{m}$ e só volta até $1{,}8\\ \\text{m}$, então a perda é a diferença de energia potencial, $\\Delta E=mg(5{,}0-1{,}8)=0{,}20\\times 10\\times 3{,}2=6{,}4\\ \\text{J}$, dissipada no choque com o solo.",
+    "Para a quantidade de movimento, ache as velocidades junto ao solo: chegando, $v_1=\\sqrt{2\\times 10\\times 5{,}0}=10\\ \\text{m/s}$ para baixo; saindo, $v_2=\\sqrt{2\\times 10\\times 1{,}8}=6\\ \\text{m/s}$ para cima. Como os sentidos são opostos, a variação é a soma dos módulos: $|\\Delta Q|=m(v_2+v_1)=0{,}20\\times(6+10)=3{,}2\\ \\text{kg}\\cdot\\text{m/s}$. **Resposta a: perda de $6{,}4\\ \\text{J}$ e $|\\Delta Q|=3{,}2\\ \\text{kg}\\cdot\\text{m/s}$.**",
+    "Item b) Durante os $0{,}050\\ \\text{s}$ de contato, atuam sobre a esfera a força média do solo $F_m$, para cima, e o peso $mg=2\\ \\text{N}$, para baixo. O impulso da resultante é a variação da quantidade de movimento: $(F_m-mg)\\,\\Delta t=|\\Delta Q|$.",
+    "Logo, $F_m=\\dfrac{3{,}2}{0{,}050}+2=64+2=66\\ \\text{N}$. Repare que o peso contribui com uma parcelinha: o solo precisa frear a descida, inverter o movimento e ainda sustentar o peso durante o contato. **Resposta b: $66\\ \\text{N}$.**",
   ],
   "80000207": [
     "A força resultante, constante, é quem constrói a quantidade de movimento: em $5\\ \\text{s}$ ela produziu $Q=7{,}5\\ \\text{kN}\\cdot\\text{s}$, logo $F=\\dfrac{\\Delta Q}{\\Delta t}=\\dfrac{7\\,500}{5}=1\\,500\\ \\text{N}$.",
@@ -910,6 +1278,18 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "O passageiro vinha junto com o carro a $30\\ \\text{km/h}$, e é com essa velocidade, em relação ao solo, que ele segue para a frente; as massas do carro e do passageiro não entram nessa conta, porque o poste fornece um impulso externo ao sistema.",
     "Portanto, aproximadamente $30\\ \\text{km/h}$: **alternativa A**.",
   ],
+  "80000213": [
+    "Primeiro descubra com que velocidade o corpo de $1\\ \\text{kg}$ sai da colisão: sua energia cinética é $2\\ \\text{J}$, então $\\dfrac{1}{2}\\times 1\\times v_2'^2=2$ e $v_2'=2\\ \\text{m/s}$.",
+    "Num choque perfeitamente elástico e central, valem duas conservações ao mesmo tempo: a da quantidade de movimento e a da energia cinética. Chamando de $v$ a velocidade inicial do corpo de $2\\ \\text{kg}$ e de $v_1'$ a sua velocidade final: $2v=2v_1'+1\\times 2$ e $\\dfrac{1}{2}\\times 2\\times v^2=\\dfrac{1}{2}\\times 2\\times v_1'^2+2$.",
+    "Um atalho elegante do choque elástico: a velocidade de afastamento depois é igual à de aproximação antes, $v=v_2'-v_1'=2-v_1'$. Combinando com a conservação da quantidade de movimento, $v=v_1'+1$, obtemos $v_1'+1=2-v_1'$, ou seja, $v_1'=0{,}5\\ \\text{m/s}$.",
+    "Portanto, $v=0{,}5+1=1{,}5\\ \\text{m/s}$. **Resposta: $1{,}5\\ \\text{m/s}$.**",
+  ],
+  "80000214": [
+    "O processo tem três atos: a queda do martelo, o choque inelástico com a estaca e a penetração no solo. Na queda de $2{,}00\\ \\text{m}$, o martelo de $70{,}0\\ \\text{kg}$ chega à estaca com $v_0=\\sqrt{2\\times 10{,}0\\times 2{,}00}=2\\sqrt{10}\\approx 6{,}3\\ \\text{m/s}$.",
+    "No choque inelástico, martelo e estaca passam a se mover juntos e a quantidade de movimento se conserva: $70{,}0\\,v_0=(70{,}0+30{,}0)V$, logo $V=0{,}70\\,v_0=1{,}4\\sqrt{10}\\approx 4{,}4\\ \\text{m/s}$. Parte da energia se perde nesse 'grude', como sempre num choque inelástico.",
+    "Na penetração de $0{,}50\\ \\text{m}$, o conjunto para: a energia cinética $\\dfrac{1}{2}\\times 100\\times V^2=\\dfrac{1}{2}\\times 100\\times 19{,}6=980\\ \\text{J}$, somada ao trabalho do peso do conjunto, $100\\times 10{,}0\\times 0{,}50=500\\ \\text{J}$, é retirada pelo trabalho da resistência média $F$ do solo.",
+    "Assim, $F\\times 0{,}50=980+500=1\\,480$, donde $F=2\\,960\\ \\text{N}$. **Resposta: aproximadamente $2{,}96\\times 10^3\\ \\text{N}$.**",
+  ],
   "80000215": [
     "No pêndulo de Newton comum, esferas iguais trocam velocidades e sai do outro lado o mesmo número que entrou. Aqui a esfera que chega é mais pesada: $M=150\\ \\text{g}=3\\times 50\\ \\text{g}=3m$.",
     "Imagine que, no choque perfeitamente elástico, um grupo de $n$ esferas pequenas saia com a mesma velocidade $v$ com que a esfera $M$ chegou, e todo o resto pare. A quantidade de movimento pede $Mv=n\\,m\\,v$.",
@@ -921,6 +1301,12 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Sem atrito, a quantidade de movimento total é a mesma nas duas fotos: $m_1(-2)+m_2(4)=m_1(3)+m_2(1)$.",
     "Passando os termos de cada massa para um lado: $4m_2-m_2=3m_1+2m_1$, isto é, $3m_2=5m_1$.",
     "Logo, $5m_1=3m_2$: **alternativa E**.",
+  ],
+  "80000217": [
+    "Item a) O pêndulo desce $0{,}5\\ \\text{m}$ e chega à esfera trocando altura por velocidade: $mgh=\\dfrac{1}{2}mv^2$, logo $v=\\sqrt{2\\times 10\\times 0{,}5}=\\sqrt{10}\\approx 3{,}2\\ \\text{m/s}$.",
+    "Na colisão elástica entre massas iguais, com um dos corpos inicialmente parado, acontece uma troca completa de velocidades — como no choque de bolas de bilhar idênticas: o pêndulo para e a esfera sai com os $\\sqrt{10}\\ \\text{m/s}$ que o pêndulo trazia. **Resposta a: esfera com $\\sqrt{10}\\ \\text{m/s}\\approx 3{,}2\\ \\text{m/s}$ e pêndulo em repouso.**",
+    "Item b) A esfera avança comprimindo a mola até parar por um instante: nesse ponto, toda a energia cinética dela virou energia potencial elástica, $\\dfrac{1}{2}mv^2=\\dfrac{1}{2}kx_{\\text{máx}}^2$.",
+    "Substituindo $m=0{,}100\\ \\text{kg}$, $v^2=10$ e $k=9\\ \\text{N/m}$: $0{,}100\\times 10=9x_{\\text{máx}}^2$, ou seja, $x_{\\text{máx}}^2=\\dfrac{1}{9}$ e $x_{\\text{máx}}=\\dfrac{1}{3}\\ \\text{m}\\approx 33\\ \\text{cm}$. **Resposta b: $\\dfrac{1}{3}\\ \\text{m}$, cerca de $33\\ \\text{cm}$.**",
   ],
   "80000218": [
     "O núcleo estava em repouso, então a quantidade de movimento total inicial é zero — e continua zero depois da desintegração, como uma conta que precisa fechar em zero.",
@@ -939,6 +1325,20 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Perto do Sol, essa linha é curta; para varrer a mesma área no mesmo tempo, o planeta precisa andar um arco maior, ou seja, ir mais rápido. Longe do Sol acontece o contrário.",
     "Na figura, o ponto mais próximo do Sol é $E$, à esquerda da elipse; o mais afastado é $B$.",
     "Logo, a velocidade é maior em $E$: **alternativa E**.",
+  ],
+  "80000221": [
+    "Desenhe a elipse com o Sol num dos focos: é a 1ª lei de Kepler, então a proposição (08) é verdadeira — e, de quebra, a órbita da Terra não é uma circunferência exata, só quase: (32) é falsa.",
+    "Pela 2ª lei (lei das áreas), o raio que liga o Sol ao planeta varre áreas iguais em tempos iguais. Perto do Sol esse raio é curto, e para varrer a mesma área o planeta precisa 'andar mais' ao longo da órbita: ele acelera no periélio e freia no afélio. Logo (01) é verdadeira.",
+    "Pela 3ª lei, $T^2$ é proporcional ao cubo da distância média ao Sol, $T^2\\propto D^3$: planeta mais afastado tem período maior, (02) verdadeira. Repare que a massa do planeta não aparece nessa conta — quem manda é a distância, não a inércia: (04) é falsa.",
+    "Rotação (girar em torno do próprio eixo) e revolução (girar em torno do Sol) são movimentos independentes, um não determina o outro: (16) é falsa.",
+    "Somando só as verdadeiras: $01+02+08=11$. **Resposta: proposições 01, 02 e 08 verdadeiras; soma = 11.**",
+  ],
+  "80000222": [
+    "Os dois satélites giram em torno do mesmo corpo, a Terra, então vale a 3ª lei de Kepler para os dois: o quadrado do período cresce com o cubo do raio da órbita, $T^2\\propto R^3$. É como comparar duas pistas circulares: pista maior, volta mais demorada — e o efeito é forte, porque o raio entra ao cubo.",
+    "Escrevendo a proporção entre B e A, a constante some: $\\left(\\dfrac{T_B}{T_A}\\right)^2=\\left(\\dfrac{R_B}{R_A}\\right)^3=9^3$.",
+    "Tirando a raiz dos dois lados, $\\dfrac{T_B}{T_A}=\\sqrt{9^3}=9\\sqrt{9}=27$: o período fica $27$ vezes maior.",
+    "Com $T_A=25\\ \\text{dias}$: $T_B=27\\times 25=675\\ \\text{dias}$.",
+    "**Resposta: $T_B=675\\ \\text{dias}$** (quase dois anos para dar uma volta).",
   ],
   "80000223": [
     "A terceira lei de Kepler amarra período e tamanho da órbita: $T^2$ é proporcional a $r^3$. Se o raio cresce, o período cresce ainda mais depressa, com expoente $3/2$.",
@@ -988,11 +1388,46 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Como tudo cai junto, nada pressiona o astronauta contra o piso da nave, e ele flutua em relação a ela, igual ao passageiro de um elevador em queda livre.",
     "É a queda conjunta com a mesma aceleração: **alternativa D**.",
   ],
+  "80000231": [
+    "Imagine o míssil 'caindo' o tempo todo em direção à Terra, mas andando de lado tão rápido que a superfície curva para baixo na mesma medida: ele nunca chega ao chão. Nessa órbita rasante, quem faz o papel de força centrípeta é o próprio peso.",
+    "a) Igualando peso e centrípeta, a massa cancela: $mg=\\dfrac{mv^2}{R}\\Rightarrow v=\\sqrt{gR}$. Com $g=10\\ \\text{m/s}^2$ e $R=6\\,400\\ \\text{km}=6{,}4\\times 10^6\\ \\text{m}$: $v=\\sqrt{10\\times 6{,}4\\times 10^6}=\\sqrt{64\\times 10^6}=8{,}0\\times 10^3\\ \\text{m/s}$.",
+    "**Resposta a): $v\\approx 8{,}0\\ \\text{km/s}$** — é a chamada primeira velocidade cósmica.",
+    "b) O período é o tempo de percorrer a circunferência inteira nessa velocidade: $T=\\dfrac{2\\pi R}{v}$. Com $\\pi\\approx 3$: $T=\\dfrac{2\\times 3\\times 6\\,400\\ \\text{km}}{8\\ \\text{km/s}}=\\dfrac{38\\,400}{8}=4\\,800\\ \\text{s}$.",
+    "**Resposta b): $T=4\\,800\\ \\text{s}=80\\ \\text{min}$** para dar a volta completa na Terra.",
+  ],
   "80000232": [
     "Numa órbita, quem manda no período é o tamanho da órbita e a massa do corpo central, a Terra. A massa do satélite cancela: um satélite mais pesado é puxado com mais força, mas também é mais difícil de acelerar, na mesma proporção.",
     "É a terceira lei de Kepler: $T^2$ proporcional a $r^3$, sem a massa do satélite na conta.",
     "Os dois satélites estão à mesma altura, logo têm o mesmo raio de órbita e o mesmo período, apesar de um ter massa $3m_1$.",
     "O período do segundo também é $6\\ \\text{h}$: **alternativa C**.",
+  ],
+  "80000233": [
+    "Numa órbita circular, a gravidade do corpo central é a força centrípeta: $G\\dfrac{Mm}{R^2}=\\dfrac{mv^2}{R}$, e simplificando sobra $v=\\sqrt{\\dfrac{GM}{R}}$. Ou seja, para o mesmo raio de órbita, a velocidade só depende da massa de quem está no centro — quanto mais 'pesado' o centro, mais rápido o satélite precisa andar para não cair.",
+    "Na Terra: $v=\\sqrt{\\dfrac{GM_T}{R}}$. Na Lua, com o mesmo $R$ mas $M_L=\\dfrac{M_T}{81}$: $v_L=\\sqrt{\\dfrac{G M_T/81}{R}}=\\dfrac{1}{\\sqrt{81}}\\sqrt{\\dfrac{GM_T}{R}}=\\dfrac{v}{9}$.",
+    "Repare no truque: a massa cai $81$ vezes, mas a velocidade só cai $\\sqrt{81}=9$ vezes, porque ela depende da raiz quadrada da massa.",
+    "**Resposta: $v_L=\\dfrac{v}{9}$**, nove vezes menor que na órbita terrestre de mesmo raio.",
+  ],
+  "80000234": [
+    "A tabela mostra $T^2=D^3$ para todos os planetas (com $T$ em anos e $D$ em UA): é a 3ª lei de Kepler já calibrada nas unidades da Terra, para a qual $T=1$ ano e $D=1$ UA.",
+    "a) Para o planeta X, $T_X=125$ anos, logo $D_X^3=T_X^2=125^2$. Como $125=5^3$, vem $D_X^3=(5^3)^2=5^6$ e $D_X=5^2=25\\ \\text{UA}$.",
+    "**Resposta a): $D_X=25\\ \\text{UA}$** do Sol.",
+    "b) Velocidade orbital é 'circunferência dividida pelo período', $v=\\dfrac{2\\pi D}{T}$. Comparando X com a Terra, o $2\\pi$ cancela: $\\dfrac{v_X}{v_T}=\\dfrac{D_X}{D_T}\\cdot\\dfrac{T_T}{T_X}=\\dfrac{25}{1}\\cdot\\dfrac{1}{125}=\\dfrac{1}{5}$.",
+    "**Resposta b): $\\dfrac{v_X}{v_T}=\\dfrac{1}{5}$** — o planeta X anda cinco vezes mais devagar que a Terra, apesar de a órbita ser $25$ vezes maior, porque o período é $125$ vezes maior.",
+  ],
+  "80000235": [
+    "a) A gravidade na superfície de um planeta é $g=\\dfrac{GM}{R^2}$: cresce com a massa e cai com o quadrado do raio. Comparando Marte e Terra: $\\dfrac{g_M}{g_T}=\\dfrac{M_M}{M_T}\\left(\\dfrac{R_T}{R_M}\\right)^2=0{,}1\\times\\left(\\dfrac{1}{0{,}5}\\right)^2=0{,}1\\times 4=0{,}4$.",
+    "**Resposta a): $\\dfrac{g_M}{g_T}=0{,}4$** — Marte tem só $10\\%$ da massa, mas o raio metade 'compensa' parte disso, e a gravidade fica em $40\\%$ da terrestre.",
+    "b) No chute de alcance máximo ($45°$), o alcance é $L=\\dfrac{v_0^2}{g}$: com a mesma velocidade de chute, o alcance é inversamente proporcional a $g$. Como $g_M=0{,}4\\,g_T$, a bola voa $\\dfrac{1}{0{,}4}=2{,}5$ vezes mais longe: $L_M=\\dfrac{L_T}{0{,}4}=\\dfrac{100}{0{,}4}=250\\ \\text{m}$.",
+    "**Resposta b): $L_M\\approx 250\\ \\text{m}$** de comprimento de campo.",
+    "c) Primeiro ache a velocidade do chute a partir do dado da Terra: $L_T=\\dfrac{v_0^2}{g_T}\\Rightarrow 100=\\dfrac{v_0^2}{10}\\Rightarrow v_0=\\sqrt{1\\,000}=10\\sqrt{10}\\approx 31{,}6\\ \\text{m/s}$. O tempo de voo é o tempo de subir e descer: $t_M=\\dfrac{2v_0\\,\\text{sen}\\,45°}{g_M}=\\dfrac{2\\times 10\\sqrt{10}\\times \\frac{\\sqrt{2}}{2}}{0{,}4\\times 10}=\\dfrac{10\\sqrt{20}}{4}=5\\sqrt{5}\\approx 11\\ \\text{s}$.",
+    "**Resposta c): $t_M\\approx 11\\ \\text{s}$** de bola no ar — dá tempo de a torcida inteira prender a respiração.",
+  ],
+  "80000236": [
+    "a) Verdadeira. Se a resultante sobre a Lua fosse nula, ela seguiria em linha reta e escaparia; é a atração da Terra, apontando para o centro da órbita, que curva a trajetória o tempo todo, como a mão que segura a pedra girando no barbante.",
+    "b) Verdadeira. O campo gravitacional aponta radialmente, para o centro da Terra, enquanto a velocidade do satélite em órbita circular é tangente à trajetória: velocidade e campo ficam perpendiculares entre si em cada instante.",
+    "c) Falsa. Na órbita circular a força gravitacional é sempre perpendicular ao deslocamento, então não realiza trabalho e a velocidade não muda de módulo. Na elíptica ela até realiza trabalho em trechos da órbita (o satélite acelera ao se aproximar e freia ao se afastar), mas o 'sempre, independentemente da órbita' derruba o item.",
+    "d) Verdadeira. É a mesma atração gravitacional da Terra: o corpo solto cai em linha (quase) reta porque não tem velocidade lateral suficiente; a Lua, com velocidade lateral na medida, 'cai' continuamente ao redor da Terra sem atingi-la.",
+    "**Resposta: a) verdadeira; b) verdadeira; c) falsa; d) verdadeira.**",
   ],
   "80000237": [
     "Arrancar o prego é fazer o martelo girar em torno do ponto de apoio da cabeça sobre a madeira. O que conta é o torque, e ele é máximo quando a força é perpendicular ao cabo — empurrar ao longo do cabo quase não gira nada.",
@@ -1012,6 +1447,42 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Isolando a força: $F=\\dfrac{\\tau}{d}=\\dfrac{60}{0{,}20}=300\\ \\text{N}$ — o peso de uma massa de uns $30\\ \\text{kg}$ pendurada na ponta da chave.",
     "Logo, $300{,}0\\ \\text{N}$: **alternativa E**.",
   ],
+  "80000240": [
+    "Pela figura, a corda de $F_1$ está presa a $6\\ \\text{m}$ da base $O$ fazendo $60°$ com o poste, e a de $F_2$ está no topo, a $6+3=9\\ \\text{m}$ de $O$, fazendo $45°$ com a horizontal. O momento de uma força é 'força vezes braço efetivo': só a componente perpendicular ao poste gira o poste, $M=F\\cdot d\\cdot\\text{sen}\\,\\theta$.",
+    "a) Para $F_1=80\\ \\text{N}$: $M_1=80\\times 6\\times\\text{sen}\\,60°=80\\times 6\\times 0{,}86=412{,}8\\ \\text{N}\\cdot\\text{m}$, puxando o poste para o lado do homem em C: tendência de giro horário.",
+    "Para $F_2=50\\ \\text{N}$: $M_2=50\\times 9\\times\\text{sen}\\,45°=50\\times 9\\times 0{,}70=315\\ \\text{N}\\cdot\\text{m}$, puxando para o lado do homem em B: tendência anti-horária. Como $412{,}8>315$, vence $F_1$.",
+    "**Resposta a): $M_1=412{,}8\\ \\text{N}\\cdot\\text{m}$ (horário) e $M_2=315\\ \\text{N}\\cdot\\text{m}$ (anti-horário); o poste tende a girar no sentido horário.**",
+    "b) Agora $F_2=30\\ \\text{N}$, logo $M_2=30\\times 9\\times 0{,}70=189\\ \\text{N}\\cdot\\text{m}$. Para o momento resultante ser nulo, $F_1$ precisa produzir o mesmo momento em sentido contrário: $F_1\\times 6\\times 0{,}86=189\\Rightarrow F_1=\\dfrac{189}{5{,}16}\\approx 36{,}6\\ \\text{N}$.",
+    "**Resposta b): $F_1\\approx 36{,}6\\ \\text{N}$.**",
+  ],
+  "80000241": [
+    "O que desaperta o parafuso é o torque em relação ao eixo $D$, e torque é força vezes braço de alavanca — mas o braço que conta é a distância perpendicular entre a linha da força e o eixo. A força é vertical, então o braço é a distância horizontal de $A$ até $D$, que na figura é o cateto $CD$ do triângulo retângulo $ACD$.",
+    "Por Pitágoras: $AD^2=AC^2+CD^2\\Rightarrow 0{,}5^2=0{,}3^2+CD^2\\Rightarrow CD^2=0{,}25-0{,}09=0{,}16\\Rightarrow CD=0{,}4\\ \\text{m}$ (o clássico triângulo $3$-$4$-$5$ disfarçado).",
+    "O torque aplicado é $M=F\\cdot CD=40\\times 0{,}4=16\\ \\text{N}\\cdot\\text{m}$.",
+    "Como são necessários $18\\ \\text{N}\\cdot\\text{m}$ e Ricardo só produz $16\\ \\text{N}\\cdot\\text{m}$, falta torque: ele precisaria empurrar mais forte ou pegar a chave mais longe do parafuso.",
+    "**Resposta: não conseguirá; o torque aplicado é $16\\ \\text{N}\\cdot\\text{m}$, menor que os $18\\ \\text{N}\\cdot\\text{m}$ necessários.**",
+  ],
+  "80000242": [
+    "Cada par de forças iguais e opostas forma um binário, cujo momento é 'força vezes distância entre as linhas de ação'. Na figura, cada par está aplicado nas extremidades de um lado do triângulo e perpendicular a ele, então a distância entre as forças é o próprio lado, $1\\ \\text{m}$: cada binário vale $M=F\\times 1\\ \\text{m}$.",
+    "Agora os sentidos, imaginando empurrar cada vértice: o par $F_1$ (topo para a esquerda, base esquerda para dentro) gira o triângulo no sentido anti-horário; o par $F_2$ (base esquerda para cima, base direita para baixo) gira no sentido horário; e o par $F_3$ (topo para a direita, base direita para dentro) também gira no sentido horário.",
+    "Adotando o sentido horário como positivo, o momento resultante deve ser $+600\\ \\text{N}\\cdot\\text{m}$: $-F_1\\times 1+F_2\\times 1+F_3\\times 1=600$.",
+    "Substituindo $F_1=400\\ \\text{N}$ e $F_2=300\\ \\text{N}$: $-400+300+F_3=600\\Rightarrow F_3=700\\ \\text{N}$.",
+    "**Resposta: $F_3=700\\ \\text{N}$.**",
+  ],
+  "80000243": [
+    "As três forças são paralelas e no mesmo sentido (o caminhão empurrando a estrada para baixo), então a resultante é simplesmente a soma: $F_R=30\\,000+20\\,000+10\\,000=60\\,000\\ \\text{N}$, vertical para baixo.",
+    "Para localizar onde essa resultante única deve agir, ela precisa produzir, em relação a qualquer ponto, o mesmo momento que as três juntas. Tomando momentos em relação ao ponto $A$ (a primeira balança, na traseira): a força de $30\\,000\\ \\text{N}$ age em $A$ (momento nulo), a de $20\\,000\\ \\text{N}$ está a $0{,}9\\ \\text{m}$ e a de $10\\,000\\ \\text{N}$ a $3{,}4\\ \\text{m}$ de $A$, pela figura.",
+    "Se a resultante age a uma distância $d$ de $A$: $F_R\\cdot d=20\\,000\\times 0{,}9+10\\,000\\times 3{,}4=18\\,000+34\\,000=52\\,000\\ \\text{N}\\cdot\\text{m}$.",
+    "Logo $d=\\dfrac{52\\,000}{60\\,000}\\approx 0{,}87\\ \\text{m}$: a resultante fica perto da traseira, porque é lá que está concentrado o maior peso (os dois eixos traseiros).",
+    "**Resposta: força resultante de $60\\,000\\ \\text{N}$ para baixo, aplicada a aproximadamente $0{,}87\\ \\text{m}$ à direita do ponto $A$.**",
+  ],
+  "80000244": [
+    "Centro de massa é uma média ponderada das posições: cada leão 'vota' na sua posição com peso igual à sua massa, $x_{CM}=\\dfrac{\\sum m_i x_i}{\\sum m_i}$ e o mesmo para $y$. Do esquema, lendo as coordenadas de cada leão: $\\ell_1=(-2,-1)$, $\\ell_2=(-1,1)$, $\\ell_3=(1,2)$ e $\\ell_4=(2,-1)$, com $m_1=m_3=200\\ \\text{kg}$ e $m_2=m_4=250\\ \\text{kg}$ (massa total $900\\ \\text{kg}$).",
+    "Em $x$: $x_{CM}=\\dfrac{200\\times(-2)+250\\times(-1)+200\\times 1+250\\times 2}{900}=\\dfrac{-400-250+200+500}{900}=\\dfrac{50}{900}=\\dfrac{1}{18}\\approx 0{,}06$.",
+    "Em $y$: $y_{CM}=\\dfrac{200\\times(-1)+250\\times 1+200\\times 2+250\\times(-1)}{900}=\\dfrac{-200+250+400-250}{900}=\\dfrac{200}{900}=\\dfrac{2}{9}\\approx 0{,}22$.",
+    "Faz sentido ficar pertinho da origem, levemente deslocado para o lado dos leões mais pesados e para cima, onde estão $\\ell_2$ e $\\ell_3$.",
+    "**Resposta: centro de massa em $\\left(\\dfrac{1}{18},\\ \\dfrac{2}{9}\\right)\\approx(0{,}06;\\ 0{,}22)$**, nas unidades do esquema.",
+  ],
   "80000245": [
     "O dente $X$ foi para a frente, então os elásticos precisam puxá-lo para trás. Quanto mais atrás estiver o molar de apoio, mais a puxada aponta no sentido da correção — e os dois lados devem puxar de forma simétrica, para o dente não entortar para um lado.",
     "Na figura, os molares mais recuados e simétricos são o $3$, de um lado, e o $6$, do outro. Os pares $1$ e $4$ ou $2$ e $5$ puxam mais de lado, e o par $3$ e $4$ é assimétrico.",
@@ -1023,6 +1494,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Essa mesma tração puxa $m_3$ para cima, mas $m_3$ pesa só $4\\times 10=40\\ \\text{N}$. Como tudo está em repouso, o dinamômetro, preso ao solo, precisa puxar $m_3$ para baixo com a diferença.",
     "Ou seja, a leitura é $90-40=50\\ \\text{N}$.",
     "Portanto, $50\\ \\text{N}$: **alternativa D**.",
+  ],
+  "80000247": [
+    "Primeiro monte o desenho mental do ponto $P$: três fios puxam $P$ — um horizontal para a esquerda, um inclinado a $45°$ para cima e para a direita, e o fio de baixo segurando o bloco, com tração igual ao peso, $6\\ \\text{N}$ para baixo. Em equilíbrio, a soma vetorial das três trações tem de ser zero.",
+    "O fio inclinado precisa segurar sozinho o peso na vertical: sua componente vertical vale $6\\ \\text{N}$ e, como ele está a $45°$, a componente horizontal também vale $6\\ \\text{N}$ (triângulo isósceles). Essa componente horizontal só pode ser equilibrada pelo fio horizontal, que portanto também tem tração de $6\\ \\text{N}$. Resumo do diagrama correto: $6\\ \\text{N}$ para baixo, $6\\ \\text{N}$ para a esquerda e a diagonal com componentes $6\\ \\text{N}$ e $6\\ \\text{N}$ (módulo $6\\sqrt{2}\\ \\text{N}$).",
+    "Na escala da figura, cada quadradinho vale $3\\ \\text{N}$, então cada força de $6\\ \\text{N}$ deve ter $2$ quadradinhos. O estudante 1 desenhou a diagonal e a força para baixo com $2$ quadradinhos (corretas), mas a força horizontal com só $1$ quadradinho ($3\\ \\text{N}$): sobra componente horizontal e o ponto não fica em equilíbrio.",
+    "O estudante 2 desenhou a diagonal grande demais, com componentes de $3$ quadradinhos ($9\\ \\text{N}$), e também a horizontal com só $1$ quadradinho ($3\\ \\text{N}$): errou nos dois vetores inclinado e horizontal.",
+    "**Resposta: a) nenhum dos dois diagramas está correto. b) O correto teria as três trações com componentes de $6\\ \\text{N}$ (2 quadradinhos na escala); o estudante 1 errou a tração horizontal (desenhou $3\\ \\text{N}$) e o estudante 2 errou a diagonal (componentes de $9\\ \\text{N}$) e também a horizontal.**",
   ],
   "80000248": [
     "As duas cordas juntas precisam sustentar o peso do pacote. Pense em duas pessoas segurando uma sacola: quanto mais abertas as cordas, mais cada uma 'gasta' força puxando de lado, e menos sobra para segurar o peso.",
@@ -1107,6 +1585,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "À direita, o de $27\\ \\text{kg}$ está a $2{,}0\\ \\text{m}$ e o desconhecido, a $2{,}0+0{,}5=2{,}5\\ \\text{m}$: $27\\times 2{,}0+x\\times 2{,}5=189$, ou seja, $54+2{,}5x=189$ e $x=54\\ \\text{kg}$.",
     "Logo, a massa desconhecida é $54\\ \\text{kg}$: **alternativa D**.",
   ],
+  "80000262": [
+    "Gangorra é balança de momentos: de cada lado do suporte, o que conta é 'peso vezes distância ao centro'. Os pesos são Juquinha $400\\ \\text{N}$, Carmelita $300\\ \\text{N}$ e Zezinho $250\\ \\text{N}$; a prancha homogênea, com o suporte no centro, tem o peso agindo sobre o próprio suporte e não desequilibra nada. As extremidades ficam a $2\\ \\text{m}$ do centro.",
+    "(01) Falsa. Com os meninos nas extremidades, Juquinha produz $400\\times 2=800\\ \\text{N}\\cdot\\text{m}$ e Zezinho $250\\times 2=500\\ \\text{N}\\cdot\\text{m}$: sobram $300\\ \\text{N}\\cdot\\text{m}$ do lado de Juquinha, então Carmelita precisa sentar do lado de Zezinho (o mais leve), a $x$ tal que $300x=300$, ou seja, a $1\\ \\text{m}$ do centro — e não do lado de Juquinha.",
+    "(02) Verdadeira. Carmelita e Zezinho juntos pesam $550\\ \\text{N}$ perto da extremidade ($2\\ \\text{m}$), momento de até $1\\,100\\ \\text{N}\\cdot\\text{m}$; Juquinha, mesmo na extremidade oposta, só faz $400\\times 2=800\\ \\text{N}\\cdot\\text{m}$. Não há posição que equilibre. (04) Verdadeira: $400\\times 1=400\\ \\text{N}\\cdot\\text{m}$ de um lado e $250\\times 1{,}6=400\\ \\text{N}\\cdot\\text{m}$ do outro. (08) Verdadeira: é exatamente a conta do item (01), Carmelita a $1\\ \\text{m}$ à direita do suporte, do lado de Zezinho.",
+    "(16) Falsa. Em equilíbrio vertical, o suporte segura todo mundo, inclusive a prancha: $N=(40+30+25+20)\\times 10=1\\,150\\ \\text{N}$, e não $950\\ \\text{N}$ (que seria esquecer o peso da prancha). (32) Falsa: com a prancha inclinada tocando o chão, a normal sobre Zezinho é perpendicular à prancha, não vertical, então ela sozinha não anula o peso — é preciso também atrito, e o módulo da normal não é necessariamente igual ao peso.",
+    "**Resposta: verdadeiras (02), (04) e (08); soma $=02+04+08=14$.**",
+  ],
   "80000263": [
     "Com braços desiguais $\\ell_1$ e $\\ell_2$, a balança 'mente' nas duas pesagens, mas mente ao contrário em cada uma — e é isso que permite corrigir o erro.",
     "Na primeira, $m_x\\ell_1=m_1\\ell_2$; na segunda, trocando os pratos, $m_2\\ell_1=m_x\\ell_2$. Multiplicando as duas igualdades, os braços se cancelam: $m_x^2\\,\\ell_1\\ell_2=m_1m_2\\,\\ell_1\\ell_2$.",
@@ -1153,6 +1638,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "A densidade da coroa é $d=\\dfrac{774}{50}\\approx 15{,}5\\ \\text{g/cm}^3$.",
     "Logo, aproximadamente $15{,}5\\ \\text{g/cm}^3$: **alternativa C**.",
   ],
+  "80000271": [
+    "A ideia do experimento é linda: o ácido se espalha numa camada de uma molécula de espessura sobre a água, como uma folha de papel sobre a mesa. Se a folha tem área $A=200\\ \\text{cm}^2$ e volume $V=1{,}6\\times 10^{-5}\\ \\text{cm}^3$, a espessura da folha é a altura de uma molécula.",
+    "a) Espessura da camada: $h=\\dfrac{V}{A}=\\dfrac{1{,}6\\times 10^{-5}\\ \\text{cm}^3}{200\\ \\text{cm}^2}=8\\times 10^{-8}\\ \\text{cm}$. Tratando cada molécula como um cubinho de aresta $h$, seu volume é $V_{mol}=h^3=(8\\times 10^{-8})^3=512\\times 10^{-24}\\ \\text{cm}^3=5{,}12\\times 10^{-22}\\ \\text{cm}^3$.",
+    "**Resposta a): $V_{mol}\\approx 5{,}1\\times 10^{-22}\\ \\text{cm}^3$** (aresta de $8\\times 10^{-8}\\ \\text{cm}$, menos de um nanômetro).",
+    "b) Primeiro o volume de $282\\ \\text{g}$ de ácido, com densidade $0{,}9\\ \\text{g/cm}^3$: $V=\\dfrac{m}{d}=\\dfrac{282}{0{,}9}\\approx 313\\ \\text{cm}^3$. Dividindo pelo volume de uma molécula: $N=\\dfrac{313}{5{,}12\\times 10^{-22}}\\approx 6{,}1\\times 10^{23}$ moléculas.",
+    "**Resposta b): $N\\approx 6{,}1\\times 10^{23}$ moléculas** — na vizinhança do número de Avogadro, obtido com uma bandeja de água e um pouquinho de ácido.",
+  ],
   "80000272": [
     "Sem balança, mede-se volume: cada centímetro cúbico da solução 'carrega' $0{,}8\\ \\text{g}$. Para juntar $32\\ \\text{g}$, é só ver quantos desses centímetros cúbicos são necessários.",
     "$V=\\dfrac{m}{d}=\\dfrac{32}{0{,}8}=40\\ \\text{cm}^3$.",
@@ -1168,6 +1660,13 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "A pressão de $10^4\\ \\text{N/m}^2$ sobre essa área significa força total $F=pA=10^4\\times 10^{-2}=100\\ \\text{N}$, ou $25\\ \\text{N}$ por cubo: massa de $2{,}5\\ \\text{kg}$ cada um.",
     "Cada cubo tem volume $(10^{-1})^3=10^{-3}\\ \\text{m}^3$, então $d=\\dfrac{2{,}5}{10^{-3}}=2{,}5\\times 10^3\\ \\text{kg/m}^3$.",
     "Portanto, aproximadamente $2{,}5\\times 10^3\\ \\text{kg/m}^3$: **alternativa B**.",
+  ],
+  "80000275": [
+    "Dentro da cabine a pressão é $1\\ \\text{atm}=10^5\\ \\text{N/m}^2$ e lá fora, a $10$ km de altura, só um quarto disso. A janela sente os dois empurrões: o de dentro, maior, e o de fora, menor. O que sobra é a diferença de pressão empurrando a janela para fora, como a tampa de uma panela de pressão querendo escapar.",
+    "a) A força é perpendicular à janela (pressão sempre empurra perpendicularmente à superfície), no sentido de dentro para fora do avião.",
+    "**Resposta a): direção perpendicular à janela, sentido de dentro para fora.**",
+    "b) Diferença de pressão: $\\Delta p=p_{int}-p_{ext}=10^5-\\dfrac{1}{4}\\times 10^5=0{,}75\\times 10^5\\ \\text{N/m}^2$. Área da janela: $A=0{,}30\\times 0{,}20=0{,}060\\ \\text{m}^2$. Logo $F=\\Delta p\\cdot A=0{,}75\\times 10^5\\times 0{,}060=4{,}5\\times 10^3\\ \\text{N}$.",
+    "**Resposta b): $F=4{,}5\\times 10^3\\ \\text{N}$** — o equivalente ao peso de uns $450\\ \\text{kg}$ empurrando aquela janelinha, e é por isso que ela é tão reforçada.",
   ],
   "80000276": [
     "A mesa só sente o quanto o bloco a aperta para baixo. O peso aperta com $P=mg=5{,}0\\times 10=50\\ \\text{N}$, mas a força $F$ da figura puxa o bloco para cima e para o lado, a $30^\\circ$ da horizontal, aliviando parte desse aperto.",
@@ -1199,6 +1698,19 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Como a densidade não é constante, cada metro de subida retira um tanto diferente de pressão, e a variação deixa de ser exatamente proporcional à altura.",
     "Portanto, a causa é a compressibilidade do ar: **alternativa E**.",
   ],
+  "80000281": [
+    "A pressão sobre o mergulhador é a da atmosfera mais a da coluna de água acima dele, pela lei de Stevin: $p=p_{atm}+dgh$. Cada metro de descida acrescenta $d g\\times 1\\ \\text{m}=10^3\\times 10=10^4\\ \\text{N/m}^2$, como empilhar andares de pressão.",
+    "a) No limite, $p=4\\times 10^5\\ \\text{N/m}^2$: $4\\times 10^5=10^5+10^3\\times 10\\times h\\Rightarrow 3\\times 10^5=10^4 h\\Rightarrow h=30\\ \\text{m}$.",
+    "**Resposta a): profundidade máxima de $30\\ \\text{m}$.**",
+    "b) A taxa máxima de variação é $10^4\\ \\text{N/m}^2$ por segundo, e cada metro na vertical muda a pressão de $10^4\\ \\text{N/m}^2$: $\\Delta p=dg\\,\\Delta h\\Rightarrow 10^4=10^3\\times 10\\times\\Delta h\\Rightarrow\\Delta h=1\\ \\text{m}$ por segundo.",
+    "**Resposta b): velocidade vertical máxima de $1\\ \\text{m/s}$**, subindo ou descendo.",
+  ],
+  "80000282": [
+    "Imagine a coluna de sangue entre o coração e a cabeça como uma coluna de líquido de $50\\ \\text{cm}$ de altura: o coração, que está embaixo, precisa empurrar o sangue 'morro acima', e a pressão lá embaixo é maior que a lá em cima pela pressão dessa coluna, $\\Delta p=dgh$.",
+    "Com $d=10^3\\ \\text{kg/m}^3$, $g=10\\ \\text{m/s}^2$ e $h=0{,}50\\ \\text{m}$: $\\Delta p=10^3\\times 10\\times 0{,}50=5\\times 10^3\\ \\text{Pa}$.",
+    "Para passar a mmHg, lembre que $1\\ \\text{atm}\\approx 10^5\\ \\text{Pa}$ corresponde a $760\\ \\text{mmHg}$: $\\Delta p=5\\times 10^3\\ \\text{Pa}\\times\\dfrac{760\\ \\text{mmHg}}{10^5\\ \\text{Pa}}=38\\ \\text{mmHg}$.",
+    "**Resposta: diferença de aproximadamente $38\\ \\text{mmHg}$**, com a pressão maior no coração que na cabeça — é por isso que levantar de repente pode dar tontura.",
+  ],
   "80000283": [
     "Quem empurra o refrigerante canudinho acima não é a boca 'puxando' o líquido, e sim a pressão atmosférica empurrando a superfície da bebida na garrafa.",
     "Ao sugar o ar, o menino rarefaz o ar dentro do canudinho e a pressão lá dentro cai abaixo da atmosférica. Surge então uma diferença de pressão: fora aperta mais que dentro.",
@@ -1211,11 +1723,24 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Esse ar que entra pelo furo superior repõe a pressão interna o bastante para a água continuar saindo pelos furos do meio e de baixo, o de baixo com jato mais forte e alcance maior, pois está sob coluna maior.",
     "É exatamente a situação desenhada no item a, com jatos só nos dois furos inferiores: **alternativa A**.",
   ],
+  "80000285": [
+    "a) O sino é como um copo virado de boca para baixo mergulhado na água: o ar preso lá dentro não tem por onde sair e é comprimido pela água que tenta entrar. A água sobe um pouco pela boca do sino, comprime o ar até a pressão dele igualar a pressão da água naquela profundidade, e aí para — o ar a alta pressão 'segura' a água do lado de fora, mantendo uma bolha seca onde os técnicos trabalham.",
+    "**Resposta a): o ar aprisionado, comprimido até igualar a pressão externa, impede a água de ocupar todo o interior do sino.**",
+    "b) A pressão dentro do sino iguala a pressão total a $150\\ \\text{m}$ de profundidade: atmosfera mais coluna de água do mar, $p=p_{atm}+dgh$.",
+    "$p=1{,}0\\times 10^5+1{,}2\\times 10^3\\times 9{,}8\\times 150=1{,}0\\times 10^5+17{,}64\\times 10^5=18{,}64\\times 10^5\\ \\text{N/m}^2$.",
+    "**Resposta b): $p\\approx 1{,}9\\times 10^6\\ \\text{N/m}^2$**, cerca de $19$ atmosferas — por isso o ar é fornecido a alta pressão.",
+  ],
   "80000286": [
     "Num tubo em U em equilíbrio, escolha o nível horizontal da interface entre os líquidos: dos dois lados, nesse nível, a pressão tem de ser a mesma, senão o líquido se moveria.",
     "De um lado aperta a coluna do líquido A, $p_A=\\rho_A g h_a$; do outro, a do líquido B, $p_B=\\rho_B g h_b$. Igualando: $\\rho_A h_a=\\rho_B h_b$ — quem é mais denso precisa de coluna mais baixa para apertar o mesmo tanto.",
     "Como $\\rho_A=2\\rho_B$, fica $2h_a=h_b$, ou seja, $\\dfrac{h_b}{h_a}=2$: a coluna do líquido mais leve é o dobro da do mais pesado.",
     "Portanto, $\\dfrac{h_b}{h_a}=2$: **alternativa C**.",
+  ],
+  "80000287": [
+    "No sifão, quem empurra a água morro acima pelo tubo é a pressão atmosférica agindo sobre a superfície do reservatório. No ponto mais alto do tubo, a pressão é a atmosférica menos a da coluna de água de altura $h$; se $h$ crescer demais, essa pressão chegaria a zero e a coluna se romperia (formaria vácuo e bolhas). O limite é quando a coluna de água 'pesa' tanto quanto a atmosfera inteira: $d_a g h_{max}=p_{atm}$.",
+    "A pressão atmosférica equivale a uma coluna de $76\\ \\text{cm}$ de mercúrio, então igualamos as duas colunas: $d_a h_{max}=d_{Hg}\\times 0{,}76\\ \\text{m}$. Como o mercúrio é $13{,}6$ vezes mais denso que a água, a coluna de água precisa ser $13{,}6$ vezes mais alta: $h_{max}=13{,}6\\times 0{,}76\\approx 10{,}3\\ \\text{m}$.",
+    "Repare que o $g$ cancela na comparação das colunas — por isso o valor $9{,}8\\ \\text{m/s}^2$ nem precisou entrar na conta.",
+    "**Resposta: $h_{max}\\approx 10{,}3\\ \\text{m}$**; acima disso, a pressão atmosférica não consegue sustentar a coluna de água e o sifão para de funcionar.",
   ],
   "80000289": [
     "O corpo está em repouso totalmente mergulhado, sem tocar o fundo: o empuxo equilibra exatamente o peso. Empuxo é o peso do líquido deslocado, e como o corpo está todo imerso, ele desloca um volume de líquido igual ao seu próprio, $625\\ \\text{cm}^3$.",
