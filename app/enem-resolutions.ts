@@ -1,4 +1,4 @@
-// Resoluções textuais do ENEM: 2024-2016 (136 questões; levas 2024-2022, 2021-2019 e 2018-2016).
+// Resoluções textuais do ENEM: 2024-2013 (183 questões; levas 2024-2022, 2021-2019, 2018-2016 e 2015-2013).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -961,5 +961,327 @@ export const enemResolutions: Record<number, string[]> = {
     "Mas a potência instalada total é $14\\,000\\ \\text{MW}$ para 20 unidades, ou seja, $\\frac{14\\,000}{20}=700\\ \\text{MW}$ aproveitados em cada uma.",
     "A parte que se perde é a diferença: $816{,}96-700=116{,}96\\ \\text{MW}$ por unidade geradora.",
     "Portanto: **alternativa C (116,96 MW)**."
+  ],
+  "92015049": [
+    "Imagine o painel como uma 'peneira' de energia: o Sol despeja energia sobre ele a cada segundo, mas só uma fração atravessa a peneira e vira movimento do carro. É essa fração que vai encher, aos poucos, o 'tanque' de energia cinética.",
+    "Primeiro, quanto o Sol entrega: com insolação de $1\\,000\\ \\text{W/m}^2$ sobre $9{,}0\\ \\text{m}^2$, chegam $1\\,000 \\cdot 9{,}0 = 9\\,000\\ \\text{W}$. Com rendimento de $30\\%$, a potência útil é $P = 0{,}30 \\cdot 9\\,000 = 2\\,700\\ \\text{W}$, ou seja, $2\\,700$ joules de movimento a cada segundo.",
+    "Agora o tamanho do 'tanque': a velocidade final é $108\\ \\text{km/h} = 30\\ \\text{m/s}$, e a energia cinética de um carro de $200\\ \\text{kg}$ a essa velocidade é $E_c = \\dfrac{mv^2}{2} = \\dfrac{200 \\cdot 30^2}{2} = 90\\,000\\ \\text{J}$.",
+    "Encher um tanque de $90\\,000\\ \\text{J}$ com uma torneira de $2\\,700\\ \\text{J/s}$ leva $t = \\dfrac{E_c}{P} = \\dfrac{90\\,000}{2\\,700} \\approx 33\\ \\text{s}$, desprezando a resistência do ar.",
+    "Logo, o tempo para atingir $108\\ \\text{km/h}$ é de aproximadamente $33\\ \\text{s}$: **alternativa D (33 s)**"
+  ],
+  "92015050": [
+    "Pense nas faixas UV como estações de rádio definidas pela frequência, mas o gráfico dos filtros está 'sintonizado' em comprimento de onda. Para comparar, precisamos traduzir a faixa UV-B da linguagem da frequência para a do comprimento de onda.",
+    "Na figura, o UV-B vai de $9{,}34 \\times 10^{14}\\ \\text{s}^{-1}$ a $1{,}03 \\times 10^{15}\\ \\text{s}^{-1}$. A tradução é $\\lambda = \\dfrac{c}{f}$: repare que frequência maior significa onda mais curta, como passinhos mais rápidos cobrindo distâncias menores.",
+    "Calculando as bordas: $\\lambda = \\dfrac{3{,}0 \\times 10^8}{1{,}03 \\times 10^{15}} \\approx 291\\ \\text{nm}$ e $\\lambda = \\dfrac{3{,}0 \\times 10^8}{9{,}34 \\times 10^{14}} \\approx 321\\ \\text{nm}$. Ou seja, o UV-B corresponde a comprimentos de onda entre aproximadamente $291\\ \\text{nm}$ e $321\\ \\text{nm}$.",
+    "Agora olhe os espectros como 'montanhas' de absorção: queremos o filtro cujo pico, o topo da montanha, caia dentro dessa janela de $291$ a $321\\ \\text{nm}$. É o que acontece com a curva do filtro IV; os demais têm pico fora da faixa UV-B.",
+    "Portanto, o filtro a selecionar é o IV: **alternativa B (filtro IV)**"
+  ],
+  "92015053": [
+    "Imagine duas ondinhas chegando juntas ao olho: se elas chegam 'em fase', crista com crista, reforçam-se e a cor aparece forte; se chegam desencontradas, cancelam-se. A cor vista é a do comprimento de onda em que os raios 2 e 5 chegam em fase.",
+    "O raio 2 reflete na interface ar/óleo com inversão de fase, o que equivale a ele já sair 'atrasado' de meio comprimento de onda, $\\dfrac{\\lambda}{2}$, como quem começa a corrida meio passo atrás.",
+    "O raio 5 faz o caminho mais longo: atravessa a película, reflete sem inversão e volta, percorrendo $2E$ a mais que o raio 2. Para os dois chegarem em fase, o atraso total precisa fechar um comprimento de onda inteiro.",
+    "Traduzindo: $2E + \\dfrac{\\lambda}{2} = \\lambda$, o que dá $2E = \\dfrac{\\lambda}{2}$ e, portanto, $E = \\dfrac{\\lambda}{4}$, a menor espessura que produz esse reforço.",
+    "Logo, a espessura mínima é $\\dfrac{\\lambda}{4}$: **alternativa A ($\\lambda/4$)**"
+  ],
+  "92015057": [
+    "Pense no nitrogênio como uma mola de gás: para guardar energia nele, é preciso 'apertar a mola', comprimindo e liquefazendo o gás, que passa a ocupar um volume $700$ vezes menor. Depois, ao soltá-la, a expansão gira as turbinas e devolve parte da energia.",
+    "Quem faz esse aperto é o excedente de energia elétrica: ele é gasto realizando trabalho sobre o nitrogênio durante a liquefação, como quem empurra a mola e a trava comprimida.",
+    "Repare nas etapas de recuperação: a expansão e a absorção de calor durante a ebulição são o momento de recuperar a energia guardada, não de armazená-la. E a liberação de calor na liquefação é perda para a vizinhança, não o armazenamento em si.",
+    "Portanto, o excedente é armazenado pela realização de trabalho sobre o nitrogênio durante a liquefação: **alternativa C**"
+  ],
+  "92015063": [
+    "Imagine a geladeira como uma caixa selada cheia de ar: quando você a abre, entra ar quente da cozinha; ao fechar a porta, esse ar fica preso lá dentro, como numa garrafa tampada.",
+    "Com o tempo, o ar preso esfria até a temperatura interna da geladeira. Ar frio é 'preguiçoso': suas moléculas batem nas paredes com menos força, e a pressão interna cai.",
+    "Traduzindo com o gás ideal, $PV = nRT$: com volume e quantidade de ar praticamente constantes, se $T$ diminui, $P$ diminui junto, ficando abaixo da pressão atmosférica de fora.",
+    "É a pressão externa, maior, que 'empurra' a porta contra a geladeira, como uma mão segurando a porta fechada. Por isso reabrir exige força extra.",
+    "Logo, a dificuldade ocorre porque a pressão no interior está abaixo da pressão externa: **alternativa D**"
+  ],
+  "92015064": [
+    "Pense no trabalho das passadas como o esforço que vai 'enchendo' o tanque de energia cinética do corredor: ele sai do repouso e, ao fim dos $30\\ \\text{m}$, está a $12\\ \\text{m/s}$. Todo o trabalho líquido virou velocidade.",
+    "Essa ideia é o teorema do trabalho e energia cinética: $W = \\Delta E_c = E_{c,\\text{final}} - E_{c,\\text{inicial}}$, e como ele parte do repouso, o termo inicial é zero.",
+    "Calculando a energia final de um corredor de $90\\ \\text{kg}$ a $12\\ \\text{m/s}$: $E_c = \\dfrac{mv^2}{2} = \\dfrac{90 \\cdot 12^2}{2} = 6\\,480\\ \\text{J}$.",
+    "Ou seja, $W \\approx 6{,}5 \\times 10^3\\ \\text{J}$, sem precisar saber nada sobre cada passada individualmente.",
+    "Portanto, o trabalho total nas 13 primeiras passadas é mais próximo de $6{,}5 \\times 10^3\\ \\text{J}$: **alternativa B ($6{,}5 \\times 10^3$ J)**"
+  ],
+  "92015065": [
+    "Imagine misturar água fria e quente como equilibrar uma gangorra térmica: a temperatura de equilíbrio fica mais perto da amostra maior. Aqui são dois terços de água a $40\\ ^\\circ\\text{C}$ para um terço a $10\\ ^\\circ\\text{C}$, então o equilíbrio pende para o lado quente.",
+    "Traduzindo a gangorra, a média ponderada pelas massas: $T_{\\text{eq}} = \\dfrac{1 \\cdot 10 + 2 \\cdot 40}{3} = \\dfrac{90}{3} = 30\\ ^\\circ\\text{C}$. Essa é a temperatura inicial de referência do selo.",
+    "Seis horas depois, a água está a $16\\ ^\\circ\\text{C}$: ela variou $30 - 16 = 14\\ ^\\circ\\text{C}$ em relação ao valor inicial.",
+    "Em porcentagem do valor inicial: $\\dfrac{14}{30} \\approx 0{,}467$, ou seja, variação de aproximadamente $47\\%$.",
+    "Pela tabela, variação entre $40\\%$ e $55\\%$ corresponde ao selo D: **alternativa D (selo D)**"
+  ],
+  "92015068": [
+    "Pense na rede elétrica como duas 'ruas' (os dois fios) e cada aparelho como uma casa que precisa ter sua própria ligação direta entre elas: assim, cada um recebe a tensão inteira da rede, sem dividir com ninguém. Isso é ligar em paralelo.",
+    "Se os aparelhos ficassem em fila, em série, a tensão se repartiria entre eles e desligar um apagaria todos, como as lâmpadas de um pisca-pisca antigo. Não é o que se quer.",
+    "O interruptor tem um papel só: ficar no caminho da lâmpada, em série com ela, como uma porteira que abre e fecha apenas a entrada daquela casa, sem mexer nas tomadas.",
+    "No esquema correto, as duas tomadas ligam-se diretamente entre os dois fios da rede, e a lâmpada forma um ramo próprio em paralelo, com o interruptor em série nesse ramo. É o circuito E; nos demais, ou o interruptor comanda tudo, ou há aparelhos em série dividindo a tensão.",
+    "Portanto, o circuito que atende às exigências é o da **alternativa E**"
+  ],
+  "92015070": [
+    "Imagine puxar os dois estilingues com a mesma força: a borracha dura é como uma mola teimosa, que estica pouco; a mole estica bem mais com o mesmo puxão. E é o quanto a borracha estica que guarda a energia do arremesso.",
+    "Com a mesma força $F = kx$, a deformação é $x = \\dfrac{F}{k}$: como $k_d = 2k_m$, a borracha dura estica só metade, $x_d = \\dfrac{x_m}{2}$.",
+    "A energia guardada na borracha esticada é $E_{\\text{el}} = \\dfrac{kx^2}{2} = \\dfrac{F^2}{2k}$: repare que, com a mesma força, quem tem $k$ maior guarda menos energia. O estilingue duro guarda metade da energia do mole.",
+    "Essa energia vira energia cinética da pedra, $\\dfrac{mv_0^2}{2}$, e o alcance horizontal, nas mesmas condições de lançamento, é proporcional a $v_0^2$, ou seja, proporcional à energia guardada.",
+    "Logo, $\\dfrac{D_d}{D_m} = \\dfrac{1}{2}$: **alternativa B (1/2)**"
+  ],
+  "92015073": [
+    "Imagine um núcleo de urânio-235 como uma bola de bilhar instável: quando um nêutron o atinge, ele se parte em dois pedaços menores, liberando energia e, o que importa aqui, novos nêutrons voando para os lados.",
+    "Esses nêutrons liberados atingem outros núcleos de $^{235}\\text{U}$, que também se partem e liberam mais nêutrons, como dominós derrubando os próximos: é a reação em cadeia da fissão.",
+    "Repare no que não é: não é o calor que dá continuidade à reação, nem há fusão de $^{235}\\text{U}$ com $^{238}\\text{U}$ formando elementos mais pesados. Quem carrega a cadeia de um núcleo ao outro são os nêutrons.",
+    "Portanto, a reação é em cadeia porque na fissão do $^{235}\\text{U}$ ocorre liberação de nêutrons, que bombardearão outros núcleos: **alternativa C**"
+  ],
+  "92015075": [
+    "Imagine a luz viajando por camadas de ar como um carro mudando de asfalto: ao passar de um meio para outro com densidade diferente, ela muda de velocidade e 'entorta' o caminho, como a colher que parece quebrada dentro do copo d'água.",
+    "Na Fata Morgana, a camada de ar quente sobre a água fria tem densidade diferente da do ar frio, e o índice de refração muda de camada para camada. A luz refletida pela água vai se desviando aos poucos, em curva, até chegar ao observador vinda de ângulos inesperados.",
+    "Esse desvio da luz ao mudar de meio, por mudança de velocidade, é a refração. Não é reflexão (rebater numa superfície), nem difração (contornar obstáculos), ressonância ou difusão.",
+    "Logo, o fenômeno que provoca a Fata Morgana é a refração: **alternativa B (refração)**"
+  ],
+  "92015079": [
+    "Pense no fluido arrefecedor como um 'caminhão de transporte' de calor: ele passa pelo motor, carrega o calor excedente e o descarrega no radiador. Queremos um caminhão que carregue muita carga sem esquentar demais no caminho.",
+    "Quem mede essa capacidade de carregar calor esquentando pouco é o calor específico: $Q = mc\\Delta T$. Com $c$ alto, a mesma massa de fluido absorve muito calor com pequena variação de temperatura.",
+    "As outras propriedades atrapalham ou não ajudam: baixa condutividade dificultaria receber e entregar o calor; baixa temperatura de ebulição faria o fluido ferver dentro do motor; e calor latente de fusão e dilatação não são o que transporta o calor nesse circuito.",
+    "Portanto, o fluido deve possuir alto calor específico: **alternativa A (alto calor específico)**"
+  ],
+  "92015082": [
+    "Imagine a barra como uma gangorra: de um lado, o saco de arroz pendurado na extremidade; do outro, o próprio peso da barra, que age como se estivesse todo concentrado no seu centro. No equilíbrio, os dois lados 'pesam' igual no giro.",
+    "Contando as marcações da figura: a barra tem oito partes iguais e o apoio está a três partes da extremidade do arroz. O centro da barra fica a quatro partes dessa extremidade, ou seja, a apenas uma parte do apoio, do lado oposto ao saco.",
+    "Traduzindo a gangorra, os torques em relação ao apoio se igualam, $\\tau = F \\cdot d$: o arroz faz $5{,}00 \\cdot 3$ de um lado, e a barra faz $M \\cdot 1$ do outro, com as distâncias medidas em partes iguais.",
+    "Igualando: $5{,}00 \\cdot 3 = M \\cdot 1$, o que dá $M = 15{,}00\\ \\text{kg}$. Repare que a barra é bem mais pesada que o saco, mas age pertinho do apoio, por isso equilibra.",
+    "Logo, a massa da barra obtida pelos alunos foi $15{,}00\\ \\text{kg}$: **alternativa E (15,00 kg)**"
+  ],
+  "92015085": [
+    "Pense na câmara escura como um olho simplificado: a luz das edificações entra por um orifício estreito, cruza-se ali dentro e projeta a imagem invertida sobre o tecido no fundo, como numa tela de cinema.",
+    "No olho humano, quem faz o papel dessa tela no fundo é a retina: é sobre ela que o cristalino projeta a imagem invertida do que vemos, e é ela que transforma a luz em sinais para o cérebro.",
+    "As outras estruturas têm outros papéis: a córnea e o cristalino são as 'lentes' que focalizam, a íris é o diafragma colorido e a pupila é a abertura por onde a luz entra, análoga ao orifício da câmara, não ao tecido.",
+    "Portanto, o tecido corresponde à retina: **alternativa B (retina)**"
+  ],
+  "92015086": [
+    "Imagine duas pessoas cantando a mesma nota: a altura é igual, mas você reconhece quem é quem pela 'cor' da voz. Com a flauta e o piano emitindo a mesma nota acontece o mesmo: a frequência fundamental é a mesma, mas o som não é igual.",
+    "O que muda de um instrumento para outro é a mistura de harmônicos que acompanha a nota, e isso muda o formato da onda sonora resultante, como duas assinaturas diferentes escritas com a mesma letra.",
+    "Essa qualidade que permite distinguir sons de mesma altura e intensidade é o timbre. Intensidade e potência dizem respeito ao volume, a altura à frequência, e a velocidade do som no ar é a mesma para os dois instrumentos.",
+    "Logo, a diferenciação se deve ao timbre do som: **alternativa D (timbre)**"
+  ],
+  "92015088": [
+    "Pense no tempo de resposta como uma fita métrica invisível: sabendo quanto tempo o sinal levou até uma torre, sabemos a distância do celular a ela, mas não a direção. O celular pode estar em qualquer ponto de um círculo em volta da torre, como quem sabe a distância até um farol, mas não para que lado olhar.",
+    "Com uma segunda torre, temos dois círculos que se cruzam em, no máximo, dois pontos: restam duas posições possíveis, uma de cada lado da linha que liga as torres. Ainda há ambiguidade.",
+    "A terceira torre traz um terceiro círculo, que passa por apenas um desses dois pontos e elimina o outro. É como a triangulação: três distâncias conhecidas fixam a posição no plano.",
+    "Portanto, o número mínimo de torres necessárias é três: **alternativa C (três)**"
+  ],
+  "92014046": [
+    "Imagine o pêndulo como um metrônomo: o que marca o ritmo é o tempo de ir e voltar, e um pêndulo mais comprido balança mais devagar, como um balanço de parque com cordas longas.",
+    "Essa ideia vira a fórmula do período das pequenas oscilações, $T=2\\pi\\sqrt{\\frac{L}{g}}$: só entram o comprimento $L$ da haste e a gravidade $g$, que o enunciado manda considerar constante.",
+    "Repare no que não aparece na fórmula: nem a massa do corpo suspenso, nem a amplitude (desde que pequena) alteram o período. Trocar o peso da ponta não muda o ritmo.",
+    "Então o perigo para a pontualidade é a temperatura dilatar a haste: se $L$ cresce no calor, $T$ cresce junto e o relógio atrasa. É por isso que a liga especial, que se comporta regularmente com a temperatura, foi a inovação citada.",
+    "Para o período ficar sempre igual, é preciso manter constante o comprimento da haste: **alternativa A**."
+  ],
+  "92014050": [
+    "Pense nas cores-luz como tintas de luz que se somam: vermelho, verde e azul são as primárias, e somando as três em equilíbrio obtemos o branco.",
+    "O problema da lâmpada fluorescente é o excesso de verde: é como se alguém tivesse jogado verde demais na mistura, e os objetos brancos, que devolvem todas as cores, aparecem esverdeados.",
+    "Para corrigir, o filtro precisa segurar justamente o verde, deixando passar o resto. Um filtro só deixa passar as cores que o compõem e absorve a cor complementar.",
+    "Entre as secundárias, magenta é vermelho + azul: ela não contém verde, então o filtro magenta absorve o verde excedente e deixa passar vermelho e azul, reequilibrando a foto. Ciano e amarelo contêm verde, e o filtro verde pioraria o excesso.",
+    "Logo, o filtro adequado é o magenta: **alternativa D (magenta)**."
+  ],
+  "92014055": [
+    "Imagine a caixa-d'água como uma coluna empurrando a água para baixo: quanto mais alto o nível da água em relação à ducha, maior a pressão, e a unidade metros de coluna de água (mca) mede exatamente essa altura.",
+    "A ducha está $6\\ \\text{m}$ abaixo do nível da água, logo a pressão é de $6\\ \\text{mca}$. Lendo o gráfico nesse ponto, a vazão máxima é de $12\\ \\text{L/min}$.",
+    "Agora é só contar o tempo de ducha aberta, como quem soma minutos de torneira: são $4$ pessoas, $8\\ \\text{min}$ por banho, durante $30$ dias, ou seja, $4\\cdot 8\\cdot 30=960\\ \\text{min}$ de banho no mês.",
+    "O volume é a vazão multiplicada pelo tempo, $V=12\\ \\text{L/min}\\cdot 960\\ \\text{min}=11\\,520\\ \\text{L}$.",
+    "Portanto, o consumo em 30 dias é de $11\\,520$ litros: **alternativa C (11 520)**."
+  ],
+  "92014057": [
+    "Pense nas lâmpadas como torneiras dividindo a tensão do gerador: quanto maior a fatia de tensão que uma lâmpada recebe, maior a potência dela, $P=\\frac{U^2}{R}$, e mais forte o brilho.",
+    "Na posição A, a chave liga o gerador diretamente nos terminais das lâmpadas 1 e 3, que ficam em paralelo recebendo a tensão inteira $U$; a lâmpada 2 fica desligada. A resistência equivalente é a do paralelo, $R_{eq}=\\frac{R}{2}$.",
+    "Na posição B, a lâmpada 2 entra em série com o conjunto 1–3: a tensão passa a ser dividida, a lâmpada 1 recebe só uma fração de $U$ e brilha menos. A resistência equivalente sobe para $R_{eq}=R+\\frac{R}{2}=\\frac{3R}{2}$.",
+    "Comparando, na posição A a resistência equivalente é menor, a corrente total é maior e a lâmpada 1 fica com a tensão cheia do gerador.",
+    "Logo, a lâmpada 1 brilha mais na posição A, pois a resistência equivalente é menor nesse caso: **alternativa C**."
+  ],
+  "92014062": [
+    "Imagine dois balões aquecidos com a mesma chama: o que esquenta mais fácil incha mais, porque o gás quente empurra o êmbolo para cima com mais expansão.",
+    "No pistão, o objeto sobre o êmbolo mantém a pressão constante, e a elevação $\\Delta h$ mede a expansão do gás: quanto maior $\\Delta h$ para o mesmo calor fornecido, maior foi o aumento de temperatura.",
+    "No gráfico, a reta do gás M é bem mais inclinada que a do V: para o mesmo calor, M sobe muito mais, ou seja, sua temperatura aumenta mais com a mesma energia recebida.",
+    "Isso é a assinatura de uma capacidade calorífica menor: como em $Q=C\\,\\Delta T$, se $C$ é pequeno, o mesmo $Q$ produz um $\\Delta T$ maior. As quantidades são equimolares e a pressão é a mesma, então não é massa molecular nem compressibilidade que explica a diferença.",
+    "Portanto, o gás M apresenta menor capacidade calorífica que o V: **alternativa E**."
+  ],
+  "92014064": [
+    "Pense nas esferas como bolas de bilhar idênticas: numa colisão elástica entre massas iguais, a que chega para e a que estava parada sai com a velocidade dela, como se elas trocassem de lugar no movimento.",
+    "Aqui chegam três esferas juntas, com quantidade de movimento total $3mv$, e há só duas paradas do outro lado. Para conservar a quantidade de movimento e a energia cinética ao mesmo tempo, o número de esferas em movimento depois precisa ser o mesmo de antes: três.",
+    "É como uma fila que passa o empurrão adiante: as três que chegam param, e três saem do outro lado com a mesma velocidade, enquanto as duas restantes ficam paradas à esquerda.",
+    "Nas figuras, a que mostra duas esferas paradas à esquerda e três se afastando para a direita é a C.",
+    "Logo, após a primeira colisão, três esferas se movem para a direita: **alternativa C**."
+  ],
+  "92014066": [
+    "Imagine a usina nuclear como uma chaleira gigante: o calor da fissão ferve a água, o vapor gira as turbinas e, no fim do ciclo, esse vapor precisa voltar a ser líquido para recomeçar.",
+    "Para condensar o vapor, ele é resfriado com água captada de um rio, lago ou mar. O calor retirado do vapor não some: ele é entregue a essa água de resfriamento, que volta ao ambiente mais quente.",
+    "É essa água devolvida aquecida que eleva a temperatura do corpo d'água, diminui a solubilidade do oxigênio e caracteriza a poluição térmica.",
+    "Nas outras etapas — fissão, geração de vapor, passagem pelas turbinas e conversão nos geradores — o calor circula dentro da usina, sem ser lançado no ambiente aquático.",
+    "Portanto, a etapa associada à poluição térmica é a condensação do vapor-d'água no final do processo: **alternativa B**."
+  ],
+  "92014067": [
+    "Pense na esfera como um skatista numa rampa em U sem atrito: ela desce ganhando velocidade e sobe do outro lado até a mesma altura de onde partiu, porque nada rouba sua energia no caminho.",
+    "Se a rampa de subida fica cada vez mais deitada, a esfera precisa andar cada vez mais para tentar recuperar a altura inicial. No limite, com a inclinação reduzida a zero, ela nunca mais sobe: o plano vira horizontal.",
+    "No plano horizontal sem atrito, o peso e a normal se cancelam, a força resultante é nula e, com ela, o impulso resultante também é nulo, $\\vec I=\\vec F_{res}\\,\\Delta t=\\vec 0$.",
+    "Sem impulso resultante, a quantidade de movimento não muda e a velocidade fica constante: é a lei da inércia que Galileu estava enxergando nesse experimento.",
+    "Logo, a esfera manterá sua velocidade constante, pois o impulso resultante sobre ela será nulo: **alternativa A**."
+  ],
+  "92014068": [
+    "Imagine o raio de luz entrando na gasolina como uma roda que sai do asfalto para a areia: ao mudar de meio, ele desvia, aproximando-se da normal quando o meio é mais refringente.",
+    "Esse desvio é descrito pela lei de Snell, $n_{ar}\\,\\text{sen}\\,i=n_{gas}\\,\\text{sen}\\,r$, ou seja, a razão $\\frac{\\text{sen}\\,i}{\\text{sen}\\,r}$ mede o quanto o raio entorta ao entrar no combustível.",
+    "No teste, o ângulo de incidência $i$ é fixo, mas a razão subiu de $1{,}4$ para $1{,}9$. Com o numerador fixo, a razão só aumenta se o denominador diminuir: $\\text{sen}\\,r$ ficou menor.",
+    "$\\text{sen}\\,r$ menor significa ângulo de refração $r$ menor, isto é, o raio refratado ficou mais colado à direção perpendicular à superfície.",
+    "Portanto, o raio refratado aproximou-se da normal à superfície de separação: **alternativa E**."
+  ],
+  "92014072": [
+    "Pense no fluxo magnético dentro da bobina como a quantidade de 'linhas de campo' atravessando as espiras: a corrente induzida nasce quando essa quantidade muda, e o sentido dela depende de o fluxo estar aumentando ou diminuindo, pela lei de Lenz.",
+    "Na figura, o polo norte do ímã está voltado para a bobina, com o campo apontando para a direita dentro dela. O ímã se afasta para a esquerda e a bobina se afasta para a direita: a distância cresce e o fluxo para a direita diminui, gerando a corrente $i$ indicada.",
+    "Para repetir o mesmo sentido de corrente, precisamos da mesma variação: fluxo para a direita diminuindo, ou, equivalentemente, fluxo para a esquerda aumentando.",
+    "Na alternativa A, a polaridade é invertida, então o campo dentro da bobina aponta para a esquerda; e a bobina vai para a esquerda enquanto o ímã vai para a direita, ou seja, eles se aproximam e o fluxo para a esquerda aumenta — exatamente a variação equivalente.",
+    "Logo, a outra possibilidade é mover a espira para a esquerda e o ímã para a direita com polaridade invertida: **alternativa A**."
+  ],
+  "92014076": [
+    "Pense no corpo humano como uma brasa morna: tudo que está quente emite radiação eletromagnética, e quanto menor a temperatura, mais essa emissão se desloca para frequências baixas, fora do que os olhos enxergam.",
+    "A temperatura do corpo, em torno de $37\\ ^\\circ\\text{C}$, faz a emissão se concentrar na região do infravermelho, a mesma radiação que sentimos como calor vindo de uma pessoa próxima, sem precisar encostar.",
+    "É esse 'brilho de calor' invisível que polariza a substância do sensor e gera a tensão amplificada que dispara o alarme quando alguém se aproxima.",
+    "Não é luz visível, pois não enxergamos pessoas brilhando no escuro, nem ultravioleta, micro-ondas ou ondas de rádio, que correspondem a outras faixas de frequência.",
+    "Portanto, a radiação captada está na região do infravermelho: **alternativa C (infravermelho)**."
+  ],
+  "92014082": [
+    "Pense no coelhinho em órbita como um carro fazendo uma curva com o velocímetro travado: a velocidade muda de direção o tempo todo, mas o módulo dela não muda.",
+    "A aceleração pode ser separada em duas partes: a tangencial, ao longo da velocidade, que acelera ou freia o corpo, e a centrípeta, perpendicular a ela, que só vira a direção do movimento.",
+    "Como o enunciado manda considerar o módulo da velocidade constante, não há aceleração nem freada ao longo da trajetória: a componente tangencial é nula, $a_t=\\frac{\\Delta |\\vec v|}{\\Delta t}=0$.",
+    "A aceleração que existe é só a centrípeta, perpendicular à velocidade e apontando para o centro da Terra — mas a pergunta é sobre a tangencial, no terceiro quadrinho.",
+    "Logo, o vetor aceleração tangencial do coelhinho é nulo: **alternativa A (nulo)**."
+  ],
+  "92014084": [
+    "Imagine empurrar um balanço: se você empurra no ritmo certo, o do próprio balanço, ele sobe cada vez mais alto com empurrões pequenos; fora do ritmo, o esforço se perde.",
+    "No receptor de rádio acontece o mesmo: o circuito tem uma frequência natural de oscilação, e ajustar a sintonia é escolher esse ritmo.",
+    "Das inúmeras ondas que chegam juntas à antena, só a que oscila na frequência natural do circuito é absorvida com máxima energia, como o empurrão no ritmo do balanço; as outras são praticamente ignoradas.",
+    "Esse fenômeno de absorção máxima quando a frequência externa coincide com a natural chama-se ressonância — diferente de difração, refração, polarização e interferência.",
+    "Portanto, o fenômeno descrito é a ressonância: **alternativa E (ressonância)**."
+  ],
+  "92014087": [
+    "Pense nas notas de um violão como vibrações de ritmos diferentes: uma corda mais curta ou mais esticada vibra mais rápido e soa mais aguda; uma mais frouxa vibra devagar e soa mais grave.",
+    "Esse ritmo da vibração é a frequência da onda sonora, medida em hertz: cada nota musical corresponde a uma frequência bem definida, como o lá de $440\\ \\text{Hz}$ usado para afinar instrumentos.",
+    "Quem tem ouvido absoluto reconhece justamente esse ritmo, identificando a nota isolada sem referência, do mesmo jeito que reconhecemos uma cor pelo seu comprimento de onda.",
+    "Intensidade e amplitude dizem respeito ao volume do som, a forma da onda ao timbre, e a velocidade de propagação é praticamente a mesma para todas as notas no ar.",
+    "Logo, a propriedade que permite distinguir as notas é a frequência: **alternativa A (frequência)**."
+  ],
+  "92014090": [
+    "Pense na lente ideal como um óculos que reage rápido e escurece de verdade: ela deve escurecer em pouco tempo, clarear rápido ao sair do Sol e deixar passar pouca luz quando escurecida, ou seja, ter transmitância baixa.",
+    "Olhando a transmitância primeiro: as amostras 3 e 4 deixam passar só $50\\%$ da luz, enquanto 1, 2 e 5 deixam passar $80\\%$, $90\\%$ e $95\\%$ — essas quase não escurecem, por mais rápidas que sejam.",
+    "Entre as que escurecem bem, compare os tempos: a amostra 3 escurece em $20\\ \\text{s}$ e esmaece em $30\\ \\text{s}$, contra $50\\ \\text{s}$ e $50\\ \\text{s}$ da amostra 4, que é lenta nos dois sentidos.",
+    "Ou seja, a amostra 3 reúne os três aspectos ao mesmo tempo: escurece bastante, escurece rápido e clareia rápido.",
+    "Portanto, a melhor amostra é a 3: **alternativa C (amostra 3)**."
+  ],
+  "92013046": [
+    "Pense no sanduíche como duas esponjas ligadas por um canal no meio: quando um filme de polipirrol se oxida e fica positivo, ele precisa 'puxar' ânions para dentro para compensar a carga e inchar; o outro filme, ao se reduzir, expulsa ânions e murcha.",
+    "Para um lado inchar e o outro murchar ao mesmo tempo, os íons precisam atravessar de um filme ao outro. Quem oferece esse caminho é a camada central de eletrólito polimérico, que contém o sal inorgânico, fonte dos íons.",
+    "Com a diferença de potencial aplicada, os íons migram (difundem) por essa camada, e esse movimento de cargas é justamente a corrente no interior do dispositivo, fechando o circuito: nos fios circulam elétrons, no eletrólito circulam íons.",
+    "Não é condução de elétrons livres na camada central, nem efeito térmico: o movimento nasce da entrada e saída de íons nos filmes.",
+    "Portanto, a camada central permite a difusão dos íons promovida pela diferença de potencial, fechando o circuito elétrico: **alternativa B**"
+  ],
+  "92013048": [
+    "Imagine duas camisetas no sol, uma preta e uma branca: a preta 'bebe' quase toda a luz que chega, enquanto a branca devolve boa parte dela refletida. Quem absorve mais energia radiante por segundo esquenta mais rápido.",
+    "Com a lâmpada acesa, a garrafa preta absorve mais radiação que a branca, então sua temperatura sobe com taxa maior: ela aquece mais depressa.",
+    "Agora desligue a lâmpada e pense no caminho inverso: o mesmo corpo que absorve bem também emite bem. É a ideia de que um bom absorvedor é um bom emissor de radiação térmica.",
+    "Por isso, no resfriamento, a garrafa preta também perde calor por radiação mais rapidamente, e sua temperatura cai com taxa maior que a da branca, até o equilíbrio com o ambiente.",
+    "Resumindo: taxa maior no aquecimento e maior no resfriamento: **alternativa E**"
+  ],
+  "92013052": [
+    "Pense em duas pessoas falando ao mesmo tempo no mesmo tom de voz: as falas se misturam e ninguém entende nada. Se uma fala bem grave e a outra bem aguda, dá para separar as duas pelo ouvido.",
+    "Com ondas eletromagnéticas é parecido: um receptor de rádio é sintonizado para 'escutar' uma faixa de frequências. Um aparelho emitindo em frequência próxima entra na mesma faixa e embaralha a comunicação.",
+    "Não é a amplitude, a fase ou a intensidade que decide a interferência, e sim a proximidade das frequências: é ela que faz o sinal indesejado ser captado junto com o sinal do piloto.",
+    "Por isso desligam-se os aparelhos que emitem ou recebem ondas eletromagnéticas durante o voo.",
+    "A propriedade que justifica o procedimento é terem frequências próximas: **alternativa E**"
+  ],
+  "92013057": [
+    "Pense na garrafa tampada como um canudo com o dedo em cima: ao tentar sair um pouquinho de água pelo furo, o ar preso lá dentro se expande e a pressão interna cai, até ficar menor que a pressão atmosférica de fora.",
+    "A atmosfera então 'empurra' a água de volta pelo furo com força maior que a pressão interna, e o vazamento para: é a pressão atmosférica que impede a saída da água.",
+    "Ao destampar, o ar entra livremente e a pressão sobre a superfície da água passa a ser a atmosférica, igual à pressão do lado de fora dos furos. Ela age dos dois lados e se cancela na conta.",
+    "O que sobra empurrando a água para fora é só a pressão da coluna de água acima de cada furo, $p=\\rho g h$: quanto mais fundo o furo, maior a velocidade do jato, como mostra a figura.",
+    "Logo: tampada, a atmosfera impede a saída por ser maior que a pressão interna; destampada, ela não muda a velocidade de escoamento, que só depende da coluna de água: **alternativa A**"
+  ],
+  "92013061": [
+    "Pense no elevador hidráulico como uma gangorra de pressões: a pressão que a bomba faz no fluido se espalha igual por todo ele, mas a força resultante cresce com a área onde essa pressão empurra, como empurrar com a palma da mão em vez de um dedo.",
+    "Primeiro, o peso total a levantar: pessoa, cadeira e plataforma somam $65+15+20=100\\ \\text{kg}$, ou seja, um peso de $P=mg=100\\cdot10=1000\\ \\text{N}$. Com velocidade constante, o pistão precisa empurrar com esses mesmos $1000\\ \\text{N}$.",
+    "Como a área do pistão é cinco vezes a da tubulação da bomba, a mesma pressão gera no pistão uma força cinco vezes maior que a força feita na tubulação. É o princípio de Pascal: $\\dfrac{F_{\\text{bomba}}}{A}=\\dfrac{F_{\\text{pistão}}}{5A}$.",
+    "Então a bomba só precisa fazer um quinto da força: $F_{\\text{bomba}}=\\dfrac{1000}{5}=200\\ \\text{N}$.",
+    "Portanto, a força do motor da bomba sobre o fluido é **alternativa C (200 N)**"
+  ],
+  "92013065": [
+    "Pense na ola como uma onda de verdade: cada 'crista' é um grupo de pessoas em pé, e a distância entre uma crista e a seguinte é o comprimento de onda. Um período de oscilação contém 16 pessoas espaçadas de $80\\ \\text{cm}$.",
+    "Logo, o comprimento de onda é $\\lambda=16\\cdot0{,}80=12{,}8\\ \\text{m}$: é o tamanho de uma 'corcova' completa da onda humana.",
+    "A velocidade de propagação é $45\\ \\text{km/h}$; passando para metros por segundo, dividimos por $3{,}6$: $v=\\dfrac{45}{3{,}6}=12{,}5\\ \\text{m/s}$.",
+    "A frequência conta quantas corcovas passam por segundo: é a velocidade dividida pelo tamanho de cada corcova, $f=\\dfrac{v}{\\lambda}=\\dfrac{12{,}5}{12{,}8}\\approx0{,}98\\ \\text{Hz}$.",
+    "Ou seja, cerca de uma oscilação por segundo: **alternativa C (1,0 Hz)**"
+  ],
+  "92013066": [
+    "Pense na correia como uma esteira que não escorrega: a borda da polia do motor e a borda da polia que ela abraça andam juntas, com a mesma velocidade linear. O que muda é quantas voltas cada uma dá: uma roda grande, com a borda andando na mesma velocidade, gira mais devagar, como a roda de um trator comparada à de um patinete.",
+    "Na montagem P, a correia liga a polia 1 do motor à polia 2, que é pequena: borda rápida numa roda pequena significa muitas voltas por segundo, frequência alta do conjunto 2–3, e a serra corre depressa.",
+    "Na montagem Q, a correia liga a polia 1 diretamente à polia 3, que é grande. As polias 1 e 3 têm velocidades lineares iguais nos pontos periféricos, mas, tendo a 3 maior raio, ela gira com menor frequência.",
+    "Como a serra de fita acompanha esse conjunto, girar com menor frequência significa menor velocidade linear da serra, que é o que a segurança pede.",
+    "Logo, o açougueiro deve optar pela montagem Q, pois as polias 1 e 3 giram com velocidades lineares iguais em pontos periféricos e a de maior raio tem menor frequência: **alternativa A**"
+  ],
+  "92013072": [
+    "Pense nos instrumentos como dois tipos de 'olhos': o voltímetro compara dois pontos, como medir a altura entre dois andares, então ele é ligado em paralelo com o aparelho; o amperímetro conta quanta corrente passa, como um contador numa catraca, então a corrente precisa atravessá-lo, em série.",
+    "Para medir a tensão na geladeira, o voltímetro vai em paralelo com ela, um terminal no fase e outro no neutro, no mesmo ramo da geladeira.",
+    "Para medir a corrente total, um amperímetro vai em série com a alimentação geral, por exemplo no fio neutro antes das ramificações, por onde passa a soma das correntes de geladeira, tomada e lâmpada.",
+    "Para medir só a corrente da lâmpada, o outro amperímetro vai em série apenas com ela, no ramo da lâmpada.",
+    "O esquema com voltímetro em paralelo com G, amperímetro geral no neutro e amperímetro em série com L é o da **alternativa E**"
+  ],
+  "92013075": [
+    "Pense na potência do chuveiro como o 'ritmo de esquentar a água': queremos o mesmo ritmo, mas agora a tomada empurra com o dobro da tensão, $220\\ \\text{V}$ em vez de $110\\ \\text{V}$.",
+    "A potência de um resistor é $P=\\dfrac{V^2}{R}$. Se a tensão dobra, $V^2$ fica quatro vezes maior; para a potência continuar a mesma, a resistência precisa ficar quatro vezes maior também.",
+    "A resistência do fio depende do material, do comprimento e da grossura: $R=\\rho\\dfrac{L}{A}$. Fio mais fino (menor área $A$) é como um canudo mais estreito: dificulta mais a passagem, aumentando a resistência.",
+    "Para multiplicar $R$ por quatro mantendo o material e o comprimento, basta reduzir a área da seção reta à quarta parte, pois $R$ é inversamente proporcional a $A$. Dobrar o comprimento só dobraria a resistência, o que não basta.",
+    "Portanto, troca-se a resistência por outra com a quarta parte da área da seção reta do fio: **alternativa E**"
+  ],
+  "92013076": [
+    "Imagine subir uma rampa de meias num piso encerado: o pé tende a escorregar rampa abaixo a cada passo, e é o atrito que 'segura' o pé, empurrando-o rampa acima para você avançar.",
+    "É esse empurrão que permite andar: ao empurrar o chão para trás e para baixo com o pé, o chão devolve a força de atrito para a frente, no sentido do deslocamento.",
+    "Como o atrito atua ao longo da superfície de contato, sua direção é paralela ao plano da rampa, e não perpendicular nem horizontal ou vertical.",
+    "Juntando direção e sentido: atrito paralelo ao plano e no mesmo sentido do movimento da pessoa que sobe.",
+    "Portanto: **alternativa C**"
+  ],
+  "92013079": [
+    "Pense nos elétrons do fio como uma fila de pessoas já ocupando todo o corredor: eles não precisam viajar da pilha até a lâmpada; já há elétrons dentro do filamento esperando o 'empurrão'.",
+    "Ao fechar a chave, o que se espalha pelo circuito quase na velocidade da luz é o campo elétrico, como uma ordem de 'andem!' que chega a todos da fila praticamente ao mesmo tempo.",
+    "Com o campo estabelecido em todos os pontos, os elétrons de cada trecho começam a se mover localmente, inclusive os do filamento, que então esquenta e brilha quase instantaneamente.",
+    "A velocidade de arraste dos elétrons em si é bem pequena; se a lâmpada dependesse de um elétron sair da pilha e chegar ao filamento, ela demoraria muito para acender.",
+    "Logo, o acendimento quase instantâneo está relacionado à rapidez com que o campo elétrico se estabelece em todos os pontos do circuito: **alternativa D**"
+  ],
+  "92013082": [
+    "Pense nas figuras como fotos da onda tiradas durante o mesmo tempo $T$: contar quantas 'corcovas' completas cabem na foto diz quantas oscilações acontecem naquele intervalo, e isso é a frequência.",
+    "No Dó central, dentro do intervalo $T$ cabe um certo número de oscilações; no Dó maior, no mesmo intervalo $T$, cabe o dobro de oscilações: a onda se repete duas vezes mais rápido.",
+    "Frequência é o número de oscilações por segundo, $f=\\dfrac{n}{T}$. Se no mesmo tempo o Dó maior oscila o dobro, sua frequência é o dobro da do Dó central: $f_{\\text{maior}}=2\\,f_{\\text{central}}$.",
+    "A razão pedida é a do Dó central para o Dó maior: $\\dfrac{f_{\\text{central}}}{f_{\\text{maior}}}=\\dfrac{1}{2}$.",
+    "Portanto, a razão entre as frequências é **alternativa A (1/2)**"
+  ],
+  "92013083": [
+    "Pense na ponte como duas 'escadas' de tensão lado a lado, alimentadas pelos mesmos $10\\ \\text{V}$: em cada lado, dois resistores em série dividem a tensão, e o voltímetro compara a altura do degrau do meio de uma escada com a da outra.",
+    "No lado esquerdo, os resistores são $470\\ \\Omega$ em cima e $R_S=100\\ \\Omega$ embaixo. O potencial do ponto ligado ao terminal $+$ é a fração que cabe ao resistor de baixo: $V_+=10\\cdot\\dfrac{100}{470+100}=10\\cdot\\dfrac{100}{570}\\approx1{,}75\\ \\text{V}$.",
+    "No lado direito, são $470\\ \\Omega$ em cima e $120\\ \\Omega$ embaixo, então o ponto do terminal $-$ fica um pouco mais alto: $V_-=10\\cdot\\dfrac{120}{470+120}=10\\cdot\\dfrac{120}{590}\\approx2{,}03\\ \\text{V}$.",
+    "O voltímetro lê a diferença $V_+-V_-\\approx1{,}75-2{,}03=-0{,}28\\ \\text{V}$, ou seja, cerca de $-0{,}3\\ \\text{V}$; o sinal negativo aparece porque o terminal $+$ está num potencial menor que o terminal $-$.",
+    "Portanto, a leitura será de **alternativa D (−0,3 V)**"
+  ],
+  "92013085": [
+    "Imagine a barra como um trilho que a força magnética empurra de lado, esticando a mola: ela avança até a mola puxar de volta com a mesma força, e é nesse ponto, junto à catraca, que o dispositivo abre a porta.",
+    "Primeiro, quanto a barra anda: com velocidade média de $5\\ \\text{m/s}$ durante $6$ milissegundos, o deslocamento é $x=vt=5\\cdot6\\times10^{-3}=3\\times10^{-2}\\ \\text{m}=3\\ \\text{cm}$.",
+    "Esticada de $3\\ \\text{cm}$, a mola exerce $F_{\\text{mola}}=kx=(5\\times10^{-2}\\ \\text{N/cm})\\cdot3\\ \\text{cm}=0{,}15\\ \\text{N}$. Para a barra chegar à catraca, a força magnética precisa vencer esse valor.",
+    "A força magnética sobre a barra é $F_{\\text{mag}}=BiL$, com $i=6\\ \\text{A}$ e $L=5\\ \\text{cm}=0{,}05\\ \\text{m}$. Igualando: $B\\cdot6\\cdot0{,}05=0{,}15$, donde $B=\\dfrac{0{,}15}{0{,}30}=0{,}5\\ \\text{T}=5\\times10^{-1}\\ \\text{T}$.",
+    "Portanto, a intensidade do campo magnético é **alternativa A (5 × 10⁻¹ T)**"
+  ],
+  "92013087": [
+    "Pense na força resultante como o 'empurrão líquido' sobre o paraquedista: no início da queda, quase só o peso empurra para baixo, então a resultante é máxima, apontando para baixo (valores positivos no gráfico).",
+    "Conforme a velocidade aumenta, a resistência do ar cresce e empurra cada vez mais para cima, cancelando o peso aos poucos. A resultante diminui até zerar: é a velocidade limite, e o gráfico encosta no zero antes de $T_A$.",
+    "Em $T_A$, o paraquedas abre e a resistência do ar salta de repente, ficando maior que o peso: a resultante passa a apontar para cima (valores negativos) e freia a queda.",
+    "Com a velocidade diminuindo, a resistência do ar também diminui, até igualar o peso outra vez: a resultante volta a zero e a queda segue com velocidade constante, segura para a aterrissagem.",
+    "O gráfico que mostra a resultante decaindo a zero, negativa após $T_A$ e retornando a zero é o da **alternativa B**"
+  ],
+  "92013089": [
+    "Pense na mistura como um cabo de guerra de temperaturas: a água quente precisa esfriar de $70\\ ^\\circ\\text{C}$ até $30\\ ^\\circ\\text{C}$, perdendo $40\\ ^\\circ\\text{C}$, enquanto a água fria esquenta de $25\\ ^\\circ\\text{C}$ até $30\\ ^\\circ\\text{C}$, ganhando só $5\\ ^\\circ\\text{C}$.",
+    "O calor que a água quente perde é o mesmo que a fria ganha. Como cada grama de água quente 'entrega' o equivalente a $40$ graus e cada grama de fria 'recebe' só $5$, é preciso bem menos água quente que fria: na proporção de $5$ para $40$.",
+    "Formalizando com $Q=mc\\Delta T$ e o mesmo calor específico dos dois lados: $m_{\\text{quente}}\\cdot40=m_{\\text{fria}}\\cdot5$.",
+    "Isolando a razão pedida: $\\dfrac{m_{\\text{quente}}}{m_{\\text{fria}}}=\\dfrac{5}{40}=0{,}125$.",
+    "Portanto, a razão entre a massa de água quente e a de água fria é **alternativa B (0,125)**"
   ]
 };
