@@ -5122,7 +5122,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-171.svg"
-    ]
+    ],
+    "curationNotes": "Sem alternativa válida: o atrito dissipa mais que a energia cinética inicial e o conjunto para antes de B chegar a Y; gabarito B do livro não se sustenta. Candidata a adaptação."
   },
   {
     "id": 80000172,
@@ -5666,8 +5667,8 @@ export const simuladaoQuestions: Question[] = [
       "4 800 N",
       "5 600 N"
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 4,
+    "answerLabel": "E",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -5677,7 +5678,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-189.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido B→E em 16/12/2026 seguindo a derivação registrada (tração = peso + centrípeta = 5 600 N)."
   },
   {
     "id": 80000190,
@@ -6358,15 +6360,16 @@ export const simuladaoQuestions: Question[] = [
       "$90 \\frac{km}{h}$",
       "$15 \\frac{km}{h}$"
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 0,
+    "answerLabel": "A",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 37,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-037.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido B→A em 16/12/2026 seguindo a derivação registrada (por inércia, o passageiro mantém 30 km/h; as massas são distratores)."
   },
   {
     "id": 80000213,
