@@ -1,13 +1,17 @@
-// Resoluções textuais do Kuadro: 744 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 832 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
 // FUVEST 2015-2009 (69 questões), FUVEST 2008-2001 (83 questões; sem 2006
 // no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
 // AFA: 2023 a 2007 completas no acervo — AFA fechada: 264 de 264.
-// UNESP: 2024 a 2012 (179 de 227). AFA 2022 Q21 anulada
+// UNESP: 2024 a 2000 completas no acervo — UNESP fechada: 227 de 227.
+// ESPCEX: 2023 a 2020 (40 de 192; 2020 parcial, até a Q25).
+// AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
-// adaptação ao final.
+// adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
+// (0,78) não fecha em nenhuma alternativa; candidata a correção
+// de enunciado (0,18 fecha na A) ao final.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -5200,5 +5204,603 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Com apenas C1 fechada, dissipam-se $100$ W, e com apenas C2, $60$ W, sempre sob os $120$ V nominais das lâmpadas: cada chave liga sua lâmpada diretamente à fonte.",
     "Fechando as duas chaves, as lâmpadas ficam em paralelo, cada uma sob $120$ V, dissipando sua potência nominal.",
     "A potência total é a soma: $P=100+60=160$ W. **alternativa B**",
+  ],
+  // UNESP 2011 · Q76
+  "800052513": [
+    "No gráfico $v\\times t$, a distância percorrida é a área sob a curva. De $0$ a $8\\ \\text{s}$ forma-se um triângulo de base $8$ e altura $80\\ \\text{m/s}$: $\\Delta s=\\dfrac{8\\cdot 80}{2}=320\\ \\text{m}$, ainda menos que os $400\\ \\text{m}$ da volta — a afirmação I é falsa.",
+    "De $8$ a $9\\ \\text{s}$ a velocidade fica em $80\\ \\text{m/s}$, somando mais $80\\ \\text{m}$: $320+80=400\\ \\text{m}$. A volta se completa em $9\\ \\text{s}$ — II é verdadeira.",
+    "Entre $8$ e $10\\ \\text{s}$ a trajetória é retilínea e a velocidade é constante, logo a aceleração é nula e a força resultante também — III é verdadeira.",
+    "Entre $10$ e $12\\ \\text{s}$ a velocidade cai de $80$ para $20\\ \\text{m/s}$: $a=\\dfrac{20-80}{2}=-30\\ \\text{m/s}^2$. O módulo da componente tangencial é $m\\cdot 30=3\\cdot(m\\cdot 10)=3P$ — IV é verdadeira. Valem II, III e IV: **alternativa E**",
+  ],
+  // UNESP 2011 · Q77
+  "800003963": [
+    "Pense na mola como uma balança: a força que ela faz é proporcional à deformação. Pendurado, o bloco estica a mola $10{,}0\\ \\text{cm}$ com o próprio peso: $P=k\\cdot 10$.",
+    "Na horizontal, no limite antes de deslizar, a mola estica só $2{,}0\\ \\text{cm}$, e essa força iguala o atrito estático máximo: $F_{at}=k\\cdot 2$.",
+    "Dividindo uma conta pela outra, o $k$ cancela: $\\dfrac{F_{at}}{P}=\\dfrac{2}{10}=0{,}2$.",
+    "Como $F_{at}=\\mu_e\\cdot N$ e, na tábua horizontal, $N=P$, vem $\\mu_e=0{,}2$: **alternativa B**",
+  ],
+  // UNESP 2011 · Q77
+  "800036535": [
+    "A balança não mede o peso de verdade, e sim a força normal que ela faz na garota. O peso é $P=50\\cdot 10=500\\ \\text{N}$.",
+    "Subindo acelerada para cima, a normal precisa vencer o peso e ainda acelerar a garota: $N-P=m\\cdot a$, ou seja, $N=500+50\\cdot 2=600\\ \\text{N}$.",
+    "Descendo acelerada para baixo, a normal fica menor que o peso: $P-N=m\\cdot a$, logo $N=500-50\\cdot 2=400\\ \\text{N}$.",
+    "A diferença entre as leituras é $600-400=200\\ \\text{N}$: **alternativa D**",
+  ],
+  // UNESP 2011 · Q78
+  "800051363": [
+    "Desenhe os dois fios simétricos: as componentes horizontais das tensões se cancelam e as verticais, juntas, seguram o peso do lustre.",
+    "Na posição original, cada fio faz $30^\\circ$ com a vertical: $2T\\cos 30^\\circ=P$, isto é, $2T\\cdot 0{,}87=P$.",
+    "Com os fios a $60^\\circ$ da vertical, a componente vertical de cada tensão diminui: $2T'\\cos 60^\\circ=P$, ou seja, $2T'\\cdot 0{,}50=P$.",
+    "Igualando as duas expressões do peso, $\\dfrac{T'}{T}=\\dfrac{0{,}87}{0{,}50}=1{,}74$: a tensão em cada fio passa a $1{,}74$ do valor original: **alternativa B**",
+  ],
+  // UNESP 2011 · Q78
+  "800052514": [
+    "No gráfico $V\\times i$, a inclinação de cada reta é a resistência, pois $R=\\dfrac{V}{i}$. A reta mais inclinada é a de maior resistência: $R_1>R_2>R_3$.",
+    "O brilho da lâmpada cresce com a potência nela dissipada, $P_L=R_L\\cdot i^2$; com o mesmo gerador, queremos o circuito de menor resistência equivalente, que deixa passar a maior corrente.",
+    "Comparando os circuitos, as resistências equivalentes são $R_1+\\dfrac{R_2R_3}{R_2+R_3}+R_L$, $R_3+\\dfrac{R_1R_2}{R_1+R_2}+R_L$, $R_1+R_L$, $R_2+R_L$ e $R_3+R_L$, nesta ordem das alternativas.",
+    "Como $R_3$ é a menor resistência, o circuito com apenas $R_3$ em série com a lâmpada tem a menor resistência equivalente e a maior corrente: **alternativa E**",
+  ],
+  // UNESP 2011 · Q79
+  "800051364": [
+    "Primeiro, quanto calor a água perdeu ao esfriar de $60\\ ^\\circ\\text{C}$ para $40\\ ^\\circ\\text{C}$: $Q=m\\cdot c\\cdot\\Delta T$.",
+    "Substituindo, $Q=500\\cdot 1\\cdot 20=10\\,000\\ \\text{cal}$ cedidas pela bolsa.",
+    "O paciente absorveu $60\\%$ desse calor: $0{,}60\\cdot 10\\,000=6\\,000\\ \\text{cal}$.",
+    "Portanto, o paciente recebeu $6\\,000\\ \\text{cal}$: **alternativa C**",
+  ],
+  // UNESP 2011 · Q79
+  "800052515": [
+    "O raio novo tem comprimento de onda maior ($1{,}5\\lambda$) e, pelo enunciado, enxerga um índice de refração menor no vidro.",
+    "Pela lei de Snell na entrada, $\\operatorname{sen}\\theta_1=n\\operatorname{sen}\\theta_2$: com $n$ menor e o mesmo ângulo de incidência, o ângulo de refração $\\theta_2$ aumenta, ou seja, o raio se aproxima menos da normal.",
+    "Dentro do prisma ele desvia menos em direção à base, e na saída o desvio total também fica menor que o do raio original.",
+    "A trajetória correta é a de desvio menor, com o raio interno menos inclinado para a base do prisma: **alternativa A**",
+  ],
+  // UNESP 2011 · Q80
+  "800051368": [
+    "Ao mergulhar, a água aperta o peito com a pressão hidrostática $p=\\rho g h$; o pulmão só consegue vencer uma diferença de $0{,}1\\times 10^5\\ \\text{Pa}=10^4\\ \\text{Pa}$.",
+    "Igualando as duas: $10^4=10^3\\cdot 10\\cdot h$.",
+    "Logo, $h=\\dfrac{10^4}{10^4}=1\\ \\text{m}$.",
+    "A profundidade máxima com snorkel é de apenas $1{,}0\\times 10^0\\ \\text{m}$: **alternativa E**",
+  ],
+  // UNESP 2011 · Q80
+  "800052516": [
+    "Num tubo sonoro, o comprimento do tubo é proporcional ao comprimento de onda do som que ele emite: tubo mais comprido, som mais grave.",
+    "Como $v=\\lambda f$ com a mesma velocidade do som, frequência maior significa comprimento de onda menor — e tubo menor.",
+    "As frequências são $290\\ \\text{Hz}$ (vermelho), $440\\ \\text{Hz}$ (azul) e $494\\ \\text{Hz}$ (roxo): o vermelho é o mais grave e o roxo, o mais agudo.",
+    "Portanto, $L_{\\text{vermelho}}>L_{\\text{azul}}>L_{\\text{roxo}}$: **alternativa D**",
+  ],
+  // UNESP 2011 · Q81
+  "800051369": [
+    "Pela figura, são $150$ ramos em paralelo, cada um com $5\\,000$ eletrocélulas em série. A corrente total de $1{,}0\\ \\text{A}$ se divide igualmente: cada ramo conduz $\\dfrac{1}{150}\\ \\text{A}$.",
+    "Num ramo, as fems se somam ($5\\,000\\varepsilon$), mas cada eletrocélula perde $R\\cdot i$ na sua resistência interna. A ddp entre A e B é $U=5\\,000\\varepsilon-5\\,000\\cdot R\\cdot i_{\\text{ramo}}$.",
+    "Substituindo: $750=5\\,000\\varepsilon-5\\,000\\cdot 7{,}5\\cdot\\dfrac{1}{150}=5\\,000\\varepsilon-250$.",
+    "Logo, $5\\,000\\varepsilon=1\\,000$ e $\\varepsilon=0{,}20\\ \\text{V}$: **alternativa C**",
+  ],
+  // UNESP 2011 · Q81
+  "800052517": [
+    "O inseto se apoia na película formada pela tensão superficial, como se a superfície da água fosse uma membrana esticada.",
+    "O detergente é justamente uma substância que reduz a tensão superficial da água — é por isso que ele ajuda a molhar e a limpar.",
+    "Com a película mais fraca, a força que a água exerce para sustentar o inseto diminui e não equilibra mais o peso dele.",
+    "A tensão superficial diminuiu e a força exercida pela água sobre o inseto diminuiu: **alternativa A**",
+  ],
+  // UNESP 2011 · Q82
+  "800051371": [
+    "O trato vocal é um tubo fechado numa ponta e aberto na outra: no harmônico fundamental cabe um quarto de onda no tubo, $L=\\dfrac{\\lambda}{4}$.",
+    "Com $L=17\\ \\text{cm}=0{,}17\\ \\text{m}$, o comprimento de onda fundamental é $\\lambda=4\\cdot 0{,}17=0{,}68\\ \\text{m}$ e $f_1=\\dfrac{340}{0{,}68}=500\\ \\text{Hz}$.",
+    "Num tubo fechado só existem harmônicos ímpares: o segundo modo é $3f_1$ e o terceiro, $5f_1$.",
+    "Assim, as frequências são $500$, $1\\,500$ e $2\\,500\\ \\text{Hz}$: **alternativa E**",
+  ],
+  // UNESP 2011 · Q82
+  "800052518": [
+    "Cada substância recebeu $3{,}6\\ \\text{kJ}$ da lâmpada; parte ficou nela, aquecendo-a, e o resto escapou para o meio. Com $1\\ \\text{cal}=4\\ \\text{J}$, fazemos as contas em calorias.",
+    "A água guardou $Q=100\\cdot 1\\cdot 8=800\\ \\text{cal}=3{,}2\\ \\text{kJ}$; perdeu, então, $3{,}6-3{,}2=0{,}4\\ \\text{kJ}$.",
+    "A areia guardou $Q=100\\cdot 0{,}2\\cdot 30=600\\ \\text{cal}=2{,}4\\ \\text{kJ}$; perdeu $3{,}6-2{,}4=1{,}2\\ \\text{kJ}$.",
+    "As perdas foram $0{,}4\\ \\text{kJ}$ (água) e $1{,}2\\ \\text{kJ}$ (areia): **alternativa C**",
+  ],
+  // UNESP 2011 · Q83
+  "800036601": [
+    "Imagine um triângulo fininho: o olho, a $L=30\\ \\text{cm}$ do quadro, enxerga os dois pontos separados pelo ângulo mínimo $\\Theta_{\\text{min}}\\cong 3{,}3\\times 10^{-4}\\ \\text{rad}$.",
+    "Para ângulos tão pequenos, vale $\\operatorname{tg}\\Theta\\cong\\Theta$, e a separação é $d\\cong L\\cdot\\Theta$.",
+    "Substituindo, $d\\cong 300\\ \\text{mm}\\cdot 3{,}3\\times 10^{-4}=0{,}099\\ \\text{mm}$.",
+    "Ou seja, $d\\cong 0{,}1\\ \\text{mm}$: **alternativa A**",
+  ],
+  // UNESP 2010
+  "800003778": [
+    "Pense numa coluna de água de $4\\ \\text{km}$ de altura: ao aquecer, ela dilata e a superfície sobe na mesma proporção em que o volume aumenta, pois a área do oceano fica praticamente a mesma.",
+    "A dilatação volumétrica é $\\dfrac{\\Delta V}{V}=\\beta\\Delta T=2\\times 10^{-4}\\cdot 1=2\\times 10^{-4}$.",
+    "Aplicando essa fração à profundidade: $\\Delta h=4\\,000\\ \\text{m}\\cdot 2\\times 10^{-4}=0{,}8\\ \\text{m}$.",
+    "O nível do mar subiria cerca de $0{,}8\\ \\text{m}$: **alternativa C**",
+  ],
+  // UNESP 2010
+  "800004200": [
+    "O carro descreve uma curva circular com velocidade de módulo constante: o vetor velocidade muda de direção o tempo todo, então existe aceleração.",
+    "Como o módulo da velocidade não muda, não há aceleração tangencial; sobra só a aceleração centrípeta, que aponta para o centro da curva.",
+    "Num movimento circular uniforme, o módulo dessa aceleração, $a_c=\\dfrac{v^2}{R}$, é constante.",
+    "Logo, a aceleração tem módulo constante, direção radial e sentido para o ponto C: **alternativa D**",
+  ],
+  // UNESP 2010
+  "800004898": [
+    "A luneta de Galileu combina uma objetiva convergente (bordas finas, centro grosso) com uma ocular divergente (bordas grossas, centro fino).",
+    "Na tabela, a lente I, bi-convexa, é convergente; a lente IV, plano-convexa, também é convergente.",
+    "A lente II, plano-côncava, é divergente — é ela que serve de ocular.",
+    "Portanto, usa-se a lente I como objetiva e a lente II como ocular: **alternativa A**",
+  ],
+  // UNESP 2010
+  "800034559": [
+    "O núcleo de tório está em repouso e se parte em dois pedaços que saem em sentidos opostos: pela conservação da quantidade de movimento, os módulos de $p$ dos dois são iguais.",
+    "Escrevendo a energia cinética como $E_c=\\dfrac{p^2}{2m}$, com o mesmo $p$ quem tem massa maior fica com menos energia, na razão inversa das massas.",
+    "A partícula alfa tem massa $4$ e o rádio, $224$: $E_{\\text{Ra}}=E_{\\alpha}\\cdot\\dfrac{4}{224}=\\dfrac{8{,}4\\times 10^{-13}}{56}$.",
+    "Isso dá $E_{\\text{Ra}}\\cong 15{,}0\\times 10^{-15}\\ \\text{J}$: **alternativa A**",
+  ],
+  // UNESP 2010
+  "800036602": [
+    "Enxergar um objeto exige que luz saindo dele chegue ao olho. Na sala ideal, as paredes pretas absorvem tudo e não há poeira para espalhar a luz.",
+    "O único raio emitido vai da fonte até o espelho e, ao refletir, segue para longe do estudante, sem passar pelo olho dele.",
+    "O espelho ideal também não espalha luz: ele só devolve o raio na direção da reflexão regular, então nenhuma luz do espelho chega ao olho.",
+    "Sem luz chegando ao olho, o estudante não enxergaria nem o espelho, nem o raio de luz: **alternativa C**",
+  ],
+  // UNESP 2009
+  "800004911": [
+    "A gota apoiada na lâmina forma uma lente plano-convexa: uma face plana (raio infinito) e outra esférica, com raio igual ao da semiesfera.",
+    "O furo tem $5{,}0\\ \\text{mm}$ de diâmetro, logo o raio da face curva é $R=2{,}5\\ \\text{mm}=2{,}5\\times 10^{-3}\\ \\text{m}$.",
+    "Pela equação dos fabricantes, $C=(n-1)\\left(\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\right)=(1{,}5-1)\\left(\\dfrac{1}{2{,}5\\times 10^{-3}}+0\\right)=0{,}5\\cdot 400$.",
+    "A vergência é $C=200\\ \\text{di}$: **alternativa A**",
+  ],
+  // UNESP 2009
+  "800015823": [
+    "Dois martelinhos batendo juntos geram duas ondas circulares que se cruzam na superfície: o padrão de cristas e vales reforçados e cancelados é a interferência.",
+    "A frequência das batidas é $f=\\dfrac{360}{60}=6\\ \\text{Hz}$.",
+    "A distância entre círculos consecutivos é o comprimento de onda, $\\lambda=3{,}0\\ \\text{cm}$, e a velocidade é $v=\\lambda f=3{,}0\\cdot 6=18\\ \\text{cm/s}$.",
+    "É interferência entre duas ondas circulares que se propagam com velocidade de $18\\ \\text{cm/s}$: **alternativa A**",
+  ],
+  // UNESP 2009
+  "800037076": [
+    "O trabalho da força gravitacional só depende da altura ganha, não do caminho: $\\tau=-mgh$, com sinal negativo porque o peso aponta para baixo e a tora sobe.",
+    "As duas toras têm a mesma massa e sobem a mesma altura $h$, mesmo que a rampa 2 seja o dobro do comprimento da rampa 1.",
+    "Logo, os trabalhos são iguais e negativos: $\\tau_1=\\tau_2$, com $\\tau_1<0$ e $\\tau_2<0$.",
+    "Portanto: **alternativa C**",
+  ],
+  // UNESP 2009
+  "800037089": [
+    "Desenhe o espelho convexo: a face refletora é a parte de fora da esfera, então os raios refletidos se espalham como se viessem de um ponto atrás do espelho.",
+    "Por isso a imagem de um objeto real é sempre virtual (atrás da superfície), direita e menor que o objeto — é justamente o campo de visão amplo do retrovisor.",
+    "Logo, imagem direita, menor e atrás do espelho: **alternativa C**",
+  ],
+  // UNESP 2009
+  "800041796": [
+    "Na figura I a máquina sustenta uma extremidade da tora e só parte dela toca o solo; na figura II a tora inteira está apoiada no solo, sendo arrastada.",
+    "O peso é $P=mg$: como a massa da tora não muda, o peso é sempre o mesmo — dizer que ele 'aumenta' é conceitualmente inadequado.",
+    "O que muda é a força sobre o solo: em I parte do peso é sustentada pela máquina, e em II o solo sustenta o peso inteiro, logo essa força aumenta (a pressão pode até cair, pois a área de contato cresce, mas força e pressão são coisas distintas).",
+    "Portanto, frase inadequada, peso constante e força sobre o solo maior em II: **alternativa B**",
+  ],
+  // UNESP 2008
+  "800003561": [
+    "Pense nos três mecanismos: condução precisa de contato/material, convecção precisa de fluido se movendo — e dentro da campânula há vácuo, sem ar para conduzir ou convectar.",
+    "Mas a radiação eletromagnética (infravermelho térmico) atravessa o vácuo e o vidro transparente, como a luz do Sol chega até nós.",
+    "Como as temperaturas são diferentes, o corpo mais quente emite mais do que absorve e há troca líquida de calor por radiação: **alternativa E**",
+  ],
+  // UNESP 2008
+  "800030472": [
+    "Na figura há dois ramos em paralelo entre os mesmos nós: em cima $R$ e $60\\ \\Omega$ com o ponto A entre eles; embaixo $90\\ \\Omega$ e $120\\ \\Omega$ com o ponto B entre eles.",
+    "Se $V_A=V_B$, os divisores de tensão dos dois ramos repartem a tensão da fonte na mesma proporção: $\\dfrac{R}{60}=\\dfrac{90}{120}$ — é a condição de equilíbrio da ponte de Wheatstone.",
+    "Resolvendo: $R=60\\cdot\\dfrac{90}{120}=60\\cdot0{,}75=45\\ \\Omega$.",
+    "Portanto, $R=45\\ \\Omega$: **alternativa A**",
+  ],
+  // UNESP 2008
+  "800036549": [
+    "Sem troca de calor, $Q=0$: pela primeira lei, o trabalho que o gás realiza ao expandir sai da sua própria energia interna, $\\Delta U=-\\tau=-1664\\ \\text{J}$.",
+    "Como $U=20{,}8\\,T$ para 1 mol, a variação de temperatura acompanha a de energia: $\\Delta U=20{,}8\\,\\Delta T$.",
+    "Logo, $\\Delta T=\\dfrac{-1664}{20{,}8}=-80\\ \\text{K}$ — o sinal negativo mostra que o gás esfria ao expandir adiabaticamente.",
+    "Portanto, a variação foi de $-80\\ \\text{K}$: **alternativa C**",
+  ],
+  // UNESP 2008
+  "800037078": [
+    "O cronômetro liga no 8º degrau e desliga no 12º: a subida cronometrada é de $12-8=4$ degraus, ou seja, $h=4\\cdot0{,}18=0{,}72\\ \\text{m}$.",
+    "Subindo com velocidade constante, o trabalho contra a gravidade vira energia potencial: $\\tau=mgh=70\\cdot10\\cdot0{,}72=504\\ \\text{J}$.",
+    "A potência média é esse trabalho dividido pelo tempo: $P=\\dfrac{504}{2{,}8}=180\\ \\text{W}$.",
+    "Portanto, a potência avaliada foi de $180\\ \\text{W}$: **alternativa A**",
+  ],
+  // UNESP 2008
+  "800041795": [
+    "No gráfico $s\\times t$, o veículo I é uma reta: movimento uniforme. Ele chega a $300\\ \\text{m}$ em $20\\ \\text{s}$, logo $v_I=\\dfrac{300}{20}=15\\ \\text{m/s}$.",
+    "O veículo II é uma parábola partindo do repouso, e alcança I em $t=15\\ \\text{s}$, na posição $s=225\\ \\text{m}$ onde as curvas se cruzam.",
+    "Para o II, $s=\\dfrac{1}{2}at^2$: $225=\\dfrac{1}{2}a\\cdot15^2$ dá $a=2\\ \\text{m/s}^2$ (confere com $s=100\\ \\text{m}$ em $t=10\\ \\text{s}$).",
+    "A velocidade dele nesse instante é $v=at=2\\cdot15=30\\ \\text{m/s}$: **alternativa D**",
+  ],
+  // UNESP 2007
+  "800035656": [
+    "I é correta: na fusão, o calor fornecido quebra as ligações do gelo em vez de aquecer — a temperatura fica constante durante a mudança de fase.",
+    "II é incorreta: condensação é o caminho inverso da vaporização, então os calores latentes têm o mesmo valor em módulo, só muda o sinal (um libera o que o outro absorve).",
+    "III é correta: no ponto triplo da água, sólido, líquido e vapor coexistem em equilíbrio.",
+    "Logo, apenas I e III são corretas: **alternativa C**",
+  ],
+  // UNESP 2007
+  "800037091": [
+    "O que se compara é potência por unidade de área. Na saída, o feixe de $7{,}5\\ \\text{W}$ passa pela seção da fibra, de área $A=\\pi r^2=3\\cdot(0{,}5\\ \\text{mm})^2=0{,}75\\ \\text{mm}^2$.",
+    "A potência por área na saída é $\\dfrac{7{,}5\\ \\text{W}}{0{,}75\\ \\text{mm}^2}=10\\ \\text{W/mm}^2$.",
+    "Comparando com os $0{,}001\\ \\text{W/mm}^2$ da luz solar: $\\dfrac{10}{0{,}001}=10000$ vezes maior.",
+    "Portanto, aumentou por um fator de $10000$: **alternativa A**",
+  ],
+  // UNESP 2006
+  "800005815": [
+    "A fem induzida é a taxa de variação do fluxo, $\\varepsilon=-\\dfrac{\\Delta\\Phi}{\\Delta t}$: no gráfico, ela é a inclinação da curva $\\Phi\\times t$.",
+    "Entre $0{,}1\\ \\text{s}$ e $0{,}3\\ \\text{s}$ o fluxo fica constante em $4\\ \\text{Wb}$ (a espira está totalmente dentro da região de campo), e $t=0{,}2\\ \\text{s}$ está bem no meio desse patamar.",
+    "Fluxo constante significa inclinação zero, logo $\\varepsilon=0\\ \\text{V}$: **alternativa E**",
+  ],
+  // UNESP 2006
+  "800015638": [
+    "Transformação muito rápida, sem tempo para troca de calor, é por definição adiabática: $Q=0$.",
+    "Ao comprimir o gás, o meio exterior realiza trabalho sobre ele; sem calor escapando, esse trabalho vira energia interna, $\\Delta U>0$.",
+    "Como a energia interna do gás ideal só depende da temperatura, a temperatura final é maior que a inicial.",
+    "Portanto, transformação adiabática com aquecimento do gás: **alternativa C**",
+  ],
+  // UNESP 2006
+  "800015785": [
+    "A velocidade segue $v^2=hg$: ao passar de $6250\\ \\text{m}$ para $10\\ \\text{m}$ de profundidade, $h$ cai por um fator $\\dfrac{6250}{10}=625$, então $v$ cai por $\\sqrt{625}=25$.",
+    "A energia $E=kvA^2$ é conservada: se $v$ fica 25 vezes menor, $A^2$ precisa ficar 25 vezes maior para compensar.",
+    "Logo a amplitude cresce $\\sqrt{25}=5$ vezes: $A=5\\cdot2\\ \\text{m}=10\\ \\text{m}$ — é o crescimento que torna o tsunami devastador na costa.",
+    "Portanto, a amplitude na região costeira será de $10\\ \\text{m}$: **alternativa C**",
+  ],
+  // UNESP 2005
+  "800003969": [
+    "Os blocos são idênticos e sofrem o mesmo atrito cinético $f_{at}=\\mu mg$ cada um; chame de $F_{AB}$ a força com que A empurra B.",
+    "Para o conjunto: $F-2f_{at}=2ma$. Para o bloco B sozinho: $F_{AB}-f_{at}=ma$.",
+    "Da primeira, $ma=\\dfrac{F}{2}-f_{at}$; substituindo na segunda, o atrito se cancela: $F_{AB}=f_{at}+\\dfrac{F}{2}-f_{at}=\\dfrac{F}{2}=\\dfrac{10}{2}=5\\ \\text{N}$ (por isso a massa nem foi dada).",
+    "Portanto, A exerce $5\\ \\text{N}$ sobre B: **alternativa D**",
+  ],
+  // UNESP 2005
+  "800015852": [
+    "Na colisão, a quantidade de movimento se conserva: A chega com $mv$ e para, então B sai levando tudo, $mv=MV$, ou seja, $V=\\dfrac{m}{M}v$.",
+    "A energia cinética final de B é $E_B=\\dfrac{1}{2}MV^2=\\dfrac{1}{2}M\\left(\\dfrac{m}{M}v\\right)^2=\\dfrac{m^2}{2M}v^2$.",
+    "Dividindo pela energia inicial de A, $E_A=\\dfrac{1}{2}mv^2$, sobra $\\dfrac{E_B}{E_A}=\\dfrac{m}{M}$.",
+    "Portanto, a razão pedida é $\\dfrac{m}{M}$: **alternativa E**",
+  ],
+  // UNESP 2005
+  "800035657": [
+    "A sequência imaginada pela mãe é gelo $\\rightarrow$ água $\\rightarrow$ vapor $\\rightarrow$ água; basta nomear cada passagem.",
+    "Gelo virando água é fusão; água virando vapor é vaporização; vapor voltando a ser água (a chuva) é condensação.",
+    "Logo: fusão, vaporização e condensação: **alternativa B**",
+  ],
+  // UNESP 2005
+  "800036551": [
+    "No diagrama, A$\\rightarrow$B e C$\\rightarrow$D são isotermas, e D$\\rightarrow$A é uma subida vertical (volume constante). I é correta: em A$\\rightarrow$B a temperatura não muda, e a energia interna do gás ideal só depende dela.",
+    "II é correta: a isoterma C$\\rightarrow$D está abaixo da isoterma A$\\rightarrow$B no diagrama $P\\times V$, ou seja, corresponde a uma temperatura menor.",
+    "III é correta: em D$\\rightarrow$A o volume é constante, o trabalho é nulo e, pela primeira lei, $\\Delta U=Q$, todo o calor absorvido vira energia interna.",
+    "Portanto, I, II e III são corretas: **alternativa E**",
+  ],
+  // UNESP 2004
+  "800041512": [
+    "Na figura, a corrente $i$ do fio longo corre no mesmo sentido de A para B. Fios paralelos com correntes no mesmo sentido se atraem; com sentidos opostos, se repelem.",
+    "Na experiência I, a corrente em AB vai de A para B, mesmo sentido da do fio longo: atração, e a distância entre os fios diminui.",
+    "Na experiência II, a corrente em AB é invertida: repulsão, e a distância aumenta.",
+    "Portanto, diminui em I e aumenta em II: **alternativa E**",
+  ],
+  // UNESP 2003
+  "800004916": [
+    "Desenhe a lente convergente de foco $f=20\\ \\text{cm}$: o objeto está a $25\\ \\text{cm}$, ou seja, entre o foco e o ponto antiprincipal ($2f=40\\ \\text{cm}$).",
+    "Nessa região, a imagem se forma do outro lado da lente, invertida e ampliada — como numa projetora.",
+    "Conferindo pela equação de Gauss: $\\dfrac{1}{p'}=\\dfrac{1}{20}-\\dfrac{1}{25}=\\dfrac{1}{100}$, logo $p'=100\\ \\text{cm}$ e ampliação $\\left|\\dfrac{p'}{p}\\right|=4$.",
+    "Portanto, imagem real, invertida e maior que o objeto: **alternativa A**",
+  ],
+  // UNESP 2003
+  "800004917": [
+    "Imagem do mesmo lado do objeto, numa lente convergente, é virtual: $p'=-50\\ \\text{cm}$, com $f=20\\ \\text{cm}$.",
+    "Pela equação de Gauss, $\\dfrac{1}{20}=\\dfrac{1}{p}-\\dfrac{1}{50}$, ou seja, $\\dfrac{1}{p}=\\dfrac{1}{20}+\\dfrac{1}{50}=\\dfrac{7}{100}$ e $p=\\dfrac{100}{7}\\approx14{,}3\\ \\text{cm}$ (objeto dentro da distância focal, como numa lupa).",
+    "A ampliação é $\\left|\\dfrac{p'}{p}\\right|=\\dfrac{50}{100/7}=3{,}5$, então a imagem mede $3{,}5\\cdot2\\ \\text{cm}=7{,}0\\ \\text{cm}$.",
+    "Portanto, o tamanho da imagem é $7{,}0\\ \\text{cm}$: **alternativa C**",
+  ],
+  // UNESP 2003
+  "800015519": [
+    "A variação em Celsius é $\\Delta\\theta=80-25=55\\ ^\\circ\\text{C}$.",
+    "Kelvin e Celsius têm o mesmo tamanho de grau, então a variação é a mesma: $55\\ \\text{K}$ (não se soma 273 em variação).",
+    "Para Fahrenheit, cada grau Celsius vale $\\dfrac{9}{5}$ de grau Fahrenheit: $\\Delta\\theta_F=\\dfrac{9}{5}\\cdot55=99\\ ^\\circ\\text{F}$.",
+    "Portanto, $55\\ \\text{K}$ e $99\\ ^\\circ\\text{F}$: **alternativa B**",
+  ],
+  // UNESP 2003
+  "800015639": [
+    "A volume constante o gás não realiza trabalho, então todo o calor recebido vira energia interna: $\\Delta U=Q=1250\\ \\text{J}$.",
+    "Como $U=12{,}5\\,T$, vale $\\Delta U=12{,}5\\,\\Delta T$, ou seja, $\\Delta T=\\dfrac{1250}{12{,}5}=100\\ \\text{K}$.",
+    "Partindo de $300\\ \\text{K}$, a temperatura final é $300+100=400\\ \\text{K}$: **alternativa C**",
+  ],
+  // UNESP 2003
+  "800062054": [
+    "Os dois completam o trecho circular no mesmo tempo, mas o segundo percorre um arco maior: o comprimento do arco é proporcional ao raio da faixa.",
+    "A faixa externa tem raio $\\dfrac{3R}{2}$, ou seja, arco $\\dfrac{3}{2}$ vezes o da faixa interna; para gastar o mesmo tempo, a velocidade também precisa ser $\\dfrac{3}{2}$ vezes maior.",
+    "Portanto, a velocidade do segundo atleta é $\\dfrac{3v}{2}$: **alternativa B**",
+  ],
+  // UNESP 2002
+  "800005101": [
+    "Sem forças externas, a quantidade de movimento total se conserva — é só somar $m\\cdot v$ antes e depois, cuidando dos sinais na direção $x$.",
+    "Antes: só A se move, $Q_{antes}=m_A\\cdot 2{,}0$. Depois, pela figura, A volta com $-1{,}0\\ \\text{m/s}$ e B avança com $+1{,}0\\ \\text{m/s}$: $Q_{depois}=-m_A\\cdot 1{,}0+m_B\\cdot 1{,}0$.",
+    "Igualando: $2m_A=-m_A+m_B$, ou seja, $3m_A=m_B$.",
+    "Logo $\\dfrac{m_A}{m_B}=\\dfrac{1}{3}$: **alternativa A**",
+  ],
+  // UNESP 2001
+  "800004103": [
+    "Desenhe a pista curva: cada atleta sai de uma marca diferente, mas todos correm exatamente os mesmos $200\\ \\text{m}$ até a chegada — o espaço percorrido é igual para todos.",
+    "O deslocamento, porém, é a seta reta do ponto de partida até a chegada; como as partidas são diferentes, essa seta muda de atleta para atleta.",
+    "A velocidade vetorial média é deslocamento dividido pelo tempo, então também é diferente para cada um.",
+    "Portanto: espaço percorrido igual, deslocamento e velocidade vetorial média diferentes: **alternativa A**",
+  ],
+  // UNESP 2001
+  "800015640": [
+    "Encher a bexiga é empurrar o ar da atmosfera para abrir espaço: o trabalho mínimo é o de vencer a pressão atmosférica constante, $W=p\\cdot\\Delta V$.",
+    "O volume vai de praticamente zero até $4{,}0\\times10^{-3}\\ \\text{m}^3$, contra $p=1{,}0\\times10^{5}\\ \\text{Pa}$.",
+    "Conta: $W=1{,}0\\times10^{5}\\cdot 4{,}0\\times10^{-3}=4{,}0\\times10^{2}=400\\ \\text{J}$.",
+    "O trabalho mínimo é $400\\ \\text{J}$: **alternativa C**",
+  ],
+  // UNESP 2000
+  "800005102": [
+    "Leia o gráfico antes e depois da colisão (em torno de $3\\ \\text{s}$): antes, o carrinho 1 vem a $-2\\ \\text{m/s}$ e o carrinho 2 a $+4\\ \\text{m/s}$; depois, o 1 sai a $+3\\ \\text{m/s}$ e o 2 a $+1\\ \\text{m/s}$.",
+    "Sem atrito, a quantidade de movimento total se conserva: $-2m_1+4m_2=3m_1+1m_2$.",
+    "Passando os termos: $4m_2-m_2=3m_1+2m_1$, ou seja, $3m_2=5m_1$.",
+    "Portanto $5m_1=3m_2$: **alternativa E**",
+  ],
+  // ESPCEX 2023 · Q21
+  "800082191": [
+    "O tempo total tem duas pernas: o projétil vai até o alvo e o som volta. Chamando a distância de $d$, cada perna leva $d$ dividido pela respectiva velocidade.",
+    "Então $\\Delta t=\\dfrac{d}{V_P}+\\dfrac{d}{V_S}=d\\cdot\\dfrac{V_S+V_P}{V_P\\cdot V_S}$.",
+    "Isolando $d$: $d=\\dfrac{V_P\\cdot V_S\\cdot\\Delta t}{V_P+V_S}$ — repare no produto das velocidades em cima e na soma embaixo, típico de tempos que se somam.",
+    "A distância é $(V_S\\cdot V_P)\\cdot\\Delta t/(V_S+V_P)$: **alternativa A**",
+  ],
+  // ESPCEX 2023 · Q22
+  "800082192": [
+    "No Gráfico I, o impulso é a área sob a curva $F\\times t$: um triângulo de base $20\\ \\text{s}$ e altura $10\\ \\text{N}$, área $\\dfrac{20\\cdot 10}{2}=100\\ \\text{N}\\cdot\\text{s}$.",
+    "Esse impulso é a variação da quantidade de movimento até $20\\ \\text{s}$: $100=160\\cdot V_1$, logo $V_1=0{,}625\\ \\text{m/s}$.",
+    "No Gráfico II a velocidade cai em linha reta de $V_1$ (em $20\\ \\text{s}$) a zero (em $25\\ \\text{s}$); em $23\\ \\text{s}$ restam $\\dfrac{2}{5}$ do caminho, então $v=0{,}625\\cdot\\dfrac{2}{5}=0{,}25\\ \\text{m/s}$, e em $25\\ \\text{s}$ ela é zero.",
+    "Assim, $\\Delta Q=160\\cdot(0-0{,}25)=-40\\ \\text{kg}\\cdot\\text{m/s}$ entre $23\\ \\text{s}$ e $25\\ \\text{s}$: **alternativa E**",
+  ],
+  // ESPCEX 2023 · Q23
+  "800082193": [
+    "Escreva a altura de cada bola contando o tempo $t$ desde o primeiro lançamento; a segunda só entra em cena em $t=2\\ \\text{s}$, então o tempo dela é $t-2$.",
+    "Bola 1: $y_1=V_{01}t-\\dfrac{g t^2}{2}$. Bola 2: $y_2=V_{02}(t-2)-\\dfrac{g(t-2)^2}{2}$.",
+    "No encontro $y_1=y_2$; os termos $-\\dfrac{g t^2}{2}$ cancelam e sobra $V_{01}t=V_{02}t-2V_{02}+2gt-2g$, ou seja, $t\\,(V_{02}-V_{01}+2g)=2(V_{02}+g)$.",
+    "Logo $t=\\dfrac{2(V_{02}+g)}{V_{02}-V_{01}+2g}=-2\\,\\dfrac{V_{02}+g}{V_{01}-V_{02}-2g}$: **alternativa D**",
+  ],
+  // ESPCEX 2023 · Q24
+  "800082194": [
+    "Conte os 'morrinhos' da figura entre A e B: sobe, desce e sobe de novo — são três meias-ondas encaixadas nos $2\\ \\text{m}$ da corda.",
+    "Então $2=\\dfrac{3\\lambda}{2}$, donde $\\lambda=\\dfrac{4}{3}\\ \\text{m}$.",
+    "A velocidade é $300\\ \\text{cm/s}=3\\ \\text{m/s}$ e $v=\\lambda f$ dá $f=\\dfrac{3}{4/3}=\\dfrac{9}{4}=2{,}25\\ \\text{Hz}$.",
+    "A frequência da onda estacionária é $2{,}25\\ \\text{Hz}$: **alternativa A**",
+  ],
+  // ESPCEX 2023 · Q25
+  "800082195": [
+    "Para o barco seguir paralelo às margens, as componentes das forças perpendiculares ao canal precisam se cancelar; o aprendiz só precisa compensar o que sobra nessa direção.",
+    "Pela figura, $F_1=400\\ \\text{N}$ a $60^\\circ$ do canal empurra para um lado com $400\\cdot\\operatorname{sen}60^\\circ=400\\cdot\\dfrac{\\sqrt{3}}{2}=200\\sqrt{3}\\ \\text{N}$; $F_2=320\\ \\text{N}$ a $30^\\circ$, do outro lado, empurra com $320\\cdot\\operatorname{sen}30^\\circ=320\\cdot\\dfrac{1}{2}=160\\ \\text{N}$.",
+    "Sobra $200\\sqrt{3}-160\\ \\text{N}$ para um lado; a menor $F_3$ é perpendicular ao canal, com exatamente esse módulo (qualquer componente ao longo do canal só aumentaria a força).",
+    "Logo $F_3=200\\sqrt{3}-160=10(20\\sqrt{3}-16)\\ \\text{N}$: **alternativa C**",
+  ],
+  // ESPCEX 2023 · Q26
+  "800082196": [
+    "Quem segura a moeda na plataforma girando é o atrito estático, fazendo o papel de força centrípeta: no limite, $\\mu mg=m\\omega^2 R$, e a massa cancela.",
+    "A plataforma faz $30$ rotações por minuto, ou seja, $0{,}5\\ \\text{Hz}$; com $\\pi=3$, $\\omega=2\\pi\\cdot 0{,}5=3\\ \\text{rad/s}$.",
+    "Com os dados como impressos ($\\mu=0{,}78$ e $g=10\\ \\text{m/s}^2$): $R=\\dfrac{\\mu g}{\\omega^2}=\\dfrac{0{,}78\\cdot 10}{9}\\approx 0{,}87\\ \\text{m}$.",
+    "Esse valor não aparece em nenhuma alternativa (a maior é $0{,}54\\ \\text{m}$), então, como está impressa, a questão não tem alternativa válida — o valor $0{,}20\\ \\text{m}$ da primeira alternativa só sairia se o coeficiente fosse $\\mu=0{,}18$, o que indica erro de transcrição do enunciado a corrigir na curadoria.",
+  ],
+  // ESPCEX 2023 · Q27
+  "800082197": [
+    "Conte as polias móveis do lado de A: cada uma dobra a força. Se a tração no fio que segura B é $T$, a polia móvel do meio transmite $2T$ ao fio da polia de A, que por sua vez sustenta A com $4T$.",
+    "Como os cubos são iguais, têm o mesmo peso $P$; para A, $P=4T$, ou seja, $T=\\dfrac{P}{4}$.",
+    "Para B, peso é tração mais empuxo: $P=T+E$, logo $E=\\dfrac{3P}{4}$. A parte imersa tem altura $L-h=L-\\dfrac{3L}{4}=\\dfrac{L}{4}$, então $E=\\rho_{liq}\\cdot L^2\\cdot\\dfrac{L}{4}\\cdot g=\\dfrac{\\rho_{liq}L^3g}{4}$, enquanto $P=\\rho_{cubo}L^3g$.",
+    "Igualando, $\\dfrac{\\rho_{liq}}{4}=\\dfrac{3\\rho_{cubo}}{4}$, donde $\\dfrac{\\rho_{cubo}}{\\rho_{liq}}=\\dfrac{1}{3}$: **alternativa B**",
+  ],
+  // ESPCEX 2023 · Q28
+  "800082198": [
+    "Numa máquina de Carnot, o rendimento só depende das temperaturas absolutas das fontes: $\\eta=1-\\dfrac{T_{fria}}{T_{quente}}$.",
+    "Com $\\eta=0{,}2$, temos $\\dfrac{T_{fria}}{T_{quente}}=0{,}8$ — a fonte fria está a $80\\%$ da temperatura da quente.",
+    "Aumentando a fonte quente em $25\\%$, ela passa a $1{,}25\\,T_{quente}$ e a razão vira $\\dfrac{0{,}8}{1{,}25}=0{,}64$.",
+    "O novo rendimento é $\\eta'=1-0{,}64=0{,}36$: **alternativa D**",
+  ],
+  // ESPCEX 2023 · Q29
+  "800082199": [
+    "Numa mudança de fase a pressão constante, a temperatura fica parada enquanto o calor latente é trocado — isso já derruba as afirmações de temperatura diminuindo na solidificação ou aumentando na condensação.",
+    "Calor específico e capacidade térmica dependem do estado de agregação (sólido, líquido e vapor têm valores diferentes), então também não são iguais entre fases.",
+    "Já no aquecimento sem mudança de fase, $Q=mc\\Delta T$, e a razão $\\dfrac{Q}{\\Delta T}=mc$ depende da massa da substância.",
+    "Portanto, a afirmação correta é a da razão entre calor trocado e variação de temperatura depender da massa: **alternativa E**",
+  ],
+  // ESPCEX 2023 · Q30
+  "800082200": [
+    "Na refração em superfícies paralelas, a lei de Snell vale de uma vez para os três meios: $n_1\\operatorname{sen}\\alpha_1=n_2\\operatorname{sen}\\alpha_2=n_3\\operatorname{sen}\\alpha_3$.",
+    "Como $\\alpha_2>\\alpha_1>\\alpha_3$, os senos seguem a mesma ordem; para o produto $n\\cdot\\operatorname{sen}\\alpha$ ficar constante, quem tem o maior ângulo tem o menor índice.",
+    "Assim, $n_2$ é o menor e $n_3$ o maior: $n_3>n_1>n_2$.",
+    "Portanto $n_3>n_1>n_2$: **alternativa B**",
+  ],
+  // ESPCEX 2023 · Q31
+  "800082201": [
+    "Separe o movimento em duas direções: perpendicular ao campo (eixo $y$) não há força, então a carga desce com velocidade constante $v_0\\operatorname{sen}\\theta$ e percorre $D$ em $t=\\dfrac{D}{v_0\\operatorname{sen}\\theta}$.",
+    "Na direção do campo, ela precisa avançar a distância $d$ até o eixo $y$, partindo com componente $v_0\\cos\\theta$ (negativa, pois $\\theta>90^\\circ$: ela é lançada 'contra' o campo) e acelerando com $a=\\dfrac{qE}{m}$: $d=v_0\\cos\\theta\\cdot t+\\dfrac{1}{2}\\dfrac{qE}{m}t^2$.",
+    "Substituindo o tempo e isolando $q$, os $\\operatorname{sen}\\theta$ se combinam: $q=\\dfrac{mv_0^2}{ED}\\left(\\dfrac{2d}{D}\\operatorname{sen}^2\\theta-2\\operatorname{sen}\\theta\\cos\\theta\\right)$.",
+    "Como $2\\operatorname{sen}\\theta\\cos\\theta=\\operatorname{sen}(2\\theta)$, fica $q=\\dfrac{mv_0^2}{ED}\\left(\\dfrac{2d}{D}\\operatorname{sen}^2\\theta-\\operatorname{sen}(2\\theta)\\right)$: **alternativa B**",
+  ],
+  // ESPCEX 2023 · Q32
+  "800082202": [
+    "No primeiro equilíbrio, as duas molas empurram/puxam o fio para cima: M1 esticada de $x_0$ puxa com $k_1x_0$ e M2 comprimida de $x_0$ empurra com $k_2x_0$; juntas equilibram o peso: $(k_1+k_2)x_0=P$.",
+    "Com o campo magnético, o fio sobe até M1 ficar comprimida de $x_1$ e M2 esticada de $x_1$ — agora as duas molas puxam/empurram para baixo, somando $(k_1+k_2)x_1$ ao peso.",
+    "Quem sustenta tudo é a força magnética $F=iLB$: $iLB=P+(k_1+k_2)x_1=(k_1+k_2)(x_0+x_1)$.",
+    "Isolando, $x_0=-x_1+\\dfrac{iLB}{k_1+k_2}$: **alternativa C**",
+  ],
+  // ESPCEX 2022 · Q21
+  "800076887": [
+    "O que transborda é a dilatação aparente: o líquido dilata de verdade, mas o recipiente também cresce e 'engole' parte disso. Transbordamento $=V_0(\\gamma_{liq}-\\gamma_R)\\Delta T$.",
+    "Para A transborda $\\dfrac{V_0}{10}$ e para B, $\\dfrac{V_0}{8}$, com o mesmo $V_0$ e o mesmo $\\Delta T$; dividindo uma equação pela outra: $\\dfrac{\\gamma_A-\\gamma_R}{\\gamma_B-\\gamma_R}=\\dfrac{1/10}{1/8}=\\dfrac{4}{5}$.",
+    "Multiplicando em cruz: $5\\gamma_A-5\\gamma_R=4\\gamma_B-4\\gamma_R$, ou seja, $5\\gamma_A-4\\gamma_B=\\gamma_R$.",
+    "Portanto $\\gamma_R=5\\gamma_A-4\\gamma_B$: **alternativa D**",
+  ],
+  // ESPCEX 2022 · Q22
+  "800076888": [
+    "Pense no balanço de energia da máquina: ela recebe $Q_{quente}$, transforma parte em trabalho e é obrigada a rejeitar o resto, $Q_{fria}$, para a fonte fria.",
+    "A segunda lei da termodinâmica proíbe converter todo o calor recebido em trabalho num ciclo — sempre sobra calor para rejeitar, mesmo na máquina ideal de Carnot.",
+    "O rendimento máximo de Carnot depende das temperaturas das fontes, não de o calor recebido ser máximo, e seria zero (não máximo) se as temperaturas fossem iguais.",
+    "Portanto, mesmo com rendimento máximo, o calor da fonte quente não pode ser totalmente convertido em trabalho: **alternativa C**",
+  ],
+  // ESPCEX 2022 · Q23
+  "800076889": [
+    "A projeção no eixo X oscila como um MHS de amplitude igual ao raio, $3\\ \\text{m}$: $x=3\\cos\\varphi(t)$, onde $\\varphi$ é o ângulo da partícula com o eixo X.",
+    "A velocidade angular é $\\omega=\\dfrac{v}{R}=\\dfrac{\\pi/4}{3}=\\dfrac{\\pi}{12}\\ \\text{rad/s}$, no sentido anti-horário.",
+    "Pela figura, em $t=3\\ \\text{s}$ a partícula está no topo, $\\varphi=\\dfrac{\\pi}{2}$; voltando no tempo, $\\varphi(t)=\\dfrac{\\pi}{2}+\\dfrac{\\pi}{12}(t-3)=\\dfrac{\\pi}{4}+\\dfrac{\\pi}{12}t$.",
+    "Logo $x=3\\cdot\\cos\\left[\\dfrac{\\pi}{4}+\\dfrac{\\pi}{12}t\\right]$, no SI: **alternativa E**",
+  ],
+  // ESPCEX 2022 · Q24
+  "800076890": [
+    "Faça o balanço de energia de A até C: a energia potencial inicial vira energia cinética no solo, menos o que o atrito 'come' no trecho AB: $mgh_A-F_{at}\\cdot AB=\\dfrac{1}{2}mv_C^2$.",
+    "Pela figura, A está a $20\\ \\text{m}$ e B a $15\\ \\text{m}$; a queda vertical em AB é $5\\ \\text{m}$ e, com o plano a $60^\\circ$ da vertical, $\\cos 60^\\circ=\\dfrac{5}{AB}$, donde $AB=10\\ \\text{m}$.",
+    "Com $m=10\\ \\text{kg}$ e $g=10\\ \\text{m/s}^2$: $10\\cdot 10\\cdot 20-F_{at}\\cdot 10=\\dfrac{1}{2}\\cdot 10\\cdot 19^2$, ou seja, $2000-10F_{at}=1805$.",
+    "Então $10F_{at}=195$ e $F_{at}=19{,}5\\ \\text{N}$: **alternativa C**",
+  ],
+  // ESPCEX 2022 · Q25
+  "800076891": [
+    "Truque clássico: sente-se na água. Em relação à correnteza, a canoa fica parada e a lancha se move a $V_L$ tanto na ida quanto na volta.",
+    "Quando o dono parte, a canoa já desceu $V_R\\Delta t$ em relação à margem; no referencial da água, alcançar a canoa leva $t_{ida}=\\dfrac{V_R\\Delta t}{V_L}$, e nesse meio-tempo o conjunto desceu ainda mais: a distância até P no encontro é $V_R(\\Delta t+t_{ida})$.",
+    "Na volta, contra a correnteza, a velocidade em relação à margem é $V_L-V_R$, então o tempo de retorno é $t_{volta}=\\dfrac{V_R(\\Delta t+V_R\\Delta t/V_L)}{V_L-V_R}=\\dfrac{V_R\\Delta t\\,(V_L+V_R)}{V_L(V_L-V_R)}$.",
+    "Reescrevendo, $t_{volta}=(V_R/V_L+1)\\cdot\\Delta t/(V_L/V_R-1)$: **alternativa A**",
+  ],
+  // ESPCEX 2022 · Q26
+  "800076892": [
+    "Na altura máxima a granada só tem velocidade horizontal; na explosão, a quantidade de movimento vertical continua zero. Se F1 (massa $M/4$) sai para baixo com $V_1$, F2 (massa $3M/4$) precisa sair para cima: $0=-\\dfrac{M}{4}V_1+\\dfrac{3M}{4}v_{2y}$, donde $v_{2y}=\\dfrac{V_1}{3}$.",
+    "A altura da explosão é a altura máxima do lançamento: $H=\\dfrac{(V_0\\operatorname{sen}\\theta)^2}{2g}$.",
+    "F2 sobe um pouco e depois cai até o solo: $0=H+v_{2y}t-\\dfrac{g t^2}{2}$, cuja raiz positiva é $t=\\dfrac{v_{2y}+\\sqrt{v_{2y}^2+2gH}}{g}$.",
+    "Substituindo $v_{2y}$ e $H$ (note que $2gH=V_0^2\\operatorname{sen}^2\\theta$): $t=\\left[V_1/3+\\sqrt{V_1^2/9+V_0^2\\operatorname{sen}^2\\theta}\\right]/g$: **alternativa D**",
+  ],
+  // ESPCEX 2022 · Q27
+  "800076893": [
+    "Desenhe o circuito: os dois geradores iguais estão em paralelo, então juntos valem uma fem $E$ com resistência interna equivalente $r/2$; depois vêm o resistor de $5\\ \\Omega$ e a associação dos demais.",
+    "Com a chave aberta, $3+7=10\\ \\Omega$ fica em paralelo com $8+2=10\\ \\Omega$, dando $5\\ \\Omega$; somando o resistor de $5\\ \\Omega$, a parte externa vale $10\\ \\Omega$ e $E=3\\left(\\dfrac{r}{2}+10\\right)$.",
+    "Com a chave fechada, ela curto-circuita a associação de resistores e sobra só o resistor de $5\\ \\Omega$ fora dos geradores: $E=5\\left(\\dfrac{r}{2}+5\\right)$.",
+    "Igualando: $3\\left(\\dfrac{r}{2}+10\\right)=5\\left(\\dfrac{r}{2}+5\\right)$, ou seja, $1{,}5r+30=2{,}5r+25$, donde $r=5\\ \\Omega$ e $E=5(2{,}5+5)=37{,}50\\ \\text{V}$: **alternativa B**",
+  ],
+  // ESPCEX 2022 · Q28
+  "800076894": [
+    "Desenhe a corda presa nas duas pontas com três ventres: cada ventre corresponde a meio comprimento de onda, então cabem três meios comprimentos nos $15{,}60\\ \\text{m}$.",
+    "Assim, $15{,}60=3\\cdot\\dfrac{\\lambda}{2}$, ou seja, $\\lambda=\\dfrac{2\\cdot 15{,}60}{3}=10{,}40\\ \\text{m}$.",
+    "Com $v=\\lambda f$, vem $f=\\dfrac{v}{\\lambda}=\\dfrac{2{,}60}{10{,}40}=0{,}25\\ \\text{Hz}$: **alternativa B**",
+  ],
+  // ESPCEX 2022 · Q30
+  "800076896": [
+    "Pense no índice de refração absoluto como um 'freio' da luz: $n=\\dfrac{c}{v}$, então quanto maior o $n$, menor a velocidade no meio.",
+    "Meio mais refringente é justamente o de maior $n$; logo, nele o feixe se propaga mais devagar.",
+    "As demais afirmações tropeçam: a reversibilidade vale na refração, os ângulos não são suplementares e os senos só seriam iguais se os índices fossem iguais: **alternativa C**",
+  ],
+  // ESPCEX 2022 · Q31
+  "800076897": [
+    "Cada fio cria no centro um campo tangente ao círculo que passa pelos vértices, isto é, ao longo de uma diagonal do quadrado; a distância do centro a cada vértice é metade da diagonal, $d=\\dfrac{L\\sqrt{2}}{2}$.",
+    "O módulo do campo de um fio com corrente $ki$ é $B=\\dfrac{\\mu ki}{2\\pi d}=\\dfrac{\\mu i}{2\\pi L}\\cdot k\\sqrt{2}$; chamando $B_0=\\dfrac{\\mu i}{2\\pi L}$, cada campo vale $k\\sqrt{2}\\,B_0$.",
+    "Em cada diagonal, os campos dos fios opostos têm sentidos contrários e se subtraem: numa diagonal sobra $(5-1)\\sqrt{2}\\,B_0=4\\sqrt{2}\\,B_0$ e, na outra, $(2-1)\\sqrt{2}\\,B_0=\\sqrt{2}\\,B_0$, em direções perpendiculares entre si.",
+    "Somando por Pitágoras: $B=B_0\\sqrt{(4\\sqrt{2})^2+(\\sqrt{2})^2}=B_0\\sqrt{32+2}=\\dfrac{\\mu i\\sqrt{34}}{2\\pi L}$: **alternativa E**",
+  ],
+  // ESPCEX 2022 · Q32
+  "800076898": [
+    "Marque as posições a partir de A: o apoio B está a $6\\ \\text{m}$, a extremidade presa à mola a $10\\ \\text{m}$ e o menino à distância $D$; a mola, alongada de $0{,}40\\ \\text{m}$, puxa a extremidade para cima com $F=25\\cdot 0{,}40=10\\ \\text{N}$.",
+    "Na iminência de a barra girar, o apoio A está prestes a perder o contato, então sua reação é nula e o equilíbrio de torques pode ser feito em torno de B.",
+    "Em torno de B, o peso do menino, à direita do apoio, tenta girar a barra num sentido e a mola, $4\\ \\text{m}$ à direita de B, segura no sentido contrário: $400(D-6)=10\\cdot 4=40$.",
+    "Logo $D-6=\\dfrac{40}{400}=0{,}1\\ \\text{m}$ e $D=6{,}1\\ \\text{m}$: **alternativa A**",
+  ],
+  // ESPCEX 2021 · Q21
+  "800066626": [
+    "Esferas iguais em contato repartem a carga total meio a meio, como dois copos iguais nivelando a água.",
+    "No primeiro contato, A com B: $\\dfrac{-2+(-10)}{2}=-6\\ \\mu\\text{C}$ para cada uma, e A sai com $-6\\ \\mu\\text{C}$.",
+    "No contato de A com C: $\\dfrac{-6+12}{2}=+3\\ \\mu\\text{C}$ para cada uma.",
+    "Ao final, a carga da esfera A é $+3\\ \\mu\\text{C}$: **alternativa B**",
+  ],
+  // ESPCEX 2021 · Q22
+  "800066627": [
+    "Pense em voltas por segundo: no mesmo sentido, um carrinho precisa ganhar uma volta inteira do outro para reencontrá-lo, então $|\\omega_A-\\omega_B|=\\dfrac{2\\pi}{40}$; em sentidos opostos, as voltas se somam, $\\omega_A+\\omega_B=\\dfrac{2\\pi}{10}$.",
+    "Somando e subtraindo as duas relações (tomando A como o mais rápido): $\\omega_A=\\dfrac{\\pi}{8}\\ \\text{rad/s}$ e $\\omega_B=\\dfrac{3\\pi}{40}\\ \\text{rad/s}$, cuja razão é $\\dfrac{\\omega_A}{\\omega_B}=\\dfrac{5}{3}$.",
+    "Como $v=\\omega R$ em cada pista, $\\dfrac{v_A}{v_B}=\\dfrac{\\omega_A R_A}{\\omega_B R_B}=\\dfrac{5R_A}{3R_B}$: **alternativa C**",
+  ],
+  // ESPCEX 2021 · Q23
+  "800066630": [
+    "Olhe a figura como dois andares: a mola de cima sustenta as duas massas, $m+M$, e as duas molas de baixo, em paralelo, sustentam só $M$.",
+    "No sistema A, a mola superior alonga $\\dfrac{(m+M)g}{K}$ e o par inferior, de constante $2K$, alonga $\\dfrac{Mg}{2K}$; a massa $M$ desce, portanto, $\\dfrac{(m+M)g}{K}+\\dfrac{Mg}{2K}=\\dfrac{g(2m+3M)}{2K}$ em relação ao teto.",
+    "No sistema B todas as constantes dobram, os alongamentos caem à metade e $M$ sobe metade dessa descida: $\\Delta h=\\dfrac{g(2m+3M)}{4K}$.",
+    "A energia mecânica de $M$ é só a gravitacional (ela está em repouso nos dois equilíbrios), então $|\\Delta E|=Mg\\Delta h=\\dfrac{g^2M(2m+3M)}{4K}$: **alternativa A**",
+  ],
+  // ESPCEX 2021 · Q24
+  "800066621": [
+    "Desenhe o objeto entre o foco e o centro óptico da lente convergente: os raios que saem dele se afastam ao atravessar a lente, e só os prolongamentos para trás se encontram.",
+    "Esse encontro dos prolongamentos forma imagem do mesmo lado do objeto: virtual e direita, como numa lupa de verdade.",
+    "Como o objeto está perto da lente, a imagem sai ampliada em relação a ele: virtual, direita e maior: **alternativa A**",
+  ],
+  // ESPCEX 2021 · Q25
+  "800066632": [
+    "Percorra o desenho com o dedo: $\\vec{b}$ leva do vértice da esquerda ao de cima e $\\vec{c}$ do de cima ao da direita, o mesmo caminho direto de $\\vec{a}$; logo $\\vec{b}+\\vec{c}=\\vec{a}$.",
+    "Na parte de baixo, $\\vec{d}$ vai do vértice da direita ao de baixo e $\\vec{e}$ do de baixo ao da esquerda, perfazendo o caminho contrário de $\\vec{a}$: $\\vec{d}+\\vec{e}=-\\vec{a}$.",
+    "Somando os dois percursos, o contorno inteiro se fecha: $\\vec{b}+\\vec{c}+\\vec{d}+\\vec{e}=\\vec{0}$, ou seja, $\\vec{b}+\\vec{e}=-\\vec{c}-\\vec{d}$: **alternativa E**",
+  ],
+  // ESPCEX 2021 · Q26
+  "800066628": [
+    "Compare com a forma geral $X=A\\cos(\\omega t+\\varphi)$: a amplitude é $A=5\\ \\text{m}$ e a pulsação é $\\omega=2\\ \\text{rad/s}$; a fase $10$ só diz onde o movimento começa.",
+    "Velocidade nula acontece nos extremos da oscilação, onde $|X|=A=5\\ \\text{m}$ — é o ponto de retorno, como a ponta do pêndulo.",
+    "No MHS, $a=-\\omega^2X$, então $|a|=\\omega^2A=2^2\\cdot 5=20\\ \\text{m/s}^2$: **alternativa B**",
+  ],
+  // ESPCEX 2021 · Q27
+  "800066631": [
+    "Olhe o nó onde as cordas e a mola se encontram: para baixo puxa o peso de B, $0{,}20g$; para a esquerda, a tração da corda que segura A; e a mola puxa inclinada, fazendo ângulo $\\alpha$ com a vertical.",
+    "No equilíbrio do nó, a componente vertical da mola equilibra o peso de B e a horizontal equilibra a tração em A; dividindo uma pela outra, $\\operatorname{tg}\\alpha=\\dfrac{T_A}{0{,}20g}$.",
+    "Na iminência de deslizar, o atrito em A é máximo: $T_A=0{,}40\\cdot Mg$, pois a normal de A vale $Mg$.",
+    "Substituindo, $\\operatorname{tg}\\alpha=\\dfrac{0{,}40Mg}{0{,}20g}=2{,}00M$ (com $M$ em quilogramas): **alternativa D**",
+  ],
+  // ESPCEX 2021 · Q28
+  "800066633": [
+    "Encontro é mesma posição no mesmo instante: $2t-5=t^2-4$, ou seja, $t^2-2t+1=0$, que é $(t-1)^2=0$; eles se encontram em $t=1\\ \\text{s}$.",
+    "Para o carro B, $S_b=t^2-4$ dá velocidade $v_b=2t$ e aceleração $a_b=2\\ \\text{m/s}^2$; em $t=1\\ \\text{s}$, $v_b=2\\ \\text{m/s}$, positiva.",
+    "Velocidade e aceleração com o mesmo sinal: o módulo da velocidade está crescendo no sentido positivo do eixo, movimento progressivo e acelerado: **alternativa C**",
+  ],
+  // ESPCEX 2021 · Q29
+  "800066620": [
+    "Monte a régua da escala X: de $0\\ ^\\circ\\text{C}$ a $100\\ ^\\circ\\text{C}$ ela vai de $200$ a $400\\ ^\\circ\\text{X}$, ou seja, cada grau Celsius vale $2\\ ^\\circ\\text{X}$.",
+    "O zero absoluto fica cerca de $273\\ ^\\circ\\text{C}$ abaixo do ponto de fusão, então descemos $273\\cdot 2=546\\ ^\\circ\\text{X}$ a partir dos $200\\ ^\\circ\\text{X}$.",
+    "Resultado: $200-546=-346\\ ^\\circ\\text{X}$, aproximadamente: **alternativa C**",
+  ],
+  // ESPCEX 2021 · Q30
+  "800066619": [
+    "Desenhe o triângulo: $Q_A$ é negativa e as outras duas são positivas, então $Q_A$ é atraída para $Q_B$ e para $Q_C$, com forças ao longo dos lados, formando $60^\\circ$ entre si.",
+    "Os módulos são $F_B=\\dfrac{K|Q_A|Q_B}{L^2}$ e $F_C=\\dfrac{K|Q_A|Q_C}{L^2}=2F_B$, pois $Q_C=2Q_B$; chamando $F_B=F$, somamos $F$ e $2F$ com $60^\\circ$ entre elas.",
+    "Pela lei dos cossenos: $R^2=F^2+(2F)^2+2\\cdot F\\cdot 2F\\cos 60^\\circ=5F^2+2F^2=7F^2$, logo $R=\\sqrt{7}\\,F=\\dfrac{\\sqrt{7}K|Q_A|Q_B}{L^2}$.",
+    "Trocando $Q_B=\\dfrac{Q_C}{2}$, fica $R=\\dfrac{\\sqrt{7}K|Q_A|Q_C}{2L^2}$: **alternativa A**",
+  ],
+  // ESPCEX 2021 · Q31
+  "800066615": [
+    "Separe a viagem em três trechos: queda de altura $h$ até o segundo degrau, deslize horizontal sobre ele e queda de $2h$ até o solo; na horizontal, a velocidade é sempre $V_0$.",
+    "Na primeira queda, $h=\\dfrac{gt_1^2}{2}$ dá $t_1=\\sqrt{\\dfrac{2h}{g}}$, e nesse tempo a esfera avança $V_0t_1$ sobre o degrau; sobra deslizar $D-V_0\\sqrt{\\dfrac{2h}{g}}$, o que leva $\\Delta t=\\dfrac{D}{V_0}-\\sqrt{\\dfrac{2h}{g}}$.",
+    "Na queda final, $2h=\\dfrac{gt_2^2}{2}$ dá $t_2=2\\sqrt{\\dfrac{h}{g}}$ e $L=V_0t_2$, ou seja, $\\dfrac{L}{V_0}=2\\sqrt{\\dfrac{h}{g}}$; usando isso para reescrever $\\Delta t$, obtemos $\\Delta t=\\dfrac{D+L}{V_0}-\\sqrt{\\dfrac{h}{g}}(\\sqrt{2}+2)$.",
+    "Colocando sobre o denominador comum $V_0\\sqrt{g}$: $\\Delta t=\\dfrac{\\sqrt{g}(D+L)-\\sqrt{h}V_0(\\sqrt{2}+2)}{V_0\\sqrt{g}}$: **alternativa D**",
+  ],
+  // ESPCEX 2021 · Q32
+  "800066610": [
+    "Adiabática quer dizer sem troca de calor com o meio: $Q=0$, como numa garrafa térmica perfeita.",
+    "Se o meio realiza trabalho sobre o gás, essa energia só pode ir para dentro dele: pela primeira lei, $\\Delta U=W_{\\text{sobre o gás}}>0$.",
+    "Energia interna maior num gás ideal significa temperatura maior (o gás foi comprimido e esquentou): **alternativa E**",
+  ],
+  // ESPCEX 2020 · Q1
+  "800054760": [
+    "Distância focal negativa no referencial de Gauss denuncia lente divergente: ela sempre forma imagem virtual, direita e menor de um objeto real.",
+    "Conferindo com a equação de Gauss: $\\dfrac{1}{p'}=\\dfrac{1}{f}-\\dfrac{1}{p}=-\\dfrac{1}{20}-\\dfrac{1}{30}=-\\dfrac{1}{12}$, ou seja, $p'=-12\\ \\text{cm}$, do mesmo lado do objeto — imagem virtual.",
+    "O aumento é $A=-\\dfrac{p'}{p}=\\dfrac{12}{30}=0{,}40$, menor que $1$: imagem virtual e reduzida: **alternativa C**",
+  ],
+  // ESPCEX 2020 · Q22
+  "800054779": [
+    "Na colisão sem forças externas, a quantidade de movimento total se conserva componente a componente; desenhe os eixos como na figura, com A descendo pelo eixo $y$ e B inclinado de $60^\\circ$.",
+    "Na direção $x$, só B contribui: $p_x=1\\cdot 2\\operatorname{sen}60^\\circ=\\sqrt{3}\\ \\text{kg}\\cdot\\text{m/s}$; na direção $y$, $p_y=1\\cdot 1+1\\cdot 2\\cos 60^\\circ=1+1=2\\ \\text{kg}\\cdot\\text{m/s}$.",
+    "O módulo é $p=\\sqrt{(\\sqrt{3})^2+2^2}=\\sqrt{7}$, e o conjunto de $2\\ \\text{kg}$ sai com $v=\\dfrac{\\sqrt{7}}{2}\\ \\text{m/s}$ sobre o piso rugoso.",
+    "O atrito cinético freia com $a=\\mu g=0{,}1\\cdot 10=1\\ \\text{m/s}^2$; até parar, $0=v^2-2ad$ dá $d=\\dfrac{7/4}{2}=\\dfrac{7}{8}=0{,}875\\ \\text{m}$: **alternativa D**",
+  ],
+  // ESPCEX 2020 · Q23
+  "800054756": [
+    "No movimento circular uniforme, a velocidade muda de direção o tempo todo, então precisa existir uma força resultante apontando para o centro: seu módulo é diferente de zero.",
+    "Como a velocidade muda de direção, o vetor quantidade de movimento $\\vec{p}=m\\vec{v}$ também muda com o tempo, embora seu módulo fique constante.",
+    "A força centrípeta é sempre perpendicular ao deslocamento, então seu trabalho é nulo e a energia cinética permanece constante.",
+    "Preenchendo as lacunas: I diferente de zero, II muda, III nulo, IV constante: **alternativa D**",
+  ],
+  // ESPCEX 2020 · Q24
+  "800054752": [
+    "No MHS, a velocidade é máxima ao passar pelo equilíbrio e vale $v_{\\text{máx}}=\\omega A$: é a amplitude vezes a rapidez com que o ciclo gira.",
+    "Com $v_{\\text{máx}}=1\\ \\text{m/s}$ e $A=10{,}0\\ \\text{cm}=0{,}10\\ \\text{m}$, vem $\\omega=\\dfrac{1}{0{,}10}=10\\ \\text{rad/s}$.",
+    "A frequência é $f=\\dfrac{\\omega}{2\\pi}=\\dfrac{10}{2\\pi}=\\dfrac{5}{\\pi}\\ \\text{Hz}$: **alternativa C**",
+  ],
+  // ESPCEX 2020 · Q25
+  "800054778": [
+    "O trabalho da força elétrica é a carga de prova vezes a queda de potencial entre os pontos: $W=q(V_X-V_Y)$, com $V=\\dfrac{k_0Q}{d}$ em cada ponto.",
+    "Com $k_0Q=9\\cdot 10^9\\cdot 5{,}0\\cdot 10^{-6}=4{,}5\\cdot 10^4$, temos $V_X=\\dfrac{4{,}5\\cdot 10^4}{0{,}20}=2{,}25\\cdot 10^5\\ \\text{V}$ e $V_Y=\\dfrac{4{,}5\\cdot 10^4}{1{,}50}=0{,}30\\cdot 10^5\\ \\text{V}$.",
+    "A diferença é $1{,}95\\cdot 10^5\\ \\text{V}$; multiplicando por $q=2\\cdot 10^{-8}\\ \\text{C}$: $W=1{,}95\\cdot 10^5\\cdot 2\\cdot 10^{-8}=3{,}9\\cdot 10^{-3}\\ \\text{J}$: **alternativa E**",
   ],
 };
