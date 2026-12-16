@@ -19400,7 +19400,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 104,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-104.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Sem alternativa válida: a derivação fecha em E = (√3/36)kq na direção y positivo, mas as alternativas impressas trazem √(3/36)kq (6× maior) e A e D são idênticas no livro; candidata a adaptação ao final."
   },
   {
     "id": 80000647,
@@ -19493,7 +19494,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-649.svg"
-    ]
+    ],
+    "curationNotes": "Sem alternativa válida: os pares de cargas opostas geram campos que se cancelam no centro do losango (E = 0), valor ausente das alternativas; gabarito E do livro soma módulos sem considerar sentidos. Candidata a adaptação ao final."
   },
   {
     "id": 80000650,
@@ -20937,7 +20939,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 113,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-113.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Enunciado parece ter perdido a palavra metade: campo igual ao da superfície só em d = R = 1,0 cm (alternativa E, n.d.a.); o gabarito B (1,4 cm = √2 cm) corresponde a campo igual à metade do da superfície. Candidata a adaptação ao final (inserir metade no enunciado)."
   },
   {
     "id": 80000698,
@@ -22034,15 +22037,16 @@ export const simuladaoQuestions: Question[] = [
       "se triplica",
       "se quadruplica"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 4,
+    "answerLabel": "E",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 117,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-117.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido C→E em 16/12/2026 seguindo a derivação registrada (diâmetro dobrado ⇒ área quadruplica ⇒ R cai a R/4 ⇒ corrente quadruplica, mesma ddp)."
   },
   {
     "id": 80000736,
