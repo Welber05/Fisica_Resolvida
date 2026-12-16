@@ -32,7 +32,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-002.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000002,
@@ -92,7 +92,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-002.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-003.svg"
+    ]
   },
   {
     "id": 80000004,
@@ -181,7 +184,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-002.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-006.svg"
+    ]
   },
   {
     "id": 80000007,
@@ -391,7 +397,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-003.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-013.svg"
+    ]
   },
   {
     "id": 80000014,
@@ -451,7 +460,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-004.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-015.svg"
+    ]
   },
   {
     "id": 80000016,
@@ -481,7 +493,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-004.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-016.svg"
+    ]
   },
   {
     "id": 80000017,
@@ -631,7 +646,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-004.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-021.svg"
+    ]
   },
   {
     "id": 80000022,
@@ -655,7 +673,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-005.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-022.svg"
+    ]
   },
   {
     "id": 80000023,
@@ -685,7 +706,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-005.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-023.svg"
+    ]
   },
   {
     "id": 80000024,
@@ -715,7 +739,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-005.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-024-1.svg",
+      "/sources/simuladao-fisica/figures/q-024-2.svg"
+    ]
   },
   {
     "id": 80000025,
@@ -745,7 +773,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-005.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-025.svg"
+    ]
   },
   {
     "id": 80000026,
@@ -865,7 +896,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-006.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000030,
@@ -925,7 +956,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-006.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-031.svg"
+    ]
   },
   {
     "id": 80000032,
@@ -1033,7 +1067,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-006.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-035.svg"
+    ]
   },
   {
     "id": 80000036,
@@ -1063,7 +1100,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-007.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-036.svg"
+    ]
   },
   {
     "id": 80000037,
@@ -1093,7 +1133,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-007.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-037.svg"
+    ]
   },
   {
     "id": 80000038,
@@ -1117,7 +1160,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-007.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-038.svg"
+    ]
   },
   {
     "id": 80000039,
@@ -1141,7 +1187,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-007.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-039.svg"
+    ]
   },
   {
     "id": 80000040,
@@ -1189,7 +1238,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-008.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-041.svg"
+    ]
   },
   {
     "id": 80000042,
@@ -1219,7 +1271,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-008.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-042.svg"
+    ]
   },
   {
     "id": 80000043,
@@ -1243,7 +1298,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-008.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-043.svg"
+    ]
   },
   {
     "id": 80000044,
@@ -1267,7 +1325,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-008.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-044.svg"
+    ]
   },
   {
     "id": 80000045,
@@ -1417,7 +1478,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-009.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-049.svg"
+    ]
   },
   {
     "id": 80000050,
@@ -1495,7 +1559,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-009.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-052.svg"
+    ]
   },
   {
     "id": 80000053,
@@ -1553,7 +1620,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-010.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-054.svg"
+    ]
   },
   {
     "id": 80000055,
@@ -1691,7 +1761,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-010.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-059.svg"
+    ]
   },
   {
     "id": 80000060,
@@ -1721,7 +1794,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-010.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-060.svg"
+    ]
   },
   {
     "id": 80000061,
@@ -1751,7 +1827,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-010.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-061.svg"
+    ]
   },
   {
     "id": 80000062,
@@ -1775,7 +1854,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-011.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-062.svg"
+    ]
   },
   {
     "id": 80000063,
@@ -1805,7 +1887,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-011.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-063.svg"
+    ]
   },
   {
     "id": 80000064,
@@ -1895,7 +1980,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-011.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-066.svg"
+    ]
   },
   {
     "id": 80000067,
@@ -1925,7 +2013,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-011.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-067.svg"
+    ]
   },
   {
     "id": 80000068,
@@ -1955,7 +2046,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-012.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-068.svg"
+    ]
   },
   {
     "id": 80000069,
@@ -2063,7 +2157,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-012.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-072.svg"
+    ]
   },
   {
     "id": 80000073,
@@ -2141,7 +2238,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-013.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-075.svg"
+    ]
   },
   {
     "id": 80000076,
@@ -2171,7 +2271,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-013.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-076.svg"
+    ]
   },
   {
     "id": 80000077,
@@ -2261,7 +2364,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-013.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-079-1.svg",
+      "/sources/simuladao-fisica/figures/q-079-2.svg"
+    ]
   },
   {
     "id": 80000080,
@@ -2344,7 +2451,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-014.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-082.svg"
+    ]
   },
   {
     "id": 80000083,
@@ -2374,7 +2484,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-014.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-083.svg"
+    ]
   },
   {
     "id": 80000084,
@@ -2434,7 +2547,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-014.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-085.svg"
+    ]
   },
   {
     "id": 80000086,
@@ -2512,7 +2628,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-015.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-088.svg"
+    ]
   },
   {
     "id": 80000089,
@@ -2542,7 +2661,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-015.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-089.svg"
+    ]
   },
   {
     "id": 80000090,
@@ -2596,7 +2718,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-016.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-091.svg"
+    ]
   },
   {
     "id": 80000092,
@@ -2656,7 +2781,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-016.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-093-1.svg",
+      "/sources/simuladao-fisica/figures/q-093-2.svg"
+    ]
   },
   {
     "id": 80000094,
@@ -2686,7 +2815,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-016.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-094.svg"
+    ]
   },
   {
     "id": 80000095,
@@ -2716,7 +2848,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-016.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-095.svg"
+    ]
   },
   {
     "id": 80000096,
@@ -2800,7 +2935,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-017.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-098.svg"
+    ]
   },
   {
     "id": 80000099,
@@ -2854,7 +2992,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-017.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-100.svg"
+    ]
   },
   {
     "id": 80000101,
@@ -2878,7 +3019,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-017.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-101.svg"
+    ]
   },
   {
     "id": 80000102,
@@ -2908,7 +3052,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-017.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-102.svg"
+    ]
   },
   {
     "id": 80000103,
@@ -2932,7 +3079,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-017.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-103.svg"
+    ]
   },
   {
     "id": 80000104,
@@ -2956,7 +3106,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-104.svg"
+    ]
   },
   {
     "id": 80000105,
@@ -3004,7 +3157,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-106.svg"
+    ]
   },
   {
     "id": 80000107,
@@ -3033,7 +3189,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-107.svg"
+    ]
   },
   {
     "id": 80000108,
@@ -3093,7 +3252,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-018.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-109-1.svg",
+      "/sources/simuladao-fisica/figures/q-109-2.svg"
+    ]
   },
   {
     "id": 80000110,
@@ -3123,7 +3286,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-019.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-110-1.svg",
+      "/sources/simuladao-fisica/figures/q-110-2.svg"
+    ]
   },
   {
     "id": 80000111,
@@ -3147,7 +3314,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-019.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-111.svg"
+    ]
   },
   {
     "id": 80000112,
@@ -3171,7 +3341,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-019.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-112.svg"
+    ]
   },
   {
     "id": 80000113,
@@ -3195,7 +3368,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-020.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-113.svg"
+    ]
   },
   {
     "id": 80000114,
@@ -3225,7 +3401,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-020.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-114.svg"
+    ]
   },
   {
     "id": 80000115,
@@ -3255,7 +3434,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-020.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-115.svg"
+    ]
   },
   {
     "id": 80000116,
@@ -3303,7 +3485,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-020.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-117-1.svg",
+      "/sources/simuladao-fisica/figures/q-117-2.svg"
+    ]
   },
   {
     "id": 80000118,
@@ -3333,7 +3519,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-021.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-118.svg"
+    ]
   },
   {
     "id": 80000119,
@@ -3357,7 +3546,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-021.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-119.svg"
+    ]
   },
   {
     "id": 80000120,
@@ -3387,7 +3579,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-021.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-120.svg"
+    ]
   },
   {
     "id": 80000121,
@@ -3417,7 +3612,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-021.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-121.svg"
+    ]
   },
   {
     "id": 80000122,
@@ -3447,7 +3645,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-021.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-122.svg"
+    ]
   },
   {
     "id": 80000123,
@@ -3584,7 +3785,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 22,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-022.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-127-1.svg",
+      "/sources/simuladao-fisica/figures/q-127-2.svg"
+    ]
   },
   {
     "id": 80000128,
@@ -3614,7 +3819,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 22,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-022.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-128.svg"
+    ]
   },
   {
     "id": 80000129,
@@ -3643,7 +3851,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 22,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-022.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-129.svg"
+    ]
   },
   {
     "id": 80000130,
@@ -3673,7 +3884,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-023.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-130.svg"
+    ]
   },
   {
     "id": 80000131,
@@ -3702,7 +3916,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-023.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-131.svg"
+    ]
   },
   {
     "id": 80000132,
@@ -3732,7 +3949,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-023.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-132-1.svg",
+      "/sources/simuladao-fisica/figures/q-132-2.svg"
+    ]
   },
   {
     "id": 80000133,
@@ -3762,7 +3983,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-023.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-133.svg"
+    ]
   },
   {
     "id": 80000134,
@@ -3786,7 +4010,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-024.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-134.svg"
+    ]
   },
   {
     "id": 80000135,
@@ -3810,7 +4037,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-024.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-135.svg"
+    ]
   },
   {
     "id": 80000136,
@@ -3924,7 +4154,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-024.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-139.svg"
+    ]
   },
   {
     "id": 80000140,
@@ -3954,7 +4187,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 25,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-025.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-140.svg"
+    ]
   },
   {
     "id": 80000141,
@@ -3984,7 +4220,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 25,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-025.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-141-1.svg",
+      "/sources/simuladao-fisica/figures/q-141-2.svg"
+    ]
   },
   {
     "id": 80000142,
@@ -4038,7 +4278,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 25,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-025.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-143.svg"
+    ]
   },
   {
     "id": 80000144,
@@ -4121,7 +4364,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 26,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-026.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-146.svg"
+    ]
   },
   {
     "id": 80000147,
@@ -4211,7 +4457,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 26,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-026.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-149.svg"
+    ]
   },
   {
     "id": 80000150,
@@ -4241,7 +4490,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 26,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-026.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-150.svg"
+    ]
   },
   {
     "id": 80000151,
@@ -4331,7 +4583,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-027.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-153.svg"
+    ]
   },
   {
     "id": 80000154,
@@ -4355,7 +4610,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-027.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-154.svg"
+    ]
   },
   {
     "id": 80000155,
@@ -4385,7 +4643,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-027.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-155.svg"
+    ]
   },
   {
     "id": 80000156,
@@ -4468,7 +4729,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 28,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-028.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-158.svg"
+    ]
   },
   {
     "id": 80000159,
@@ -4522,7 +4786,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 28,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-028.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-160.svg"
+    ]
   },
   {
     "id": 80000161,
@@ -4552,7 +4819,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 28,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-028.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-161.svg"
+    ]
   },
   {
     "id": 80000162,
@@ -4582,7 +4852,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 28,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-028.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-162.svg"
+    ]
   },
   {
     "id": 80000163,
@@ -4666,7 +4939,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 29,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-029.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-165.svg"
+    ]
   },
   {
     "id": 80000166,
@@ -4696,7 +4972,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 29,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-029.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-166.svg"
+    ]
   },
   {
     "id": 80000167,
@@ -4720,7 +4999,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 29,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-029.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-167.svg"
+    ]
   },
   {
     "id": 80000168,
@@ -4744,7 +5026,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-030.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-168.svg"
+    ]
   },
   {
     "id": 80000169,
@@ -4828,7 +5113,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-030.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-171.svg"
+    ]
   },
   {
     "id": 80000172,
@@ -4858,7 +5146,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-030.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-172.svg"
+    ]
   },
   {
     "id": 80000173,
@@ -4948,7 +5239,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 31,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-031.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-175.svg"
+    ]
   },
   {
     "id": 80000176,
@@ -5007,7 +5301,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 31,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-031.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000178,
@@ -5060,7 +5354,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 31,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-031.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-179.svg"
+    ]
   },
   {
     "id": 80000180,
@@ -5084,7 +5381,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 31,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-031.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-180.svg"
+    ]
   },
   {
     "id": 80000181,
@@ -5144,7 +5444,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 32,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-032.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-182.svg"
+    ]
   },
   {
     "id": 80000183,
@@ -5174,7 +5477,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 32,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-032.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-183.svg"
+    ]
   },
   {
     "id": 80000184,
@@ -5203,7 +5509,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 32,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-032.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-184.svg"
+    ]
   },
   {
     "id": 80000185,
@@ -5293,7 +5602,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 33,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-033.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-187.svg"
+    ]
   },
   {
     "id": 80000188,
@@ -5323,7 +5635,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 33,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-033.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-188.svg"
+    ]
   },
   {
     "id": 80000189,
@@ -5353,7 +5668,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 33,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-033.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-189.svg"
+    ]
   },
   {
     "id": 80000190,
@@ -5407,7 +5725,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 34,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-034.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-191.svg"
+    ]
   },
   {
     "id": 80000192,
@@ -5431,7 +5752,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 34,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-034.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-192.svg"
+    ]
   },
   {
     "id": 80000193,
@@ -5455,7 +5779,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 34,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-034.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-193.svg"
+    ]
   },
   {
     "id": 80000194,
@@ -5479,7 +5806,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 34,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-034.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-194.svg"
+    ]
   },
   {
     "id": 80000195,
@@ -5539,7 +5869,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 35,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-035.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-196.svg"
+    ]
   },
   {
     "id": 80000197,
@@ -5598,7 +5931,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 35,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-035.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-198.svg"
+    ]
   },
   {
     "id": 80000199,
@@ -5622,7 +5958,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 35,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-035.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-199-1.svg",
+      "/sources/simuladao-fisica/figures/q-199-2.svg"
+    ]
   },
   {
     "id": 80000200,
@@ -5682,7 +6022,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 36,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-036.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-201.svg"
+    ]
   },
   {
     "id": 80000202,
@@ -5712,7 +6055,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 36,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-036.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-202.svg"
+    ]
   },
   {
     "id": 80000203,
@@ -5742,7 +6088,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 36,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-036.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-203.svg"
+    ]
   },
   {
     "id": 80000204,
@@ -5802,7 +6151,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 36,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-036.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-205.svg"
+    ]
   },
   {
     "id": 80000206,
@@ -5945,7 +6297,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 37,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-037.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-210.svg"
+    ]
   },
   {
     "id": 80000211,
@@ -6082,7 +6437,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 37,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-037.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-215.svg"
+    ]
   },
   {
     "id": 80000216,
@@ -6112,7 +6470,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 38,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-038.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-216.svg"
+    ]
   },
   {
     "id": 80000217,
@@ -6136,7 +6497,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 38,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-038.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-217.svg"
+    ]
   },
   {
     "id": 80000218,
@@ -6166,7 +6530,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 38,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-038.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-218.svg"
+    ]
   },
   {
     "id": 80000219,
@@ -6196,7 +6563,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 38,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-038.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-219.svg"
+    ]
   },
   {
     "id": 80000220,
@@ -6226,7 +6596,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 38,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-038.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-220.svg"
+    ]
   },
   {
     "id": 80000221,
@@ -6274,7 +6647,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 39,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-039.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-222.svg"
+    ]
   },
   {
     "id": 80000223,
@@ -6616,7 +6992,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 40,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-040.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-234.svg"
+    ]
   },
   {
     "id": 80000235,
@@ -6694,7 +7073,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 41,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-041.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-237.svg"
+    ]
   },
   {
     "id": 80000238,
@@ -6723,7 +7105,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 41,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-041.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-238.svg"
+    ]
   },
   {
     "id": 80000239,
@@ -6753,7 +7138,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 41,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-041.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-239.svg"
+    ]
   },
   {
     "id": 80000240,
@@ -6777,7 +7165,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 41,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-041.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-240.svg"
+    ]
   },
   {
     "id": 80000241,
@@ -6801,7 +7192,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 41,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-041.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-241.svg"
+    ]
   },
   {
     "id": 80000242,
@@ -6825,7 +7219,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 42,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-042.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-242.svg"
+    ]
   },
   {
     "id": 80000243,
@@ -6849,7 +7246,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 42,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-042.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-243.svg"
+    ]
   },
   {
     "id": 80000244,
@@ -6873,7 +7273,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 42,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-042.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-244.svg"
+    ]
   },
   {
     "id": 80000245,
@@ -6902,7 +7305,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 42,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-042.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-245.svg"
+    ]
   },
   {
     "id": 80000246,
@@ -6932,7 +7338,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 42,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-042.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-246.svg"
+    ]
   },
   {
     "id": 80000247,
@@ -6956,7 +7365,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 42,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-042.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-247-1.svg",
+      "/sources/simuladao-fisica/figures/q-247-2.svg"
+    ]
   },
   {
     "id": 80000248,
@@ -6986,7 +7399,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 43,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-043.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-248.svg"
+    ]
   },
   {
     "id": 80000249,
@@ -7016,7 +7432,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 43,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-043.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-249.svg"
+    ]
   },
   {
     "id": 80000250,
@@ -7045,7 +7464,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 43,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-043.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-250.svg"
+    ]
   },
   {
     "id": 80000251,
@@ -7075,7 +7497,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 43,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-043.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-251.svg"
+    ]
   },
   {
     "id": 80000252,
@@ -7105,7 +7530,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 43,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-043.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-252.svg"
+    ]
   },
   {
     "id": 80000253,
@@ -7135,7 +7563,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 44,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-044.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-253.svg"
+    ]
   },
   {
     "id": 80000254,
@@ -7165,7 +7596,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 44,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-044.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-254.svg"
+    ]
   },
   {
     "id": 80000255,
@@ -7195,7 +7629,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 44,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-044.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-255.svg"
+    ]
   },
   {
     "id": 80000256,
@@ -7225,7 +7662,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 44,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-044.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-256.svg"
+    ]
   },
   {
     "id": 80000257,
@@ -7255,7 +7695,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 44,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-044.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-257.svg"
+    ]
   },
   {
     "id": 80000258,
@@ -7285,7 +7728,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 44,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-044.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-258.svg"
+    ]
   },
   {
     "id": 80000259,
@@ -7315,7 +7761,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 45,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-045.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-259.svg"
+    ]
   },
   {
     "id": 80000260,
@@ -7375,7 +7824,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 45,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-045.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-261.svg"
+    ]
   },
   {
     "id": 80000262,
@@ -7399,7 +7851,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 45,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-045.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-262.svg"
+    ]
   },
   {
     "id": 80000263,
@@ -7459,7 +7914,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 46,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-046.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-264.svg"
+    ]
   },
   {
     "id": 80000265,
@@ -7489,7 +7947,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 46,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-046.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-265.svg"
+    ]
   },
   {
     "id": 80000266,
@@ -7519,7 +7980,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 46,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-046.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-266.svg"
+    ]
   },
   {
     "id": 80000267,
@@ -7663,7 +8127,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 47,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-047.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-271.svg"
+    ]
   },
   {
     "id": 80000272,
@@ -7753,7 +8220,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 47,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-047.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-274.svg"
+    ]
   },
   {
     "id": 80000275,
@@ -7777,7 +8247,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 48,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-048.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-275.svg"
+    ]
   },
   {
     "id": 80000276,
@@ -7807,7 +8280,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 48,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-048.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-276.svg"
+    ]
   },
   {
     "id": 80000277,
@@ -7867,7 +8343,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 48,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-048.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-278-1.svg",
+      "/sources/simuladao-fisica/figures/q-278-2.svg"
+    ]
   },
   {
     "id": 80000279,
@@ -8005,7 +8485,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 49,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-049.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-283.svg"
+    ]
   },
   {
     "id": 80000284,
@@ -8035,7 +8518,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 49,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-049.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-284.svg"
+    ]
   },
   {
     "id": 80000285,
@@ -8059,7 +8545,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 49,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-049.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-285.svg"
+    ]
   },
   {
     "id": 80000286,
@@ -8113,7 +8602,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 49,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-049.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-287.svg"
+    ]
   },
   {
     "id": 80000288,
@@ -8137,7 +8629,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 49,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-049.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-288.svg"
+    ]
   },
   {
     "id": 80000289,
@@ -8167,7 +8662,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 50,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-050.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-289.svg"
+    ]
   },
   {
     "id": 80000290,
@@ -8453,7 +8951,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 51,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-051.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-299.svg"
+    ]
   },
   {
     "id": 80000300,
@@ -8537,7 +9038,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 51,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-051.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-302.svg"
+    ]
   },
   {
     "id": 80000303,
@@ -8597,7 +9101,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 52,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-052.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-304.svg"
+    ]
   },
   {
     "id": 80000305,
@@ -8621,7 +9128,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 52,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-052.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-305.svg"
+    ]
   },
   {
     "id": 80000306,
@@ -8645,7 +9155,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 52,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-052.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-306.svg"
+    ]
   },
   {
     "id": 80000307,
@@ -8693,7 +9206,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 53,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-053.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-308.svg"
+    ]
   },
   {
     "id": 80000309,
@@ -8741,7 +9257,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 53,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-053.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-310.svg"
+    ]
   },
   {
     "id": 80000311,
@@ -8765,7 +9284,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 53,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-053.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-311.svg"
+    ]
   },
   {
     "id": 80000312,
@@ -8789,7 +9311,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 53,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-053.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-312.svg"
+    ]
   },
   {
     "id": 80000313,
@@ -8813,7 +9338,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 53,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-053.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-313.svg"
+    ]
   },
   {
     "id": 80000314,
@@ -8843,7 +9371,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 53,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-053.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-314.svg"
+    ]
   },
   {
     "id": 80000315,
@@ -8867,7 +9398,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 54,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-054.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-315.svg"
+    ]
   },
   {
     "id": 80000316,
@@ -8921,7 +9455,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 54,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-054.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-317.svg"
+    ]
   },
   {
     "id": 80000318,
@@ -8981,7 +9518,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 54,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-054.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-319.svg"
+    ]
   },
   {
     "id": 80000320,
@@ -9131,7 +9671,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 55,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-055.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-324.svg"
+    ]
   },
   {
     "id": 80000325,
@@ -9161,7 +9704,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 55,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-055.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-325.svg"
+    ]
   },
   {
     "id": 80000326,
@@ -9221,7 +9767,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 55,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-055.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-327.svg"
+    ]
   },
   {
     "id": 80000328,
@@ -9311,7 +9860,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 56,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-056.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-330.svg"
+    ]
   },
   {
     "id": 80000331,
@@ -9401,7 +9953,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 56,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-056.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-333.svg"
+    ]
   },
   {
     "id": 80000334,
@@ -9580,7 +10135,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 57,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-057.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-339-1.svg",
+      "/sources/simuladao-fisica/figures/q-339-2.svg"
+    ]
   },
   {
     "id": 80000340,
@@ -9940,7 +10499,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 59,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-059.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-351.svg"
+    ]
   },
   {
     "id": 80000352,
@@ -9994,7 +10556,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 59,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-059.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-353.svg"
+    ]
   },
   {
     "id": 80000354,
@@ -10324,7 +10889,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 61,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-061.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-365.svg"
+    ]
   },
   {
     "id": 80000366,
@@ -10438,7 +11006,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 61,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-061.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000370,
@@ -10551,7 +11119,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 62,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-062.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-373.svg"
+    ]
   },
   {
     "id": 80000374,
@@ -10610,7 +11181,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 62,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-062.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-375.svg"
+    ]
   },
   {
     "id": 80000376,
@@ -10742,7 +11316,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 63,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-063.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-380.svg"
+    ]
   },
   {
     "id": 80000381,
@@ -10826,7 +11403,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 63,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-063.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-383.svg"
+    ]
   },
   {
     "id": 80000384,
@@ -11030,7 +11610,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 64,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-064.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-390.svg"
+    ]
   },
   {
     "id": 80000391,
@@ -11054,7 +11637,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 64,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-064.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-391.svg"
+    ]
   },
   {
     "id": 80000392,
@@ -11078,7 +11664,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 65,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-065.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-392.svg"
+    ]
   },
   {
     "id": 80000393,
@@ -11108,7 +11697,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 65,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-065.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-393.svg"
+    ]
   },
   {
     "id": 80000394,
@@ -11138,7 +11730,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 65,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-065.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-394.svg"
+    ]
   },
   {
     "id": 80000395,
@@ -11168,7 +11763,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 65,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-065.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-395.svg"
+    ]
   },
   {
     "id": 80000396,
@@ -11198,7 +11796,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 65,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-065.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-396.svg"
+    ]
   },
   {
     "id": 80000397,
@@ -11228,7 +11829,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 66,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-066.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-397.svg"
+    ]
   },
   {
     "id": 80000398,
@@ -11252,7 +11856,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 66,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-066.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-398.svg"
+    ]
   },
   {
     "id": 80000399,
@@ -11498,7 +12105,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 67,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-067.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-407.svg"
+    ]
   },
   {
     "id": 80000408,
@@ -11582,7 +12192,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 68,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-068.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-410.svg"
+    ]
   },
   {
     "id": 80000411,
@@ -11702,7 +12315,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 68,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-068.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-414.svg"
+    ]
   },
   {
     "id": 80000415,
@@ -11761,7 +12377,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 68,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-068.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-416.svg"
+    ]
   },
   {
     "id": 80000417,
@@ -11821,7 +12440,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 69,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-069.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-418.svg"
+    ]
   },
   {
     "id": 80000419,
@@ -11881,7 +12503,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 69,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-069.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-420.svg"
+    ]
   },
   {
     "id": 80000421,
@@ -11995,7 +12620,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 69,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-069.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-424.svg"
+    ]
   },
   {
     "id": 80000425,
@@ -12025,7 +12653,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 70,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-070.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-425.svg"
+    ]
   },
   {
     "id": 80000426,
@@ -12049,7 +12680,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 70,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-070.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-426.svg"
+    ]
   },
   {
     "id": 80000427,
@@ -12169,7 +12803,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 70,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-070.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-430.svg"
+    ]
   },
   {
     "id": 80000431,
@@ -12193,7 +12830,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 70,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-070.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-431.svg"
+    ]
   },
   {
     "id": 80000432,
@@ -12241,7 +12881,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 71,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-071.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-433.svg"
+    ]
   },
   {
     "id": 80000434,
@@ -12444,7 +13087,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 72,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-072.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-440.svg"
+    ]
   },
   {
     "id": 80000441,
@@ -12564,7 +13210,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 72,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-072.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-444.svg"
+    ]
   },
   {
     "id": 80000445,
@@ -12594,7 +13243,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 72,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-072.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-445.svg"
+    ]
   },
   {
     "id": 80000446,
@@ -12714,7 +13366,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 73,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-073.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-449.svg"
+    ]
   },
   {
     "id": 80000450,
@@ -12834,7 +13489,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 73,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-073.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-453.svg"
+    ]
   },
   {
     "id": 80000454,
@@ -12864,7 +13522,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 74,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-074.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-454.svg"
+    ]
   },
   {
     "id": 80000455,
@@ -12894,7 +13555,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 74,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-074.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-455.svg"
+    ]
   },
   {
     "id": 80000456,
@@ -12953,7 +13617,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 74,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-074.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-457.svg"
+    ]
   },
   {
     "id": 80000458,
@@ -13001,7 +13668,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 74,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-074.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-459.svg"
+    ]
   },
   {
     "id": 80000460,
@@ -13031,7 +13701,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 74,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-074.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-460.svg"
+    ]
   },
   {
     "id": 80000461,
@@ -13055,7 +13728,12 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 74,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-074.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-461-1.svg",
+      "/sources/simuladao-fisica/figures/q-461-2.svg",
+      "/sources/simuladao-fisica/figures/q-461-3.svg"
+    ]
   },
   {
     "id": 80000462,
@@ -13079,7 +13757,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 75,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-075.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-462.svg"
+    ]
   },
   {
     "id": 80000463,
@@ -13163,7 +13844,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 75,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-075.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-465.svg"
+    ]
   },
   {
     "id": 80000466,
@@ -13193,7 +13877,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 75,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-075.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-466.svg"
+    ]
   },
   {
     "id": 80000467,
@@ -13223,7 +13910,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 76,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-076.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-467.svg"
+    ]
   },
   {
     "id": 80000468,
@@ -13247,7 +13937,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 76,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-076.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-468.svg"
+    ]
   },
   {
     "id": 80000469,
@@ -13505,7 +14198,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 77,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-077.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-477-1.svg",
+      "/sources/simuladao-fisica/figures/q-477-2.svg"
+    ]
   },
   {
     "id": 80000478,
@@ -13535,7 +14232,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 78,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-078.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-478.svg"
+    ]
   },
   {
     "id": 80000479,
@@ -13565,7 +14265,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 78,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-078.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-479.svg"
+    ]
   },
   {
     "id": 80000480,
@@ -13595,7 +14298,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 78,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-078.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-480.svg"
+    ]
   },
   {
     "id": 80000481,
@@ -13625,7 +14331,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 78,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-078.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-481.svg"
+    ]
   },
   {
     "id": 80000482,
@@ -13649,7 +14358,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 78,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-078.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-482.svg"
+    ]
   },
   {
     "id": 80000483,
@@ -13673,7 +14385,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 79,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-079.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-483.svg"
+    ]
   },
   {
     "id": 80000484,
@@ -13733,7 +14448,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 79,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-079.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-485.svg"
+    ]
   },
   {
     "id": 80000486,
@@ -13763,7 +14481,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 79,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-079.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-486.svg"
+    ]
   },
   {
     "id": 80000487,
@@ -13787,7 +14508,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 79,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-079.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-487.svg"
+    ]
   },
   {
     "id": 80000488,
@@ -13847,7 +14571,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 79,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-079.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-489.svg"
+    ]
   },
   {
     "id": 80000490,
@@ -13877,7 +14604,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 80,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-080.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-490.svg"
+    ]
   },
   {
     "id": 80000491,
@@ -13901,7 +14631,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 80,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-080.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-491-1.svg",
+      "/sources/simuladao-fisica/figures/q-491-2.svg"
+    ]
   },
   {
     "id": 80000492,
@@ -13961,7 +14695,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 80,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-080.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-493.svg"
+    ]
   },
   {
     "id": 80000494,
@@ -13985,7 +14722,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 80,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-080.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-494.svg"
+    ]
   },
   {
     "id": 80000495,
@@ -14015,7 +14755,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 81,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-081.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-495.svg"
+    ]
   },
   {
     "id": 80000496,
@@ -14045,7 +14788,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 81,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-081.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-496-1.svg",
+      "/sources/simuladao-fisica/figures/q-496-2.svg"
+    ]
   },
   {
     "id": 80000497,
@@ -14105,7 +14852,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 81,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-081.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-498.svg"
+    ]
   },
   {
     "id": 80000499,
@@ -14135,7 +14885,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 81,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-081.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-499.svg"
+    ]
   },
   {
     "id": 80000500,
@@ -14165,7 +14918,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 82,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-082.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-500.svg"
+    ]
   },
   {
     "id": 80000501,
@@ -14195,7 +14951,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 82,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-082.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-501.svg"
+    ]
   },
   {
     "id": 80000502,
@@ -14243,7 +15002,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 82,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-082.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-503.svg"
+    ]
   },
   {
     "id": 80000504,
@@ -14471,7 +15233,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 83,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-083.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-511.svg"
+    ]
   },
   {
     "id": 80000512,
@@ -14885,7 +15650,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 84,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-084.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-525.svg"
+    ]
   },
   {
     "id": 80000526,
@@ -15035,7 +15803,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 85,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-085.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-530.svg"
+    ]
   },
   {
     "id": 80000531,
@@ -15179,7 +15950,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 85,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-085.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-535.svg"
+    ]
   },
   {
     "id": 80000536,
@@ -15209,7 +15983,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 86,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-086.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-536.svg"
+    ]
   },
   {
     "id": 80000537,
@@ -15239,7 +16016,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 86,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-086.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-537.svg"
+    ]
   },
   {
     "id": 80000538,
@@ -15299,7 +16079,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 86,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-086.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-539.svg"
+    ]
   },
   {
     "id": 80000540,
@@ -15329,7 +16112,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 86,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-086.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-540.svg"
+    ]
   },
   {
     "id": 80000541,
@@ -15359,7 +16145,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 86,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-086.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-541.svg"
+    ]
   },
   {
     "id": 80000542,
@@ -15419,7 +16208,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 87,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-087.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-543.svg"
+    ]
   },
   {
     "id": 80000544,
@@ -15509,7 +16301,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 87,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-087.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-546.svg"
+    ]
   },
   {
     "id": 80000547,
@@ -15539,7 +16334,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 87,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-087.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-547.svg"
+    ]
   },
   {
     "id": 80000548,
@@ -15599,7 +16397,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 88,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-088.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-549.svg"
+    ]
   },
   {
     "id": 80000550,
@@ -15629,7 +16430,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 88,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-088.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-550.svg"
+    ]
   },
   {
     "id": 80000551,
@@ -15712,7 +16516,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 88,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-088.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-553.svg"
+    ]
   },
   {
     "id": 80000554,
@@ -15802,7 +16609,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 89,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-089.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-556.svg"
+    ]
   },
   {
     "id": 80000557,
@@ -15832,7 +16642,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 89,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-089.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-557.svg"
+    ]
   },
   {
     "id": 80000558,
@@ -15862,7 +16675,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 89,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-089.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-558.svg"
+    ]
   },
   {
     "id": 80000559,
@@ -15982,7 +16798,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 90,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-090.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-562.svg"
+    ]
   },
   {
     "id": 80000563,
@@ -16012,7 +16831,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 90,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-090.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-563.svg"
+    ]
   },
   {
     "id": 80000564,
@@ -16042,7 +16864,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 90,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-090.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-564.svg"
+    ]
   },
   {
     "id": 80000565,
@@ -16102,7 +16927,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 91,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-091.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-566-1.svg",
+      "/sources/simuladao-fisica/figures/q-566-2.svg"
+    ]
   },
   {
     "id": 80000567,
@@ -16162,7 +16991,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 91,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-091.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-568.svg"
+    ]
   },
   {
     "id": 80000569,
@@ -16192,7 +17024,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 91,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-091.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000570,
@@ -16216,7 +17048,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 91,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-091.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-570.svg"
+    ]
   },
   {
     "id": 80000571,
@@ -16246,7 +17081,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 91,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-091.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-571.svg"
+    ]
   },
   {
     "id": 80000572,
@@ -16689,7 +17527,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 94,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-094.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-586.svg"
+    ]
   },
   {
     "id": 80000587,
@@ -16749,7 +17590,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 94,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-094.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-588.svg"
+    ]
   },
   {
     "id": 80000589,
@@ -16809,7 +17653,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 94,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-094.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-590.svg"
+    ]
   },
   {
     "id": 80000591,
@@ -16839,7 +17686,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 94,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-094.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-591.svg"
+    ]
   },
   {
     "id": 80000592,
@@ -16929,7 +17779,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 95,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-095.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-594.svg"
+    ]
   },
   {
     "id": 80000595,
@@ -17109,7 +17962,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 96,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-096.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-600.svg"
+    ]
   },
   {
     "id": 80000601,
@@ -17133,7 +17989,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 96,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-096.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-601.svg"
+    ]
   },
   {
     "id": 80000602,
@@ -17223,7 +18082,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 96,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-096.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-604.svg"
+    ]
   },
   {
     "id": 80000605,
@@ -17283,7 +18145,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 97,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-097.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-606.svg"
+    ]
   },
   {
     "id": 80000607,
@@ -17373,7 +18238,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 97,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-097.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-609.svg"
+    ]
   },
   {
     "id": 80000610,
@@ -17493,7 +18361,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 98,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-098.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000614,
@@ -17523,7 +18391,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 98,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-098.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-614.svg"
+    ]
   },
   {
     "id": 80000615,
@@ -17642,7 +18513,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 99,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-099.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-618.svg"
+    ]
   },
   {
     "id": 80000619,
@@ -17672,7 +18546,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 99,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-099.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-619-1.svg",
+      "/sources/simuladao-fisica/figures/q-619-2.svg"
+    ]
   },
   {
     "id": 80000620,
@@ -17702,7 +18580,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 100,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-100.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-620.svg"
+    ]
   },
   {
     "id": 80000621,
@@ -17732,7 +18613,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 100,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-100.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-621.svg"
+    ]
   },
   {
     "id": 80000622,
@@ -17762,7 +18646,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 100,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-100.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-622.svg"
+    ]
   },
   {
     "id": 80000623,
@@ -17822,7 +18709,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 101,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-101.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-624.svg"
+    ]
   },
   {
     "id": 80000625,
@@ -17882,7 +18772,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 101,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-101.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-626.svg"
+    ]
   },
   {
     "id": 80000627,
@@ -17906,7 +18799,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 101,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-101.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-627.svg"
+    ]
   },
   {
     "id": 80000628,
@@ -17935,7 +18831,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 101,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-101.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-628.svg"
+    ]
   },
   {
     "id": 80000629,
@@ -17965,7 +18864,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 102,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-102.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-629.svg"
+    ]
   },
   {
     "id": 80000630,
@@ -17995,7 +18897,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 102,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-102.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-630.svg"
+    ]
   },
   {
     "id": 80000631,
@@ -18019,7 +18924,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 102,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-102.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-631.svg"
+    ]
   },
   {
     "id": 80000632,
@@ -18067,7 +18975,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 102,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-102.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-633.svg"
+    ]
   },
   {
     "id": 80000634,
@@ -18217,7 +19128,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 103,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-103.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-638.svg"
+    ]
   },
   {
     "id": 80000639,
@@ -18247,7 +19161,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 103,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-103.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-639.svg"
+    ]
   },
   {
     "id": 80000640,
@@ -18271,7 +19188,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 103,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-103.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-640.svg"
+    ]
   },
   {
     "id": 80000641,
@@ -18295,7 +19215,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 103,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-103.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-641.svg"
+    ]
   },
   {
     "id": 80000642,
@@ -18325,7 +19248,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 103,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-103.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-642.svg"
+    ]
   },
   {
     "id": 80000643,
@@ -18354,7 +19280,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 104,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-104.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-643.svg"
+    ]
   },
   {
     "id": 80000644,
@@ -18414,7 +19343,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 104,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-104.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-645.svg"
+    ]
   },
   {
     "id": 80000646,
@@ -18534,7 +19466,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 104,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-104.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-649.svg"
+    ]
   },
   {
     "id": 80000650,
@@ -18558,7 +19493,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 105,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-105.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-650.svg"
+    ]
   },
   {
     "id": 80000651,
@@ -18612,7 +19550,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 105,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-105.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-652.svg"
+    ]
   },
   {
     "id": 80000653,
@@ -18672,7 +19613,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 105,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-105.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-654.svg"
+    ]
   },
   {
     "id": 80000655,
@@ -18792,7 +19736,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 106,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-106.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-658.svg"
+    ]
   },
   {
     "id": 80000659,
@@ -18850,7 +19797,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 106,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-106.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-660.svg"
+    ]
   },
   {
     "id": 80000661,
@@ -18874,7 +19824,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 106,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-106.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-661-1.svg",
+      "/sources/simuladao-fisica/figures/q-661-2.svg"
+    ]
   },
   {
     "id": 80000662,
@@ -18928,7 +19882,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 107,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-107.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-663.svg"
+    ]
   },
   {
     "id": 80000664,
@@ -18952,7 +19909,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 107,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-107.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-664.svg"
+    ]
   },
   {
     "id": 80000665,
@@ -18976,7 +19936,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 107,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-107.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-665.svg"
+    ]
   },
   {
     "id": 80000666,
@@ -19060,7 +20023,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 108,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-108.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-668.svg"
+    ]
   },
   {
     "id": 80000669,
@@ -19120,7 +20086,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 108,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-108.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-670.svg"
+    ]
   },
   {
     "id": 80000671,
@@ -19180,7 +20149,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 108,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-108.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-672.svg"
+    ]
   },
   {
     "id": 80000673,
@@ -19234,7 +20206,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 108,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-108.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-674.svg"
+    ]
   },
   {
     "id": 80000675,
@@ -19414,7 +20389,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 109,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-109.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-680.svg"
+    ]
   },
   {
     "id": 80000681,
@@ -19444,7 +20422,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 109,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-109.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-681.svg"
+    ]
   },
   {
     "id": 80000682,
@@ -19474,7 +20455,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 110,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-110.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-682.svg"
+    ]
   },
   {
     "id": 80000683,
@@ -19504,7 +20488,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 110,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-110.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-683.svg"
+    ]
   },
   {
     "id": 80000684,
@@ -19534,7 +20521,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 110,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-110.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-684.svg"
+    ]
   },
   {
     "id": 80000685,
@@ -19563,7 +20553,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 110,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-110.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-685.svg"
+    ]
   },
   {
     "id": 80000686,
@@ -19593,7 +20586,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 110,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-110.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-686-1.svg",
+      "/sources/simuladao-fisica/figures/q-686-2.svg"
+    ]
   },
   {
     "id": 80000687,
@@ -19617,7 +20614,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 111,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-111.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-687.svg"
+    ]
   },
   {
     "id": 80000688,
@@ -19647,7 +20647,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 111,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-111.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-688.svg"
+    ]
   },
   {
     "id": 80000689,
@@ -19707,7 +20710,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 111,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-111.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-690.svg"
+    ]
   },
   {
     "id": 80000691,
@@ -19760,7 +20766,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 111,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-111.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-692.svg"
+    ]
   },
   {
     "id": 80000693,
@@ -19838,7 +20847,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 112,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-112.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-695.svg"
+    ]
   },
   {
     "id": 80000696,
@@ -19868,7 +20880,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 112,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-112.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-696.svg"
+    ]
   },
   {
     "id": 80000697,
@@ -19928,7 +20943,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 113,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-113.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-698.svg"
+    ]
   },
   {
     "id": 80000699,
@@ -20041,7 +21059,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 113,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-113.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-702.svg"
+    ]
   },
   {
     "id": 80000703,
@@ -20185,7 +21206,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 114,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-114.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-707.svg"
+    ]
   },
   {
     "id": 80000708,
@@ -20383,7 +21407,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 114,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-114.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-714.svg"
+    ]
   },
   {
     "id": 80000715,
@@ -20461,7 +21488,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 115,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-115.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-717.svg"
+    ]
   },
   {
     "id": 80000718,
@@ -20491,7 +21521,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 115,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-115.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-718.svg"
+    ]
   },
   {
     "id": 80000719,
@@ -20521,7 +21554,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 115,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-115.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-719.svg"
+    ]
   },
   {
     "id": 80000720,
@@ -20545,7 +21581,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 115,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-115.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-720.svg"
+    ]
   },
   {
     "id": 80000721,
@@ -20749,7 +21788,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 116,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-116.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-727.svg"
+    ]
   },
   {
     "id": 80000728,
@@ -20773,7 +21815,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 116,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-116.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-728.svg"
+    ]
   },
   {
     "id": 80000729,
@@ -20821,7 +21866,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 117,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-117.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-730.svg"
+    ]
   },
   {
     "id": 80000731,
@@ -21059,7 +22107,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 118,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-118.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-738.svg"
+    ]
   },
   {
     "id": 80000739,
@@ -21083,7 +22134,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 118,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-118.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-739.svg"
+    ]
   },
   {
     "id": 80000740,
@@ -21370,7 +22424,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 120,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-120.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-749.svg"
+    ]
   },
   {
     "id": 80000750,
@@ -21394,7 +22451,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 121,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-121.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-750.svg"
+    ]
   },
   {
     "id": 80000751,
@@ -21442,7 +22502,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 121,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-121.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-752.svg"
+    ]
   },
   {
     "id": 80000753,
@@ -21471,7 +22534,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 122,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-122.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-753.svg"
+    ]
   },
   {
     "id": 80000754,
@@ -21501,7 +22567,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 122,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-122.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-754.svg"
+    ]
   },
   {
     "id": 80000755,
@@ -21585,7 +22654,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 122,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-122.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-757.svg"
+    ]
   },
   {
     "id": 80000758,
@@ -21615,7 +22687,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 123,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-123.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-758.svg"
+    ]
   },
   {
     "id": 80000759,
@@ -21639,7 +22714,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 124,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-124.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-759.svg"
+    ]
   },
   {
     "id": 80000760,
@@ -21717,7 +22795,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 124,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-124.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-762.svg"
+    ]
   },
   {
     "id": 80000763,
@@ -21765,7 +22846,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 125,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-125.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-764.svg"
+    ]
   },
   {
     "id": 80000765,
@@ -21789,7 +22873,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 125,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-125.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-765.svg"
+    ]
   },
   {
     "id": 80000766,
@@ -21843,7 +22930,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 126,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-126.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-767.svg"
+    ]
   },
   {
     "id": 80000768,
@@ -21867,7 +22957,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 126,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-126.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-768.svg"
+    ]
   },
   {
     "id": 80000769,
@@ -21927,7 +23020,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 126,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-126.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-770.svg"
+    ]
   },
   {
     "id": 80000771,
@@ -22005,7 +23101,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 126,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-126.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-773.svg"
+    ]
   },
   {
     "id": 80000774,
@@ -22029,7 +23128,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 127,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-127.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-774.svg"
+    ]
   },
   {
     "id": 80000775,
@@ -22059,7 +23161,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 127,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-127.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-775.svg"
+    ]
   },
   {
     "id": 80000776,
@@ -22161,7 +23266,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 127,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-127.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-779-1.svg",
+      "/sources/simuladao-fisica/figures/q-779-2.svg"
+    ]
   },
   {
     "id": 80000780,
@@ -22185,7 +23294,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 128,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-128.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-780.svg"
+    ]
   },
   {
     "id": 80000781,
@@ -22215,7 +23327,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 128,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-128.jpg",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 80000782,
@@ -22239,7 +23351,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 128,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-128.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-782.svg"
+    ]
   },
   {
     "id": 80000783,
@@ -22269,7 +23384,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 128,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-128.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-783.svg"
+    ]
   },
   {
     "id": 80000784,
@@ -22299,7 +23417,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 128,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-128.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-784.svg"
+    ]
   },
   {
     "id": 80000785,
@@ -22329,7 +23450,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 129,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-129.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-785.svg"
+    ]
   },
   {
     "id": 80000786,
@@ -22359,7 +23483,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 129,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-129.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-786.svg"
+    ]
   },
   {
     "id": 80000787,
@@ -22383,7 +23510,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 129,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-129.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-787.svg"
+    ]
   },
   {
     "id": 80000788,
@@ -22413,7 +23543,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 129,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-129.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-788.svg"
+    ]
   },
   {
     "id": 80000789,
@@ -22437,7 +23570,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 129,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-129.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-789.svg"
+    ]
   },
   {
     "id": 80000790,
@@ -22467,7 +23603,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 130,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-130.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-790.svg"
+    ]
   },
   {
     "id": 80000791,
@@ -22497,7 +23636,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 130,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-130.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-791.svg"
+    ]
   },
   {
     "id": 80000792,
@@ -22521,7 +23663,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 130,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-130.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-792.svg"
+    ]
   },
   {
     "id": 80000793,
@@ -22551,7 +23696,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 130,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-130.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-793.svg"
+    ]
   },
   {
     "id": 80000794,
@@ -22635,7 +23783,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 130,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-130.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-796.svg"
+    ]
   },
   {
     "id": 80000797,
@@ -22659,7 +23810,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 131,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-131.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-797.svg"
+    ]
   },
   {
     "id": 80000798,
@@ -22683,7 +23837,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 131,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-131.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-798.svg"
+    ]
   },
   {
     "id": 80000799,
@@ -22713,7 +23870,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 131,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-131.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-799.svg"
+    ]
   },
   {
     "id": 80000800,
@@ -22737,7 +23897,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 131,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-131.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-800.svg"
+    ]
   },
   {
     "id": 80000801,
@@ -22767,7 +23930,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 131,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-131.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-801.svg"
+    ]
   },
   {
     "id": 80000802,
@@ -22815,7 +23981,12 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 132,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-132.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-803-1.svg",
+      "/sources/simuladao-fisica/figures/q-803-2.svg",
+      "/sources/simuladao-fisica/figures/q-803-3.svg"
+    ]
   },
   {
     "id": 80000804,
@@ -22839,7 +24010,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 132,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-132.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-804.svg"
+    ]
   },
   {
     "id": 80000805,
@@ -22863,7 +24037,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 132,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-132.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-805.svg"
+    ]
   },
   {
     "id": 80000806,
@@ -22893,7 +24070,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 132,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-132.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-806.svg"
+    ]
   },
   {
     "id": 80000807,
@@ -22952,7 +24132,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 133,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-133.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-808.svg"
+    ]
   },
   {
     "id": 80000809,
@@ -22976,7 +24159,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 133,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-133.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-809.svg"
+    ]
   },
   {
     "id": 80000810,
@@ -23006,7 +24192,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 133,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-133.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-810.svg"
+    ]
   },
   {
     "id": 80000811,
@@ -23030,7 +24219,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 133,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-133.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-811.svg"
+    ]
   },
   {
     "id": 80000812,
@@ -23054,7 +24246,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 134,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-134.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-812-1.svg",
+      "/sources/simuladao-fisica/figures/q-812-2.svg"
+    ]
   },
   {
     "id": 80000813,
@@ -23084,7 +24280,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 134,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-134.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-813.svg"
+    ]
   },
   {
     "id": 80000814,
@@ -23108,7 +24307,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 134,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-134.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-814.svg"
+    ]
   },
   {
     "id": 80000815,
@@ -23132,7 +24334,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 134,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-134.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-815.svg"
+    ]
   },
   {
     "id": 80000816,
@@ -23162,7 +24367,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 134,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-134.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-816.svg"
+    ]
   },
   {
     "id": 80000817,
@@ -23186,7 +24394,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 135,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-135.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-817.svg"
+    ]
   },
   {
     "id": 80000818,
@@ -23240,7 +24451,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 135,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-135.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-819.svg"
+    ]
   },
   {
     "id": 80000820,
@@ -23300,7 +24514,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 136,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-136.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-821.svg"
+    ]
   },
   {
     "id": 80000822,
@@ -23330,7 +24547,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 136,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-136.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-822.svg"
+    ]
   },
   {
     "id": 80000823,
@@ -23414,7 +24634,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 136,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-136.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-825.svg"
+    ]
   },
   {
     "id": 80000826,
@@ -23474,7 +24697,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 136,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-136.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-827.svg"
+    ]
   },
   {
     "id": 80000828,
@@ -23564,7 +24790,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 137,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-137.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-830.svg"
+    ]
   },
   {
     "id": 80000831,
@@ -23588,7 +24817,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 137,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-137.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-831.svg"
+    ]
   },
   {
     "id": 80000832,
@@ -23612,7 +24844,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 137,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-137.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-832.svg"
+    ]
   },
   {
     "id": 80000833,
@@ -23636,7 +24871,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 137,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-137.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-833.svg"
+    ]
   },
   {
     "id": 80000834,
@@ -23660,7 +24898,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 138,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-138.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-834.svg"
+    ]
   },
   {
     "id": 80000835,
@@ -23690,7 +24931,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 138,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-138.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-835.svg"
+    ]
   },
   {
     "id": 80000836,
@@ -23720,7 +24964,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 138,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-138.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-836.svg"
+    ]
   },
   {
     "id": 80000837,
@@ -23750,7 +24997,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 138,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-138.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-837.svg"
+    ]
   },
   {
     "id": 80000838,
@@ -23774,7 +25024,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 138,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-138.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-838.svg"
+    ]
   },
   {
     "id": 80000839,
@@ -23804,7 +25057,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 138,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-138.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-839.svg"
+    ]
   },
   {
     "id": 80000840,
@@ -23828,7 +25084,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 139,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-139.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-840.svg"
+    ]
   },
   {
     "id": 80000841,
@@ -23858,7 +25117,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 139,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-139.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-841.svg"
+    ]
   },
   {
     "id": 80000842,
@@ -23887,7 +25149,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 139,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-139.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-842.svg"
+    ]
   },
   {
     "id": 80000843,
@@ -23917,7 +25182,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 139,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-139.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-843.svg"
+    ]
   },
   {
     "id": 80000844,
@@ -24036,7 +25304,12 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 140,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-140.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-847-1.svg",
+      "/sources/simuladao-fisica/figures/q-847-2.svg",
+      "/sources/simuladao-fisica/figures/q-847-3.svg"
+    ]
   },
   {
     "id": 80000848,
@@ -24096,7 +25369,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 140,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-140.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-849.svg"
+    ]
   },
   {
     "id": 80000850,
@@ -24120,7 +25396,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 141,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-141.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-850.svg"
+    ]
   },
   {
     "id": 80000851,
@@ -24150,7 +25429,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 141,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-141.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-851-1.svg",
+      "/sources/simuladao-fisica/figures/q-851-2.svg"
+    ]
   },
   {
     "id": 80000852,
@@ -24240,7 +25523,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 141,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-141.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-854.svg"
+    ]
   },
   {
     "id": 80000855,
@@ -24270,7 +25556,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 142,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-142.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-855.svg"
+    ]
   },
   {
     "id": 80000856,
@@ -24294,7 +25583,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 142,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-142.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-856-1.svg",
+      "/sources/simuladao-fisica/figures/q-856-2.svg"
+    ]
   },
   {
     "id": 80000857,
@@ -24318,7 +25611,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 142,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-142.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-857.svg"
+    ]
   },
   {
     "id": 80000858,
@@ -24348,7 +25644,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 142,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-142.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-858.svg"
+    ]
   },
   {
     "id": 80000859,
@@ -24378,7 +25677,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 143,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-143.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-859.svg"
+    ]
   },
   {
     "id": 80000860,
@@ -24408,7 +25710,12 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 143,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-143.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-860-1.svg",
+      "/sources/simuladao-fisica/figures/q-860-2.svg",
+      "/sources/simuladao-fisica/figures/q-860-3.svg"
+    ]
   },
   {
     "id": 80000861,
@@ -24438,7 +25745,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 143,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-143.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-861.svg"
+    ]
   },
   {
     "id": 80000862,
@@ -24492,7 +25802,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 144,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-144.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-863.svg"
+    ]
   },
   {
     "id": 80000864,
@@ -24522,7 +25835,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 144,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-144.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-864.svg"
+    ]
   },
   {
     "id": 80000865,
@@ -24552,7 +25868,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 144,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-144.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-865.svg"
+    ]
   },
   {
     "id": 80000866,
@@ -24582,7 +25901,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 144,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-144.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-866.svg"
+    ]
   },
   {
     "id": 80000867,
@@ -24612,7 +25934,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 144,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-144.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-867.svg"
+    ]
   },
   {
     "id": 80000868,
@@ -24642,7 +25967,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 145,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-145.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-868.svg"
+    ]
   },
   {
     "id": 80000869,
@@ -24672,7 +26000,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 145,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-145.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-869.svg"
+    ]
   },
   {
     "id": 80000870,
@@ -24696,7 +26027,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 145,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-145.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-870.svg"
+    ]
   },
   {
     "id": 80000871,
@@ -24726,7 +26060,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 145,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-145.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-871.svg"
+    ]
   },
   {
     "id": 80000872,
@@ -24756,7 +26093,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 146,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-146.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-872-1.svg",
+      "/sources/simuladao-fisica/figures/q-872-2.svg"
+    ]
   },
   {
     "id": 80000873,
@@ -24816,7 +26157,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 146,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-146.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-874.svg"
+    ]
   },
   {
     "id": 80000875,
@@ -24840,7 +26184,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 146,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-146.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-875.svg"
+    ]
   },
   {
     "id": 80000876,
@@ -24869,7 +26216,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 146,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-146.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-876.svg"
+    ]
   },
   {
     "id": 80000877,
@@ -24929,7 +26279,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 147,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-147.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-878.svg"
+    ]
   },
   {
     "id": 80000879,
@@ -24959,7 +26312,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 147,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-147.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-879.svg"
+    ]
   },
   {
     "id": 80000880,
@@ -25019,7 +26375,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 147,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-147.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-881.svg"
+    ]
   },
   {
     "id": 80000882,
@@ -25049,7 +26408,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 148,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-148.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-882.svg"
+    ]
   },
   {
     "id": 80000883,
@@ -25169,7 +26531,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 148,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-148.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-886.svg"
+    ]
   },
   {
     "id": 80000887,
@@ -25193,7 +26558,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 148,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-148.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-887.svg"
+    ]
   },
   {
     "id": 80000888,
@@ -25217,7 +26585,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 149,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-149.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-888.svg"
+    ]
   },
   {
     "id": 80000889,
@@ -25241,7 +26612,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 149,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-149.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-889-1.svg",
+      "/sources/simuladao-fisica/figures/q-889-2.svg"
+    ]
   },
   {
     "id": 80000890,
@@ -25271,7 +26646,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 149,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-149.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-890.svg"
+    ]
   },
   {
     "id": 80000891,
@@ -25300,7 +26678,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 149,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-149.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-891.svg"
+    ]
   },
   {
     "id": 80000892,
@@ -25354,7 +26735,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 150,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-150.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-893.svg"
+    ]
   },
   {
     "id": 80000894,
@@ -25384,7 +26768,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 150,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-150.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-894.svg"
+    ]
   },
   {
     "id": 80000895,
@@ -25408,7 +26795,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 150,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-150.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-895.svg"
+    ]
   },
   {
     "id": 80000896,
@@ -25432,7 +26822,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 150,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-150.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-896.svg"
+    ]
   },
   {
     "id": 80000897,
@@ -25462,7 +26855,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 150,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-150.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-897.svg"
+    ]
   },
   {
     "id": 80000898,
@@ -25510,7 +26906,11 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 151,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-151.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-899-1.svg",
+      "/sources/simuladao-fisica/figures/q-899-2.svg"
+    ]
   },
   {
     "id": 80000900,
@@ -25570,7 +26970,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 151,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-151.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-901.svg"
+    ]
   },
   {
     "id": 80000902,
@@ -25594,7 +26997,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 152,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-152.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-902.svg"
+    ]
   },
   {
     "id": 80000903,
@@ -25618,7 +27024,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 152,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-152.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-903.svg"
+    ]
   },
   {
     "id": 80000904,
@@ -25648,7 +27057,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 152,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-152.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-904.svg"
+    ]
   },
   {
     "id": 80000905,
@@ -25678,7 +27090,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 152,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-152.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-905.svg"
+    ]
   },
   {
     "id": 80000906,
@@ -25737,7 +27152,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 153,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-153.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-907.svg"
+    ]
   },
   {
     "id": 80000908,
@@ -25761,7 +27179,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 153,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-153.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-908.svg"
+    ]
   },
   {
     "id": 80000909,
@@ -25791,7 +27212,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 153,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-153.jpg",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-909.svg"
+    ]
   },
   {
     "id": 80000910,
@@ -25821,7 +27245,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 153,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-153.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-910.svg"
+    ]
   },
   {
     "id": 80000911,
@@ -25845,7 +27272,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 154,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-154.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-911.svg"
+    ]
   },
   {
     "id": 80000912,
@@ -25875,7 +27305,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 154,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-154.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-912.svg"
+    ]
   },
   {
     "id": 80000913,
@@ -25899,7 +27332,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 154,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-154.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-913.svg"
+    ]
   },
   {
     "id": 80000914,
@@ -25929,7 +27365,10 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 154,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-154.jpg",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/simuladao-fisica/figures/q-914.svg"
+    ]
   },
   {
     "id": 80000915,

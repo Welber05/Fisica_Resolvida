@@ -70,6 +70,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-1/page-15.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-1/figures/q-30.svg"
+    ],
     "bnccCodes": [
       "EM13CNT201"
     ],
@@ -109,6 +112,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-1/page-16.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-1/figures/q-31.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],
@@ -148,6 +154,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-1/page-16.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-1/figures/q-32.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],
@@ -187,6 +196,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-2/page-39.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-2/figures/q-29.svg"
+    ],
     "bnccCodes": [
       "EM13CNT103"
     ],
@@ -226,6 +238,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-2/page-39.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-2/figures/q-30.svg"
+    ],
     "bnccCodes": [
       "EM13CNT201"
     ],
@@ -265,6 +280,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-2/page-40.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-2/figures/q-31.svg"
+    ],
     "bnccCodes": [
       "EM13CNT103"
     ],
@@ -382,6 +400,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-3/page-62.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-3/figures/q-30.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],
@@ -421,6 +442,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-3/page-63.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-3/figures/q-31.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],
@@ -460,6 +484,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2025] CADERNO EM REGULAR DIURNO.pdf",
     "sourceImage": "/sources/ama-2025/serie-3/page-63.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2025/serie-3/figures/q-32.svg"
+    ],
     "bnccCodes": [
       "EM13CNT101"
     ],
@@ -577,6 +604,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2026] CADERNO EM REGULAR DIURNO- C1001-1ª SÉRIE.pdf",
     "sourceImage": "/sources/ama-2026/serie-1/page-13.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2026/serie-1/figures/q-23.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],
@@ -616,6 +646,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2026] CADERNO EM REGULAR DIURNO- C1001-1ª SÉRIE.pdf",
     "sourceImage": "/sources/ama-2026/serie-1/page-14.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2026/serie-1/figures/q-24.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],
@@ -694,6 +727,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2026] CADERNO EM REGULAR DIURNO - C1101-2ª SÉRIE.pdf",
     "sourceImage": "/sources/ama-2026/serie-2/page-14.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2026/serie-2/figures/q-22.svg"
+    ],
     "bnccCodes": [
       "EM13CNT103"
     ],
@@ -733,6 +769,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2026] CADERNO EM REGULAR DIURNO - C1101-2ª SÉRIE.pdf",
     "sourceImage": "/sources/ama-2026/serie-2/page-15.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2026/serie-2/figures/q-23.svg"
+    ],
     "bnccCodes": [
       "EM13CNT201"
     ],
@@ -850,6 +889,9 @@ export const amaQuestions: Question[] = [
     "sourceFile": "[Diagnóstica 2026] CADERNO EM REGULAR DIURNO - C1201-3ª SÉRIE.pdf",
     "sourceImage": "/sources/ama-2026/serie-3/page-11.svg",
     "essentialFigure": true,
+    "figureImages": [
+      "/sources/ama-2026/serie-3/figures/q-22.svg"
+    ],
     "bnccCodes": [
       "EM13CNT106"
     ],

@@ -164,7 +164,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ITA 2026 - 1ª fase",
     "sourceImage": "/sources/ita-2026/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2026/figures/q-16.svg"
+    ]
   },
   {
     "id": 2026017,
@@ -194,7 +197,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ITA 2026 - 1ª fase",
     "sourceImage": "/sources/ita-2026/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2026/figures/q-17.svg"
+    ]
   },
   {
     "id": 2026018,
@@ -224,7 +230,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ITA 2026 - 1ª fase",
     "sourceImage": "/sources/ita-2026/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2026/figures/q-18.svg"
+    ]
   },
   {
     "id": 2026019,
@@ -314,7 +323,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "ITA 2026 - 1ª fase",
     "sourceImage": "/sources/ita-2026/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2026/figures/q-21-1.svg",
+      "/sources/ita-2026/figures/q-21-2.svg"
+    ]
   },
   {
     "id": 2026022,
@@ -344,7 +357,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ITA 2026 - 1ª fase",
     "sourceImage": "/sources/ita-2026/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2026/figures/q-22.svg"
+    ]
   },
   {
     "id": 2026023,
@@ -404,7 +420,12 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "ITA 2026 - 1ª fase",
     "sourceImage": "/sources/ita-2026/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2026/figures/q-24-1.svg",
+      "/sources/ita-2026/figures/q-24-2.svg",
+      "/sources/ita-2026/figures/q-24-3.svg"
+    ]
   },
   {
     "id": 12026016,
@@ -434,7 +455,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-16.svg"
+    ]
   },
   {
     "id": 12026017,
@@ -464,7 +488,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-17.svg"
+    ]
   },
   {
     "id": 12026018,
@@ -524,7 +551,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-19.svg"
+    ]
   },
   {
     "id": 12026020,
@@ -554,7 +584,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-20.svg"
+    ]
   },
   {
     "id": 12026021,
@@ -584,7 +617,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-21.svg"
+    ]
   },
   {
     "id": 12026022,
@@ -614,7 +650,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-22.svg"
+    ]
   },
   {
     "id": 12026023,
@@ -644,7 +683,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-23.svg"
+    ]
   },
   {
     "id": 12026024,
@@ -674,7 +716,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-24.svg"
+    ]
   },
   {
     "id": 12026025,
@@ -704,7 +749,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-25.svg"
+    ]
   },
   {
     "id": 12026026,
@@ -734,7 +782,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-26.svg"
+    ]
   },
   {
     "id": 12026027,
@@ -764,7 +815,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-27.svg"
+    ]
   },
   {
     "id": 12026028,
@@ -794,7 +848,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-28.svg"
+    ]
   },
   {
     "id": 12026029,
@@ -824,7 +881,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-29.svg"
+    ]
   },
   {
     "id": 12026030,
@@ -854,7 +914,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2025/2026 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2026/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2026/figures/q-30.svg"
+    ]
   },
   {
     "id": 2025013,
@@ -914,7 +977,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2025 - 1ª fase",
     "sourceImage": "/sources/ita-2025/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2025/figures/q-14.svg"
+    ]
   },
   {
     "id": 2025015,
@@ -1004,7 +1070,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ITA 2025 - 1ª fase",
     "sourceImage": "/sources/ita-2025/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2025/figures/q-17-1.svg",
+      "/sources/ita-2025/figures/q-17-2.svg"
+    ]
   },
   {
     "id": 2025018,
@@ -1064,7 +1134,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ITA 2025 - 1ª fase",
     "sourceImage": "/sources/ita-2025/page-07.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2025/figures/q-19.svg"
+    ]
   },
   {
     "id": 2025020,
@@ -1124,7 +1197,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "ITA 2025 - 1ª fase",
     "sourceImage": "/sources/ita-2025/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2025/figures/q-21.svg"
+    ]
   },
   {
     "id": 2025022,
@@ -1154,7 +1230,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ITA 2025 - 1ª fase",
     "sourceImage": "/sources/ita-2025/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2025/figures/q-22.svg"
+    ]
   },
   {
     "id": 2025023,
@@ -1244,7 +1323,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-16.svg"
+    ]
   },
   {
     "id": 12025017,
@@ -1274,7 +1356,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-17.svg"
+    ]
   },
   {
     "id": 12025018,
@@ -1304,7 +1389,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-18.svg"
+    ]
   },
   {
     "id": 12025019,
@@ -1334,7 +1422,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-19.svg"
+    ]
   },
   {
     "id": 12025020,
@@ -1364,7 +1455,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-20.svg"
+    ]
   },
   {
     "id": 12025021,
@@ -1394,7 +1488,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-21.svg"
+    ]
   },
   {
     "id": 12025022,
@@ -1424,7 +1521,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-22.svg"
+    ]
   },
   {
     "id": 12025023,
@@ -1454,7 +1554,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-23.svg"
+    ]
   },
   {
     "id": 12025024,
@@ -1484,7 +1587,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-24.svg"
+    ]
   },
   {
     "id": 12025025,
@@ -1514,7 +1620,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-25.svg"
+    ]
   },
   {
     "id": 12025026,
@@ -1574,7 +1683,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2024/2025 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2025/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2025/figures/q-27.svg"
+    ]
   },
   {
     "id": 12025028,
@@ -1694,7 +1806,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-01.svg"
+    ]
   },
   {
     "id": 2024002,
@@ -1724,7 +1839,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-02.svg"
+    ]
   },
   {
     "id": 2024003,
@@ -1754,7 +1872,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-03.svg"
+    ]
   },
   {
     "id": 2024004,
@@ -1904,7 +2025,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-08.svg"
+    ]
   },
   {
     "id": 2024009,
@@ -1934,7 +2058,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-09.svg"
+    ]
   },
   {
     "id": 2024010,
@@ -1964,7 +2091,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-10.svg"
+    ]
   },
   {
     "id": 2024011,
@@ -1994,7 +2124,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2024 - 1ª fase",
     "sourceImage": "/sources/ita-2024/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2024/figures/q-11-1.svg",
+      "/sources/ita-2024/figures/q-11-2.svg"
+    ]
   },
   {
     "id": 2024012,
@@ -2084,7 +2218,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-17.svg"
+    ]
   },
   {
     "id": 12024018,
@@ -2114,7 +2251,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-18.svg"
+    ]
   },
   {
     "id": 12024019,
@@ -2144,7 +2284,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-19.svg"
+    ]
   },
   {
     "id": 12024020,
@@ -2174,7 +2317,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-20.svg"
+    ]
   },
   {
     "id": 12024021,
@@ -2204,7 +2350,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-21.svg"
+    ]
   },
   {
     "id": 12024022,
@@ -2234,7 +2383,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-22.svg"
+    ]
   },
   {
     "id": 12024023,
@@ -2264,7 +2416,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-23.svg"
+    ]
   },
   {
     "id": 12024024,
@@ -2294,7 +2449,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-24.svg"
+    ]
   },
   {
     "id": 12024025,
@@ -2354,7 +2512,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-26.svg"
+    ]
   },
   {
     "id": 12024027,
@@ -2384,7 +2545,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-27.svg"
+    ]
   },
   {
     "id": 12024028,
@@ -2414,7 +2578,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-28-1.svg",
+      "/sources/ime-2024/figures/q-28-2.svg"
+    ]
   },
   {
     "id": 12024029,
@@ -2444,7 +2612,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2023/2024 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2024/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2024/figures/q-29.svg"
+    ]
   },
   {
     "id": 12024030,
@@ -2504,7 +2675,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-01.svg"
+    ]
   },
   {
     "id": 2023002,
@@ -2534,7 +2708,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-02.svg"
+    ]
   },
   {
     "id": 2023003,
@@ -2564,7 +2741,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-03.svg"
+    ]
   },
   {
     "id": 2023004,
@@ -2594,7 +2774,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-04.svg"
+    ]
   },
   {
     "id": 2023005,
@@ -2624,7 +2807,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-05.svg"
+    ]
   },
   {
     "id": 2023006,
@@ -2714,7 +2900,13 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-08-1.svg",
+      "/sources/ita-2023/figures/q-08-2.svg",
+      "/sources/ita-2023/figures/q-08-3.svg",
+      "/sources/ita-2023/figures/q-08-4.svg"
+    ]
   },
   {
     "id": 2023009,
@@ -2804,7 +2996,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ITA 2023 - 1ª fase",
     "sourceImage": "/sources/ita-2023/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2023/figures/q-11.svg"
+    ]
   },
   {
     "id": 2023012,
@@ -2864,7 +3059,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-16.svg"
+    ]
   },
   {
     "id": 12023017,
@@ -2894,7 +3092,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-17.svg"
+    ]
   },
   {
     "id": 12023018,
@@ -2954,7 +3155,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-19.svg"
+    ]
   },
   {
     "id": 12023020,
@@ -2984,7 +3188,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-20.svg"
+    ]
   },
   {
     "id": 12023021,
@@ -3014,7 +3221,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-21.svg"
+    ]
   },
   {
     "id": 12023022,
@@ -3044,7 +3254,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-22.svg"
+    ]
   },
   {
     "id": 12023023,
@@ -3104,7 +3317,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-24.svg"
+    ]
   },
   {
     "id": 12023025,
@@ -3134,7 +3350,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-25.svg"
+    ]
   },
   {
     "id": 12023026,
@@ -3164,7 +3383,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-26.svg"
+    ]
   },
   {
     "id": 12023027,
@@ -3194,7 +3416,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-27.svg"
+    ]
   },
   {
     "id": 12023028,
@@ -3224,7 +3449,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-28.svg"
+    ]
   },
   {
     "id": 12023029,
@@ -3254,7 +3482,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-29.svg"
+    ]
   },
   {
     "id": 12023030,
@@ -3284,7 +3515,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2022/2023 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2023/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2023/figures/q-30.svg"
+    ]
   },
   {
     "id": 2022001,
@@ -3374,7 +3608,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2022 - 1ª fase",
     "sourceImage": "/sources/ita-2022/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2022/figures/q-03.svg"
+    ]
   },
   {
     "id": 2022004,
@@ -3404,7 +3641,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2022 - 1ª fase",
     "sourceImage": "/sources/ita-2022/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2022/figures/q-04.svg"
+    ]
   },
   {
     "id": 2022005,
@@ -3434,7 +3674,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2022 - 1ª fase",
     "sourceImage": "/sources/ita-2022/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2022/figures/q-05.svg"
+    ]
   },
   {
     "id": 2022006,
@@ -3494,7 +3737,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2022 - 1ª fase",
     "sourceImage": "/sources/ita-2022/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2022/figures/q-07.svg"
+    ]
   },
   {
     "id": 2022008,
@@ -3524,7 +3770,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2022 - 1ª fase",
     "sourceImage": "/sources/ita-2022/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2022/figures/q-08.svg"
+    ]
   },
   {
     "id": 2022009,
@@ -3554,7 +3803,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2022 - 1ª fase",
     "sourceImage": "/sources/ita-2022/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2022/figures/q-09.svg"
+    ]
   },
   {
     "id": 2022010,
@@ -3764,7 +4016,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-16.svg"
+    ]
   },
   {
     "id": 12022017,
@@ -3794,7 +4049,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-17.svg"
+    ]
   },
   {
     "id": 12022018,
@@ -3854,7 +4112,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-19.svg"
+    ]
   },
   {
     "id": 12022020,
@@ -3884,7 +4145,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-20.svg"
+    ]
   },
   {
     "id": 12022021,
@@ -3944,7 +4208,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-22.svg"
+    ]
   },
   {
     "id": 12022023,
@@ -3974,7 +4241,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-23.svg"
+    ]
   },
   {
     "id": 12022024,
@@ -4034,7 +4304,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-25.svg"
+    ]
   },
   {
     "id": 12022026,
@@ -4064,7 +4337,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-26.svg"
+    ]
   },
   {
     "id": 12022027,
@@ -4094,7 +4370,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-27.svg"
+    ]
   },
   {
     "id": 12022028,
@@ -4184,7 +4463,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "IME 2021/2022 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2022/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2022/figures/q-30.svg"
+    ]
   },
   {
     "id": 2021001,
@@ -4274,7 +4556,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2021 - 1ª fase",
     "sourceImage": "/sources/ita-2021/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2021/figures/q-03.svg"
+    ]
   },
   {
     "id": 2021004,
@@ -4334,7 +4619,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2021 - 1ª fase",
     "sourceImage": "/sources/ita-2021/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2021/figures/q-05.svg"
+    ]
   },
   {
     "id": 2021006,
@@ -4544,7 +4832,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2021 - 1ª fase",
     "sourceImage": "/sources/ita-2021/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2021/figures/q-12.svg"
+    ]
   },
   {
     "id": 2021013,
@@ -4604,7 +4895,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2021 - 1ª fase",
     "sourceImage": "/sources/ita-2021/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2021/figures/q-14.svg"
+    ]
   },
   {
     "id": 2021015,
@@ -4664,7 +4958,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-16.svg"
+    ]
   },
   {
     "id": 12021017,
@@ -4694,7 +4991,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-17.svg"
+    ]
   },
   {
     "id": 12021018,
@@ -4724,7 +5024,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-18.svg"
+    ]
   },
   {
     "id": 12021019,
@@ -4754,7 +5057,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-19.svg"
+    ]
   },
   {
     "id": 12021020,
@@ -4814,7 +5120,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-21.svg"
+    ]
   },
   {
     "id": 12021022,
@@ -4844,7 +5153,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-22.svg"
+    ]
   },
   {
     "id": 12021023,
@@ -4874,7 +5186,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-23.svg"
+    ]
   },
   {
     "id": 12021024,
@@ -4904,7 +5219,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-24.svg"
+    ]
   },
   {
     "id": 12021025,
@@ -4934,7 +5252,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-25-1.svg",
+      "/sources/ime-2021/figures/q-25-2.svg"
+    ]
   },
   {
     "id": 12021026,
@@ -4964,7 +5286,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-26-1.svg",
+      "/sources/ime-2021/figures/q-26-2.svg"
+    ]
   },
   {
     "id": 12021027,
@@ -4994,7 +5320,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-27.svg"
+    ]
   },
   {
     "id": 12021028,
@@ -5024,7 +5353,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-28.svg"
+    ]
   },
   {
     "id": 12021029,
@@ -5084,7 +5416,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2020/2021 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2021/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2021/figures/q-30-1.svg",
+      "/sources/ime-2021/figures/q-30-2.svg"
+    ]
   },
   {
     "id": 2020001,
@@ -5144,7 +5480,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-02.svg"
+    ]
   },
   {
     "id": 2020003,
@@ -5174,7 +5513,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-03.svg"
+    ]
   },
   {
     "id": 2020004,
@@ -5294,7 +5636,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-07.svg"
+    ]
   },
   {
     "id": 2020008,
@@ -5384,7 +5729,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-10.svg"
+    ]
   },
   {
     "id": 2020011,
@@ -5414,7 +5762,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-11.svg"
+    ]
   },
   {
     "id": 2020012,
@@ -5444,7 +5795,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-12-1.svg",
+      "/sources/ita-2020/figures/q-12-2.svg"
+    ]
   },
   {
     "id": 2020013,
@@ -5474,7 +5829,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-13.svg"
+    ]
   },
   {
     "id": 2020014,
@@ -5504,7 +5862,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2020 - 1ª fase",
     "sourceImage": "/sources/ita-2020/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2020/figures/q-14.svg"
+    ]
   },
   {
     "id": 2020015,
@@ -5594,7 +5955,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-17.svg"
+    ]
   },
   {
     "id": 12020018,
@@ -5624,7 +5988,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-18.svg"
+    ]
   },
   {
     "id": 12020019,
@@ -5654,7 +6021,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-19.svg"
+    ]
   },
   {
     "id": 12020020,
@@ -5684,7 +6054,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-20.svg"
+    ]
   },
   {
     "id": 12020021,
@@ -5714,7 +6087,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-21.svg"
+    ]
   },
   {
     "id": 12020022,
@@ -5744,7 +6120,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-22-1.svg",
+      "/sources/ime-2020/figures/q-22-2.svg"
+    ]
   },
   {
     "id": 12020023,
@@ -5774,7 +6154,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-23.svg"
+    ]
   },
   {
     "id": 12020024,
@@ -5834,7 +6217,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-14.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-25.svg"
+    ]
   },
   {
     "id": 12020026,
@@ -5864,7 +6250,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-26.svg"
+    ]
   },
   {
     "id": 12020027,
@@ -5894,7 +6283,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-27.svg"
+    ]
   },
   {
     "id": 12020028,
@@ -5924,7 +6316,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-28.svg"
+    ]
   },
   {
     "id": 12020029,
@@ -5954,7 +6349,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-29.svg"
+    ]
   },
   {
     "id": 12020030,
@@ -5984,7 +6382,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2019/2020 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2020/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2020/figures/q-30.svg"
+    ]
   },
   {
     "id": 2019001,
@@ -6044,7 +6445,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2019 - 1ª fase",
     "sourceImage": "/sources/ita-2019/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2019/figures/q-02.svg"
+    ]
   },
   {
     "id": 2019003,
@@ -6164,7 +6568,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2019 - 1ª fase",
     "sourceImage": "/sources/ita-2019/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2019/figures/q-06.svg"
+    ]
   },
   {
     "id": 2019007,
@@ -6194,7 +6601,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2019 - 1ª fase",
     "sourceImage": "/sources/ita-2019/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2019/figures/q-07.svg"
+    ]
   },
   {
     "id": 2019008,
@@ -6254,7 +6664,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2019 - 1ª fase",
     "sourceImage": "/sources/ita-2019/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2019/figures/q-09.svg"
+    ]
   },
   {
     "id": 2019010,
@@ -6314,7 +6727,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2019 - 1ª fase",
     "sourceImage": "/sources/ita-2019/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2019/figures/q-11.svg"
+    ]
   },
   {
     "id": 2019012,
@@ -6344,7 +6760,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2019 - 1ª fase",
     "sourceImage": "/sources/ita-2019/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2019/figures/q-12.svg"
+    ]
   },
   {
     "id": 12019016,
@@ -6374,7 +6793,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-16.svg"
+    ]
   },
   {
     "id": 12019017,
@@ -6404,7 +6826,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-17.svg"
+    ]
   },
   {
     "id": 12019018,
@@ -6434,7 +6859,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-18.svg"
+    ]
   },
   {
     "id": 12019019,
@@ -6464,7 +6892,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-19.svg"
+    ]
   },
   {
     "id": 12019020,
@@ -6494,7 +6925,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-20.svg"
+    ]
   },
   {
     "id": 12019021,
@@ -6524,7 +6958,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-21.svg"
+    ]
   },
   {
     "id": 12019022,
@@ -6554,7 +6991,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-22.svg"
+    ]
   },
   {
     "id": 12019023,
@@ -6614,7 +7054,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-24.svg"
+    ]
   },
   {
     "id": 12019025,
@@ -6674,7 +7117,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-26.svg"
+    ]
   },
   {
     "id": 12019027,
@@ -6734,7 +7180,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-28.svg"
+    ]
   },
   {
     "id": 12019029,
@@ -6764,7 +7213,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-29.svg"
+    ]
   },
   {
     "id": 12019030,
@@ -6794,7 +7246,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2018/2019 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2019/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2019/figures/q-30.svg"
+    ]
   },
   {
     "id": 2018001,
@@ -6854,7 +7309,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-01.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-02.svg"
+    ]
   },
   {
     "id": 2018003,
@@ -6884,7 +7342,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-01.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-03.svg"
+    ]
   },
   {
     "id": 2018004,
@@ -6914,7 +7375,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-04.svg"
+    ]
   },
   {
     "id": 2018005,
@@ -6974,7 +7438,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-06.svg"
+    ]
   },
   {
     "id": 2018007,
@@ -7034,7 +7501,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-08.svg"
+    ]
   },
   {
     "id": 2018009,
@@ -7094,7 +7564,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-10.svg"
+    ]
   },
   {
     "id": 2018011,
@@ -7154,7 +7627,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-12.svg"
+    ]
   },
   {
     "id": 2018013,
@@ -7244,7 +7720,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-15.svg"
+    ]
   },
   {
     "id": 2018016,
@@ -7274,7 +7753,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-16.svg"
+    ]
   },
   {
     "id": 2018017,
@@ -7334,7 +7816,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-18.svg"
+    ]
   },
   {
     "id": 2018019,
@@ -7364,7 +7849,12 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2018 - 1ª fase",
     "sourceImage": "/sources/ita-2018/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2018/figures/q-19-1.svg",
+      "/sources/ita-2018/figures/q-19-2.svg",
+      "/sources/ita-2018/figures/q-19-3.svg"
+    ]
   },
   {
     "id": 2018020,
@@ -7424,7 +7914,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-16.svg"
+    ]
   },
   {
     "id": 12018017,
@@ -7454,7 +7947,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-17.svg"
+    ]
   },
   {
     "id": 12018018,
@@ -7484,7 +7980,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-18-1.svg",
+      "/sources/ime-2018/figures/q-18-2.svg"
+    ]
   },
   {
     "id": 12018019,
@@ -7514,7 +8014,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-19.svg"
+    ]
   },
   {
     "id": 12018020,
@@ -7544,7 +8047,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-20-1.svg",
+      "/sources/ime-2018/figures/q-20-2.svg"
+    ]
   },
   {
     "id": 12018021,
@@ -7664,7 +8171,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-24.svg"
+    ]
   },
   {
     "id": 12018025,
@@ -7694,7 +8204,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-25.svg"
+    ]
   },
   {
     "id": 12018026,
@@ -7754,7 +8267,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-27.svg"
+    ]
   },
   {
     "id": 12018028,
@@ -7784,7 +8300,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-28.svg"
+    ]
   },
   {
     "id": 12018029,
@@ -7844,7 +8363,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2017/2018 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2018/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2018/figures/q-30.svg"
+    ]
   },
   {
     "id": 2017001,
@@ -7904,7 +8426,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-02.svg"
+    ]
   },
   {
     "id": 2017003,
@@ -7934,7 +8459,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-03.svg"
+    ]
   },
   {
     "id": 2017004,
@@ -8024,7 +8552,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-06.svg"
+    ]
   },
   {
     "id": 2017007,
@@ -8054,7 +8585,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-07.svg"
+    ]
   },
   {
     "id": 2017008,
@@ -8084,7 +8618,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-08.svg"
+    ]
   },
   {
     "id": 2017009,
@@ -8144,7 +8681,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-10.svg"
+    ]
   },
   {
     "id": 2017011,
@@ -8264,7 +8804,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-14.svg"
+    ]
   },
   {
     "id": 2017015,
@@ -8294,7 +8837,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-15.svg"
+    ]
   },
   {
     "id": 2017016,
@@ -8384,7 +8930,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-18.svg"
+    ]
   },
   {
     "id": 2017019,
@@ -8414,7 +8963,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-19.svg"
+    ]
   },
   {
     "id": 2017020,
@@ -8444,7 +8996,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2017 - 1ª fase",
     "sourceImage": "/sources/ita-2017/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2017/figures/q-20.svg"
+    ]
   },
   {
     "id": 12017016,
@@ -8474,7 +9029,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-10.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-16.svg"
+    ]
   },
   {
     "id": 12017017,
@@ -8564,7 +9122,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-19.svg"
+    ]
   },
   {
     "id": 12017020,
@@ -8594,7 +9155,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-20.svg"
+    ]
   },
   {
     "id": 12017021,
@@ -8624,7 +9188,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-21.svg"
+    ]
   },
   {
     "id": 12017022,
@@ -8654,7 +9221,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-22.svg"
+    ]
   },
   {
     "id": 12017023,
@@ -8744,7 +9314,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-25.svg"
+    ]
   },
   {
     "id": 12017026,
@@ -8774,7 +9347,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-26.svg"
+    ]
   },
   {
     "id": 12017027,
@@ -8804,7 +9380,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-27.svg"
+    ]
   },
   {
     "id": 12017028,
@@ -8894,7 +9473,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "IME 2016/2017 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2017/page-20.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2017/figures/q-30.svg"
+    ]
   },
   {
     "id": 2016001,
@@ -8954,7 +9536,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-02.svg"
+    ]
   },
   {
     "id": 2016003,
@@ -9014,7 +9599,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-04.svg"
+    ]
   },
   {
     "id": 2016005,
@@ -9164,7 +9752,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-09.svg"
+    ]
   },
   {
     "id": 2016010,
@@ -9224,7 +9815,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-11.svg"
+    ]
   },
   {
     "id": 2016012,
@@ -9254,7 +9848,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-12.svg"
+    ]
   },
   {
     "id": 2016013,
@@ -9344,7 +9941,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-15.svg"
+    ]
   },
   {
     "id": 2016016,
@@ -9404,7 +10004,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-17.svg"
+    ]
   },
   {
     "id": 2016018,
@@ -9434,7 +10037,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2016 - 1ª fase",
     "sourceImage": "/sources/ita-2016/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2016/figures/q-18-1.svg",
+      "/sources/ita-2016/figures/q-18-2.svg"
+    ]
   },
   {
     "id": 2016019,
@@ -9524,7 +10131,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-16.svg"
+    ]
   },
   {
     "id": 12016017,
@@ -9554,7 +10164,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-17.svg"
+    ]
   },
   {
     "id": 12016018,
@@ -9584,7 +10197,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-18.svg"
+    ]
   },
   {
     "id": 12016019,
@@ -9644,7 +10260,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-20.svg"
+    ]
   },
   {
     "id": 12016021,
@@ -9674,7 +10293,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-21.svg"
+    ]
   },
   {
     "id": 12016022,
@@ -9704,7 +10326,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-22.svg"
+    ]
   },
   {
     "id": 12016023,
@@ -9734,7 +10359,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-23.svg"
+    ]
   },
   {
     "id": 12016024,
@@ -9764,7 +10392,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-24.svg"
+    ]
   },
   {
     "id": 12016025,
@@ -9794,7 +10425,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-25.svg"
+    ]
   },
   {
     "id": 12016026,
@@ -9854,7 +10488,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-27.svg"
+    ]
   },
   {
     "id": 12016028,
@@ -9884,7 +10521,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-28.svg"
+    ]
   },
   {
     "id": 12016029,
@@ -9914,7 +10554,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-29.svg"
+    ]
   },
   {
     "id": 12016030,
@@ -9944,7 +10587,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "IME 2015/2016 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2016/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2016/figures/q-30.svg"
+    ]
   },
   {
     "id": 2015001,
@@ -10214,7 +10860,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2015 - 1ª fase",
     "sourceImage": "/sources/ita-2015/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2015/figures/q-09.svg"
+    ]
   },
   {
     "id": 2015010,
@@ -10274,7 +10923,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2015 - 1ª fase",
     "sourceImage": "/sources/ita-2015/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2015/figures/q-11.svg"
+    ]
   },
   {
     "id": 2015012,
@@ -10334,7 +10986,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2015 - 1ª fase",
     "sourceImage": "/sources/ita-2015/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2015/figures/q-13.svg"
+    ]
   },
   {
     "id": 2015014,
@@ -10394,7 +11049,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2015 - 1ª fase",
     "sourceImage": "/sources/ita-2015/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2015/figures/q-15.svg"
+    ]
   },
   {
     "id": 2015016,
@@ -10484,7 +11142,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2015 - 1ª fase",
     "sourceImage": "/sources/ita-2015/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2015/figures/q-18.svg"
+    ]
   },
   {
     "id": 2015019,
@@ -10544,7 +11205,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2015 - 1ª fase",
     "sourceImage": "/sources/ita-2015/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2015/figures/q-20.svg"
+    ]
   },
   {
     "id": 12015016,
@@ -10574,7 +11238,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-16.svg"
+    ]
   },
   {
     "id": 12015017,
@@ -10604,7 +11271,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-17.svg"
+    ]
   },
   {
     "id": 12015018,
@@ -10634,7 +11304,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-18.svg"
+    ]
   },
   {
     "id": 12015019,
@@ -10664,7 +11337,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-19.svg"
+    ]
   },
   {
     "id": 12015020,
@@ -10694,7 +11370,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-20.svg"
+    ]
   },
   {
     "id": 12015021,
@@ -10754,7 +11433,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-22.svg"
+    ]
   },
   {
     "id": 12015023,
@@ -10784,7 +11466,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-23.svg"
+    ]
   },
   {
     "id": 12015024,
@@ -10814,7 +11499,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-24.svg"
+    ]
   },
   {
     "id": 12015025,
@@ -10844,7 +11532,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-25.svg"
+    ]
   },
   {
     "id": 12015026,
@@ -10874,7 +11565,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-26.svg"
+    ]
   },
   {
     "id": 12015027,
@@ -10904,7 +11598,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-27.svg"
+    ]
   },
   {
     "id": 12015028,
@@ -10934,7 +11631,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-28.svg"
+    ]
   },
   {
     "id": 12015029,
@@ -10964,7 +11664,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-20.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-29.svg"
+    ]
   },
   {
     "id": 12015030,
@@ -10994,7 +11697,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "IME 2014/2015 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2015/page-21.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2015/figures/q-30.svg"
+    ]
   },
   {
     "id": 2014001,
@@ -11024,7 +11730,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-01.svg"
+    ]
   },
   {
     "id": 2014002,
@@ -11084,7 +11793,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-03.svg"
+    ]
   },
   {
     "id": 2014004,
@@ -11114,7 +11826,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-04.svg"
+    ]
   },
   {
     "id": 2014005,
@@ -11144,7 +11859,12 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-05-1.svg",
+      "/sources/ita-2014/figures/q-05-2.svg",
+      "/sources/ita-2014/figures/q-05-3.svg"
+    ]
   },
   {
     "id": 2014006,
@@ -11174,7 +11894,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-06.svg"
+    ]
   },
   {
     "id": 2014007,
@@ -11294,7 +12017,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-10.svg"
+    ]
   },
   {
     "id": 2014011,
@@ -11324,7 +12050,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-11.svg"
+    ]
   },
   {
     "id": 2014012,
@@ -11354,7 +12083,15 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-12-1.svg",
+      "/sources/ita-2014/figures/q-12-2.svg",
+      "/sources/ita-2014/figures/q-12-3.svg",
+      "/sources/ita-2014/figures/q-12-4.svg",
+      "/sources/ita-2014/figures/q-12-5.svg",
+      "/sources/ita-2014/figures/q-12-6.svg"
+    ]
   },
   {
     "id": 2014013,
@@ -11384,7 +12121,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-13.svg"
+    ]
   },
   {
     "id": 2014014,
@@ -11474,7 +12214,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-16.svg"
+    ]
   },
   {
     "id": 2014017,
@@ -11504,7 +12247,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-17-1.svg",
+      "/sources/ita-2014/figures/q-17-2.svg"
+    ]
   },
   {
     "id": 2014018,
@@ -11534,7 +12281,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-18.svg"
+    ]
   },
   {
     "id": 2014019,
@@ -11564,7 +12314,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2014 - 1ª fase",
     "sourceImage": "/sources/ita-2014/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2014/figures/q-19-1.svg",
+      "/sources/ita-2014/figures/q-19-2.svg"
+    ]
   },
   {
     "id": 2014020,
@@ -11654,7 +12408,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-17.svg"
+    ]
   },
   {
     "id": 12014018,
@@ -11684,7 +12441,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-18.svg"
+    ]
   },
   {
     "id": 12014019,
@@ -11714,7 +12474,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-19.svg"
+    ]
   },
   {
     "id": 12014020,
@@ -11744,7 +12507,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-20.svg"
+    ]
   },
   {
     "id": 12014021,
@@ -11804,7 +12570,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-22.svg"
+    ]
   },
   {
     "id": 12014023,
@@ -11834,7 +12603,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-23.svg"
+    ]
   },
   {
     "id": 12014024,
@@ -11864,7 +12636,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-24.svg"
+    ]
   },
   {
     "id": 12014025,
@@ -11924,7 +12699,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-26.svg"
+    ]
   },
   {
     "id": 12014027,
@@ -11984,7 +12762,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-28.svg"
+    ]
   },
   {
     "id": 12014029,
@@ -12044,7 +12825,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2013/2014 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2014/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2014/figures/q-30.svg"
+    ]
   },
   {
     "id": 2013001,
@@ -12074,7 +12858,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-01.svg"
+    ]
   },
   {
     "id": 2013002,
@@ -12104,7 +12891,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-02.svg"
+    ]
   },
   {
     "id": 2013003,
@@ -12134,7 +12924,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-01.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-03.svg"
+    ]
   },
   {
     "id": 2013004,
@@ -12164,7 +12957,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-04.svg"
+    ]
   },
   {
     "id": 2013005,
@@ -12194,7 +12990,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-05.svg"
+    ]
   },
   {
     "id": 2013006,
@@ -12224,7 +13023,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-06.svg"
+    ]
   },
   {
     "id": 2013007,
@@ -12254,7 +13056,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-07.svg"
+    ]
   },
   {
     "id": 2013008,
@@ -12284,7 +13089,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-08.svg"
+    ]
   },
   {
     "id": 2013009,
@@ -12344,7 +13152,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-10.svg"
+    ]
   },
   {
     "id": 2013011,
@@ -12374,7 +13185,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-03.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-11.svg"
+    ]
   },
   {
     "id": 2013012,
@@ -12404,7 +13218,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-12.svg"
+    ]
   },
   {
     "id": 2013013,
@@ -12464,7 +13281,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-14.svg"
+    ]
   },
   {
     "id": 2013015,
@@ -12494,7 +13314,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-15.svg"
+    ]
   },
   {
     "id": 2013016,
@@ -12524,7 +13347,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-16.svg"
+    ]
   },
   {
     "id": 2013017,
@@ -12614,7 +13440,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2013 - 1ª fase",
     "sourceImage": "/sources/ita-2013/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2013/figures/q-19.svg"
+    ]
   },
   {
     "id": 2013020,
@@ -12704,7 +13533,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-17.svg"
+    ]
   },
   {
     "id": 12013018,
@@ -12734,7 +13566,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-18.svg"
+    ]
   },
   {
     "id": 12013019,
@@ -12764,7 +13599,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-19.svg"
+    ]
   },
   {
     "id": 12013020,
@@ -12794,7 +13632,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-20.svg"
+    ]
   },
   {
     "id": 12013021,
@@ -12854,7 +13695,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-22.svg"
+    ]
   },
   {
     "id": 12013023,
@@ -12914,7 +13758,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-24.svg"
+    ]
   },
   {
     "id": 12013025,
@@ -12974,7 +13821,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-26.svg"
+    ]
   },
   {
     "id": 12013027,
@@ -13034,7 +13884,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-28.svg"
+    ]
   },
   {
     "id": 12013029,
@@ -13094,7 +13947,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2012/2013 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2013/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2013/figures/q-30.svg"
+    ]
   },
   {
     "id": 2012001,
@@ -13184,7 +14040,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-01.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-03.svg"
+    ]
   },
   {
     "id": 2012004,
@@ -13274,7 +14133,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-02.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-06.svg"
+    ]
   },
   {
     "id": 2012007,
@@ -13304,7 +14166,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-02.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-07.svg"
+    ]
   },
   {
     "id": 2012008,
@@ -13424,7 +14289,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-11.svg"
+    ]
   },
   {
     "id": 2012012,
@@ -13454,7 +14322,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-03.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-12.svg"
+    ]
   },
   {
     "id": 2012013,
@@ -13484,7 +14355,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-13.svg"
+    ]
   },
   {
     "id": 2012014,
@@ -13514,7 +14388,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-14.svg"
+    ]
   },
   {
     "id": 2012015,
@@ -13574,7 +14451,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-16.svg"
+    ]
   },
   {
     "id": 2012017,
@@ -13634,7 +14514,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2012 - 1ª fase",
     "sourceImage": "/sources/ita-2012/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2012/figures/q-18.svg"
+    ]
   },
   {
     "id": 2012019,
@@ -13724,7 +14607,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-16.svg"
+    ]
   },
   {
     "id": 12012017,
@@ -13754,7 +14640,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-17.svg"
+    ]
   },
   {
     "id": 12012018,
@@ -13784,7 +14673,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-18.svg"
+    ]
   },
   {
     "id": 12012019,
@@ -13814,7 +14706,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-19.svg"
+    ]
   },
   {
     "id": 12012020,
@@ -13844,7 +14739,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-20.svg"
+    ]
   },
   {
     "id": 12012021,
@@ -13904,7 +14802,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-22.svg"
+    ]
   },
   {
     "id": 12012023,
@@ -13964,7 +14865,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-24.svg"
+    ]
   },
   {
     "id": 12012025,
@@ -13994,7 +14898,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-25.svg"
+    ]
   },
   {
     "id": 12012026,
@@ -14054,7 +14961,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-27.svg"
+    ]
   },
   {
     "id": 12012028,
@@ -14084,7 +14994,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-28.svg"
+    ]
   },
   {
     "id": 12012029,
@@ -14144,7 +15057,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2011/2012 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2012/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2012/figures/q-30.svg"
+    ]
   },
   {
     "id": 2011001,
@@ -14174,7 +15090,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-01.svg"
+    ]
   },
   {
     "id": 2011002,
@@ -14204,7 +15123,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-01.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-02.svg"
+    ]
   },
   {
     "id": 2011003,
@@ -14294,7 +15216,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-05.svg"
+    ]
   },
   {
     "id": 2011006,
@@ -14444,7 +15369,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-10.svg"
+    ]
   },
   {
     "id": 2011011,
@@ -14504,7 +15432,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-12.svg"
+    ]
   },
   {
     "id": 2011013,
@@ -14594,7 +15525,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-15.svg"
+    ]
   },
   {
     "id": 2011016,
@@ -14714,7 +15648,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-19.svg"
+    ]
   },
   {
     "id": 2011020,
@@ -14744,7 +15681,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2011 - 1ª fase",
     "sourceImage": "/sources/ita-2011/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2011/figures/q-20-1.svg",
+      "/sources/ita-2011/figures/q-20-2.svg"
+    ]
   },
   {
     "id": 12011016,
@@ -14774,7 +15715,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-16.svg"
+    ]
   },
   {
     "id": 12011017,
@@ -14804,7 +15748,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-17.svg"
+    ]
   },
   {
     "id": 12011018,
@@ -14864,7 +15811,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-19.svg"
+    ]
   },
   {
     "id": 12011020,
@@ -14894,7 +15844,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-20.svg"
+    ]
   },
   {
     "id": 12011021,
@@ -14924,7 +15877,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-21.svg"
+    ]
   },
   {
     "id": 12011022,
@@ -14954,7 +15910,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-22.svg"
+    ]
   },
   {
     "id": 12011023,
@@ -14984,7 +15943,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-23.svg"
+    ]
   },
   {
     "id": 12011024,
@@ -15014,7 +15976,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-24-1.svg",
+      "/sources/ime-2011/figures/q-24-2.svg"
+    ]
   },
   {
     "id": 12011025,
@@ -15044,7 +16010,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-25.svg"
+    ]
   },
   {
     "id": 12011026,
@@ -15074,7 +16043,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-26.svg"
+    ]
   },
   {
     "id": 12011027,
@@ -15104,7 +16076,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-27.svg"
+    ]
   },
   {
     "id": 12011028,
@@ -15134,7 +16109,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-28.svg"
+    ]
   },
   {
     "id": 12011029,
@@ -15164,7 +16142,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "IME 2010/2011 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2011/page-20.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2011/figures/q-29.svg"
+    ]
   },
   {
     "id": 12011030,
@@ -15344,7 +16325,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-05.svg"
+    ]
   },
   {
     "id": 2010006,
@@ -15374,7 +16358,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-06.svg"
+    ]
   },
   {
     "id": 2010007,
@@ -15404,7 +16391,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-07.svg"
+    ]
   },
   {
     "id": 2010008,
@@ -15464,7 +16454,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-02.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-09.svg"
+    ]
   },
   {
     "id": 2010010,
@@ -15494,7 +16487,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-10.svg"
+    ]
   },
   {
     "id": 2010011,
@@ -15524,7 +16520,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-03.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-11.svg"
+    ]
   },
   {
     "id": 2010012,
@@ -15554,7 +16553,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-12.svg"
+    ]
   },
   {
     "id": 2010013,
@@ -15584,7 +16586,14 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-13-1.svg",
+      "/sources/ita-2010/figures/q-13-2.svg",
+      "/sources/ita-2010/figures/q-13-3.svg",
+      "/sources/ita-2010/figures/q-13-4.svg",
+      "/sources/ita-2010/figures/q-13-5.svg"
+    ]
   },
   {
     "id": 2010014,
@@ -15644,7 +16653,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-15.svg"
+    ]
   },
   {
     "id": 2010016,
@@ -15674,7 +16686,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-04.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-16.svg"
+    ]
   },
   {
     "id": 2010017,
@@ -15704,7 +16719,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-17.svg"
+    ]
   },
   {
     "id": 2010018,
@@ -15734,7 +16752,12 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-18-1.svg",
+      "/sources/ita-2010/figures/q-18-2.svg",
+      "/sources/ita-2010/figures/q-18-3.svg"
+    ]
   },
   {
     "id": 2010019,
@@ -15764,7 +16787,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2010 - 1ª fase",
     "sourceImage": "/sources/ita-2010/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2010/figures/q-19.svg"
+    ]
   },
   {
     "id": 2010020,
@@ -15824,7 +16850,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-16.svg"
+    ]
   },
   {
     "id": 12010017,
@@ -15854,7 +16883,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-17.svg"
+    ]
   },
   {
     "id": 12010018,
@@ -15884,7 +16916,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-18.svg"
+    ]
   },
   {
     "id": 12010019,
@@ -15944,7 +16979,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-20.svg"
+    ]
   },
   {
     "id": 12010021,
@@ -15974,7 +17012,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-21.svg"
+    ]
   },
   {
     "id": 12010022,
@@ -16064,7 +17105,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-24.svg"
+    ]
   },
   {
     "id": 12010025,
@@ -16094,7 +17138,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-25.svg"
+    ]
   },
   {
     "id": 12010026,
@@ -16214,7 +17261,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-29.svg"
+    ]
   },
   {
     "id": 12010030,
@@ -16244,7 +17294,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2009/2010 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2010/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2010/figures/q-30.svg"
+    ]
   },
   {
     "id": 2009001,
@@ -16304,7 +17357,13 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-02-1.svg",
+      "/sources/ita-2009/figures/q-02-2.svg",
+      "/sources/ita-2009/figures/q-02-3.svg",
+      "/sources/ita-2009/figures/q-02-4.svg"
+    ]
   },
   {
     "id": 2009003,
@@ -16364,7 +17423,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-04.svg"
+    ]
   },
   {
     "id": 2009005,
@@ -16394,7 +17456,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-05.svg"
+    ]
   },
   {
     "id": 2009006,
@@ -16454,7 +17519,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-07-1.svg",
+      "/sources/ita-2009/figures/q-07-2.svg"
+    ]
   },
   {
     "id": 2009008,
@@ -16484,7 +17553,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-08.svg"
+    ]
   },
   {
     "id": 2009009,
@@ -16664,7 +17736,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-14.svg"
+    ]
   },
   {
     "id": 2009015,
@@ -16694,7 +17769,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-15.svg"
+    ]
   },
   {
     "id": 2009016,
@@ -16724,7 +17802,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-04.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-16.svg"
+    ]
   },
   {
     "id": 2009017,
@@ -16754,7 +17835,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2009 - 1ª fase",
     "sourceImage": "/sources/ita-2009/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2009/figures/q-17.svg"
+    ]
   },
   {
     "id": 2009018,
@@ -16874,7 +17958,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-16.svg"
+    ]
   },
   {
     "id": 12009017,
@@ -16904,7 +17991,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-17.svg"
+    ]
   },
   {
     "id": 12009018,
@@ -16934,7 +18024,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-18.svg"
+    ]
   },
   {
     "id": 12009019,
@@ -16964,7 +18057,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-19.svg"
+    ]
   },
   {
     "id": 12009020,
@@ -16994,7 +18090,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-20.svg"
+    ]
   },
   {
     "id": 12009021,
@@ -17024,7 +18123,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-21.svg"
+    ]
   },
   {
     "id": 12009022,
@@ -17084,7 +18186,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-23.svg"
+    ]
   },
   {
     "id": 12009024,
@@ -17114,7 +18219,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-24.svg"
+    ]
   },
   {
     "id": 12009025,
@@ -17144,7 +18252,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-25.svg"
+    ]
   },
   {
     "id": 12009026,
@@ -17174,7 +18285,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-26.svg"
+    ]
   },
   {
     "id": 12009027,
@@ -17204,7 +18318,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "IME 2008/2009 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2009/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2009/figures/q-27.svg"
+    ]
   },
   {
     "id": 12009028,
@@ -17324,7 +18441,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-01.svg"
+    ]
   },
   {
     "id": 2008002,
@@ -17384,7 +18504,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-03.svg"
+    ]
   },
   {
     "id": 2008004,
@@ -17504,7 +18627,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-07.svg"
+    ]
   },
   {
     "id": 2008008,
@@ -17594,7 +18720,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-10.svg"
+    ]
   },
   {
     "id": 2008011,
@@ -17624,7 +18753,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-11.svg"
+    ]
   },
   {
     "id": 2008012,
@@ -17654,7 +18786,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-03.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-12.svg"
+    ]
   },
   {
     "id": 2008013,
@@ -17684,7 +18819,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-13.svg"
+    ]
   },
   {
     "id": 2008014,
@@ -17714,7 +18852,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-14.svg"
+    ]
   },
   {
     "id": 2008015,
@@ -17744,7 +18885,13 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-15-1.svg",
+      "/sources/ita-2008/figures/q-15-2.svg",
+      "/sources/ita-2008/figures/q-15-3.svg",
+      "/sources/ita-2008/figures/q-15-4.svg"
+    ]
   },
   {
     "id": 2008016,
@@ -17774,7 +18921,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-16.svg"
+    ]
   },
   {
     "id": 2008017,
@@ -17804,7 +18954,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-17.svg"
+    ]
   },
   {
     "id": 2008018,
@@ -17834,7 +18987,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-05.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-18.svg"
+    ]
   },
   {
     "id": 2008019,
@@ -17864,7 +19020,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ITA 2008 - 1ª fase",
     "sourceImage": "/sources/ita-2008/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ita-2008/figures/q-19-1.svg",
+      "/sources/ita-2008/figures/q-19-2.svg"
+    ]
   },
   {
     "id": 2008020,
@@ -17924,7 +19084,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-16.svg"
+    ]
   },
   {
     "id": 12008017,
@@ -18044,7 +19207,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-20.svg"
+    ]
   },
   {
     "id": 12008021,
@@ -18074,7 +19240,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-21.svg"
+    ]
   },
   {
     "id": 12008022,
@@ -18104,7 +19273,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-22.svg"
+    ]
   },
   {
     "id": 12008023,
@@ -18164,7 +19336,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-24.svg"
+    ]
   },
   {
     "id": 12008025,
@@ -18194,7 +19369,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-25.svg"
+    ]
   },
   {
     "id": 12008026,
@@ -18254,7 +19432,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-27.svg"
+    ]
   },
   {
     "id": 12008028,
@@ -18344,7 +19525,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "IME 2007/2008 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2008/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2008/figures/q-30.svg"
+    ]
   },
   {
     "id": 12007016,
@@ -18374,7 +19558,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 1,
     "sourceFile": "IME 2006/2007 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2007/page-01.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2007/figures/q-16.svg"
+    ]
   },
   {
     "id": 12007017,
@@ -18554,7 +19741,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "IME 2006/2007 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2007/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2007/figures/q-22-1.svg",
+      "/sources/ime-2007/figures/q-22-2.svg"
+    ]
   },
   {
     "id": 12007023,
@@ -18614,7 +19805,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "IME 2006/2007 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2007/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2007/figures/q-24.svg"
+    ]
   },
   {
     "id": 12007025,
@@ -18644,7 +19838,10 @@ export const importedQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "IME 2006/2007 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2007/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2007/figures/q-25.svg"
+    ]
   },
   {
     "id": 12007026,
@@ -18764,7 +19961,11 @@ export const importedQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "IME 2006/2007 - 1ª fase objetiva",
     "sourceImage": "/sources/ime-2007/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/ime-2007/figures/q-29-1.svg",
+      "/sources/ime-2007/figures/q-29-2.svg"
+    ]
   },
   {
     "id": 12007030,
