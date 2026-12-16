@@ -761,7 +761,9 @@ export default function QuestionsClient({
                           : '✓ GABARITO CONFERIDO'}
               </span>
             </div>
-            <h1>{active.title}</h1>
+            {/* Sem manchete com o título: no Kuadro ele repetia o início
+                do enunciado em letras grandes (pedido do Welber). O campo
+                title segue como metadado de busca e das listas. */}
             <p className="statement"><MathText text={active.text} /></p>
             {active.figureImages && active.figureImages.length > 0 && (
               <div className="source-panel figure-panel">

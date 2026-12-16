@@ -26,3 +26,7 @@
 .resolution-panel h2{font:700 20px Georgia;margin:0 0 12px}
 .resolution-panel ol{margin:0;padding-left:22px;display:grid;gap:10px}
 .resolution-panel li{font:16px/1.6 Georgia;color:#344550}
+
+/* Palco sem manchete de título: o enunciado abre a questão logo após os
+   selos, sem o respiro que o título grande pedia. */
+.question .statement{margin-top:10px}
