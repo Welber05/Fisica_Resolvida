@@ -1,3 +1,4 @@
+import { env } from 'cloudflare:workers';
 import { headers } from 'next/headers';
 import { redirect } from 'next/navigation';
 
@@ -17,18 +18,47 @@ const SIGN_IN_PATH = '/signin-with-chatgpt';
 const SIGN_OUT_PATH = '/signout-with-chatgpt';
 const CALLBACK_PATH = '/callback';
 
+export const LOCAL_PREVIEW_USER_ID = 'local-preview-admin';
+
+function envFlag(name: 'TRUST_CHATGPT_AUTH_HEADERS' | 'LOCAL_PREVIEW_ADMIN'): boolean {
+  const candidates = [process.env[name], (env as unknown as Record<string, unknown>)[name]];
+  return candidates.some(
+    (value) =>
+      typeof value === 'string' && ['1', 'true', 'yes'].includes(value.trim().toLowerCase()),
+  );
+}
+
+/**
+ * The oai-authenticated-user-* headers are unsigned: anyone can forge them.
+ * They are only trustworthy when a platform proxy (OpenAI Sites) injects and
+ * strips them, so trusting them requires explicit opt-in via
+ * TRUST_CHATGPT_AUTH_HEADERS=1 in the deployment environment. Without that
+ * flag the headers are ignored and the request is treated as anonymous.
+ */
+export function trustsChatGPTAuthHeaders(): boolean {
+  return envFlag('TRUST_CHATGPT_AUTH_HEADERS');
+}
+
+/**
+ * Local curation preview: opt-in only (LOCAL_PREVIEW_ADMIN=1) and never in
+ * production. Without the flag there is no synthetic admin identity.
+ */
+export function isLocalPreviewEnabled(): boolean {
+  return process.env.NODE_ENV !== 'production' && envFlag('LOCAL_PREVIEW_ADMIN');
+}
+
 export async function getChatGPTUser(): Promise<ChatGPTUser | null> {
   const requestHeaders = await headers();
   const userId = requestHeaders.get(USER_ID_HEADER);
   const email = requestHeaders.get(USER_EMAIL_HEADER);
 
-  if (!userId || !email) {
-    if (process.env.NODE_ENV !== 'production') {
+  if (!userId || !email || !trustsChatGPTAuthHeaders()) {
+    if (isLocalPreviewEnabled()) {
       return {
-        userId: 'local-preview-admin',
-        displayName: 'Welber — prévia local',
-        email: 'welber.preview@local.invalid',
-        fullName: 'Welber — prévia local',
+        userId: LOCAL_PREVIEW_USER_ID,
+        displayName: 'Prévia local (admin)',
+        email: 'preview@local.invalid',
+        fullName: 'Prévia local (admin)',
       };
     }
     return null;

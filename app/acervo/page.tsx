@@ -5,7 +5,7 @@ import type { QuestionCuration, TeacherSchool } from '@/lib/user-types';
 export const dynamic = 'force-dynamic';
 
 export default async function CollectionPage() {
-  const { user } = await requirePageUser('/acervo');
+  const { user } = await requirePageUser('/acervo', { public: true });
   let schools: TeacherSchool[] = [];
   let questionCurations: QuestionCuration[] = [];
   try {

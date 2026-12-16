@@ -24,6 +24,14 @@ export function getInitialAdminEmail() {
   return env.INITIAL_ADMIN_EMAIL?.trim().toLowerCase() ?? '';
 }
 
+/**
+ * Owner identity comes from the deployment environment, never from literals
+ * in versioned code. Falls back to INITIAL_ADMIN_EMAIL.
+ */
+export function getOwnerEmail() {
+  return (env.OWNER_EMAIL ?? env.INITIAL_ADMIN_EMAIL)?.trim().toLowerCase() ?? '';
+}
+
 export async function ensureSchema() {
   if (!schemaReady) {
     schemaReady = initializeSchema().catch((error) => {
@@ -346,103 +354,6 @@ async function initializeSchema() {
          )`,
       )
       .bind(CODEX_ACTOR_ID, CODEX_ACTOR_ID, now),
-    db
-      .prepare(
-        `INSERT INTO users (
-          id, email, full_name, phone, education_level, account_type,
-          role, status, professional_type, educator_verification_status,
-          institutional_email, functional_id, cpf,
-          profile_complete, privacy_accepted_at,
-          lattes_url, orcid, social_links_json,
-          address_postal_code, address_street, address_number,
-          address_complement, address_neighborhood, address_city,
-          address_state, address_country,
-          created_by, updated_by, created_at, updated_at
-        ) VALUES (
-          'owner-welber-admin', 'welber05@gmail.com', 'Welber Merlin Cardoso', '+5527997886378',
-          'professor', 'human', 'admin', 'active', 'education_professional',
-          'approved', 'welber.mcardoso@educador.edu.es.gov.br', '3682609', '08410974703',
-          1, ?, 'http://lattes.cnpq.br/5720432646721315', '0000-0001-8755-9859',
-          '{"instagram":"https://www.instagram.com/welbermerlincardoso/","youtube":"https://www.youtube.com/@WelberMerlinCardoso","linkedin":"https://www.linkedin.com/in/welbermcardoso/","facebook":"https://www.facebook.com/welber05","x":"https://x.com/welber05"}',
-          '29830000', 'Rua P', '393', 'casa', 'Aeroporto', 'Nova Venécia', 'Espírito Santo', 'Brasil',
-          ?, ?, ?, ?
-        )
-        ON CONFLICT(email) DO UPDATE SET
-          full_name = excluded.full_name,
-          phone = excluded.phone,
-          education_level = excluded.education_level,
-          role = 'admin',
-          status = 'active',
-          status_reason = NULL,
-          suspended_until = NULL,
-          professional_type = excluded.professional_type,
-          educator_verification_status = 'approved',
-          institutional_email = excluded.institutional_email,
-          functional_id = excluded.functional_id,
-          cpf = excluded.cpf,
-          password_hash = NULL,
-          profile_complete = 1,
-          privacy_accepted_at = COALESCE(users.privacy_accepted_at, excluded.privacy_accepted_at),
-          lattes_url = excluded.lattes_url,
-          orcid = excluded.orcid,
-          social_links_json = excluded.social_links_json,
-          address_postal_code = excluded.address_postal_code,
-          address_street = excluded.address_street,
-          address_number = excluded.address_number,
-          address_complement = excluded.address_complement,
-          address_neighborhood = excluded.address_neighborhood,
-          address_city = excluded.address_city,
-          address_state = excluded.address_state,
-          address_country = excluded.address_country,
-          deleted_at = NULL,
-          updated_by = excluded.updated_by,
-          updated_at = excluded.updated_at
-        `,
-      )
-      .bind(now, CODEX_ACTOR_ID, CODEX_ACTOR_ID, now, now),
-    db
-      .prepare(
-        `INSERT INTO audit_logs (actor_user_id, target_user_id, action, details_json, created_at)
-         SELECT ?, COALESCE((SELECT id FROM users WHERE email = 'welber05@gmail.com'), 'owner-welber-admin'),
-           'user.owner_welber_reserved', '{"email":"welber05@gmail.com","role":"admin","status":"active"}', ?
-         WHERE NOT EXISTS (
-           SELECT 1 FROM audit_logs WHERE action = 'user.owner_welber_reserved'
-         )`,
-      )
-      .bind(CODEX_ACTOR_ID, now),
-    db
-      .prepare(
-        `INSERT INTO users (
-          id, email, full_name, phone, education_level, account_type,
-          role, status, status_reason, professional_type, educator_verification_status,
-          profile_complete, password_hash, created_by, updated_by, created_at, updated_at
-        ) VALUES (
-          'professor-fabio-honorio', 'fabiohoronorio@msn.com', 'Fábio Honório', '',
-          'professor', 'human', 'professor', 'active',
-          'Cadastro professor solicitado por Welber. Acesso via login seguro do site; senha simples não armazenada.',
-          'teacher', 'approved', 0, NULL, ?, ?, ?, ?
-        )
-        ON CONFLICT(email) DO UPDATE SET
-          full_name = excluded.full_name,
-          role = 'professor',
-          status = 'active',
-          professional_type = 'teacher',
-          educator_verification_status = 'approved',
-          password_hash = NULL,
-          updated_by = excluded.updated_by,
-          updated_at = excluded.updated_at
-        `,
-      )
-      .bind(CODEX_ACTOR_ID, CODEX_ACTOR_ID, now, now),
-    db
-      .prepare(
-        `INSERT INTO audit_logs (actor_user_id, target_user_id, action, details_json, created_at)
-           SELECT ?, 'professor-fabio-honorio', 'user.professor_reserved', '{"email":"fabiohoronorio@msn.com","passwordStored":false}', ?
-         WHERE NOT EXISTS (
-           SELECT 1 FROM audit_logs WHERE action = 'user.professor_reserved'
-         )`,
-      )
-      .bind(CODEX_ACTOR_ID, now),
   ];
 
   const initialAdminEmail = getInitialAdminEmail();

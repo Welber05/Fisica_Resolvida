@@ -1,7 +1,14 @@
 import 'server-only';
 
-import { getChatGPTUser, type ChatGPTUser } from '@/app/chatgpt-auth';
-import { CODEX_ACTOR_ID, ensureSchema, getD1, getInitialAdminEmail } from '@/db';
+import { redirect } from 'next/navigation';
+
+import {
+  chatGPTSignInPath,
+  getChatGPTUser,
+  LOCAL_PREVIEW_USER_ID,
+  type ChatGPTUser,
+} from '@/app/chatgpt-auth';
+import { CODEX_ACTOR_ID, ensureSchema, getD1, getInitialAdminEmail, getOwnerEmail } from '@/db';
 import type {
   AccountStatus,
   AccountType,
@@ -195,33 +202,32 @@ export class ApiAccessError extends Error {
   }
 }
 
-export const OWNER_EMAIL = 'welber05@gmail.com';
-// The current hosted version is intentionally available as a public showcase.
-// This synthetic identity lets server-rendered pages reuse the existing view
-// components without forcing visitors through the unfinished authentication flow.
+// Public showcase visitor: anonymous, least-privilege role. Never admin and
+// never used to render administrative pages or personal data.
 export const PUBLIC_VIEWER_IDENTITY: ChatGPTUser = {
   userId: 'public-viewer',
-  email: 'visualizacao@fisicaresolvida.local',
+  email: 'visitante@local.invalid',
   fullName: 'Visitante',
+  displayName: 'Visitante',
 };
 export const PUBLIC_VIEWER_USER: AppUser = {
   id: 'public-viewer',
   authUserId: null,
   email: PUBLIC_VIEWER_IDENTITY.email,
-  fullName: PUBLIC_VIEWER_IDENTITY.fullName ?? 'Visitante',
+  fullName: 'Visitante',
   phone: '',
-  educationLevel: 'professor',
+  educationLevel: '',
   accountType: 'human',
-  role: 'admin',
+  role: 'user',
   status: 'active',
   statusReason: null,
   suspendedUntil: null,
-  professionalType: 'education_professional',
-  educatorVerificationStatus: 'approved',
+  professionalType: 'student',
+  educatorVerificationStatus: 'not_requested',
   institutionalEmail: null,
   functionalId: null,
   cpf: null,
-  profileComplete: true,
+  profileComplete: false,
   avatarKey: null,
   lattesUrl: null,
   orcid: null,
@@ -230,20 +236,29 @@ export const PUBLIC_VIEWER_USER: AppUser = {
     postalCode: '', street: '', number: '', complement: '', neighborhood: '',
     city: '', state: '', country: 'Brasil',
   },
-  privacyAcceptedAt: Date.now(),
-  createdAt: Date.now(),
-  updatedAt: Date.now(),
+  privacyAcceptedAt: null,
+  createdAt: 0,
+  updatedAt: 0,
+  deletedAt: null,
 };
-const OWNER_SOCIAL_LINKS = {
-  instagram: 'https://www.instagram.com/welbermerlincardoso/',
-  youtube: 'https://www.youtube.com/@WelberMerlinCardoso',
-  linkedin: 'https://www.linkedin.com/in/welbermcardoso/',
-  facebook: 'https://www.facebook.com/welber05',
-  x: 'https://x.com/welber05',
+
+// Synthetic admin used only for explicit local curation preview
+// (LOCAL_PREVIEW_ADMIN=1 outside production; see app/chatgpt-auth.ts).
+export const LOCAL_PREVIEW_USER: AppUser = {
+  ...PUBLIC_VIEWER_USER,
+  id: LOCAL_PREVIEW_USER_ID,
+  email: 'preview@local.invalid',
+  fullName: 'Prévia local (admin)',
+  educationLevel: 'professor',
+  role: 'admin',
+  professionalType: 'teacher',
+  educatorVerificationStatus: 'approved',
+  profileComplete: true,
 };
 
 export function isOwnerEmail(email: string) {
-  return email.trim().toLowerCase() === OWNER_EMAIL;
+  const ownerEmail = getOwnerEmail();
+  return ownerEmail !== '' && email.trim().toLowerCase() === ownerEmail;
 }
 
 export async function getOrCreateUser(identity: ChatGPTUser): Promise<AppUser> {
@@ -298,13 +313,14 @@ export async function getOrCreateUser(identity: ChatGPTUser): Promise<AppUser> {
     const now = Date.now();
     const fullName = identity.fullName ?? '';
     const initialAdminEmail = getInitialAdminEmail();
+    const isLocalPreview = identity.userId === LOCAL_PREVIEW_USER_ID;
     const canBootstrapAdmin = initialAdminEmail
       ? normalizedEmail === initialAdminEmail
-      : process.env.NODE_ENV !== 'production' && identity.userId === 'local-preview-admin';
+      : isLocalPreview;
     await db
       .prepare(
         `INSERT INTO users (
-          id, auth_user_id, email, full_name, role, status,
+          id, auth_user_id, email, full_name, role, status, profile_complete,
           created_by, updated_by, created_at, updated_at
         ) VALUES (
           ?, ?, ?, ?,
@@ -312,10 +328,10 @@ export async function getOrCreateUser(identity: ChatGPTUser): Promise<AppUser> {
             SELECT 1 FROM users
             WHERE account_type = 'human' AND role = 'admin' AND deleted_at IS NULL
           ) THEN 'admin' ELSE 'user' END,
-          'active', ?, ?, ?, ?
+          'active', ?, ?, ?, ?, ?
         )`,
       )
-      .bind(id, identity.userId, normalizedEmail, fullName, canBootstrapAdmin ? 1 : 0, id, id, now, now)
+      .bind(id, identity.userId, normalizedEmail, fullName, canBootstrapAdmin ? 1 : 0, isLocalPreview ? 1 : 0, id, id, now, now)
       .run();
     row = await db.prepare('SELECT * FROM users WHERE id = ?').bind(id).first<UserRow>();
     await writeAudit(CODEX_ACTOR_ID, id, 'user.bootstrap', { role: row?.role ?? 'user' });
@@ -346,73 +362,45 @@ async function getOrCreateOwnerUser(db: D1Database, identity: ChatGPTUser): Prom
   const normalizedEmail = identity.email.trim().toLowerCase();
   const now = Date.now();
   let row = await db
-    .prepare("SELECT * FROM users WHERE account_type = 'human' AND email = ? LIMIT 1")
+    .prepare('SELECT * FROM users WHERE lower(email) = ? LIMIT 1')
     .bind(normalizedEmail)
     .first<UserRow>();
 
   if (!row) {
     row = await db
-      .prepare("SELECT * FROM users WHERE account_type = 'human' AND auth_user_id = ? AND deleted_at IS NULL LIMIT 1")
+      .prepare('SELECT * FROM users WHERE auth_user_id = ? LIMIT 1')
       .bind(identity.userId)
       .first<UserRow>();
   }
 
-  if (!row) {
-    row = await db
-      .prepare("SELECT * FROM users WHERE account_type = 'human' AND id = 'owner-welber-admin' LIMIT 1")
-      .first<UserRow>();
-  }
-
   if (row) {
-    await db
-      .prepare("UPDATE users SET auth_user_id = NULL, updated_by = ?, updated_at = ? WHERE auth_user_id = ? AND id <> ?")
-      .bind(CODEX_ACTOR_ID, now, identity.userId, row.id)
-      .run();
     return repairOwnerUserRow(db, row, identity);
   }
 
-  const id = 'owner-welber-admin';
-  await db
-    .prepare("UPDATE users SET auth_user_id = NULL, updated_by = ?, updated_at = ? WHERE auth_user_id = ?")
-    .bind(CODEX_ACTOR_ID, now, identity.userId)
-    .run();
+  // Generic seed only: personal profile fields are filled in by the owner
+  // through the account screens, never from literals in versioned code.
+  const id = crypto.randomUUID();
   await db
     .prepare(
       `INSERT INTO users (
-        id, auth_user_id, email, full_name, phone, education_level, account_type,
-        role, status, professional_type, educator_verification_status,
-        institutional_email, functional_id, cpf,
-        profile_complete, privacy_accepted_at,
-        lattes_url, orcid, social_links_json,
-        address_postal_code, address_street, address_number,
-        address_complement, address_neighborhood, address_city,
-        address_state, address_country,
-        created_by, updated_by, created_at, updated_at
-      ) VALUES (?, ?, ?, ?, '+5527997886378', 'professor', 'human', 'admin', 'active',
-        'education_professional', 'approved',
-        'welber.mcardoso@educador.edu.es.gov.br', '3682609', '08410974703',
-        1, ?,
-        'http://lattes.cnpq.br/5720432646721315', '0000-0001-8755-9859', ?,
-        '29830000', 'Rua P', '393', 'casa', 'Aeroporto', 'Nova Venécia',
-        'Espírito Santo', 'Brasil', ?, ?, ?, ?)`,
+        id, auth_user_id, email, full_name, account_type, role, status,
+        profile_complete, created_by, updated_by, created_at, updated_at
+      ) VALUES (?, ?, ?, ?, 'human', 'admin', 'active', 0, ?, ?, ?, ?)`,
     )
     .bind(
       id,
       identity.userId,
       normalizedEmail,
-      identity.fullName ?? 'Welber Merlin Cardoso',
-      now,
-      JSON.stringify(OWNER_SOCIAL_LINKS),
+      identity.fullName ?? '',
       CODEX_ACTOR_ID,
       CODEX_ACTOR_ID,
       now,
       now,
     )
     .run();
-  const created = await db.prepare('SELECT * FROM users WHERE id = ?').bind(id).first<UserRow>();
-  if (!created) throw new Error('Não foi possível criar o administrador proprietário.');
-  await writeAudit(CODEX_ACTOR_ID, created.id, 'user.owner_welber_reserved', {
-    email: OWNER_EMAIL,
+  const created = await db.prepare('SELECT * FROM users WHERE id = ? LIMIT 1').bind(id).first<UserRow>();
+  if (!created) throw new Error('Não foi possível criar o usuário proprietário.');
+  await writeAudit(CODEX_ACTOR_ID, created.id, 'owner_user_created', {
     role: 'admin',
     status: 'active',
   });
@@ -420,68 +408,66 @@ async function getOrCreateOwnerUser(db: D1Database, identity: ChatGPTUser): Prom
 }
 
 async function repairOwnerUserRow(db: D1Database, row: UserRow, identity: ChatGPTUser | null): Promise<UserRow> {
+  // Anti-lockout only: keep the configured owner able to administer. Personal
+  // profile fields and password_hash are never overwritten here.
   const now = Date.now();
   await db
     .prepare(
       `UPDATE users SET
         auth_user_id = COALESCE(?, auth_user_id),
-        email = ?,
-        full_name = ?,
-        phone = '+5527997886378',
-        education_level = 'professor',
         role = 'admin',
         status = 'active',
         status_reason = NULL,
         suspended_until = NULL,
-        professional_type = 'education_professional',
-        educator_verification_status = 'approved',
-        institutional_email = 'welber.mcardoso@educador.edu.es.gov.br',
-        functional_id = '3682609',
-        cpf = '08410974703',
-        password_hash = NULL,
-        profile_complete = 1,
-        privacy_accepted_at = COALESCE(privacy_accepted_at, ?),
-        lattes_url = 'http://lattes.cnpq.br/5720432646721315',
-        orcid = '0000-0001-8755-9859',
-        social_links_json = ?,
-        address_postal_code = '29830000',
-        address_street = 'Rua P',
-        address_number = '393',
-        address_complement = 'casa',
-        address_neighborhood = 'Aeroporto',
-        address_city = 'Nova Venécia',
-        address_state = 'Espírito Santo',
-        address_country = 'Brasil',
         deleted_at = NULL,
         updated_by = ?,
         updated_at = ?
        WHERE id = ?`,
     )
-    .bind(
-      identity?.userId ?? null,
-      OWNER_EMAIL,
-      identity?.fullName ?? 'Welber Merlin Cardoso',
-      now,
-      JSON.stringify(OWNER_SOCIAL_LINKS),
-      CODEX_ACTOR_ID,
-      now,
-      row.id,
-    )
+    .bind(identity?.userId ?? null, CODEX_ACTOR_ID, now, row.id)
     .run();
-  const refreshed = await db.prepare('SELECT * FROM users WHERE id = ?').bind(row.id).first<UserRow>();
-  if (!refreshed) throw new Error('Não foi possível recarregar o administrador proprietário.');
+  const refreshed = await db.prepare('SELECT * FROM users WHERE id = ? LIMIT 1').bind(row.id).first<UserRow>();
+  if (!refreshed) throw new Error('Não foi possível restaurar o usuário proprietário.');
   return refreshed;
 }
 
 export async function requirePageUser(
   returnTo: string,
-  options: { roles?: AppRole[]; allowIncomplete?: boolean; allowRestricted?: boolean } = {},
+  options: {
+    roles?: AppRole[];
+    allowIncomplete?: boolean;
+    allowRestricted?: boolean;
+    /** Public showcase page (acervo/ajuda): anonymous visitor allowed. */
+    public?: boolean;
+  } = {},
 ) {
-  // Public showcase mode: page rendering must never redirect to login or
-  // cadastro. Role checks remain enforced by mutation APIs below.
-  void returnTo;
-  void options;
-  return { identity: PUBLIC_VIEWER_IDENTITY, user: PUBLIC_VIEWER_USER };
+  const identity = await getChatGPTUser();
+
+  // Explicit local curation preview (opt-in, never in production).
+  if (identity?.userId === LOCAL_PREVIEW_USER_ID) {
+    return { identity, user: LOCAL_PREVIEW_USER };
+  }
+
+  if (!identity) {
+    if (options.public) return { identity: PUBLIC_VIEWER_IDENTITY, user: PUBLIC_VIEWER_USER };
+    redirect(chatGPTSignInPath(returnTo));
+  }
+
+  let user: AppUser;
+  try {
+    user = await getOrCreateUser(identity);
+  } catch (error) {
+    // Public pages stay usable if the optional D1 layer is unavailable;
+    // restricted pages must fail closed instead of leaking data.
+    if (options.public) return { identity: PUBLIC_VIEWER_IDENTITY, user: PUBLIC_VIEWER_USER };
+    throw error;
+  }
+
+  if (user.accountType === 'system') redirect('/acervo');
+  if (user.status !== 'active' && !options.allowRestricted) redirect('/acervo');
+  if (!user.profileComplete && !options.allowIncomplete && !options.public) redirect('/cadastro');
+  if (options.roles && !options.roles.includes(user.role)) redirect('/acervo');
+  return { identity, user };
 }
 
 export async function requireApiUser(
