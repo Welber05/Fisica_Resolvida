@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 917 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.007 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -6,12 +6,15 @@
 // no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
 // AFA: 2023 a 2007 completas no acervo — AFA fechada: 264 de 264.
 // UNESP: 2024 a 2000 completas no acervo — UNESP fechada: 227 de 227.
-// ESPCEX: 2023 a 2013 (125 de 192).
+// ESPCEX: 2023 a 2008 e avulsa 2005 completas no acervo — ESPCEX fechada: 192 de 192.
+// UNICAMP: 2024 a 2022 (23 de 120).
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
 // (0,78) não fecha em nenhuma alternativa; candidata a correção
-// de enunciado (0,18 fecha na A) ao final.
+// de enunciado (0,18 fecha na A) ao final. ESPCEX 2009 Q11: enunciado
+// diz 1 atm = "10 Pa" (expoente falho); com 1 atm = 10^5 Pa, F = 10 N,
+// ausente das alternativas — candidata a correção de enunciado ao final.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -6356,4 +6359,573 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Como $\\omega=2\\pi f$, temos $f=\\dfrac{8\\pi}{2\\pi}=4\\ \\text{Hz}$.",
     "A peneira executa $4$ oscilações a cada segundo: **alternativa B**",
   ],
+// ESPCEX 2012 · Q1
+"800040561": [
+  "Desenhe a velocidade entrando perpendicular ao campo magnético: a força magnética é sempre perpendicular aos dois, como a regra da mão espalmada mostra.",
+  "A fórmula carrega o sinal da carga: $\\vec{F} = q\\,\\vec{v} \\times \\vec{B}$. Trocando o sinal de $q$, a força inverte o sentido, sem mudar a direção.",
+  "Como $Q_A > 0$ e $Q_B < 0$, com a mesma velocidade e o mesmo campo, as forças sobre A e B apontam em sentidos contrários (e a velocidade só muda de direção, girando).",
+  "Logo: **alternativa B**",
+],
+// ESPCEX 2012 · Q2
+"800022503": [
+  "Trabalhe em kelvin: $27\\ ^\\circ\\text{C} = 300\\ \\text{K}$. Na expansão isobárica, volume e temperatura absoluta crescem na mesma proporção.",
+  "Volume cinco vezes maior a pressão constante: $T_1 = 5 \\cdot 300 = 1500\\ \\text{K}$.",
+  "Na transformação isocórica, pressão e temperatura caem juntas: a pressão vai a $\\dfrac{1}{6}$ da inicial (que era a mesma da etapa anterior), então $T_2 = \\dfrac{1500}{6} = 250\\ \\text{K}$.",
+  "Voltando a Celsius: $250 - 273 = -23\\ ^\\circ\\text{C}$: **alternativa D**",
+],
+// ESPCEX 2012 · Q3
+"800004748": [
+  "Desenho mental: barra de $2\\ \\text{m}$ apoiada em A e B; o peso da barra ($50\\ \\text{N}$) age no meio, a $1\\ \\text{m}$ de A, e a esfera ($80\\ \\text{N}$) age a $0{,}40\\ \\text{m}$ de A, como mostra a figura.",
+  "Para achar a reação em B, tome os torques em relação a A: assim a reação em A não entra na conta, pois sua distância a A é zero.",
+  "Equilíbrio de rotação: $R_B \\cdot 2 = 50 \\cdot 1 + 80 \\cdot 0{,}40 = 50 + 32 = 82\\ \\text{N}\\cdot\\text{m}$.",
+  "Portanto $R_B = \\dfrac{82}{2} = 41\\ \\text{N}$: **alternativa B**",
+],
+// ESPCEX 2012 · Q4
+"800015796": [
+  "Sem atrito, a energia mecânica se conserva: o carrinho parte do repouso no alto e, a $10\\ \\text{m}$ do solo, já tem velocidade de $1\\ \\text{m/s}$.",
+  "Igualando as energias (a massa cancela): $gH = g \\cdot 10 + \\dfrac{v^2}{2}$, com $g = 10\\ \\text{m/s}^2$ dado no enunciado.",
+  "Logo $H = 10 + \\dfrac{1^2}{2 \\cdot 10} = 10 + 0{,}05 = 10{,}05\\ \\text{m}$: **alternativa A**",
+],
+// ESPCEX 2012 · Q5
+"800047990": [
+  "A conversão entre as escalas é $\\dfrac{\\theta_C}{5} = \\dfrac{\\theta_F - 32}{9}$: primeiro tire o $32$ do Fahrenheit, depois ajuste o tamanho do grau.",
+  "Substituindo $\\theta_F = 10{,}4$: $\\theta_C = \\dfrac{5}{9}(10{,}4 - 32) = \\dfrac{5}{9} \\cdot (-21{,}6)$.",
+  "Como $21{,}6 \\div 9 = 2{,}4$ e $2{,}4 \\cdot 5 = 12$, resulta $\\theta_C = -12\\ ^\\circ\\text{C}$: **alternativa C**",
+],
+// ESPCEX 2012 · Q6
+"800040295": [
+  "No sistema massa-mola, o período só depende da massa e da rigidez da mola: $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$.",
+  "Converta a massa: $80\\ \\text{g} = 0{,}080\\ \\text{kg}$. Então $\\dfrac{m}{k} = \\dfrac{0{,}080}{0{,}5} = 0{,}16$ e $\\sqrt{0{,}16} = 0{,}40\\ \\text{s}$.",
+  "Com $\\pi = 3{,}14$: $T = 2 \\cdot 3{,}14 \\cdot 0{,}40 = 2{,}512\\ \\text{s}$: **alternativa B**",
+],
+// ESPCEX 2012 · Q7
+"800004380": [
+  "Ao ligar as esferas por um fio, as cargas se redistribuem até não haver mais diferença de potencial entre elas: no equilíbrio, $V_A = V_B$.",
+  "Para uma esfera, $V = \\dfrac{kQ}{R}$; com o mesmo $V$, quem tem raio maior guarda mais carga, pois $Q = \\dfrac{VR}{k}$ é proporcional a $R$.",
+  "Como $R_A < R_B$, a esfera menor fica com menos carga: $V_A = V_B$ e $Q_A < Q_B$: **alternativa D**",
+],
+// ESPCEX 2012 · Q9
+"800015538": [
+  "O carro anda a $72\\ \\text{km/h} = 20\\ \\text{m/s}$ constantes. A viatura parte do mesmo ponto $5\\ \\text{s}$ depois e alcança o carro a $2{,}1\\ \\text{km} = 2100\\ \\text{m}$ dali.",
+  "O carro leva $\\dfrac{2100}{20} = 105\\ \\text{s}$ para chegar ao ponto do encontro; como a viatura saiu $5\\ \\text{s}$ atrasada, ela percorre os $2100\\ \\text{m}$ em $100\\ \\text{s}$.",
+  "A velocidade média da viatura é $\\dfrac{2100}{100} = 21\\ \\text{m/s}$. Partindo do repouso com aceleração constante, a média é metade da velocidade final.",
+  "Logo $v = 2 \\cdot 21 = 42\\ \\text{m/s}$: **alternativa E**",
+],
+// ESPCEX 2012 · Q10
+"800004725": [
+  "O amperímetro mede a corrente que atravessa um trecho do circuito, então toda essa corrente precisa passar por dentro dele.",
+  "Isso só acontece ligando o instrumento em série com o trecho medido (idealmente com resistência quase nula, para não alterar a corrente).",
+  "Em paralelo é a ligação do voltímetro, que mede tensão entre dois pontos: **alternativa A**",
+],
+// ESPCEX 2012 · Q11
+"800004982": [
+  "A pilha real perde um pouco de tensão na própria resistência interna: a tensão nos polos é $U = \\varepsilon - r\\,i$.",
+  "Substituindo $\\varepsilon = 1{,}5\\ \\text{V}$, $r = 0{,}05\\ \\Omega$ e $i = 1{,}0\\ \\text{A}$: a queda interna é $0{,}05 \\cdot 1{,}0 = 0{,}05\\ \\text{V}$.",
+  "Portanto $U = 1{,}5 - 0{,}05 = 1{,}45\\ \\text{V}$: **alternativa A**",
+],
+// ESPCEX 2012 · Q12
+"800040111": [
+  "No elevador hidráulico vale o princípio de Pascal: a pressão aplicada no êmbolo menor é transmitida integralmente ao maior, $\\dfrac{F}{A_{\\text{menor}}} = \\dfrac{P}{A_{\\text{maior}}}$.",
+  "A razão entre as áreas é $\\dfrac{0{,}16}{4 \\cdot 10^{-4}} = 400$: o êmbolo maior multiplica a força por $400$.",
+  "Para sustentar o peso de $2 \\cdot 10^{4}\\ \\text{N}$, basta $F = \\dfrac{2 \\cdot 10^{4}}{400} = 50\\ \\text{N}$: **alternativa C**",
+],
+// ESPCEX 2011 · Q1
+"800004903": [
+  "Desenho mental: lente convergente de foco $f = 80\\ \\text{cm}$ e objeto a $p = 70\\ \\text{cm}$, ou seja, entre a lente e o foco — como uma lupa.",
+  "Pela equação de Gauss, $\\dfrac{1}{p'} = \\dfrac{1}{f} - \\dfrac{1}{p} = \\dfrac{1}{80} - \\dfrac{1}{70} < 0$, logo $p' = -560\\ \\text{cm}$: imagem virtual, do mesmo lado do objeto.",
+  "O aumento é $A = -\\dfrac{p'}{p} = \\dfrac{560}{70} = 8 > 0$: imagem direita e oito vezes maior, como na lupa.",
+  "Imagem virtual, direita e maior que o objeto: **alternativa D**",
+],
+// ESPCEX 2011 · Q2
+"800003649": [
+  "O comboio leva $\\dfrac{60\\ \\text{km}}{40\\ \\text{km/h}} = 1{,}5\\ \\text{h}$ até o ponto A: saindo às $8\\ \\text{h}$, chega às $9\\ \\text{h}\\ 30\\ \\text{min}$.",
+  "O avião leva $\\dfrac{300\\ \\text{km}}{400\\ \\text{km/h}} = 0{,}75\\ \\text{h} = 45\\ \\text{min}$ até o mesmo ponto A.",
+  "Para chegar junto, ele deve partir $45\\ \\text{min}$ antes das $9\\ \\text{h}\\ 30\\ \\text{min}$, isto é, às $8\\ \\text{h}\\ 45\\ \\text{min}$: **alternativa C**",
+],
+// ESPCEX 2011 · Q3
+"800040294": [
+  "Nos extremos da oscilação o objeto para por um instante e toda a energia mecânica vira energia potencial elástica: $E = \\dfrac{kA^2}{2}$.",
+  "Substituindo $E = 0{,}4\\ \\text{J}$ e $k = 20\\ \\text{N/m}$: $0{,}4 = \\dfrac{20A^2}{2} = 10A^2$, logo $A^2 = 0{,}04$.",
+  "Portanto $A = 0{,}2\\ \\text{m}$: **alternativa B**",
+],
+// ESPCEX 2011 · Q4
+"800003648": [
+  "Velocidade média é distância total dividida pelo tempo total — não é a média simples das duas velocidades, pois o trecho lento dura mais.",
+  "Os tempos das metades são $t_1 = \\dfrac{D/2}{24} = \\dfrac{D}{48}$ e $t_2 = \\dfrac{D/2}{8} = \\dfrac{D}{16}$; somando, $t = \\dfrac{D}{48} + \\dfrac{3D}{48} = \\dfrac{D}{12}$.",
+  "Logo $v_m = \\dfrac{D}{t} = \\dfrac{D}{D/12} = 12\\ \\text{m/s}$: **alternativa A**",
+],
+// ESPCEX 2011 · Q5
+"800022096": [
+  "No gráfico $v \\times t$, o deslocamento é a área entre a curva e o eixo do tempo, com sinal: área acima conta positiva, abaixo conta negativa.",
+  "Lendo o gráfico: a reta vai de $v = 4\\ \\text{m/s}$ em $t = 0$ até $v = -4\\ \\text{m/s}$ em $t = 8\\ \\text{s}$, cruzando o zero em $t = 4\\ \\text{s}$.",
+  "Triângulo positivo: $\\dfrac{4 \\cdot 4}{2} = 8\\ \\text{m}$. Triângulo negativo: $-\\dfrac{4 \\cdot 4}{2} = -8\\ \\text{m}$. Eles se cancelam.",
+  "Deslocamento total $8 - 8 = 0\\ \\text{m}$: **alternativa C**",
+],
+// ESPCEX 2011 · Q6
+"800024106": [
+  "Separe o lançamento oblíquo: na horizontal, $v_x = 100 \\cdot 0{,}6 = 60\\ \\text{m/s}$ constantes; na vertical, $v_{0y} = 100 \\cdot 0{,}8 = 80\\ \\text{m/s}$ com $g = 10\\ \\text{m/s}^2$ freando.",
+  "A altura do ponto A é $300\\ \\text{m}$: $300 = 80t - 5t^2$, ou seja, $t^2 - 16t + 60 = 0$, com raízes $t = 6\\ \\text{s}$ (subindo) e $t = 10\\ \\text{s}$ (descendo).",
+  "O ponto mais alto é atingido em $t = \\dfrac{80}{10} = 8\\ \\text{s}$; como a granada deve acertar A só depois disso, vale $t = 10\\ \\text{s}$.",
+  "Nesse tempo ela avança $D = v_x \\cdot t = 60 \\cdot 10 = 600\\ \\text{m}$: **alternativa D**",
+],
+// ESPCEX 2011 · Q7
+"800048541": [
+  "Sem mudança de fase, o calor absorvido é $Q = C\\,\\Delta\\theta$, onde $C$ é a capacidade térmica do bloco inteiro.",
+  "Os dois blocos absorvem o mesmo $Q$ e sofrem a mesma variação de temperatura $\\Delta\\theta$ (mesma temperatura inicial e mesma final).",
+  "Logo $C = \\dfrac{Q}{\\Delta\\theta}$ é o mesmo para os dois — massa, volume e calor específico, isoladamente, podem diferir: **alternativa D**",
+],
+// ESPCEX 2011 · Q8
+"800048542": [
+  "Em queda livre sem dissipação, a energia mecânica se conserva: no ponto citado, $E = 9 + 9 = 18\\ \\text{J}$.",
+  "Ao atingir o solo, a energia potencial zera e tudo vira cinética: $\\dfrac{mv^2}{2} = 18$, com $m = 4\\ \\text{kg}$.",
+  "Então $2v^2 = 18$, $v^2 = 9$ e $v = 3\\ \\text{m/s}$: **alternativa C**",
+],
+// ESPCEX 2011 · Q9
+"800003698": [
+  "Desenho mental: no elevador subindo acelerado, a tração para cima precisa vencer o peso e ainda sobrar força para acelerar a massa para cima.",
+  "Pela segunda lei de Newton: $T - mg = ma$, ou seja, $T = m(g + a)$, com $g = 10\\ \\text{m/s}^2$ dado no enunciado.",
+  "Substituindo $m = 1500\\ \\text{kg}$ e $a = 3\\ \\text{m/s}^2$: $T = 1500 \\cdot 13 = 19500\\ \\text{N}$: **alternativa E**",
+],
+// ESPCEX 2011 · Q10
+"800038957": [
+  "Só a componente da força ao longo do deslocamento realiza trabalho: como mostra a figura, $F$ forma $60^\\circ$ com a horizontal.",
+  "O trabalho é $\\tau = F\\,d\\,\\cos 60^\\circ = 25 \\cdot 20 \\cdot 0{,}50 = 250\\ \\text{J}$.",
+  "Potência é trabalho por tempo: $P = \\dfrac{250}{5} = 50\\ \\text{W}$: **alternativa B**",
+],
+// ESPCEX 2011 · Q11
+"800039391": [
+  "Pense no desenho: antes do tiro nada se move; depois, projétil para um lado e canhão para o outro, com quantidades de movimento de mesmo módulo.",
+  "Conservação da quantidade de movimento: $M V = m v$, ou seja, $600 \\cdot V = 3 \\cdot 800$.",
+  "Logo $V = \\dfrac{2400}{600} = 4\\ \\text{m/s}$, no sentido oposto ao do projétil: **alternativa B**",
+],
+// ESPCEX 2011 · Q12
+"800003697": [
+  "A aceleração é maior quando a força resultante é maior, e isso acontece quando as duas forças apontam para o mesmo lado, somando-se.",
+  "Resultante máxima: $F_{\\text{máx}} = 4 + 6 = 10\\ \\text{N}$.",
+  "Pela segunda lei de Newton, $a_{\\text{máx}} = \\dfrac{F_{\\text{máx}}}{m} = \\dfrac{10}{4} = 2{,}5\\ \\text{m/s}^2$: **alternativa E**",
+],
+// ESPCEX 2011 · Q13
+"800004727": [
+  "Se a corrente é a mesma nos dois resistores, eles estão em série: a corrente atravessa um e depois o outro, sem se dividir.",
+  "Em série as resistências se somam: $R_{\\text{eq}} = 4 + 2 = 6\\ \\Omega$.",
+  "Pela lei de Ohm, $i = \\dfrac{U}{R_{\\text{eq}}} = \\dfrac{12}{6} = 2\\ \\text{A}$: **alternativa D**",
+],
+// ESPCEX 2011 · Q14
+"800040560": [
+  "No desenho, a força magnética aponta para o centro do círculo e faz o papel de força centrípeta, curvando a trajetória do próton.",
+  "Igualando as duas: $q v B = \\dfrac{m v^2}{R}$, e cancelando um $v$, fica $v = \\dfrac{q B R}{m} = \\dfrac{B R}{m/q}$.",
+  "Com $R = 10\\ \\text{mm} = 10^{-2}\\ \\text{m}$: $v = \\dfrac{0{,}4 \\cdot 10^{-2}}{10^{-8}} = 4 \\cdot 10^5\\ \\text{m/s}$: **alternativa A**",
+],
+// ESPCEX 2011 · Q15
+"800036550": [
+  "Imagine o pistão descendo: o volume diminui, então o trabalho é feito sobre o gás, e ao mesmo tempo calor escapa dele.",
+  "Trabalho do gás na compressão isobárica: $W = p \\Delta V = 4 \\cdot 10^3 \\cdot (-0{,}2) = -8{,}0 \\cdot 10^2\\ \\text{J}$ (negativo porque o gás recebe trabalho).",
+  "Primeira lei, com $Q = -1{,}8 \\cdot 10^3\\ \\text{J}$: $\\Delta U = Q - W = -1{,}8 \\cdot 10^3 - (-0{,}8 \\cdot 10^3) = -1{,}0 \\cdot 10^3\\ \\text{J}$: **alternativa D**",
+],
+// ESPCEX 2011 · Q16
+"800004280": [
+  "O modelo do gás ideal imagina moléculas pontuais, muito afastadas, voando livremente entre uma colisão e outra.",
+  "Sem forças de atração ou repulsão à distância, elas só interagem no instante do choque; e as leis de Boyle e de Charles dão proporcionalidades inversas/diretas opostas às descritas nas demais opções.",
+  "É exatamente a descrição da primeira opção: **alternativa A**",
+],
+// ESPCEX 2011 · Q17
+"800040110": [
+  "No gráfico, a pressão cresce em linha reta com a profundidade: na superfície vale $1{,}0 \\cdot 10^5\\ \\text{N/m}^2$ e a $5\\ \\text{m}$ chega a $2{,}2 \\cdot 10^5\\ \\text{N/m}^2$.",
+  "O aumento $\\Delta P = 1{,}2 \\cdot 10^5\\ \\text{N/m}^2$ é o peso da coluna de líquido: $\\Delta P = d g X$.",
+  "Logo $d = \\dfrac{1{,}2 \\cdot 10^5}{10 \\cdot 5} = 2{,}4 \\cdot 10^3\\ \\text{kg/m}^3$: **alternativa E**",
+],
+// ESPCEX 2011 · Q18
+"800004694": [
+  "Pense num cano para a corrente: fio mais comprido dificulta mais a passagem, e fio mais fino também; os dois efeitos se multiplicam.",
+  "Como $R = \\rho \\dfrac{L}{A}$, triplicar $L$ multiplica $R$ por $3$ e reduzir $A$ à metade multiplica $R$ por $2$.",
+  "Resultado: $R' = 3 \\cdot 2 \\cdot R = 6R$: **alternativa E**",
+],
+// ESPCEX 2011 · Q19
+"800004750": [
+  "No desenho, o cubo $1$ está sozinho à esquerda do apoio e os cubos $2$ e $3$ estão à direita; em equilíbrio, o torque que gira para um lado iguala o do outro.",
+  "Torque da esquerda: $P_1 \\cdot 40$. Torque da direita: $4P_1 \\cdot 6 + 2P_1 \\cdot x$, onde $x$ é a distância procurada.",
+  "Igualando e cancelando $P_1$: $40 = 24 + 2x$, donde $x = 8{,}0\\ \\text{cm}$: **alternativa C**",
+],
+// ESPCEX 2011 · Q20
+"800040123": [
+  "A gravidade na superfície depende da massa do planeta e do inverso do quadrado do raio: menos massa enfraquece, mas raio menor aproxima do centro e fortalece.",
+  "Razão entre Marte e Terra: $\\dfrac{g_M}{g_T} = \\dfrac{1/10}{(1/2)^2} = \\dfrac{0{,}1}{0{,}25} = 0{,}4$.",
+  "Assim, o peso do astronauta cai para $0{,}4 \\cdot 700 = 280\\ \\text{N}$: **alternativa B**",
+],
+// ESPCEX 2010
+"800003699": [
+  "Sair do repouso e chegar a $15\\ \\text{m/s}$ em $3\\ \\text{s}$ significa ganhar $5\\ \\text{m/s}$ a cada segundo: $a = \\dfrac{15}{3} = 5\\ \\text{m/s}^2$.",
+  "Quem produz essa aceleração é a força resultante, pela segunda lei de Newton.",
+  "$F = m a = 5 \\cdot 5 = 25\\ \\text{N}$: **alternativa D**",
+],
+// ESPCEX 2010
+"800003700": [
+  "No desenho, $A$ está sobre a mesa ligado pela polia a $B$ e $C$ pendurados; puxando $A$ para longe da polia, $B$ e $C$ sobem, todos com aceleração de $2\\ \\text{m/s}^2$.",
+  "Para $B$ e $C$ juntos, a tração precisa vencer o peso e ainda acelerar os dois para cima: $T - (6+8) \\cdot 10 = (6+8) \\cdot 2$, logo $T = 140 + 28 = 168\\ \\text{N}$.",
+  "Para $A$, a força aplicada vence a tração e acelera o bloco: $F - T = 4 \\cdot 2$, ou seja, $F = 168 + 8 = 176\\ \\text{N}$: **alternativa E**",
+],
+// ESPCEX 2010
+"800004151": [
+  "Desenhe os vetores: o bote precisa resultar numa travessia perpendicular à margem, mas a correnteza o empurra de lado a $6\\ \\text{m/s}$; a velocidade do bote em relação à água é a hipotenusa desse triângulo.",
+  "A componente perpendicular da travessia é $\\dfrac{800\\ \\text{m}}{100\\ \\text{s}} = 8\\ \\text{m/s}$ (1 min 40 s = 100 s).",
+  "Por Pitágoras, $v = \\sqrt{8^2 + 6^2} = \\sqrt{100} = 10\\ \\text{m/s}$: **alternativa D**",
+],
+// ESPCEX 2010
+"800038950": [
+  "A corda puxa inclinada, mas o bloco só anda na horizontal: só a componente horizontal da tração realiza trabalho, como empurrar de lado e para cima ao mesmo tempo.",
+  "Componente útil: $T \\cos 53^\\circ = 80 \\cdot 0{,}6 = 48\\ \\text{N}$.",
+  "Trabalho em $20\\ \\text{m}$: $W = 48 \\cdot 20 = 960\\ \\text{J}$: **alternativa C**",
+],
+// ESPCEX 2010
+"800039891": [
+  "No nó onde as cordas seguram o bloco, o equilíbrio pede soma nula na vertical e na horizontal: a corda inclinada $Q$ sustenta o peso e a corda horizontal $L$ segura o puxão lateral.",
+  "Peso: $24 \\cdot 10 = 240\\ \\text{N}$. Na vertical, $T_Q \\operatorname{sen} 37^\\circ = 240$, logo $T_Q = \\dfrac{240}{0{,}6} = 400\\ \\text{N}$.",
+  "Na horizontal, $T_L = T_Q \\cos 37^\\circ = 400 \\cdot 0{,}8 = 320\\ \\text{N}$, que é a força exercida na parede: **alternativa E**",
+],
+// ESPCEX 2010 · Q1
+"800004281": [
+  "No gráfico $P \\times V$, $A$ está embaixo à direita, $B$ em cima à esquerda e $C$ em cima à direita; o trecho curvo $A \\to B$ é isotérmico, logo $T_A = T_B$.",
+  "De $B$ para $C$ a pressão fica constante e o volume aumenta (expansão isobárica): para expandir sob a mesma pressão, o gás precisa esquentar, ou seja, $T_C > T_B$.",
+  "Portanto $T_A = T_B$ e $T_B < T_C$: **alternativa A**",
+],
+// ESPCEX 2010 · Q4
+"800015795": [
+  "Sem atrito, a energia guardada na mola comprimida vira exatamente a energia potencial gravitacional do bloco no topo da elevação, onde ele chega parado.",
+  "Igualando: $\\dfrac{1}{2} k x^2 = m g h$, isto é, $\\dfrac{1}{2} \\cdot 256 \\cdot x^2 = 2 \\cdot 10 \\cdot 0{,}10 = 2\\ \\text{J}$.",
+  "Então $128 x^2 = 2$, $x^2 = \\dfrac{1}{64}$ e $x = 0{,}125\\ \\text{m} = 1{,}25 \\cdot 10^{-1}\\ \\text{m}$: **alternativa C**",
+],
+// ESPCEX 2010 · Q6
+"800015552": [
+  "No gráfico $S \\times t$, o carro parte de $S = -2\\ \\text{km}$, sobe até $4\\ \\text{km}$ em $3\\ \\text{min}$, fica no trecho horizontal até $8\\ \\text{min}$ e depois volta, chegando a zero em $10\\ \\text{min}$.",
+  "Trecho horizontal no gráfico posição-tempo significa posição que não muda: o carro está parado, com velocidade escalar nula.",
+  "Isso ocorre entre $3\\ \\text{min}$ e $8\\ \\text{min}$: **alternativa B**",
+],
+// ESPCEX 2010 · Q8
+"800040109": [
+  "Flutuando em equilíbrio, o empuxo da parte submersa sustenta o peso inteiro do bloco: é como se os $2/5$ mergulhados 'pagassem' pelo bloco todo.",
+  "Empuxo igual ao peso: $d_{\\text{água}} \\cdot \\dfrac{2}{5} V \\cdot g = d_{\\text{bloco}} \\cdot V \\cdot g$.",
+  "Cancelando $V$ e $g$: $d_{\\text{bloco}} = \\dfrac{2}{5} \\cdot 1{,}0 \\cdot 10^3 = 4{,}0 \\cdot 10^2\\ \\text{kg/m}^3$: **alternativa E**",
+],
+// ESPCEX 2010 · Q9
+"800004031": [
+  "Ao encostar no corpo, o termômetro troca calor com ele até as temperaturas se igualarem; só então a leitura passa a ser a temperatura do corpo.",
+  "Esse estado final, sem fluxo líquido de calor entre os dois, tem nome próprio na termologia.",
+  "É o equilíbrio térmico: **alternativa A**",
+],
+// ESPCEX 2010 · Q11
+"800040122": [
+  "O campo gravitacional num ponto é uma propriedade do lugar, não do objeto colocado ali: ele imprime a mesma aceleração em qualquer massa, como na queda livre.",
+  "Se o objeto de $1\\ \\text{kg}$ acelera a $5\\ \\text{m/s}^2$ naquele ponto, o de $3\\ \\text{kg}$ sente força três vezes maior, mas também tem inércia três vezes maior.",
+  "A aceleração continua $5\\ \\text{m/s}^2$: **alternativa D**",
+],
+// ESPCEX 2010 · Q12
+"800004030": [
+  "Calor sensível é 'massa vezes calor específico vezes quanto a temperatura sobe': aqui a subida é de $50 - 20 = 30\\ ^\\circ\\text{C}$.",
+  "$Q = m c \\Delta T = 200 \\cdot 0{,}6 \\cdot 30$.",
+  "Fazendo a conta: $200 \\cdot 0{,}6 = 120$ e $120 \\cdot 30 = 3600\\ \\text{cal}$: **alternativa E**",
+],
+// ESPCEX 2009 · Q1
+"800071077": [
+  "Desenhe a partícula com as quatro setas: movimento retilíneo uniforme quer dizer velocidade constante, logo aceleração nula.",
+  "Sem aceleração, a força resultante também é nula: $\\vec{F}_1+\\vec{F}_2+\\vec{F}_3+\\vec{F}_4=0$.",
+  "Passando $\\vec{F}_4$ para o outro lado, ele troca de sinal: $\\vec{F}_1+\\vec{F}_2+\\vec{F}_3=-\\vec{F}_4$.",
+  "Portanto: **alternativa A**",
+],
+// ESPCEX 2009 · Q2
+"800071078": [
+  "Na figura, A está pendurado e B desliza na horizontal, ligados pelo fio. Velocidade constante significa resultante nula nos dois blocos.",
+  "Em A, a tração equilibra o peso: $T=P_A=5\\cdot 10=50\\ \\text{N}$.",
+  "Em B, na horizontal só disputam a tração, puxando para a polia, e o atrito, em sentido contrário; em equilíbrio dinâmico eles se igualam.",
+  "Logo $F_{at}=T=50\\ \\text{N}$: **alternativa D**",
+],
+// ESPCEX 2009 · Q3
+"800071079": [
+  "Leia o gráfico por trechos: de $0$ a $2\\ \\text{min}$ a velocidade sobe até $40\\ \\text{km/h}$; de $2$ a $5\\ \\text{min}$ fica constante nesse valor.",
+  "De $5$ a $10\\ \\text{min}$ a reta desce até zero: a velocidade continua positiva, mas cada vez menor.",
+  "Velocidade diminuindo sem trocar de sentido é movimento retardado, o que descarta repouso, inversão e retorno à posição inicial.",
+  "Portanto: **alternativa E**",
+],
+// ESPCEX 2009 · Q4
+"800071080": [
+  "Num ciclo, o gás volta exatamente ao estado inicial: mesma pressão, mesmo volume e mesma temperatura.",
+  "A energia interna de um gás ideal só depende da temperatura, então, voltando à mesma temperatura, ela volta ao mesmo valor.",
+  "Assim $\\Delta U=0$ em todo ciclo, embora calor e trabalho trocados no caminho não sejam necessariamente nulos.",
+  "Portanto: **alternativa B**",
+],
+// ESPCEX 2009 · Q5
+"800071081": [
+  "Recipiente fechado e sem dilatação quer dizer volume constante: sobrando só pressão e temperatura para variar, elas crescem na mesma proporção.",
+  "A razão entre as pressões é $\\dfrac{2{,}4\\cdot 10^4}{1{,}5\\cdot 10^4}=1{,}6$, ou seja, a pressão pode crescer $1{,}6$ vez.",
+  "A temperatura máxima cresce o mesmo tanto: $T_{\\text{máx}}=1{,}6\\cdot 230=368\\ \\text{K}$.",
+  "Portanto: **alternativa E**",
+],
+// ESPCEX 2009 · Q6
+"800071082": [
+  "Conte na figura: uma roldana fixa no teto, que só muda a direção da força, e três roldanas móveis em cascata sustentando a caixa.",
+  "Cada roldana móvel reparte a carga entre dois trechos de corda, dividindo a força por $2$; três em cascata dividem por $2^3=8$.",
+  "O peso da caixa é $P=60\\cdot 10=600\\ \\text{N}$, logo $F=\\dfrac{600}{8}=75\\ \\text{N}$.",
+  "Portanto: **alternativa C**",
+],
+// ESPCEX 2009 · Q7
+"800071096": [
+  "Antes da explosão a granada está em repouso, então a quantidade de movimento total é zero e continua zero depois: os três pedaços precisam se cancelar.",
+  "Os momentos de $M_1$ e $M_2$ são perpendiculares: $p_1=0{,}100\\cdot 30=3\\ \\text{kg}\\cdot\\text{m/s}$ e $p_2=0{,}200\\cdot 20=4\\ \\text{kg}\\cdot\\text{m/s}$; pelo Pitágoras, a resultante dos dois vale $\\sqrt{3^2+4^2}=5\\ \\text{kg}\\cdot\\text{m/s}$.",
+  "O terceiro pedaço precisa de momento oposto e de mesmo módulo: $p_3=5\\ \\text{kg}\\cdot\\text{m/s}$, com $m_3=0{,}125\\ \\text{kg}$.",
+  "Assim $v_3=\\dfrac{5}{0{,}125}=40\\ \\text{m/s}$: **alternativa B**",
+],
+// ESPCEX 2009 · Q8
+"800071097": [
+  "Sem escorregamento, a correia impõe a mesma velocidade tangencial na borda das duas polias: quem tem raio maior gira mais devagar.",
+  "Igualando as velocidades de borda, $R_1 f_1=R_2 f_2$, a frequência cai na razão inversa dos raios.",
+  "Logo $f_2=f_1\\dfrac{R_1}{R_2}=3000\\cdot\\dfrac{15}{60}=750$ rotações por minuto.",
+  "Portanto: **alternativa C**",
+],
+// ESPCEX 2009 · Q9
+"800071098": [
+  "O que transborda é a diferença entre o quanto o líquido dilatou e o quanto o recipiente cresceu: é a dilatação aparente.",
+  "Com $\\Delta t=90-10=80\\ ^\\circ\\text{C}$, escreva $20=400\\,(\\gamma_{\\text{líq}}-4{,}0\\cdot 10^{-5})\\cdot 80$.",
+  "Isolando: $\\gamma_{\\text{líq}}-0{,}4\\cdot 10^{-4}=\\dfrac{20}{400\\cdot 80}=6{,}25\\cdot 10^{-4}\\ ^\\circ\\text{C}^{-1}$.",
+  "Somando a parte do recipiente, $\\gamma_{\\text{líq}}=6{,}65\\cdot 10^{-4}\\ ^\\circ\\text{C}^{-1}$: **alternativa D**",
+],
+// ESPCEX 2009 · Q10
+"800071099": [
+  "A sai na frente, na posição $40\\ \\text{m}$, mas anda devagar ($0{,}2\\ \\text{m/s}$); B sai de $10\\ \\text{m}$ andando mais rápido ($0{,}6\\ \\text{m/s}$). O encontro é quando as posições se igualam.",
+  "Igualando as funções: $40+0{,}2T=10+0{,}6T$, ou seja, $30=0{,}4T$ e $T=75\\ \\text{s}$.",
+  "Substituindo em A: $S_A=40+0{,}2\\cdot 75=40+15=55\\ \\text{m}$.",
+  "Portanto: **alternativa A**",
+],
+// ESPCEX 2009 · Q11
+"800071101": [
+  "Pressão é força repartida pela área, $p=\\dfrac{F}{A}$, logo a força num pedacinho de pele é $F=pA$.",
+  "Uma atmosfera vale cerca de $10^5\\ \\text{Pa}$ e a área é $1\\ \\text{cm}^2=10^{-4}\\ \\text{m}^2$, então $F=10^5\\cdot 10^{-4}=10\\ \\text{N}$.",
+  "Esse valor, $10\\ \\text{N}$, não aparece em nenhuma alternativa; o gabarito D só sai usando literalmente os '$10\\ \\text{Pa}$' impressos no enunciado, que não correspondem a uma atmosfera.",
+  "Questão sem alternativa válida como está: fica registrada como candidata a adaptação/correção, sem forçar letra",
+],
+// ESPCEX 2009 · Q12
+"800071102": [
+  "Sem atrito, a energia mecânica se conserva: a altura perdida pelo trenó vira velocidade.",
+  "Partindo do repouso e descendo $7{,}2\\ \\text{m}$ até B, $mg\\cdot 7{,}2=\\dfrac{1}{2}mv_B^2$, e a massa cancela dos dois lados.",
+  "Logo $v_B=\\sqrt{2\\cdot 10\\cdot 7{,}2}=\\sqrt{144}=12\\ \\text{m/s}$.",
+  "Portanto: **alternativa C**",
+],
+// ESPCEX 2008 · Q1
+"800071451": [
+  "Na figura os dois caminhões andam para a esquerda com a mesma velocidade inicial, o 1 na frente e o 2 atrás, separados por $X$.",
+  "O caminhão 2 freia (aceleração contrária à velocidade), enquanto o 1 mantém o ritmo: o da frente vai se afastando cada vez mais depressa.",
+  "A distância cresce com um termo em $t^2$, vindo do movimento acelerado do caminhão 2: $d=X+\\dfrac{1}{2}at^2$, função do $2^\\circ$ grau.",
+  "Portanto: **alternativa D**",
+],
+// ESPCEX 2008 · Q2
+"800065324": [
+  "A coluna de mercúrio cresce linearmente com a temperatura: monte a proporção entre os pontos fixos, gelo fundente ($0\\ ^\\circ\\text{C}$, $2\\ \\text{cm}$) e água fervendo ($100\\ ^\\circ\\text{C}$, $10\\ \\text{cm}$).",
+  "O intervalo total de $8\\ \\text{cm}$ corresponde a $100\\ ^\\circ\\text{C}$; a substância X está $5{,}2-2=3{,}2\\ \\text{cm}$ acima do ponto do gelo.",
+  "Logo $\\dfrac{3{,}2}{8}=0{,}4$ do intervalo, ou seja, $0{,}4\\cdot 100=40\\ ^\\circ\\text{C}$.",
+  "Portanto: **alternativa D**",
+],
+// ESPCEX 2008 · Q3
+"800071452": [
+  "Na figura, a força empurra A contra B e os dois se movem juntos, como um bloco só de massa $8+6=14\\ \\text{kg}$, sem atrito com o chão.",
+  "A aceleração do conjunto é $a=\\dfrac{F}{m_A+m_B}=\\dfrac{7}{14}=0{,}50\\ \\text{m/s}^2$.",
+  "Como B acompanha A sem se separar, essa também é a aceleração de B.",
+  "Portanto: **alternativa A**",
+],
+// ESPCEX 2008 · Q4
+"800071453": [
+  "Para o pino se soltar ao aquecer, o furo do anel precisa crescer mais que o pino: o metal do anel deve ter coeficiente de dilatação maior que o do pino.",
+  "Da ordem dada, $\\beta_X>\\beta_Y=\\beta_Z>\\beta_W$: X é o que mais dilata e W, o que menos dilata.",
+  "Conferindo as opções, só anel de X com pino de W coloca o maior coeficiente no anel e o menor no pino.",
+  "Portanto: **alternativa D**",
+],
+// ESPCEX 2008 · Q5
+"800071454": [
+  "No elevador hidráulico em equilíbrio, a pressão é a mesma nos dois pistões (princípio de Pascal): força maior pede área maior, na mesma proporção.",
+  "O pistão maior tem raio $5$ vezes o do menor, logo área $5^2=25$ vezes maior, pois a área cresce com o quadrado do raio.",
+  "Para sustentar a massa $M$ no pistão maior, basta no menor uma massa $25$ vezes menor: $m=\\dfrac{M}{25}$.",
+  "Portanto: **alternativa B**",
+],
+// ESPCEX 2008 · Q6
+"800071455": [
+  "Separe em duas cenas: primeiro o choque, rapidíssimo, em que se conserva a quantidade de movimento; depois a subida do conjunto, em que se conserva a energia mecânica.",
+  "Na subida até $h=0{,}80\\ \\text{m}$, a velocidade logo após o choque é $V=\\sqrt{2gh}=\\sqrt{2\\cdot 10\\cdot 0{,}80}=4\\ \\text{m/s}$.",
+  "No choque, $mv=(M+m)V$, isto é, $0{,}010\\,v=(1+0{,}010)\\cdot 4=4{,}04$.",
+  "Logo $v=\\dfrac{4{,}04}{0{,}010}=404\\ \\text{m/s}$: **alternativa D**",
+],
+// ESPCEX 2008 · Q7
+"800071456": [
+  "Impulso é a área sob o gráfico força $\\times$ tempo: aqui o desenho é um triângulo de base $12\\ \\text{s}$ e altura $5\\ \\text{N}$, com pico em $5\\ \\text{s}$.",
+  "A área do triângulo é $I=\\dfrac{12\\cdot 5}{2}=30\\ \\text{N}\\cdot\\text{s}$.",
+  "Portanto: **alternativa D**",
+],
+// ESPCEX 2008 · Q8
+"800071457": [
+  "Barra leve em equilíbrio: os momentos em relação a qualquer ponto se cancelam. Tome o ponto A como eixo, assim a reação em A não entra na conta.",
+  "O peso da esfera, $80\\ \\text{N}$ a $0{,}4\\ \\text{m}$ de A, tende a girar a barra num sentido; a reação em B, a $2{,}0\\ \\text{m}$ de A, segura no outro.",
+  "Igualando os momentos: $R_B\\cdot 2{,}0=80\\cdot 0{,}4=32$, logo $R_B=16\\ \\text{N}=1{,}6\\cdot 10\\ \\text{N}$.",
+  "Portanto: **alternativa C**",
+],
+// ESPCEX 2008 · Q9
+"800071458": [
+  "Trabalho depende do ângulo entre força e deslocamento: força perpendicular ao caminho não empurra nem freia, só muda a direção.",
+  "Na rampa, a normal é perpendicular à superfície e ao deslocamento do bloco, logo seu trabalho é nulo.",
+  "As demais realizam trabalho: $\\vec{F}$ a favor (positivo), peso e atrito contra a subida (negativos), e a resultante também, pois o bloco acelera subindo.",
+  "Portanto: **alternativa C**",
+],
+// ESPCEX 2008 · Q10
+"800071473": [
+  "No ciclo de Carnot, o rendimento só depende das temperaturas absolutas das fontes: converta para kelvin antes de qualquer conta.",
+  "Fonte quente: $323+273=596\\ \\text{K}$; fonte fria: $25+273=298\\ \\text{K}$, exatamente a metade.",
+  "O rendimento é $\\eta=1-\\dfrac{T_{\\text{fria}}}{T_{\\text{quente}}}=1-\\dfrac{298}{596}=1-0{,}5=0{,}5$, ou seja, $50\\%$.",
+  "Portanto: **alternativa C**",
+],
+// ESPCEX 2008 · Q11
+"800071476": [
+  "Adiabática quer dizer sem troca de calor com o meio: $Q=0$. A energia para realizar trabalho só pode vir da própria energia interna do gás.",
+  "Pela primeira lei, $\\Delta U=Q-W=0-430=-430\\ \\text{J}$: o gás esfria ao se expandir empurrando o meio externo.",
+  "Portanto: **alternativa A**",
+],
+// ESPCEX 2005
+"800061870": [
+  "Primeiro cronometre a pedra abandonada: caindo $125\\ \\text{m}$ do repouso, $125=\\dfrac{10t^2}{2}$, logo $t^2=25$ e $t=5\\ \\text{s}$.",
+  "A segunda pedra sai $1\\ \\text{s}$ depois e chega junto, então tem só $4\\ \\text{s}$ para percorrer os mesmos $125\\ \\text{m}$, já saindo com velocidade inicial $v_0$ para baixo.",
+  "Escrevendo a queda dela: $125=v_0\\cdot 4+\\dfrac{10\\cdot 4^2}{2}=4v_0+80$, ou seja, $4v_0=45$.",
+  "Logo $v_0=11{,}25\\ \\text{m/s}$: **alternativa C**",
+],
+// UNICAMP 2024 · Q26
+"800081946": [
+  "A cápsula freia com aceleração constante, então é um MRUV: ela avança muito no começo, quando está rápida, e vai perdendo ritmo. A distância é a área 'velocidade vezes tempo' corrigida pela freada: $\\Delta s = v_0 t + \\dfrac{a t^2}{2}$.",
+  "Substituindo $v_0 = 7000\\ \\text{m/s}$, $a = -5{,}0\\ \\text{m/s}^2$ e $t = 200\\ \\text{s}$: $\\Delta s = 7000 \\times 200 - \\dfrac{5{,}0 \\times 200^2}{2}$.",
+  "A conta dá $\\Delta s = 1\\ 400\\ 000 - 100\\ 000 = 1\\ 300\\ 000\\ \\text{m}$, ou seja, $1300\\ \\text{km}$: **alternativa A**",
+],
+// UNICAMP 2024 · Q27
+"800081947": [
+  "O trabalho da força resultante é exatamente o que a energia cinética perdeu ou ganhou no caminho: $W = \\Delta E_c = \\dfrac{m v^2}{2} - \\dfrac{m v_0^2}{2}$. Como a cápsula freou, esse trabalho tem de ser negativo.",
+  "Com $m = 3000\\ \\text{kg}$, $v_0 = 7000\\ \\text{m/s}$ e $v = 5000\\ \\text{m/s}$: $W = \\dfrac{3000}{2}\\left(5000^2 - 7000^2\\right) = 1500 \\times \\left(25 - 49\\right) \\times 10^6$.",
+  "Resulta $W = 1500 \\times \\left(-24 \\times 10^6\\right) = -3{,}60 \\times 10^{10}\\ \\text{J}$: **alternativa B**",
+],
+// UNICAMP 2024 · Q28
+"800081948": [
+  "Na alta atmosfera o ar é rarefeito, mas continua valendo a equação do gás perfeito, $pV = nRT$. Para um mol só, $n = 1$ e o volume sai direto: $V = \\dfrac{RT}{p}$.",
+  "Substituindo $R = 8\\ \\text{J/(mol}\\cdot\\text{K)}$, $T = 180\\ \\text{K}$ e $p = 2{,}0\\ \\text{Pa}$: $V = \\dfrac{8 \\times 180}{2{,}0}$.",
+  "Isso dá $V = 720\\ \\text{m}^3 = 7{,}20 \\times 10^2\\ \\text{m}^3$ por mol — um volume enorme, como se espera de um ar tão rarefeito: **alternativa C**",
+],
+// UNICAMP 2024 · Q29
+"800081949": [
+  "Primeiro lemos o gráfico: no eixo da temperatura, $T_{ar} = 4800\\ \\text{K}$ cai bem sobre a linha em que a curva cruza $f_0 = 5\\ \\text{GHz}$, isto é, $f_0 = 5 \\times 10^9\\ \\text{Hz}$.",
+  "Onda eletromagnética liga frequência e comprimento de onda pela velocidade da luz: $c = \\lambda_0 f_0$, logo $\\lambda_0 = \\dfrac{c}{f_0}$.",
+  "Substituindo: $\\lambda_0 = \\dfrac{3{,}0 \\times 10^8}{5 \\times 10^9} = 0{,}06\\ \\text{m}$: **alternativa A**",
+],
+// UNICAMP 2024 · Q30
+"800081950": [
+  "Velocidade terminal quer dizer velocidade constante, ou seja, aceleração nula. Se a aceleração é nula, a força resultante também é: a resistência do ar equilibra exatamente o peso, $F_{ar} = P = mg$.",
+  "Com $m = 200\\ \\text{g} = 0{,}200\\ \\text{kg}$ e $g = 10\\ \\text{m/s}^2$ (dado do cabeçalho): $F_{ar} = 0{,}200 \\times 10$.",
+  "Portanto $F_{ar} = 2{,}0\\ \\text{N}$, para cima, segurando o objeto na queda: **alternativa B**",
+],
+// UNICAMP 2024 · Q31
+"800081951": [
+  "O gráfico é uma reta passando pela origem: corrente proporcional à ddp, comportamento de resistor ôhmico. A resistência é a razão $R = \\dfrac{U}{i}$ em qualquer ponto da reta.",
+  "Pegando o ponto mais fácil de ler, $U = 140\\ \\text{mV} = 140 \\times 10^{-3}\\ \\text{V}$ com $i = 10\\ \\text{pA} = 10 \\times 10^{-12}\\ \\text{A}$: $R = \\dfrac{140 \\times 10^{-3}}{10 \\times 10^{-12}}$.",
+  "A conta dá $R = 14 \\times 10^9\\ \\Omega = 14\\ \\text{G}\\Omega$ — resistência altíssima, típica de um sistema biológico microscópico: **alternativa D**",
+],
+// UNICAMP 2024 · Q32
+"800081952": [
+  "Pense em cada neurônio como uma molinha: a força que a ponta faz é $F = k\\,\\Delta L$. Como a força aplicada é a mesma nos dois, quem deforma mais é o mais 'mole', isto é, tem $k$ menor: $k_1 \\Delta L_1 = k_2 \\Delta L_2$.",
+  "Isolando $k_2$: $k_2 = k_1 \\dfrac{\\Delta L_1}{\\Delta L_2} = 9{,}0 \\times 10^{-6} \\times \\dfrac{20}{30}$.",
+  "Resulta $k_2 = 6{,}0 \\times 10^{-6}\\ \\text{N/m}$: **alternativa B**",
+],
+// UNICAMP 2023 · Q29
+"800077147": [
+  "Cada salto é uma volta completa do ponto da corda. Em $30\\ \\text{s}$ são $105$ voltas, logo a frequência é $f = \\dfrac{105}{30} = 3{,}5\\ \\text{Hz}$.",
+  "Numa volta, o ponto percorre o comprimento da circunferência, $2\\pi r$, com $r = 90\\ \\text{cm} = 0{,}90\\ \\text{m}$ e $\\pi = 3$ (cabeçalho). A velocidade é esse caminho vezes o número de voltas por segundo: $v = 2\\pi r f$.",
+  "Substituindo: $v = 2 \\times 3 \\times 0{,}90 \\times 3{,}5 = 18{,}9\\ \\text{m/s}$: **alternativa C**",
+],
+// UNICAMP 2023 · Q30
+"800077148": [
+  "O balão parte do repouso e sobe com aceleração constante: a altura cresce com o quadrado do tempo, $h = \\dfrac{a t^2}{2}$. É a mesma ideia da queda livre, só que subindo devagar.",
+  "Isolando a aceleração: $a = \\dfrac{2h}{t^2} = \\dfrac{2 \\times 80}{40^2} = \\dfrac{160}{1600}$.",
+  "Resulta $a = 0{,}1\\ \\text{m/s}^2$, uma subida bem suave: **alternativa D**",
+],
+// UNICAMP 2023 · Q31
+"800077149": [
+  "Na descida, o peso aponta no mesmo sentido do deslocamento, então o trabalho dele é positivo e vale peso vezes altura: $W_P = mgh$ (usando $g = 10\\ \\text{m/s}^2$, valor do cabeçalho da prova).",
+  "Substituindo $m = 2000\\ \\text{kg}$ e $h = 80\\ \\text{m}$: $W_P = 2000 \\times 10 \\times 80$.",
+  "Isso dá $W_P = 1\\ 600\\ 000\\ \\text{J} = 1{,}6 \\times 10^6\\ \\text{J}$: **alternativa D**",
+],
+// UNICAMP 2023 · Q32
+"800077150": [
+  "O ar quente dentro do balão obedece à equação do gás ideal, $pV = nRT$. O que queremos é o número de mols, então isolamos: $n = \\dfrac{pV}{RT}$.",
+  "Substituindo $p = 1{,}0 \\times 10^5\\ \\text{Pa}$, $V = 1{,}6 \\times 10^3\\ \\text{m}^3$, $R \\cong 8\\ \\text{J/(mol}\\cdot\\text{K)}$ e $T = 400\\ \\text{K}$: $n = \\dfrac{1{,}0 \\times 10^5 \\times 1{,}6 \\times 10^3}{8 \\times 400}$.",
+  "A conta dá $n = \\dfrac{1{,}6 \\times 10^8}{3200} = 5{,}0 \\times 10^4\\ \\text{mol}$: **alternativa C**",
+],
+// UNICAMP 2023 · Q33
+"800077151": [
+  "Na iminência de escorregar, o bloco ainda está em equilíbrio: a força da mola, $F = k\\,\\Delta x$, iguala o atrito estático máximo, $f_{at} = \\mu_e N$, e na vertical $N = mg$. Logo $k\\,\\Delta x = \\mu_e mg$.",
+  "Com $k = 10\\ \\text{N/m}$, $\\Delta x = 3\\ \\text{mm} = 3 \\times 10^{-3}\\ \\text{m}$, $m = 4\\ \\text{g} = 4 \\times 10^{-3}\\ \\text{kg}$ e $g = 10\\ \\text{m/s}^2$: $\\mu_e = \\dfrac{10 \\times 3 \\times 10^{-3}}{4 \\times 10^{-3} \\times 10} = \\dfrac{0{,}030}{0{,}040}$.",
+  "Resulta $\\mu_e = 0{,}75 = 7{,}5 \\times 10^{-1}$: **alternativa C**",
+],
+// UNICAMP 2023 · Q34
+"800077152": [
+  "A tabela mostra o recado da 3ª lei de Kepler: para todos os planetas, $\\dfrac{T^2}{R^3} = 1{,}0$ (com $T$ em anos e $R$ em unidades astronômicas). Ceres obedece à mesma constante.",
+  "Para Ceres, a tabela dá $R = 2{,}77\\ \\text{u.a.}$ e $R^3 = 21{,}3\\ \\text{u.a.}^3$. Como $T^2 = R^3$, temos $T_{Ceres}^2 = 21{,}3$.",
+  "Tirando a raiz: $T_{Ceres} = \\sqrt{21{,}3} \\cong 4{,}62\\ \\text{anos}$: **alternativa C**",
+],
+// UNICAMP 2023 · Q35
+"800077153": [
+  "O perigo do raio está na diferença de potencial entre os dois pés: pela figura, um pé está sobre a equipotencial de $900\\ \\text{kV}$ e o outro sobre a de $800\\ \\text{kV}$, logo o corpo fica submetido a $\\Delta U = 100\\ \\text{kV} = 1{,}0 \\times 10^5\\ \\text{V}$.",
+  "Com a resistência do corpo $R = 80\\ \\text{k}\\Omega = 8{,}0 \\times 10^4\\ \\Omega$, a corrente é $i = \\dfrac{\\Delta U}{R} = \\dfrac{1{,}0 \\times 10^5}{8{,}0 \\times 10^4}$.",
+  "Resulta $i = 1{,}25\\ \\text{A}$, bem acima do décimo de ampère perigoso citado no texto: **alternativa B**",
+],
+// UNICAMP 2023 · Q36
+"800077154": [
+  "Na figura B, o raio vem rasante pelo líquido ($\\theta_1 = 90^\\circ$) e refrata no vidro com o ângulo crítico $\\theta_C = 56^\\circ$. A lei de Snell nesse caso limite fica $n_1 \\operatorname{sen} 90^\\circ = n_2 \\operatorname{sen} 56^\\circ$.",
+  "Com $n_2 = 1{,}8$ e $\\operatorname{sen} 56^\\circ = 0{,}8$: $n_1 = 1{,}8 \\times 0{,}8 = 1{,}44$.",
+  "Se trocarmos por um líquido de $n_1$ maior, $\\operatorname{sen} \\theta_C = \\dfrac{n_1}{n_2}$ cresce, e portanto o ângulo crítico também fica maior que $56^\\circ$: **alternativa A**",
+],
+// UNICAMP 2022 · Q17
+"800067633": [
+  "Uma volta tangenciando o Equador é o comprimento da circunferência da Terra: $C = 2\\pi R_{Terra}$. Com $\\pi = 3$ e $R_{Terra} = 6{,}0 \\times 10^3\\ \\text{km}$, $C = 2 \\times 3 \\times 6{,}0 \\times 10^3 = 3{,}6 \\times 10^4\\ \\text{km}$.",
+  "Em uma hora a sonda percorre $5 \\times 10^5\\ \\text{km}$. O número de voltas é esse caminho dividido pelo tamanho de uma volta: $N = \\dfrac{5 \\times 10^5}{3{,}6 \\times 10^4}$.",
+  "Isso dá $N \\cong 13{,}9$, ou seja, aproximadamente $14$ voltas por hora: **alternativa C**",
+],
+// UNICAMP 2022 · Q18
+"800067635": [
+  "A aceleração gravitacional é a força por unidade de massa da sonda: de $F_{Sol} = \\dfrac{GMm}{r^2}$ sai $a = \\dfrac{F_{Sol}}{m} = \\dfrac{GM}{r^2}$ — a massa da sonda cancela.",
+  "Cuidado com a unidade da distância: $r = 1{,}0 \\times 10^7\\ \\text{km} = 1{,}0 \\times 10^{10}\\ \\text{m}$. Então $a = \\dfrac{6{,}7 \\times 10^{-11} \\times 2{,}0 \\times 10^{30}}{\\left(1{,}0 \\times 10^{10}\\right)^2} = \\dfrac{1{,}34 \\times 10^{20}}{1{,}0 \\times 10^{20}}$.",
+  "Resulta $a = 1{,}34\\ \\text{m/s}^2$: **alternativa B**",
+],
+// UNICAMP 2022 · Q19
+"800067636": [
+  "Em órbita circular, a gravidade faz o papel de força centrípeta: $g_{orb} = \\dfrac{v^2}{R}$, o que nos dá o raio da órbita, $R = \\dfrac{v^2}{g_{orb}}$.",
+  "O período é o tempo de uma volta, $T = \\dfrac{2\\pi R}{v} = \\dfrac{2\\pi v}{g_{orb}}$. Com $\\pi = 3$, $v = 1600\\ \\text{m/s}$ e $g_{orb} = 1{,}4\\ \\text{m/s}^2$: $T = \\dfrac{2 \\times 3 \\times 1600}{1{,}4} \\cong 6857\\ \\text{s}$.",
+  "Convertendo, $T \\cong \\dfrac{6857}{3600} \\cong 1{,}9\\ \\text{h}$, aproximadamente $2{,}0\\ \\text{h}$: **alternativa B**",
+],
+// UNICAMP 2022 · Q20
+"800067640": [
+  "Subir da superfície até a órbita, com $g$ praticamente constante, aumenta a energia potencial de $\\Delta E_p = mgh$: é o trabalho que precisa ser feito contra a gravidade lunar.",
+  "Com $m = 2500\\ \\text{kg}$, $g \\simeq 1{,}4\\ \\text{m/s}^2$ e $h = 110\\ \\text{km} = 1{,}10 \\times 10^5\\ \\text{m}$: $\\Delta E_p = 2500 \\times 1{,}4 \\times 1{,}10 \\times 10^5$.",
+  "A conta dá $\\Delta E_p = 3{,}85 \\times 10^8\\ \\text{J}$: **alternativa C**",
+],
+// UNICAMP 2022 · Q21
+"800067643": [
+  "Lendo o gráfico: a temperatura sobe até $100\\ ^\\circ\\text{C}$ aos $10$ minutos e fica nesse patamar enquanto a água ferve. O patamar termina aos $30$ minutos, quando a temperatura volta a subir — é aí que toda a água foi consumida.",
+  "A resistência dissipa $P = 400\\ \\text{W}$ o tempo todo, então a energia é potência vezes tempo: $E = P\\,\\Delta t$, com $\\Delta t = 30\\ \\text{min} = 1800\\ \\text{s}$.",
+  "Substituindo: $E = 400 \\times 1800 = 720\\ 000\\ \\text{J} = 720\\ \\text{kJ}$: **alternativa C**",
+],
+// UNICAMP 2022 · Q21
+"800067648": [
+  "Num campo elétrico uniforme, andar uma distância $d$ ao longo do campo muda o potencial de $\\Delta U = E_0 d$: é como descer uma ladeira de inclinação constante, a 'altura' elétrica cai proporcionalmente ao caminho.",
+  "Pela figura, a separação entre as linhas tracejadas é $d = 5{,}0 \\times 10^{-6}\\ \\text{m}$, e o campo vale $E_0 = 4{,}0 \\times 10^{-2}\\ \\text{V/m}$.",
+  "Logo $\\Delta U = 4{,}0 \\times 10^{-2} \\times 5{,}0 \\times 10^{-6} = 2{,}0 \\times 10^{-7}\\ \\text{V}$: **alternativa B**",
+],
+// UNICAMP 2022 · Q22
+"800067644": [
+  "A pressão da autoclave é $p = 3{,}0\\ \\text{atm} = 300\\ \\text{kPa}$ (pois $1{,}0\\ \\text{atm} = 100\\ \\text{kPa}$). No gráfico, a curva da pressão máxima de vapor atinge $300\\ \\text{kPa}$ em torno de $\\theta = 133\\ ^\\circ\\text{C}$.",
+  "O enunciado avisa: à esquerda da curva é líquido, à direita é vapor. Mantendo a pressão fixa em $300\\ \\text{kPa}$, estar do lado do vapor significa estar à direita do ponto da curva, ou seja, com temperatura maior que a do ponto de coexistência.",
+  "Portanto, se toda a água está na fase de vapor, $\\theta$ pode ter qualquer valor maior que $133\\ ^\\circ\\text{C}$: **alternativa D**",
+],
+// UNICAMP 2022 · Q24
+"800067650": [
+  "A água é opticamente mais densa que o ar: o índice de refração da água, para qualquer cor, é maior que o do ar. Ao entrar na gotícula, o raio passa para o meio de maior índice e se aproxima da reta normal.",
+  "Cada cor tem seu próprio índice na água (o violeta, maior; o vermelho, menor). Pela lei de Snell, $n_{ar} \\operatorname{sen} \\theta_{ar} = n_{\\text{água}} \\operatorname{sen} \\theta_{\\text{água}}$: quanto maior o $n$ da cor, menor o ângulo dentro da gota, ou seja, mais o raio se aproxima da normal — é essa separação que forma o arco-íris.",
+  "Logo, $n$ da água maior que o do ar e aproximação da normal tanto maior quanto maior o índice da cor: **alternativa C**",
+],
 };
