@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.221 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.309 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -9,7 +9,8 @@
 // ESPCEX: 2023 a 2008 e avulsa 2005 completas no acervo — ESPCEX fechada: 192 de 192.
 // UNICAMP: 2024 a 1994 completas no acervo (sem 2020) — UNICAMP fechada: 120 de 120.
 // UFPR: 2023 a 2006 completas no acervo — UFPR fechada: 91 de 91.
-// UFRGS: 2020 a 2014 (26 de 75).
+// UFRGS: 2020 a 1996 completas no acervo — UFRGS fechada: 75 de 75.
+// UFU: 2022 a 2019 (39 de 74).
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -8355,5 +8356,560 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Na câmara escura, os raios que saem do topo do objeto e passam pelo orifício chegam à parte de baixo do papel, e os da base chegam à parte de cima: a imagem sai invertida.",
     "Isso acontece porque cada raio segue em trajetória retilínea em meio homogêneo, sem se curvar ao passar pelo orifício.",
     "O fenômeno ilustrado é a propagação retilínea da luz: **alternativa D**",
+  ],
+  // UFRGS 2013
+  "800004431": [
+    "A correia não desliza: o ponto da borda da coroa A e o ponto da borda da catraca B têm a mesma velocidade linear, $v_A=v_B$.",
+    "Como $v=\\omega r$, fica $\\omega_A r_A=\\omega_B r_B$. Pela figura, a coroa é maior que a catraca, $r_A>r_B$; para o produto ser igual, a coroa gira mais devagar: $\\omega_A<\\omega_B$.",
+    "A catraca B é solidária à roda traseira R, ou seja, as duas dão juntas o mesmo número de voltas por segundo: $\\omega_B=\\omega_R$.",
+    "Juntando: $\\omega_A<\\omega_B=\\omega_R$: **alternativa A**",
+  ],
+  // UFRGS 2013
+  "800004501": [
+    "Só a componente da força na direção do deslocamento realiza trabalho. Em X e em Y, a força faz o mesmo ângulo $\\alpha$ com a horizontal, logo a componente útil é a mesma: $F\\cos\\alpha$.",
+    "Assim, para o mesmo deslocamento $d$: $W_X=W_Y=F\\cos\\alpha\\cdot d$. O fato de uma empurrar para baixo e a outra puxar para cima não muda a componente horizontal.",
+    "Em Z a força é toda horizontal, sem desperdício em componente vertical: $W_Z=Fd$, maior que $F\\cos\\alpha\\cdot d$, pois $\\cos\\alpha<1$.",
+    "Portanto $W_X=W_Y<W_Z$: **alternativa B**",
+  ],
+  // UFRGS 2013
+  "800005386": [
+    "Baixando devagar, a tensão total dos três cabos equilibra o peso: $3T=mg$, ou seja, $T=mg/3$. Comparar as tensões é comparar os pesos, isto é, os valores de $g$.",
+    "A gravidade na superfície é $g=GM/R^2$: cresce com a massa e cai com o quadrado do raio.",
+    "Em Marte, a massa é $10$ vezes menor, mas o raio é $2$ vezes menor, o que por si só aumentaria $g$ por $2^2=4$. No balanço: $\\dfrac{g_M}{g_T}=\\dfrac{1/10}{(1/2)^2}=\\dfrac{0{,}1}{0{,}25}=0{,}4$.",
+    "Como $T\\propto g$, $\\dfrac{T_M}{T_T}\\approx0{,}4$: **alternativa C**",
+  ],
+  // UFRGS 2013
+  "800015869": [
+    "Os blocos apenas trocam as velocidades: antes, os módulos são $V_{1i}$ e $V_{2i}$; depois, $V_{2i}$ e $V_{1i}$. Com massas iguais, a energia cinética total, proporcional a $V_1^2+V_2^2$, é a mesma antes e depois.",
+    "Energia cinética conservada é a marca da colisão perfeitamente elástica.",
+    "Durante o contato, a força que um bloco faz no outro tem reação igual e oposta, pelo mesmo intervalo de tempo; logo, os impulsos têm o mesmo módulo.",
+    "A colisão foi perfeitamente elástica e o impulso sobre o bloco 2 foi o mesmo que sobre o bloco 1: **alternativa D**",
+  ],
+  // UFRGS 2013
+  "800020385": [
+    "Na dilatação volumétrica, $\\dfrac{\\Delta V}{V}=\\gamma\\,\\Delta T$, com $\\gamma=3\\alpha$ para um sólido isotrópico.",
+    "Os dois sofrem a mesma variação de temperatura, então a razão entre os aumentos percentuais de volume é a razão entre os coeficientes: $\\dfrac{\\gamma_X}{\\gamma_Y}=\\dfrac{1\\%}{5\\%}=\\dfrac{1}{5}$.",
+    "Como $\\gamma=3\\alpha$ para os dois materiais, o fator $3$ cancela: $\\dfrac{\\alpha_X}{\\alpha_Y}=\\dfrac{1}{5}$: **alternativa D**",
+  ],
+  // UFRGS 2013
+  "800037350": [
+    "Linha de campo nasce em carga positiva e morre em carga negativa. Quando as cargas têm o mesmo sinal, as linhas não ligam uma carga à outra: elas se repelem, como nas figuras 1 e 4.",
+    "Nas figuras 2 e 3, ao contrário, as linhas saem de uma carga e chegam à outra, sinal de cargas opostas.",
+    "O número de linhas é proporcional ao módulo da carga. Nas figuras 1 e 2, uma carga concentra muito mais linhas que a outra, logo as magnitudes são distintas; em 3 e 4, os números de linhas são iguais.",
+    "Mesmo sinal em 1 e 4; magnitudes distintas em 1 e 2: **alternativa A**",
+  ],
+  // UFRGS 2012
+  "800004098": [
+    "Numa pista circular, a direção da velocidade muda o tempo todo, mesmo que o módulo variasse pouco. Mudar a direção exige aceleração apontando para o centro da curva.",
+    "Essa é a componente centrípeta, $a_c=v^2/R\\neq0$, pois o carro está em movimento sobre a curva.",
+    "Como $v_1>v_2$, o carro está freando: a componente tangencial é oposta à velocidade, e não no mesmo sentido. Logo o movimento não é circular uniforme, e velocidade e aceleração não são perpendiculares, pois há componente tangencial.",
+    "A afirmação correta é a da componente centrípeta diferente de zero: **alternativa A**",
+  ],
+  // UFRGS 2012
+  "800004330": [
+    "A energia potencial de um par é $U=kq_1q_2/r$. No sistema inicial, $U=\\dfrac{k(2Q)(-2Q)}{R}=-\\dfrac{4kQ^2}{R}$.",
+    "Pela figura, a carga $+Q$ entra no meio, a $R/2$ de cada carga inicial. O par $+2Q$ e $+Q$ contribui com $\\dfrac{k(2Q)(Q)}{R/2}=+\\dfrac{4kQ^2}{R}$.",
+    "O par $-2Q$ e $+Q$ contribui com $\\dfrac{k(-2Q)(Q)}{R/2}=-\\dfrac{4kQ^2}{R}$. As duas contribuições novas se cancelam exatamente.",
+    "Sobra só a energia original do par $+2Q$ e $-2Q$, ou seja, $U$: **alternativa D**",
+  ],
+  // UFRGS 2012
+  "800005098": [
+    "Na colisão, sem forças externas horizontais, a quantidade de movimento se conserva. Chamando de $m$ a massa de cada bloco: $mv=(m+m)v_f$, logo $v_f=v/2$. A afirmação III está correta.",
+    "A energia cinética inicial é $\\dfrac{1}{2}mv^2$. Depois, os dois juntos têm $\\dfrac{1}{2}(2m)(v/2)^2=\\dfrac{1}{4}mv^2$, metade da inicial. Logo, antes ela era o dobro da de depois: a afirmação I está correta.",
+    "Se a energia cinética caiu pela metade, a colisão não é elástica; é perfeitamente inelástica, pois os blocos seguem grudados. A afirmação II está errada.",
+    "Estão corretas apenas I e III: **alternativa D**",
+  ],
+  // UFRGS 2012
+  "800005309": [
+    "O período do pêndulo simples é $T=2\\pi\\sqrt{L/g}$: ele cresce com a raiz quadrada do comprimento.",
+    "Reduzir $L$ a $1/4$ reduz $T$ à metade, pois $\\sqrt{1/4}=1/2$. O novo período é $T=8/2=4\\ \\text{s}$.",
+    "A frequência é o inverso do período: $f=\\dfrac{1}{T}=\\dfrac{1}{4}\\ \\text{Hz}$: **alternativa C**",
+  ],
+  // UFRGS 2011
+  "800004379": [
+    "Em equilíbrio eletrostático, toda a carga de um condutor fica na superfície externa e o campo no interior do material é nulo; para a casca oca, o campo também é nulo em todo o espaço interior. A afirmação III está correta.",
+    "Se houvesse componente do campo tangente à superfície, ela moveria as cargas livres, contra o equilíbrio. Logo, na superfície externa o campo é perpendicular a ela: a afirmação II está correta.",
+    "Pelo mesmo motivo, não há diferença de potencial entre pontos da superfície: ela é uma equipotencial. A afirmação I está correta.",
+    "As três afirmações estão corretas: **alternativa E**",
+  ],
+  // UFRGS 2011
+  "800005654": [
+    "A expressão da figura é a contração do comprimento: $L=L_0\\sqrt{1-v^2/c^2}$. Quem se move rápido mede a distância menor.",
+    "Com $v=0{,}6c$: $\\sqrt{1-(0{,}6)^2}=\\sqrt{1-0{,}36}=\\sqrt{0{,}64}=0{,}8$.",
+    "Logo $L=0{,}8\\times1{,}5\\times10^{11}\\ \\text{m}=1{,}2\\times10^{11}\\ \\text{m}$: **alternativa D**",
+  ],
+  // UFRGS 2011
+  "800005810": [
+    "Ao aproximar a espira B da espira A, o fluxo magnético através de B aumenta. Pela lei de Faraday, a f.e.m. induzida é proporcional à rapidez dessa variação, que depende da velocidade de aproximação $v$. A afirmação I está correta.",
+    "A corrente induzida em B, como qualquer corrente, gera seu próprio campo magnético ao redor da espira. A afirmação II está correta.",
+    "Mas a corrente é $i=\\mathcal{E}/R$: para a mesma f.e.m., uma resistência maior dá corrente menor. Logo, ela depende da resistência do circuito B, e a afirmação III está errada.",
+    "Estão corretas apenas I e II: **alternativa D**",
+  ],
+  // UFRGS 2011
+  "800037324": [
+    "B e C estão em contato e A encosta em B: as três esferas idênticas formam um único condutor, e a carga total $Q$ se reparte igualmente entre elas.",
+    "Ao separar, cada esfera fica com $Q/3$. Como A e B têm cargas de mesmo sinal, a força entre elas é repulsiva.",
+    "O módulo é $F=k_0\\dfrac{(Q/3)(Q/3)}{d^2}=\\dfrac{k_0Q^2}{9d^2}$.",
+    "Força repulsiva, de intensidade $k_0Q^2/(9d^2)$: **alternativa A**",
+  ],
+  // UFRGS 2010
+  "800003967": [
+    "O atrito estático não tem valor fixo: ele se ajusta para impedir o deslizamento, até um máximo $f_{e,\\text{máx}}=\\mu_e N$.",
+    "A normal vale o peso: $N=mg=1{,}0\\times10{,}0=10\\ \\text{N}$. Logo, $f_{e,\\text{máx}}=0{,}30\\times10=3{,}0\\ \\text{N}$.",
+    "A força aplicada, $2{,}0\\ \\text{N}$, é menor que esse máximo, então o cubo não sai do lugar e o atrito apenas equilibra a força: $f_e=2{,}0\\ \\text{N}$: **alternativa B**",
+  ],
+  // UFRGS 2010
+  "800003968": [
+    "O atrito estático máximo é $\\mu_e mg=0{,}30\\times1{,}0\\times10{,}0=3{,}0\\ \\text{N}$. A força de $6{,}0\\ \\text{N}$ vence esse limite, e o cubo desliza.",
+    "Deslizando, quem atua é o atrito cinético: $f_c=\\mu_c mg=0{,}25\\times1{,}0\\times10{,}0=2{,}5\\ \\text{N}$, contrário ao movimento.",
+    "A força resultante é $6{,}0-2{,}5=3{,}5\\ \\text{N}$. Pela segunda lei, $a=\\dfrac{3{,}5}{1{,}0}=3{,}5\\ \\text{m/s}^2$: **alternativa C**",
+  ],
+  // UFRGS 2010
+  "800004430": [
+    "Um ponto do equador dá uma volta completa, de comprimento $2\\pi R_T$, em um dia, ou seja, em $24\\ \\text{h}$.",
+    "A circunferência vale $2\\times3{,}14\\times6000\\ \\text{km}\\approx37700\\ \\text{km}$.",
+    "Dividindo pelo tempo: $v=\\dfrac{37700}{24}\\approx1570\\ \\text{km/h}$, aproximadamente $1600\\ \\text{km/h}$: **alternativa D**",
+  ],
+  // UFRGS 2010
+  "800004503": [
+    "Sem dissipação, a energia mecânica se conserva: a energia elástica guardada na mola comprimida vira energia potencial gravitacional no ponto mais alto da rampa.",
+    "Isso se escreve $\\dfrac{1}{2}kx^2=Mgh$.",
+    "Isolando a compressão: $x^2=\\dfrac{2Mgh}{k}$, ou seja, $x=\\left(\\dfrac{2Mgh}{k}\\right)^{1/2}$: **alternativa A**",
+  ],
+  // UFRGS 2010
+  "800004825": [
+    "Os cubos têm o mesmo volume $V$, então suas massas são $m_1=\\rho_1V$ e $m_2=\\rho_2V$. Sem atrito, a quantidade de movimento se conserva na colisão.",
+    "Antes: $\\rho_1Vv_0$. Depois, juntos a $3v_0/4$: $(\\rho_1+\\rho_2)V\\cdot\\dfrac{3v_0}{4}$. Igualando e cancelando $Vv_0$: $\\rho_1=\\dfrac{3}{4}(\\rho_1+\\rho_2)$.",
+    "Multiplicando por $4$: $4\\rho_1=3\\rho_1+3\\rho_2$, logo $3\\rho_2=\\rho_1$ e $\\rho_2=\\rho_1/3$: **alternativa E**",
+  ],
+  // UFRGS 2010
+  "800037097": [
+    "O objeto está a $50\\ \\text{cm}$ da lente, exatamente o dobro da distância focal de $25\\ \\text{cm}$: ele está sobre o ponto antiprincipal.",
+    "Pela equação de Gauss, $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}$, ou seja, $\\dfrac{1}{25}=\\dfrac{1}{50}+\\dfrac{1}{p'}$, o que dá $p'=50\\ \\text{cm}$, do outro lado da lente.",
+    "O aumento é $A=-\\dfrac{p'}{p}=-1$: imagem real, invertida e do mesmo tamanho do objeto, com $10\\ \\text{cm}$.",
+    "Imagem real e de mesmo tamanho que o objeto: **alternativa A**",
+  ],
+  // UFRGS 2010
+  "800037449": [
+    "Pela figura, as equipotenciais vizinhas diferem de $100\\ \\text{V}$ e estão separadas por $0{,}1\\ \\text{m}$. Num campo uniforme, $E=\\dfrac{\\Delta V}{\\Delta x}=\\dfrac{100}{0{,}1}=1000\\ \\text{V/m}$.",
+    "O potencial diminui da esquerda para a direita ($600\\ \\text{V}$ até $100\\ \\text{V}$), e o campo aponta no sentido da diminuição do potencial: para a direita.",
+    "O próton sai da equipotencial de $500\\ \\text{V}$ em A e chega à de $200\\ \\text{V}$ em B: $\\Delta V=200-500=-300\\ \\text{V}$. O trabalho mínimo do agente externo é $W=q\\Delta V=(+e)(-300\\ \\text{V})=-300\\ \\text{eV}$; o sinal negativo indica que o campo faz o trabalho.",
+    "Campo de $1000\\ \\text{V/m}$ para a direita e trabalho de $-300\\ \\text{eV}$: **alternativa A**",
+  ],
+  // UFRGS 2008
+  "800003571": [
+    "Ideia primeiro: quem acende o fósforo é o calor que consegue atravessar o cubo e chegar ao topo; não basta olhar só a massa. A rapidez dessa propagação é medida pela difusividade térmica, que combina condutividade, densidade e calor específico.",
+    "Como os cubos têm o mesmo tamanho e o mesmo calor específico, compare $\\dfrac{k}{\\rho c}$: para o ouro, $\\dfrac{317}{19600\\cdot130}\\approx1{,}2\\times10^{-4}\\ \\mathrm{m^2/s}$; para o chumbo, $\\dfrac{35}{11400\\cdot130}\\approx2{,}4\\times10^{-5}\\ \\mathrm{m^2/s}$. A temperatura sobe no topo do ouro cerca de cinco vezes mais depressa, logo o fósforo acende primeiro no cubo A.",
+    "No equilíbrio, os dois sofreram a mesma variação de temperatura e partiram da mesma aresta. A dilatação é $\\Delta L=L_0\\alpha\\Delta T$, e o coeficiente do chumbo, $29\\times10^{-6}\\ \\mathrm{K^{-1}}$, é maior que o do ouro, $15\\times10^{-6}\\ \\mathrm{K^{-1}}$; portanto o cubo B dilata mais e a aresta de A fica menor que a de B: **alternativa A**",
+  ],
+  // UFRGS 2008
+  "800003606": [
+    "Ideia primeiro: sem atrito e desprezando oscilações, toda a energia guardada na mola comprimida vira energia cinética da própria mola ao ser liberada.",
+    "Convertendo as unidades, $m=1{,}0\\ \\mathrm{g}=1{,}0\\times10^{-3}\\ \\mathrm{kg}$ e $x=1{,}0\\ \\mathrm{mm}=1{,}0\\times10^{-3}\\ \\mathrm{m}$. A energia elástica é $E_{el}=\\dfrac{1}{2}kx^2=\\dfrac{1}{2}\\cdot4000\\cdot(10^{-3})^2=2{,}0\\times10^{-3}\\ \\mathrm{J}$.",
+    "Igualando à energia cinética máxima, $\\dfrac{1}{2}mv^2=2{,}0\\times10^{-3}$, ou seja, $v^2=\\dfrac{2\\cdot2{,}0\\times10^{-3}}{1{,}0\\times10^{-3}}=4$, donde $v=2\\ \\mathrm{m/s}$: **alternativa A**",
+  ],
+  // UFRGS 2008
+  "800004331": [
+    "Ideia primeiro: de muito longe, a Terra carregada se comporta, para o potencial, como uma carga pontual; o potencial cai com o inverso da distância e mantém o sinal da carga.",
+    "A carga é $Q=-10^6\\ \\mathrm{C}$ e a distância Terra–Lua é $d\\approx3{,}8\\times10^8\\ \\mathrm{m}$, muito maior que os raios dos dois astros, de modo que usamos essa distância diretamente.",
+    "Então $V=\\dfrac{k_0Q}{d}=\\dfrac{9\\times10^9\\cdot(-10^6)}{3{,}8\\times10^8}\\approx-2{,}4\\times10^7\\ \\mathrm{V}$: **alternativa A**",
+  ],
+  // UFRGS 2008
+  "800005310": [
+    "Ideia primeiro: no pêndulo simples, quem manda no período é o comprimento até o artista; massa não entra na conta.",
+    "Com $L=5{,}0\\ \\mathrm{m}$ e $g=10\\ \\mathrm{m/s^2}$, $T=2\\pi\\sqrt{\\dfrac{L}{g}}=2\\pi\\sqrt{\\dfrac{5{,}0}{10}}=2\\pi\\sqrt{0{,}5}=\\pi\\sqrt{2}\\ \\mathrm{s}$, aproximadamente $4{,}4\\ \\mathrm{s}$.",
+    "Para o período aumentar, é preciso aumentar $L$, isto é, o artista deve descer mais na corda: **alternativa B**",
+  ],
+  // UFRGS 2007
+  "800004332": [
+    "Ideia primeiro: potencial é escalar e se soma com sinal. Para zerar, a contribuição positiva de $+2q$ tem de cancelar exatamente a negativa de $-q$.",
+    "Escrevendo $V=k\\left(\\dfrac{2q}{r_+}-\\dfrac{q}{r_-}\\right)=0$, obtemos $\\dfrac{2}{r_+}=\\dfrac{1}{r_-}$, ou seja, o ponto precisa estar ao dobro da distância da carga $+2q$ em relação à distância da carga $-q$.",
+    "Na malha da figura, K está a 2 unidades de $+2q$ e a 1 unidade de $-q$; L está a 6 unidades de $+2q$ e a 3 unidades de $-q$. Nos dois casos vale a razão 2 para 1, enquanto I e J não a satisfazem. Logo, o potencial é zero em K e L: **alternativa E**",
+  ],
+  // UFRGS 2007
+  "800004828": [
+    "Ideia primeiro: quantidade de movimento é vetorial. Os blocos saem em sentidos opostos, então os módulos não se somam: eles se subtraem.",
+    "Tomando como positivo o sentido de $M_1$, $Q_1=M_1v_1=1\\cdot4=4\\ \\mathrm{kg\\cdot m/s}$ e $Q_2=-M_2v_2=-2\\cdot2=-4\\ \\mathrm{kg\\cdot m/s}$.",
+    "A quantidade de movimento total é $Q=Q_1+Q_2=4-4=0$, como devia ser, pois o sistema partiu do repouso e não há impulso externo horizontal: **alternativa A**",
+  ],
+  // UFRGS 2006
+  "800004995": [
+    "Ideia primeiro: em série, a mesma corrente atravessa pilhas, resistor e motor, e as tensões se somam ao longo da malha.",
+    "As três pilhas somam $3\\cdot1{,}5=4{,}5\\ \\mathrm{V}$. Como o motor fica com $4{,}0\\ \\mathrm{V}$, sobram $4{,}5-4{,}0=0{,}5\\ \\mathrm{V}$ para o resistor de $1\\ \\Omega$, logo a corrente é $i=\\dfrac{0{,}5}{1}=0{,}5\\ \\mathrm{A}$.",
+    "A potência elétrica consumida pelo motor é $P=Vi=4{,}0\\cdot0{,}5=2{,}0\\ \\mathrm{W}$: **alternativa D**",
+  ],
+  // UFRGS 2006
+  "800005538": [
+    "Ideia primeiro: o que decide qual diodo acende é o sentido da corrente induzida, e esse sentido inverte sempre que a variação do fluxo magnético inverte o sinal. Tomamos como referência a situação descrita: introduzir o ímã com orientação S–N acende o diodo 1.",
+    "Na afirmação I, retirar o ímã inverte a variação de fluxo em relação à introdução, então a corrente induzida inverte e acende o diodo 2: I está correta.",
+    "Na afirmação II, introduzir com orientação invertida N–S também inverte a variação de fluxo, logo acenderia o diodo 2, e não o 1: II está errada. Na III há duas inversões ao mesmo tempo — retirar e inverter a orientação — que se cancelam, voltando ao caso de referência, com o diodo 1 aceso: III também está errada. Só I está correta: **alternativa A**",
+  ],
+  // UFRGS 2006
+  "800005849": [
+    "Ideia primeiro: a agulha se orienta pelo campo magnético do fio no ponto onde ela está. Para inverter a agulha, é preciso inverter esse campo.",
+    "Inverter o sentido da corrente inverte o campo em todos os pontos ao redor do fio: o procedimento I funciona. Passar o fio para baixo da bússola também inverte o campo no ponto da bússola, pois ela passa a estar do outro lado do fio: o procedimento II também funciona.",
+    "No procedimento III as duas inversões ocorrem juntas e se cancelam, mantendo a orientação original da agulha. Funcionam apenas I e II: **alternativa D**",
+  ],
+  // UFRGS 2005
+  "800003757": [
+    "Ideia primeiro: o nível que vemos é uma disputa entre o volume do bulbo de vidro e o volume do mercúrio. Se o bulbo cresce primeiro, o mercúrio tem mais espaço e a coluna desce.",
+    "Ao mergulhar o termômetro na água quente, o vidro, em contato direto com a água, se aquece e se dilata antes de o mercúrio interno acompanhar a temperatura; por isso o nível cai um pouco no início.",
+    "Em seguida o mercúrio se aquece e se dilata bem mais que o vidro — seu coeficiente de dilatação volumétrica é maior —, fazendo a coluna subir muito acima do nível inicial: **alternativa A**",
+  ],
+  // UFRGS 2005
+  "800004334": [
+    "Ideia primeiro: numa esfera condutora isolada, a carga depositada se espalha pela superfície e, para pontos externos, tudo se passa como se a carga estivesse concentrada no centro.",
+    "O ponto S está a $2R$ da superfície, portanto a distância dele ao centro é $R+2R=3R$. É essa distância que entra na fórmula do potencial, e não apenas $2R$.",
+    "Como a carga total é $-Q$, $V_S=\\dfrac{k(-Q)}{3R}=-\\dfrac{kQ}{3R}$: **alternativa B**",
+  ],
+  // UFRGS 2004
+  "800037101": [
+    "Ideia primeiro: o centro de gravidade fica mais perto da esfera mais pesada, dividindo a distância na razão inversa das massas.",
+    "Medindo a partir do centro de X, a posição do centro de massa é a média ponderada: $x=\\dfrac{5\\cdot0+3\\cdot0{,}8}{5+3}=\\dfrac{2{,}4}{8}$.",
+    "Logo, $x=0{,}3\\ \\mathrm{m}$ a partir do centro da esfera X, ou seja, mais perto dela, como esperado por ser a mais pesada: **alternativa B**",
+  ],
+  // UFRGS 2002
+  "800003753": [
+    "Ideia primeiro: a água tem a famosa dilatação anômala entre $2\\ ^\\circ\\mathrm{C}$ e $6\\ ^\\circ\\mathrm{C}$: ao aquecer de $2\\ ^\\circ\\mathrm{C}$ até $4\\ ^\\circ\\mathrm{C}$ ela se contrai, e só depois de $4\\ ^\\circ\\mathrm{C}$ passa a se expandir.",
+    "Assim, o volume diminui até um mínimo em $4\\ ^\\circ\\mathrm{C}$ e depois aumenta: é a curva em forma de vale do gráfico V2.",
+    "Como a massa é fixa, densidade e volume variam ao contrário: a densidade aumenta até um máximo em $4\\ ^\\circ\\mathrm{C}$ e depois diminui, que é a curva em forma de morro do gráfico D2. O par é V2–D2: **alternativa D**",
+  ],
+  // UFRGS 2002
+  "800005774": [
+    "Ideia primeiro: pela regra da mão direita, com a corrente para a direita, o campo do fio sai da página acima dele, onde está $e_1$, e entra na página abaixo dele, onde está $e_2$.",
+    "Como a corrente $i$ aumenta, o fluxo através das duas espiras aumenta em módulo. Pela lei de Lenz, cada espira induz uma corrente que tenta compensar esse aumento, criando fluxo no sentido contrário ao do fio.",
+    "Em $e_1$, é preciso criar fluxo entrando na página, o que corresponde a corrente em sentido horário. Em $e_2$, é preciso criar fluxo saindo da página, o que corresponde a corrente em sentido anti-horário: **alternativa E**",
+  ],
+  // UFRGS 2001
+  "800004919": [
+    "Ideia primeiro: uma lente só desvia a luz por causa do contraste de índices de refração entre ela e o meio. Quanto menor o contraste, mais fraca a lente; se o contraste inverte o sinal, ela troca de comportamento.",
+    "Na afirmação I, com o meio de mesmo índice que a lente, não há refração nas superfícies e o feixe paralelo segue paralelo, sem convergir para P: I está errada. Na II, o meio com índice entre 1 e $1{,}5$ reduz o contraste, a distância focal aumenta e o foco vai para um ponto P' mais afastado: II está correta.",
+    "Na III, com o meio de índice maior que o da lente, o contraste muda de sinal e a lente, antes convergente, passa a divergir o feixe: III está correta. Estão corretas apenas II e III: **alternativa D**",
+  ],
+  // UFRGS 2000
+  "800003564": [
+    "Ideia primeiro: vale lembrar o meio de que cada processo precisa. A radiação viaja como onda eletromagnética e é justamente assim que a energia do Sol chega até nós atravessando o vácuo.",
+    "Portanto a afirmação I está errada. A convecção é o transporte de energia pelo movimento do próprio fluido, com porções quentes subindo e frias descendo: a afirmação II está correta.",
+    "A condução transfere energia de região mais quente para região mais fria; sem diferença de temperatura, não há fluxo líquido de calor por condução: a afirmação III está correta. Estão corretas apenas II e III: **alternativa E**",
+  ],
+  // UFRGS 2000
+  "800003775": [
+    "Ideia primeiro: o gráfico mostra o coeficiente $\\gamma$, e não o volume. O sinal de $\\gamma$ diz se o volume cresce ou diminui ao aquecer, pois $\\Delta V=\\gamma V_0\\Delta T$; já o valor de $\\gamma$ diz apenas a rapidez dessa variação.",
+    "Entre $T_1$ e $T_2$, $\\gamma$ diminui, mas continua positivo: o volume continua aumentando, só que com acréscimos cada vez menores a cada grau.",
+    "Acima de $T_2$, $\\gamma$ fica constante e positivo: o volume segue aumentando, agora com acréscimos iguais a cada grau. Nos dois trechos o volume aumenta: **alternativa A**",
+  ],
+  // UFRGS 1998
+  "800004921": [
+    "Ideia primeiro: imagem real, formada por uma única lente a partir de objeto real, só pode vir de lente convergente. Isso já confirma a afirmação I.",
+    "A imagem tem metade da altura do objeto, logo o aumento linear em módulo é $\\dfrac{1}{2}=\\dfrac{p'}{p}$, com $p=12\\ \\mathrm{cm}$. Assim, $p'=6\\ \\mathrm{cm}$, e não $12\\ \\mathrm{cm}$: a afirmação III está errada.",
+    "Pela equação de Gauss, $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}=\\dfrac{1}{12}+\\dfrac{1}{6}=\\dfrac{1}{4}$, ou seja, $f=4\\ \\mathrm{cm}$, e não $6\\ \\mathrm{cm}$: a afirmação II também está errada. Só a I está correta: **alternativa A**",
+  ],
+  // UFRGS 1998
+  "800005311": [
+    "Ideia primeiro: $x=-A$ é um dos extremos da oscilação, o ponto de retorno do movimento. Ali a massa para instantaneamente antes de voltar.",
+    "Por isso a velocidade em $x=-A$ é nula, e não máxima; a velocidade máxima ocorre ao passar pela posição de equilíbrio $x=0$.",
+    "Já a aceleração é máxima nos extremos, pois é ali que o deslocamento em relação ao equilíbrio é maior, e ela sempre aponta de volta para o equilíbrio: de $x=-A$, aponta para a direita: **alternativa C**",
+  ],
+  // UFRGS 1998
+  "800005776": [
+    "Ideia primeiro: ao girar, o fluxo magnético através da espira varia como um cosseno do ângulo de giro, e a corrente induzida acompanha a taxa de variação desse fluxo, como um seno.",
+    "Num ciclo completo, o seno muda de sinal duas vezes: uma em cada meia-volta, quando o fluxo passa por um extremo e começa a variar no sentido contrário.",
+    "Portanto, a cada ciclo completo, o sentido da corrente induzida se inverte duas vezes: **alternativa B**",
+  ],
+  // UFRGS 1998
+  "800005777": [
+    "Ideia primeiro: o fluxo é máximo quando o campo atravessa a espira de frente, isto é, quando o plano da espira é perpendicular ao campo; e é nulo quando o campo desliza ao longo do plano, sem atravessá-lo.",
+    "Com $\\theta=0$, o plano da espira é o plano $yz$, perpendicular ao eixo $x$, direção do campo $\\vec{B}$: o fluxo é máximo em módulo.",
+    "Com $\\theta=90^\\circ$, o plano da espira contém o eixo $x$ e fica paralelo ao campo, de modo que nenhum fluxo a atravessa: o fluxo é nulo. Máximo em zero e nulo em $90^\\circ$: **alternativa B**",
+  ],
+  // UFRGS 1998
+  "800012279": [
+    "A ideia é ler o movimento como um ângulo que cresce com o tempo: são $2$ voltas por segundo, e cada volta vale $2\\pi$ rad, logo a velocidade angular é $\\omega = 2 \\cdot 2\\pi = 4\\pi\\ \\text{rad/s}$.",
+    "Num círculo de raio $1$ que parte de $(1,0)$, as coordenadas são $x=\\cos\\theta$ e $y=\\operatorname{sen}\\theta$, com $\\theta=\\omega t=4\\pi t$ se o giro fosse anti-horário.",
+    "Como o giro é horário, o ponto desce primeiro para $y<0$: o sinal do seno inverte, enquanto o cosseno, que é par, fica igual. Assim, $x=\\cos 4\\pi t$ e $y=-\\operatorname{sen} 4\\pi t$: **alternativa D**",
+  ],
+  // UFRGS 1997
+  "800004839": [
+    "A ideia é que a lâmina tem faces paralelas: as normais às duas faces são paralelas entre si, e o raio dentro do vidro cruza essas normais como uma transversal.",
+    "Por isso o ângulo de refração na primeira face é igual ao ângulo de incidência na segunda: $r_1=i_2$ (ângulos alternos internos).",
+    "Aplicando Snell nas duas faces, $n_{\\text{ar}}\\operatorname{sen} i_1=n_{\\text{vidro}}\\operatorname{sen} r_1$ e $n_{\\text{vidro}}\\operatorname{sen} i_2=n_{\\text{ar}}\\operatorname{sen} r_2$; como $r_1=i_2$, os lados do vidro são iguais e sobra $\\operatorname{sen} i_1=\\operatorname{sen} r_2$.",
+    "Ângulos de incidência e emergência entre $0$ e $90^\\circ$ com o mesmo seno são iguais, ou seja, o raio sai paralelo ao que entrou, só deslocado: $i_1=r_2$: **alternativa A**",
+  ],
+  // UFRGS 1997
+  "800005829": [
+    "A ideia do transformador ideal é que a tensão acompanha o número de espiras: mais espiras, mais tensão, na mesma proporção.",
+    "Então $\\dfrac{V_2}{V_1}=\\dfrac{N_2}{N_1}$. Como $\\dfrac{N_1}{N_2}=10$, o secundário tem $10$ vezes menos espiras que o primário: $\\dfrac{N_2}{N_1}=\\dfrac{1}{10}$.",
+    "Logo a tensão também cai $10$ vezes: $V_2=\\dfrac{V_1}{10}$: **alternativa B**",
+  ],
+  // UFRGS 1996
+  "800003776": [
+    "A ideia é comparar quanto cada um dilata: quem dilata mais, o líquido ou a capacidade do recipiente, decide se o nível sobe ou desce.",
+    "O recipiente dilata como um bloco do material das paredes: seu coeficiente volumétrico é $\\beta_{\\text{recipiente}}=3\\alpha_{\\text{vidro}}=3\\cdot 27\\times10^{-6}=81\\times10^{-6}\\ ^\\circ\\text{C}^{-1}=0{,}81\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$.",
+    "A glicerina tem $\\beta_{\\text{glicerina}}=5{,}0\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$, bem maior que $0{,}81\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$: para a mesma variação de $40\\ ^\\circ\\text{C}$, o volume da glicerina cresce muito mais que a capacidade do recipiente.",
+    "Portanto o nível se eleva, apesar de a capacidade do recipiente também aumentar: **alternativa D**",
+  ],
+  // UFRGS 1996
+  "800004146": [
+    "A afirmação I é verdadeira: numa curva, o automóvel gira e cada pessoa está a uma distância diferente do centro da curva; como $v=\\omega r$, quem está do lado de fora, com $r$ maior, tem velocidade linear maior em relação à estrada.",
+    "A afirmação II é verdadeira: na vertical, os dois corpos só têm a gravidade agindo, partem da mesma altura $h$ com velocidade vertical inicial nula, então o tempo de queda $t=\\sqrt{2h/g}$ é o mesmo; a velocidade horizontal não interfere na queda.",
+    "A afirmação III é falsa: velocidade de módulo constante pode mudar de direção, como no movimento circular uniforme, e aí existe aceleração centrípeta.",
+    "Corretas são apenas I e II: **alternativa D**",
+  ],
+  // UFRGS 1996
+  "800004428": [
+    "A ideia do rolamento sem deslizar é que o centro avança exatamente o que a borda gira: $v_{\\text{centro}}=\\omega R$.",
+    "Com $R=28\\ \\text{cm}=0{,}28\\ \\text{m}$ e $v_{\\text{centro}}=4\\ \\text{m/s}$, vem $\\omega=\\dfrac{4}{0{,}28}\\approx 14{,}3\\ \\text{rad/s}$; essa velocidade angular é a mesma para todos os pontos do disco rígido.",
+    "Em relação ao centro, um ponto a $21\\ \\text{cm}=0{,}21\\ \\text{m}$ gira com $v=\\omega r\\approx 14{,}3\\cdot 0{,}21\\approx 3{,}0\\ \\text{m/s}$.",
+    "Portanto, $14{,}3\\ \\text{rad/s}$ e $3\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // UFRGS 1996
+  "800005554": [
+    "A afirmação I é verdadeira: campo elétrico saindo da página no interior do condutor indica corrente saindo da página; pela regra da mão direita, com o polegar saindo, os dedos enrolam no sentido anti-horário, que é o sentido das linhas de indução magnética em torno do condutor.",
+    "A afirmação II é falsa: com o ímã se aproximando sempre no mesmo sentido, o fluxo magnético na bobina varia sempre no mesmo sentido, e a corrente induzida mantém o sentido (pode variar de intensidade), sem alternar como numa corrente alternada.",
+    "A afirmação III é verdadeira pela lei de Lenz: a corrente induzida cria um polo que se opõe ao afastamento do ímã, ou seja, atrai o ímã de volta para a bobina.",
+    "Corretas são apenas I e III: **alternativa C**",
+  ],
+  // UFU 2022 · Q17
+  "800077276": [
+    "A ideia é travar duas grandezas na equação $\\dfrac{P_1V_1}{T_1}=\\dfrac{P_2V_2}{T_2}$ e ver como as outras duas se relacionam.",
+    "Num processo isobárico a pressão não muda, $P_1=P_2$, e ela cancela dos dois lados, sobrando $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.",
+    "Isso diz que volume e temperatura (em kelvin) crescem na mesma proporção: a temperatura é diretamente proporcional ao volume: **alternativa C**",
+  ],
+  // UFU 2022 · Q18
+  "800077277": [
+    "A ideia é a difração: uma onda contorna obstáculos e aberturas tanto melhor quanto maior for seu comprimento de onda em comparação com o tamanho do obstáculo.",
+    "O som audível tem comprimento de onda da ordem de centímetros a metros, enquanto a luz visível tem $\\lambda$ da ordem de $10^{-7}\\ \\text{m}$: o $\\lambda$ do som é milhões de vezes maior.",
+    "Por isso o som difrata nas bordas da porta e chega ao corredor, mas a luz, praticamente sem difração nessas escalas, segue em linha reta e não contorna a parede: **alternativa C**",
+  ],
+  // UFU 2022 · Q19
+  "800077278": [
+    "A afirmação I é verdadeira: dentro do forno formam-se ondas estacionárias, com regiões de campo intenso e regiões de campo fraco (nós); o prato giratório faz cada ponto da lasanha passar pelas regiões intensas, evitando partes frias.",
+    "A afirmação II é verdadeira: o campo elétrico oscilante força as moléculas de água, que são polares, a oscilar e girar acompanhando o campo; esse movimento desordenado vira agitação térmica, ou seja, aquecimento.",
+    "A afirmação III é falsa: as micro-ondas penetram só alguns centímetros no alimento e são absorvidas no caminho, de modo que o interior aquece muito por condução a partir das camadas externas, e não de forma homogênea por atravessamento total.",
+    "Corretas são apenas I e II: **alternativa D**",
+  ],
+  // UFU 2022 · Q20 (adaptada_UFU_2022)
+  "800077279": [
+    "A ideia é que, sem resistência do ar, só a gravidade age: a aceleração é constante e para baixo durante todo o voo, na subida e na descida. Adotando $g=10\\ \\text{m/s}^2$ e o sentido para cima como positivo, $a=-10\\ \\text{m/s}^2$, uma reta horizontal abaixo do eixo $t$, de $0$ a $8\\ \\text{s}$.",
+    "Com aceleração constante, a velocidade varia em linha reta: $v=v_0-gt$. Ela começa positiva, diminui, zera no ponto mais alto, na metade do tempo, em $t=4\\ \\text{s}$, e fica negativa na descida.",
+    "Ao voltar à mão em $t=8\\ \\text{s}$, a bola tem a mesma rapidez do lançamento, mas para baixo: a reta da velocidade termina negativa, com o mesmo módulo inicial.",
+    "É o gráfico de velocidade em reta decrescente cruzando o zero em $4\\ \\text{s}$, com aceleração constante abaixo do eixo: **alternativa C**",
+  ],
+  // UFU 2022 · Q21
+  "800077280": [
+    "A afirmação I é verdadeira: o objeto $P$ está entre o ponto antiprincipal e o foco da objetiva, região em que uma lente convergente forma imagem real, invertida e maior; essa imagem $P'$ se forma dentro da distância focal da ocular e passa a ser o objeto dela.",
+    "A afirmação II é falsa: a ocular funciona como lupa sobre $P'$, formando imagem virtual e maior, mas sem inverter de novo; como $P'$ já era invertida em relação a $P$, a imagem final $P''$ continua invertida em relação a $P$, como mostra a figura.",
+    "A afirmação III é verdadeira: o aumento total é o produto dos aumentos, $A=A_{\\text{objetiva}}\\cdot A_{\\text{ocular}}$, pois a ocular amplia a imagem já ampliada pela objetiva.",
+    "Corretas são I e III, apenas: **alternativa D**",
+  ],
+  // UFU 2022 · Q22
+  "800077281": [
+    "A ideia é igualar o calor que a água precisa receber com a parte útil da energia da lenha. Primeiro, $10.000$ litros de água são $10.000\\ \\text{kg}$, e o calor necessário é $Q=mc\\Delta T=10.000\\cdot 4200\\cdot 10=4{,}2\\times10^{8}\\ \\text{J}=420\\ \\text{MJ}$.",
+    "Cada quilograma de lenha libera $14{,}3\\ \\text{MJ}$, mas a caldeira aproveita só $70\\%$: a energia útil por quilo é $0{,}70\\cdot 14{,}3\\approx 10{,}0\\ \\text{MJ/kg}$.",
+    "Dividindo o que a água pede pelo que cada quilo entrega, $m=\\dfrac{420\\ \\text{MJ}}{10{,}0\\ \\text{MJ/kg}}\\approx 42\\ \\text{kg}$: **alternativa A**",
+  ],
+  // UFU 2022 · Q23
+  "800077282": [
+    "A ideia da observação de Hubble é que o afastamento das galáxias não é um movimento comum dentro de um espaço fixo: quanto mais distante a galáxia, mais rápido ela se afasta, como pontos desenhados num balão que infla.",
+    "Isso fundamenta um Universo em expansão, em que é o próprio espaço que se expande; voltando no tempo, tudo estava mais junto e quente, na origem associada à criação do próprio espaço e do tempo.",
+    "Não é uma explosão a partir de um ponto central onde estaria a Via Láctea, nem um Universo estático ou em rotação: **alternativa A**",
+  ],
+  // UFU 2022 · Q24
+  "800077283": [
+    "A ideia é o equilíbrio de flutuação: com o navio parado no nível $N$, o empuxo equilibra o peso total, $E=P_{\\text{total}}$, e o empuxo depende do volume submerso, que é fixado pela posição $N$ no casco.",
+    "Ao retirar a carga, o peso total diminui e o navio tenderia a subir, saindo do nível $N$, com menor volume submerso e menor empuxo.",
+    "Para manter o mesmo nível $N$, é preciso repor o peso retirado enchendo o reservatório com água de lastro, preservando o peso total original e, com o mesmo volume submerso, o mesmo empuxo: **alternativa D**",
+  ],
+  // UFU 2021 · Q16
+  "800073583": [
+    "A ideia é o impulso: a força média é a variação da quantidade de movimento dividida pelo tempo da colisão, $F_{\\text{média}}=\\dfrac{\\Delta p}{\\Delta t}$.",
+    "Convertendo a velocidade, $36\\ \\text{km/h}=10\\ \\text{m/s}$, a pessoa perde toda a quantidade de movimento: $\\Delta p=mv=65\\cdot 10=650\\ \\text{kg}\\cdot\\text{m/s}$.",
+    "Isso acontece em $0{,}2\\ \\text{s}$, logo $F_{\\text{média}}=\\dfrac{650}{0{,}2}=3.250\\ \\text{N}$: **alternativa D**",
+  ],
+  // UFU 2021 · Q17
+  "800073478": [
+    "A ideia é que, numa curva plana, quem faz o papel de força centrípeta é o atrito com o pavimento; no limite de derrapar, $\\mu mg=\\dfrac{mv^2}{R}$.",
+    "Cancelando a massa e usando $g=10\\ \\text{m/s}^2$, o coeficiente mínimo é $\\mu_{\\text{mín}}=\\dfrac{v^2}{Rg}=\\dfrac{12^2}{30\\cdot 10}=\\dfrac{144}{300}=0{,}48$.",
+    "Pela tabela da figura, os coeficientes são: asfalto seco $0{,}5$, asfalto molhado $0{,}2$, cimento seco $0{,}6$ e cimento molhado $0{,}4$. Só ficam acima de $0{,}48$ o asfalto seco e o cimento seco.",
+    "Portanto servem asfalto e cimento secos: **alternativa A**",
+  ],
+  // UFU 2021 · Q18
+  "800073479": [
+    "A ideia é comparar os comprimentos de onda: a radiação que vem do Sol, (A), é principalmente luz visível e infravermelho próximo, de menor comprimento de onda; a emitida pelos componentes aquecidos do carro, (B), é infravermelho de maior comprimento de onda.",
+    "O vidro é transparente para a radiação (A), que entra e aquece o interior, mas é praticamente opaco para a radiação (B), que não consegue sair pelo vidro.",
+    "Com energia entrando e a saída bloqueada, o interior esquenta mais que o exterior, como num efeito estufa em miniatura: **alternativa C**",
+  ],
+  // UFU 2021 · Q18
+  "800073585": [
+    "A ideia é que a temperatura de ebulição da água depende da pressão sobre ela: quanto menor a pressão, menor a temperatura em que a água ferve.",
+    "Na serra, a pressão atmosférica é menor que em Santos, ao nível do mar, então a água da panela comum ferve abaixo de $100\\ ^\\circ\\text{C}$; aumentar a chama só faz ferver mais rápido, sem passar dessa temperatura, e a batata cozinha pior.",
+    "Na panela de pressão, o vapor fica preso, a pressão interna sobe e a água entra em ebulição a uma temperatura mais alta, cozinhando como antes: **alternativa B**",
+  ],
+  // UFU 2021 · Q19
+  "800073480": [
+    "A afirmação I é falsa no detalhe: a corrente que chega à Europa vem fluindo pela superfície, trazendo água quente; é depois de esfriar e ficar mais salina e densa no Atlântico Norte que ela afunda e retorna em profundidade.",
+    "A afirmação II é falsa: aumentar a salinidade aumenta a densidade da água, e não diminui; água mais densa tende a afundar, não a fluir pela superfície.",
+    "A afirmação III é verdadeira: é a convecção, com água quente subindo e fluindo pela superfície e água fria e densa descendo, que transporta calor pelo globo nas correntes oceânicas.",
+    "A afirmação IV também é verdadeira: água mais quente é menos densa e flui mais superficialmente que a água fria e densa. Corretas são apenas III e IV: **alternativa D**",
+  ],
+  // UFU 2021 · Q19
+  "800073587": [
+    "A ideia está no gráfico: para $T=1600\\ \\text{K}$, $2400\\ \\text{K}$ e $3200\\ \\text{K}$, o pico de intensidade se desloca para a direita, ou seja, para frequências de pico cada vez maiores conforme a temperatura aumenta.",
+    "Frequência maior significa comprimento de onda menor, pois $\\lambda=\\dfrac{c}{f}$: o corpo mais quente irradia predominantemente comprimentos de onda mais curtos.",
+    "Encurtando o comprimento de onda, a emissão sai do infravermelho, passa pelo visível e tende ao ultravioleta: **alternativa C**",
+  ],
+  // UFU 2021 · Q20
+  "800073481": [
+    "Pense primeiro em quem enxerga melhor de longe: Carlos melhorou ao ir para o fundo, logo tem dificuldade para perto, ou seja, hipermetropia. Nesse caso a imagem se formaria atrás da retina.",
+    "Na figura, o globo C tem o foco atrás do globo ocular, exatamente essa situação; lente convergente aumenta a convergência e traz o foco para a retina.",
+    "Júlia melhorou ao chegar perto do quadro: enxerga mal de longe, ou seja, miopia, com imagem formada antes da retina. É o globo A, cujo foco está dentro do globo, antes do fundo.",
+    "Para a miopia usa-se lente divergente, que afasta o foco até a retina. Carlos: globo C com convergentes; Júlia: globo A com divergentes: **alternativa B**",
+  ],
+  // UFU 2021 · Q20
+  "800073589": [
+    "Compare o custo para rodar a mesma distância, por exemplo $300\\ \\text{km}$, nos dois modelos.",
+    "Elétrico: a potência é $110\\ \\text{V}\\times20\\ \\text{A}=2200\\ \\text{W}=2{,}2\\ \\text{kW}$. Em $12\\ \\text{h}$, a energia é $2{,}2\\times12=26{,}4\\ \\text{kWh}$, que custa $26{,}4\\times0{,}85\\approx22{,}44$, ou seja, R$ 22,44 para $300\\ \\text{km}$.",
+    "Combustão: são $300/10=30$ litros para os mesmos $300\\ \\text{km}$, custando $30\\times5{,}80=174{,}00$, ou seja, R$ 174,00.",
+    "A razão é $174/22{,}44\\approx7{,}8$, ou seja, cerca de $8$ vezes mais caro: **alternativa D**",
+  ],
+  // UFU 2021 · Q21
+  "800073482": [
+    "A ideia é a do rompimento do isolamento: o ar normalmente é isolante, mas só até certo campo elétrico, chamado rigidez dielétrica.",
+    "Com muitas cargas acumuladas na nuvem, o campo elétrico entre nuvem e solo cresce até ultrapassar essa rigidez.",
+    "Aí o ar se ioniza, vira um caminho condutor e as cargas fluem de uma vez: é o raio. Não é diminuir a ddp nem ddp infinita, e o campo magnético terrestre não entra nisso: **alternativa A**",
+  ],
+  // UFU 2021 · Q21
+  "800073590": [
+    "Um ser vivo é uma estrutura organizada, de baixa entropia, e tende naturalmente a se desorganizar, como tudo na natureza.",
+    "A $2^\\text{a}$ Lei da Termodinâmica diz que a entropia total sempre aumenta; manter a organização interna exige receber energia de fora e exportar desordem para o ambiente.",
+    "Sem esse fluxo contínuo de energia, o organismo morre e se desintegra. É exatamente o que a lei descreve: **alternativa A**",
+  ],
+  // UFU 2021 · Q22
+  "800073483": [
+    "O Big Bang produziu quase só os elementos leves, hidrogênio e hélio; oxigênio, fósforo e enxofre são pesados demais para isso.",
+    "Elementos pesados nascem nas reações nucleares dentro das estrelas, ao longo de bilhões de anos.",
+    "Como o Sol e a Terra se formaram de material já enriquecido, esses elementos vieram de gerações anteriores de estrelas, que existiram antes do Sol e espalharam esse material ao morrer: **alternativa C**",
+  ],
+  // UFU 2021 · Q22
+  "800073592": [
+    "Na charge, o Sol perde $600$ milhões de toneladas de massa por segundo, e mesmo assim continua lá, com o mesmo aspecto.",
+    "Essa massa não some por evaporação: no núcleo, a fusão nuclear converte massa em energia, na relação $E=mc^2$ de Einstein.",
+    "É essa conversão que fornece a luz e o calor do Sol. Como sua massa total é gigantesca, o combustível dura ainda alguns bilhões de anos: **alternativa B**",
+  ],
+  // UFU 2021 · Q23
+  "800073484": [
+    "Michelson e Morley procuravam o éter, a suposta substância que preencheria o espaço e afetaria a velocidade da luz conforme a direção, como a correnteza afeta um barco.",
+    "Na figura, os feixes I (perpendicular ao movimento orbital da Terra) e II (paralelo) percorrem caminhos iguais, de comprimento $d$, ida e volta.",
+    "O resultado, confirmado pelos conhecimentos atuais, é que não há diferença: a velocidade da luz é a mesma nos dois feixes, o que mostra que o éter não existe: **alternativa A**",
+  ],
+  // UFU 2021 · Q23
+  "800073593": [
+    "O princípio de Bartolomeu é o mesmo do empuxo: um corpo sobe no fluido se for, em média, mais leve que o fluido que desloca.",
+    "No balão, o ar interno é aquecido, dilata-se e fica menos denso, ou seja, mais leve que o ar frio de fora, para o mesmo volume.",
+    "Assim o empuxo do ar externo, força externa para cima, supera o peso total do balão e ele sobe: **alternativa B**",
+  ],
+  // UFU 2021 · Q24
+  "800073595": [
+    "Na roda de Barlow, a corrente sobe pela roda metálica dentro do campo magnético do ímã; corrente em campo magnético sofre força magnética, $\\vec{F}=i\\,\\vec{L}\\times\\vec{B}$. A afirmativa I é verdadeira.",
+    "Quem faz a roda girar é o torque dessa força magnética, e não uma força elétrica: II é falsa.",
+    "Invertendo o sentido da corrente, a força magnética inverte e a rotação também inverte; logo III é falsa. Invertendo os polos do ímã, o campo inverte e a rotação também: IV é verdadeira.",
+    "São corretas apenas I e IV: **alternativa C**",
+  ],
+  // UFU 2020 · Q17
+  "800073364": [
+    "Na curva, o piloto precisa de aceleração voltada para o centro da curva; sem ela, seguiria em linha reta, por inércia. É a aceleração centrípeta, aqui de $6{,}5\\,g$.",
+    "Quem fornece essa força são as partes do carro, banco e cintos, empurrando o piloto para dentro da curva, por contato.",
+    "Não é força para cima, nem peso, nem força para fora: no referencial do solo, a resultante aponta para dentro da curva: **alternativa D**",
+  ],
+  // UFU 2020 · Q18
+  "800073365": [
+    "Rendimento é a fração da energia do combustível que vira energia de movimento: $\\eta=E_{\\text{útil}}/E_{\\text{total}}$.",
+    "A energia útil é a cinética final: $E_c=\\frac{1}{2}mv^2=\\frac{1}{2}\\times1000\\times30^2=450000\\ \\text{J}=0{,}45\\ \\text{MJ}$.",
+    "A energia do combustível: $50\\ \\text{mL}=0{,}050\\ \\text{L}$, vezes $20\\ \\text{MJ/L}$, dá $1{,}0\\ \\text{MJ}$.",
+    "Logo $\\eta=0{,}45/1{,}0=0{,}45$, ou seja, $45\\%$: **alternativa A**",
+  ],
+  // UFU 2020 · Q19
+  "800073366": [
+    "Geoestacionário quer dizer parado em relação ao solo: o satélite gira junto com a Terra, sempre sobre o mesmo ponto do equador.",
+    "Para acompanhar a Terra, o período da órbita tem de ser igual ao período de rotação terrestre, cerca de $24\\ \\text{h}$.",
+    "Ele não está parado em relação ao Sol, não fica sobre os polos e o raio da órbita não depende da massa do satélite: **alternativa C**",
+  ],
+  // UFU 2020 · Q20
+  "800073367": [
+    "Pelo texto, as estrelas produzem elementos pesados por reações nucleares e os espalham por vento estelar ou explosões, alimentando novas estrelas e planetas.",
+    "Essas reações são de fusão, não de fissão; convecção é transporte de energia por movimento de matéria, não por irradiação; e o Big Bang não teve centro na nossa galáxia.",
+    "Quando uma estrela massiva explode, o núcleo remanescente pode colapsar sob a própria gravidade e originar um buraco negro: **alternativa D**",
+  ],
+  // UFU 2020 · Q21
+  "800073368": [
+    "Relâmpago e trovão nascem juntos, mas viajam em velocidades muito diferentes até nós.",
+    "A luz é onda eletromagnética, com velocidade de cerca de $3\\times10^8\\ \\text{m/s}$; o som é onda mecânica, com cerca de $340\\ \\text{m/s}$ no ar.",
+    "Por isso vemos o clarão quase instantaneamente e só depois ouvimos o trovão: **alternativa C**",
+  ],
+  // UFU 2020 · Q23
+  "800073370": [
+    "No microscópio composto, a objetiva forma primeiro uma imagem real, invertida e ampliada do objeto: é a imagem 1 da Figura B.",
+    "Essa imagem 1 fica perto do foco da ocular e passa a funcionar como objeto para ela, que age como lupa e forma a imagem final, virtual e bem maior, a imagem 2.",
+    "Portanto a objetiva não forma imagem virtual, a imagem final vista não é real, e a ampliação total é o produto, não a soma, das ampliações: **alternativa B**",
+  ],
+  // UFU 2020 · Q24
+  "800073371": [
+    "A pilha faz corrente circular pela bobina de fio enrolado, que fica perto do ímã permanente.",
+    "Corrente elétrica dentro de campo magnético sofre força magnética, $\\vec{F}=i\\,\\vec{L}\\times\\vec{B}$; nos lados opostos da bobina as forças têm sentidos opostos e formam o torque que gira o conjunto.",
+    "É a interação da corrente da bobina com o campo do ímã que gera as forças de rotação, convertendo energia elétrica em mecânica: **alternativa C**",
+  ],
+  // UFU 2019 · Q11
+  "800053852": [
+    "Ligados um ao outro, gerador e resistor trabalham no mesmo ponto: mesma ddp e mesma corrente. No gráfico, esse ponto é o cruzamento das duas curvas.",
+    "Lendo a Figura B, o cruzamento ocorre em $U=10\\ \\text{V}$ e $i=0{,}14\\ \\text{A}$.",
+    "A potência entregue ao resistor é $P=U\\,i=10\\times0{,}14=1{,}40\\ \\text{W}$: **alternativa D**",
+  ],
+  // UFU 2019 · Q12
+  "800053853": [
+    "Propriedade termométrica é qualquer grandeza que muda de forma conhecida e repetível com a temperatura, para podermos medir a temperatura por ela.",
+    "A resistência elétrica de um fio varia com a temperatura, e a pressão de um gás a volume constante também varia proporcionalmente a ela: as duas servem.",
+    "Velocidade da luz no vácuo é constante, massa de um sólido não muda com a temperatura e o ponto triplo da água é um valor fixo de referência, não uma propriedade que varia: **alternativa A**",
+  ],
+  // UFU 2019 · Q13
+  "800053854": [
+    "Partículas carregadas de alta energia são desviadas pelo campo magnético terrestre e guiadas para as regiões polares, onde excitam a atmosfera e produzem as auroras: I é verdadeira.",
+    "A agulha da bússola é um pequeno ímã livre, que se alinha com o campo terrestre, apontando aproximadamente na direção Norte-Sul: II é verdadeira.",
+    "Mas o campo terrestre não é uniforme: módulo, direção e sentido mudam de ponto a ponto da superfície, como num ímã gigante inclinado. III é falsa, e o padrão é V, V, F: **alternativa B**",
+  ],
+  // UFU 2019 · Q14
+  "800053855": [
+    "Esfregar o balão no cabelo é eletrização por atrito: o balão fica carregado eletricamente, não magnetizado nem simplesmente aquecido.",
+    "Ao aproximar o balão carregado, ele induz separação de cargas no palito e nas moedas, mesmo através do copo plástico isolante.",
+    "A parte do palito mais próxima fica com carga de sinal oposto e é atraída, fazendo o palito girar acompanhando o balão: é indução eletrostática: **alternativa D**",
+  ],
+  // UFU 2019 · Q15
+  "800053856": [
+    "Ao decair do nível $E_2$ para o $E_1$, o elétron perde a diferença de energia, que sai como um fóton: $E_{\\text{fóton}}=E_2-E_1$.",
+    "Numericamente, $E_{\\text{fóton}}=-1{,}28-(-2{,}93)=1{,}65\\ \\text{eV}=1{,}65\\times1{,}6\\times10^{-19}\\approx2{,}64\\times10^{-19}\\ \\text{J}$.",
+    "Com $E=h\\,f$, vem $f=E/h=2{,}64\\times10^{-19}/(6{,}6\\times10^{-34})=4{,}0\\times10^{14}\\ \\text{Hz}$: **alternativa A**",
+  ],
+  // UFU 2019 · Q16
+  "800046403": [
+    "Se a Terra se move e nós nos movemos junto com ela, por que não sentimos esse movimento nem somos deixados para trás?",
+    "Pela inércia: um corpo mantém seu estado de movimento se nenhuma força resultante agir sobre ele. Nós, o ar e os objetos já compartilhamos o movimento da Terra.",
+    "É esse conceito que sustenta a ideia de uma Terra em movimento sem efeitos perceptíveis no dia a dia: **alternativa C**",
+  ],
+  // UFU 2019 · Q17
+  "800053857": [
+    "Cuidado com a ida e volta: o som sai do morcego, bate no obstáculo e volta; o tempo de $0{,}3\\ \\text{s}$ é o do percurso inteiro, $2d$.",
+    "A distância total percorrida é $v\\,t=340\\times0{,}3=102\\ \\text{m}$.",
+    "Logo a distância até o obstáculo é a metade: $d=102/2=51\\ \\text{m}$: **alternativa B**",
+  ],
+  // UFU 2019 · Q18
+  "800053858": [
+    "O peso na superfície depende da gravidade local, $g=GM/R^2$: cresce com a massa do planeta e diminui com o quadrado do raio.",
+    "Saturno tem massa cerca de $100$ vezes a da Terra, mas raio cerca de $9$ vezes maior, e o raio entra ao quadrado: $9^2=81$.",
+    "A razão fica $g_{\\text{Saturno}}/g_{\\text{Terra}}\\approx100/81\\approx1{,}2$. O objeto pesaria cerca de $1{,}2P$: **alternativa D**",
+  ],
+  // UFU 2019 · Q19
+  "800053859": [
+    "Na situação I, as três caixas têm a mesma massa sobre a prateleira horizontal, logo empurram a prateleira para baixo com a mesma força, o peso $mg$, estejam onde estiverem os centros de massa a, b e c. I é verdadeira.",
+    "Ao inclinar a prateleira, o que decide o tombamento é a posição do centro de massa de cada caixa em relação à sua própria base, e não a altura em que a caixa está na prateleira: estar mais alto, como a caixa 3, não a faz tombar. II é falsa.",
+    "E como os centros de massa estão em lugares diferentes, as caixas não se comportam todas igual só por terem a mesma massa e a mesma inclinação de $30^\\circ$. III é falsa, e o padrão é V, F, F: **alternativa A**",
   ],
 };
