@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getD1 } from '@/db';
 import { ApiAccessError, requireApiUser } from '@/lib/user-service';
+import { assertSameOrigin } from '@/lib/validation';
 
 type ProgressPayload = {
   questionId?: number;
@@ -15,6 +16,7 @@ type ProgressPayload = {
 
 export async function POST(request: Request) {
   try {
+    assertSameOrigin(request);
     const { user } = await requireApiUser();
     const payload = (await request.json()) as ProgressPayload;
     const questionId = Number(payload.questionId);

@@ -15,7 +15,7 @@ export default function TermsPage() {
         <p>A Física Resolvida organiza questões, gabaritos, roteiros e ferramentas para estudo e ensino de Física. Nesta fase, o módulo financeiro é apenas cadastral e não realiza cobranças.</p>
 
         <h2>2. Acesso e conta</h2>
-        <p>O login usa a identidade ChatGPT. Cada pessoa deve usar a própria conta, manter seus dados corretos e não compartilhar o acesso. Papéis de professor, gerente e administrador são atribuídos pela gestão.</p>
+        <p>O login é feito com e-mail e senha próprios da plataforma. Cada pessoa deve usar a própria conta, guardar sua senha em sigilo, manter seus dados corretos e não compartilhar o acesso. Papéis de professor, gerente e administrador são atribuídos pela gestão, por código de acesso ou pelo painel.</p>
 
         <h2>3. Uso permitido</h2>
         <p>O conteúdo deve ser usado para fins pessoais, educacionais e operacionais autorizados. É proibido tentar contornar controles de acesso, explorar falhas, prejudicar o serviço, automatizar extração abusiva ou usar dados de terceiros sem autorização.</p>

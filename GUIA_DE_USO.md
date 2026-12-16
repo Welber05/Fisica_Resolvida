@@ -4,19 +4,19 @@ Este guia apresenta o acesso, o cadastro, o painel de gerenciamento, o faturamen
 
 ## 1. Primeiro acesso do proprietário
 
-1. Abra o endereço publicado do site.
-2. Selecione **Entrar com ChatGPT**.
-3. Use a sua própria conta ChatGPT. A plataforma não cria nem armazena senha própria.
-4. O sistema vincula a identidade ao cadastro de **Administrador** reservado ao e-mail do proprietário.
+1. Configure no ambiente `OWNER_EMAIL`/`INITIAL_ADMIN_EMAIL` e um `INITIAL_ADMIN_SETUP_TOKEN` longo e aleatório.
+2. Abra `/cadastro?setup=1` no endereço publicado do site.
+3. Cadastre-se com o e-mail do proprietário, uma senha própria e o token de configuração inicial. Isso cria/assume a conta de **Administrador**.
+4. Remova `INITIAL_ADMIN_SETUP_TOKEN` do ambiente depois do cadastro.
 5. Preencha os dados obrigatórios: nome, telefone, nível escolar e endereço.
 6. Se desejar, envie uma imagem e informe Lattes, ORCID e redes sociais.
 7. Leia e aceite os Termos de Uso e o Aviso de Privacidade versionados para concluir o cadastro.
 
-> O e-mail vem da identidade autenticada e não é alterado no formulário.
+> O e-mail da conta não é alterado no formulário de perfil. A senha é guardada apenas como hash e pode ser trocada em **Minha conta → Senha da conta**.
 
 ## 2. Identidades administrativas iniciais
 
-- **Proprietário:** a conta administrativa é reservada previamente ao e-mail configurado no ambiente. No primeiro login correspondente, a identidade ChatGPT é vinculada e o cadastro obrigatório é concluído.
+- **Proprietário:** a conta administrativa é reservada ao e-mail configurado no ambiente e só é criada/assumida com senha mediante o token de configuração inicial.
 - **Codex · automação:** é um ator técnico, marcado como conta técnica e sem login. Ele existe somente para identificar inicializações e automações na auditoria. Não possui senha, sessão ou acesso interativo.
 
 Essa separação evita uma conta compartilhada e permite distinguir ações humanas de operações técnicas. As mudanças no código também ficam registradas no histórico de commits do GitHub.
@@ -59,10 +59,10 @@ Gerentes não podem criar ou promover gerentes e administradores. Ninguém pode 
 2. Selecione **Novo cadastro**.
 3. Informe os dados obrigatórios e escolha o papel permitido.
 4. Salve o cadastro.
-5. A pessoa deve entrar com uma conta ChatGPT cujo e-mail seja igual ao e-mail cadastrado.
-6. No primeiro acesso, ela confirma os dados e aceita a declaração de privacidade.
+5. Gere o **link de senha** do cadastro (válido por 1 hora) e compartilhe por canal confiável, ou oriente a pessoa a usar **Esqueci minha senha**.
+6. No primeiro acesso, ela define a senha, confirma os dados e aceita a declaração de privacidade.
 
-Cadastros feitos diretamente pela tela pública de login sempre começam como **Usuário**. Papéis privilegiados são concedidos somente pelo painel.
+Cadastros feitos diretamente pela tela pública sempre começam como **Aluno**. Papéis privilegiados são concedidos pelo painel ou por código de acesso emitido pela gestão; o código completo só aparece na criação do convite.
 
 ## 7. Editar, inativar, suspender ou bloquear
 
@@ -108,7 +108,7 @@ O site deve permanecer privado durante a configuração inicial. Enquanto estive
 
 ## 11. Segurança operacional
 
-- Nunca compartilhe sua conta ChatGPT.
+- Nunca compartilhe sua senha nem links de redefinição de senha ou códigos de acesso.
 - Não cadastre cartão ou CVV em campos livres.
 - Use o princípio do menor privilégio ao atribuir papéis.
 - Suspenda temporariamente quando houver prazo definido; bloqueie apenas quando o impedimento for indefinido.

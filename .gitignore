@@ -39,3 +39,6 @@ next-env.d.ts
 /work/
 /.site-package-stage/
 .cache/
+
+# local environment (wrangler/miniflare)
+.dev.vars

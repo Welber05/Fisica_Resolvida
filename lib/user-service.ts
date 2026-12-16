@@ -1,13 +1,19 @@
 import 'server-only';
 
+import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 
 import {
-  chatGPTSignInPath,
-  getChatGPTUser,
+  getChatGPTHeaderUser,
+  getLocalPreviewUser,
   LOCAL_PREVIEW_USER_ID,
+  loginPath,
   type ChatGPTUser,
 } from '@/app/chatgpt-auth';
+import { ApiAccessError } from '@/lib/api-error';
+import { getLocalSessionIdentity, LOCAL_SESSION_COOKIE, sha256Hex } from '@/lib/local-auth';
+
+export { ApiAccessError };
 import { CODEX_ACTOR_ID, ensureSchema, getD1, getInitialAdminEmail, getOwnerEmail } from '@/db';
 import type {
   AccountStatus,
@@ -179,6 +185,8 @@ type QuestionCurationRow = {
 type AccessInviteRow = {
   id: string;
   code: string;
+  code_hash: string | null;
+  code_hint: string | null;
   email: string | null;
   role: AppRole;
   professional_type: ProfessionalType;
@@ -192,15 +200,6 @@ type AccessInviteRow = {
   created_at: number;
   updated_at: number;
 };
-
-export class ApiAccessError extends Error {
-  constructor(
-    public statusCode: number,
-    message: string,
-  ) {
-    super(message);
-  }
-}
 
 // Public showcase visitor: anonymous, least-privilege role. Never admin and
 // never used to render administrative pages or personal data.
@@ -431,6 +430,20 @@ async function repairOwnerUserRow(db: D1Database, row: UserRow, identity: ChatGP
   return refreshed;
 }
 
+/**
+ * Current identity, in order: own password session cookie, trusted ChatGPT
+ * platform headers (opt-in flag only), explicit local preview (opt-in,
+ * never in production). Anonymous otherwise.
+ */
+export async function getCurrentIdentity(): Promise<ChatGPTUser | null> {
+  const cookieStore = await cookies();
+  const local = await getLocalSessionIdentity(cookieStore.get(LOCAL_SESSION_COOKIE)?.value);
+  if (local) return local;
+  const chatgpt = await getChatGPTHeaderUser();
+  if (chatgpt) return chatgpt;
+  return getLocalPreviewUser();
+}
+
 export async function requirePageUser(
   returnTo: string,
   options: {
@@ -441,7 +454,7 @@ export async function requirePageUser(
     public?: boolean;
   } = {},
 ) {
-  const identity = await getChatGPTUser();
+  const identity = await getCurrentIdentity();
 
   // Explicit local curation preview (opt-in, never in production).
   if (identity?.userId === LOCAL_PREVIEW_USER_ID) {
@@ -450,7 +463,7 @@ export async function requirePageUser(
 
   if (!identity) {
     if (options.public) return { identity: PUBLIC_VIEWER_IDENTITY, user: PUBLIC_VIEWER_USER };
-    redirect(chatGPTSignInPath(returnTo));
+    redirect(loginPath(returnTo));
   }
 
   let user: AppUser;
@@ -473,7 +486,7 @@ export async function requirePageUser(
 export async function requireApiUser(
   options: { roles?: AppRole[]; allowIncomplete?: boolean } = {},
 ) {
-  const identity = await getChatGPTUser();
+  const identity = await getCurrentIdentity();
   if (!identity) throw new ApiAccessError(401, 'Autenticação necessária.');
   const user = await getOrCreateUser(identity);
   if (user.accountType === 'system') {
@@ -629,51 +642,81 @@ export async function validateAndApplyInvite(user: AppUser, rawCode: unknown) {
   const code = normalizeInviteCode(rawCode);
   if (!code) throw new ApiAccessError(400, 'Informe um código de acesso válido.');
   const db = getD1();
+  const codeHash = await sha256Hex(code);
   const invite = await db
-    .prepare('SELECT * FROM access_invites WHERE code = ? AND deleted_at IS NULL LIMIT 1')
-    .bind(code)
+    .prepare('SELECT * FROM access_invites WHERE code_hash = ? AND deleted_at IS NULL LIMIT 1')
+    .bind(codeHash)
     .first<AccessInviteRow>();
   if (!invite) throw new ApiAccessError(404, 'Código de acesso não encontrado.');
   if (invite.status !== 'active') throw new ApiAccessError(403, 'Este código de acesso não está ativo.');
-  if (invite.expires_at && invite.expires_at <= Date.now()) {
+  const now = Date.now();
+  if (invite.expires_at && invite.expires_at <= now) {
     await db.prepare("UPDATE access_invites SET status = 'expired', updated_at = ? WHERE id = ?")
-      .bind(Date.now(), invite.id)
+      .bind(now, invite.id)
       .run();
     throw new ApiAccessError(403, 'Este código de acesso expirou.');
-  }
-  if (invite.used_count >= invite.max_uses) {
-    await db.prepare("UPDATE access_invites SET status = 'exhausted', updated_at = ? WHERE id = ?")
-      .bind(Date.now(), invite.id)
-      .run();
-    throw new ApiAccessError(403, 'Este código de acesso já atingiu o limite de uso.');
   }
   const invitedEmail = invite.email?.trim().toLowerCase();
   if (invitedEmail && invitedEmail !== user.email) {
     throw new ApiAccessError(403, 'Este código de acesso foi emitido para outro e-mail.');
   }
 
-  const now = Date.now();
-  const nextUsedCount = invite.used_count + 1;
-  const nextStatus: AccessInviteStatus = nextUsedCount >= invite.max_uses ? 'exhausted' : 'active';
+  // Atomic claim: only one concurrent redemption can take the last use.
+  const claim = await db
+    .prepare(
+      `UPDATE access_invites
+       SET used_count = used_count + 1,
+           status = CASE WHEN used_count + 1 >= max_uses THEN 'exhausted' ELSE 'active' END,
+           updated_at = ?
+       WHERE id = ? AND status = 'active' AND used_count < max_uses
+         AND (expires_at IS NULL OR expires_at > ?)`,
+    )
+    .bind(now, invite.id, now)
+    .run();
+  if (!claim.meta.changes) {
+    throw new ApiAccessError(403, 'Este código de acesso já atingiu o limite de uso.');
+  }
+
   const nextProfessionalType = invite.role === 'user' ? 'student' : invite.professional_type;
   const nextEducatorStatus = nextProfessionalType === 'student' ? 'not_requested' : 'approved';
-  await db.batch([
-    db
+  try {
+    await db
       .prepare(
         `UPDATE users SET role = ?, professional_type = ?,
           educator_verification_status = ?, updated_by = ?, updated_at = ?
          WHERE id = ?`,
       )
-      .bind(invite.role, nextProfessionalType, nextEducatorStatus, CODEX_ACTOR_ID, now, user.id),
-    db
-      .prepare('UPDATE access_invites SET used_count = ?, status = ?, updated_at = ? WHERE id = ?')
-      .bind(nextUsedCount, nextStatus, now, invite.id),
-  ]);
-  await writeAudit(CODEX_ACTOR_ID, user.id, 'invite.redeemed', {
+      .bind(invite.role, nextProfessionalType, nextEducatorStatus, CODEX_ACTOR_ID, now, user.id)
+      .run();
+  } catch (error) {
+    // Roll the claim back so a failed promotion does not burn the invite.
+    await db
+      .prepare(
+        `UPDATE access_invites
+         SET used_count = MAX(0, used_count - 1), status = 'active', updated_at = ?
+         WHERE id = ?`,
+      )
+      .bind(Date.now(), invite.id)
+      .run()
+      .catch(() => undefined);
+    throw error;
+  }
+  await writeAudit(user.id, user.id, 'invite.redeemed', {
     inviteId: invite.id,
     role: invite.role,
     licenseType: invite.license_type,
   });
+}
+
+export async function hasRedeemedInvite(userId: string) {
+  await ensureSchema();
+  const row = await getD1()
+    .prepare(
+      "SELECT id FROM audit_logs WHERE target_user_id = ? AND action = 'invite.redeemed' LIMIT 1",
+    )
+    .bind(userId)
+    .first<{ id: number }>();
+  return Boolean(row);
 }
 
 export async function dashboardMetrics() {
@@ -777,6 +820,27 @@ export function safeUser(user: AppUser): SafeUser {
     privacyAcceptedAt: user.privacyAcceptedAt,
     createdAt: user.createdAt,
     updatedAt: user.updatedAt,
+  };
+}
+
+/**
+ * Projection for administrative listings. Managers operate team/invites and
+ * do not need CPF, functional id, institutional e-mail or home address;
+ * admins and the account owner see the full record.
+ */
+export function safeUserForViewer(user: AppUser, viewer: AppUser): SafeUser {
+  const full = safeUser(user);
+  if (viewer.role === 'admin' || viewer.id === user.id) return full;
+  return {
+    ...full,
+    phone: '',
+    institutionalEmail: null,
+    functionalId: null,
+    cpf: null,
+    address: {
+      postalCode: '', street: '', number: '', complement: '', neighborhood: '',
+      city: user.address.city, state: user.address.state, country: user.address.country,
+    },
   };
 }
 
@@ -952,7 +1016,7 @@ function mapQuestionCuration(row: QuestionCurationRow): QuestionCuration {
 function mapAccessInvite(row: AccessInviteRow): AccessInvite {
   return {
     id: row.id,
-    code: row.code,
+    code: row.code_hint ?? '•••',
     email: row.email ?? '',
     role: row.role,
     professionalType: row.professional_type,

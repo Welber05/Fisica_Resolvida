@@ -102,6 +102,24 @@ export default function UsersManager({
     finally { setBusy(false); }
   }
 
+  async function createPasswordResetLink() {
+    if (!selected) return;
+    setBusy(true);
+    setMessage('');
+    try {
+      const response = await fetch(`/api/admin/users/${selected.id}/password-reset`, { method: 'POST' });
+      const data = (await response.json()) as { path?: string; error?: string };
+      if (!response.ok || !data.path) throw new Error(data.error || 'Não foi possível gerar o link.');
+      const url = `${window.location.origin}${data.path}`;
+      await navigator.clipboard?.writeText(url).catch(() => undefined);
+      setMessage(`Link de senha gerado e copiado (vale 1 hora): ${url}`);
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : 'Erro inesperado.');
+    } finally {
+      setBusy(false);
+    }
+  }
+
   async function removeUser() {
     if (!selected || !window.confirm(`Anonimizar e excluir o cadastro de ${selected.fullName}? Esta ação remove os dados pessoais.`)) return;
     setBusy(true); setMessage('');
@@ -121,7 +139,7 @@ export default function UsersManager({
       <div className="dashboard-heading"><div><p className="eyebrow">CADASTROS E PERMISSÕES</p><h1>Usuários e equipe</h1><p>CRUD, papéis e controle de acesso com registro de auditoria.</p></div><button className="primary" onClick={() => setShowCreate((value) => !value)}>＋ Novo cadastro</button></div>
       {message && <p className={`toast ${message.toLowerCase().includes('não') || message.toLowerCase().includes('erro') ? 'error' : 'success'}`}>{message}</p>}
       {showCreate && <form className="admin-create" onSubmit={createUser} noValidate>
-        <header><div><p className="eyebrow">CADASTRO PELO PAINEL</p><h2>Adicionar usuário ou membro da equipe</h2><p>O e-mail será usado para vincular a identidade ChatGPT no primeiro acesso.</p></div><button type="button" onClick={() => setShowCreate(false)}>×</button></header>
+        <header><div><p className="eyebrow">CADASTRO PELO PAINEL</p><h2>Adicionar usuário ou membro da equipe</h2><p>A pessoa define a senha pelo link de redefinição gerado aqui ou por “Esqueci minha senha”.</p></div><button type="button" onClick={() => setShowCreate(false)}>×</button></header>
         <PersonFields allowedRoles={allowedRoles} includeRole />
         <footer><button type="button" onClick={() => setShowCreate(false)}>Cancelar</button><button className="primary" disabled={busy}>{busy ? 'Salvando...' : 'Criar cadastro'}</button></footer>
       </form>}
@@ -141,6 +159,7 @@ export default function UsersManager({
               <form className="compact-action" key={`educator-${selected.id}-${selected.educatorVerificationStatus}`} onSubmit={updateEducatorVerification}><label>Validação docente<select name="educatorVerificationStatus" defaultValue={selected.educatorVerificationStatus}>{Object.entries(educatorVerificationLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label><button disabled={busy}>Aplicar validação</button></form>
               <form className="compact-action status-action" key={`status-${selected.id}-${selected.status}`} onSubmit={updateStatus}><label>Estado<select name="status" defaultValue={selected.status}>{Object.entries(statusLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label><label>Motivo<input name="reason" required minLength={5} placeholder="Justificativa obrigatória" /></label><label>Término da suspensão<input name="suspendedUntil" type="datetime-local" /></label><button disabled={busy}>Atualizar acesso</button></form>
               <details className="edit-details"><summary>Editar dados cadastrais</summary><form key={`profile-${selected.id}`} onSubmit={updateProfile} noValidate><PersonFields user={selected} /><footer><button className="primary" disabled={busy}>Salvar dados</button></footer></form></details>
+              <div className="danger-zone"><div><strong>Senha da conta</strong><p>Gera um link único, válido por 1 hora, para a pessoa definir ou redefinir a senha. Compartilhe por canal confiável.</p></div><button type="button" onClick={createPasswordResetLink} disabled={busy}>Gerar link de senha</button></div>
               <div className="danger-zone"><div><strong>Excluir e anonimizar</strong><p>Remove dados pessoais e faturamento, mantendo apenas a trilha mínima de auditoria.</p></div><button type="button" onClick={removeUser} disabled={busy}>Excluir cadastro</button></div>
             </> : <p className="empty-note">Seu próprio papel e estado, bem como contas hierarquicamente superiores, não podem ser alterados nesta tela.</p>}
           </> : <div className="empty-state"><b>Selecione um cadastro</b><p>Os detalhes e controles aparecerão aqui.</p></div>}

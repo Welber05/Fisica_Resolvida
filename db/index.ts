@@ -32,6 +32,35 @@ export function getOwnerEmail() {
   return (env.OWNER_EMAIL ?? env.INITIAL_ADMIN_EMAIL)?.trim().toLowerCase() ?? '';
 }
 
+/**
+ * One-time token required to claim/create the initial admin account with a
+ * password. Set it in the deployment environment, register, then remove it.
+ * Without it, public registration can never produce an admin.
+ */
+export function getInitialAdminSetupToken() {
+  return env.INITIAL_ADMIN_SETUP_TOKEN?.trim() ?? '';
+}
+
+export function getAppBaseUrl() {
+  return env.APP_BASE_URL?.trim().replace(/\/$/, '') ?? '';
+}
+
+export function getEmailConfig() {
+  return {
+    resendApiKey: env.RESEND_API_KEY?.trim() ?? '',
+    from: env.EMAIL_FROM?.trim() ?? '',
+  };
+}
+
+export function exposeResetLinkInDev() {
+  return (
+    process.env.NODE_ENV !== 'production' &&
+    ['1', 'true', 'yes'].includes(
+      (env.AUTH_EXPOSE_RESET_LINK_IN_DEV ?? '').trim().toLowerCase(),
+    )
+  );
+}
+
 export async function ensureSchema() {
   if (!schemaReady) {
     schemaReady = initializeSchema().catch((error) => {
@@ -286,6 +315,25 @@ async function initializeSchema() {
     )`,
     'CREATE INDEX IF NOT EXISTS idx_local_sessions_user ON local_auth_sessions(user_id, revoked_at)',
     'CREATE INDEX IF NOT EXISTS idx_local_sessions_expiry ON local_auth_sessions(expires_at)',
+    `CREATE TABLE IF NOT EXISTS password_reset_tokens (
+      id TEXT PRIMARY KEY,
+      user_id TEXT NOT NULL REFERENCES users(id),
+      token_hash TEXT NOT NULL,
+      expires_at INTEGER NOT NULL,
+      used_at INTEGER,
+      created_at INTEGER NOT NULL
+    )`,
+    'CREATE UNIQUE INDEX IF NOT EXISTS idx_password_reset_token_hash ON password_reset_tokens(token_hash)',
+    'CREATE INDEX IF NOT EXISTS idx_password_reset_user ON password_reset_tokens(user_id, used_at)',
+    'CREATE INDEX IF NOT EXISTS idx_password_reset_expiry ON password_reset_tokens(expires_at)',
+    `CREATE TABLE IF NOT EXISTS auth_rate_limits (
+      key TEXT PRIMARY KEY,
+      attempts INTEGER NOT NULL DEFAULT 0,
+      window_started_at INTEGER NOT NULL,
+      locked_until INTEGER,
+      updated_at INTEGER NOT NULL
+    )`,
+    'CREATE INDEX IF NOT EXISTS idx_auth_rate_limits_updated ON auth_rate_limits(updated_at)',
   ];
 
   await db.batch(statements.map((statement) => db.prepare(statement)));
@@ -322,6 +370,40 @@ async function initializeSchema() {
   ] as const;
   for (const [column, statement] of userColumnBackfills) {
     if (!userColumnNames.has(column)) await db.prepare(statement).run();
+  }
+
+  const inviteColumns = await db.prepare('PRAGMA table_info(access_invites)').all<{ name: string }>();
+  const inviteColumnNames = new Set(inviteColumns.results.map((column) => column.name));
+  if (!inviteColumnNames.has('code_hash')) {
+    await db.prepare('ALTER TABLE access_invites ADD COLUMN code_hash TEXT').run();
+  }
+  if (!inviteColumnNames.has('code_hint')) {
+    await db.prepare('ALTER TABLE access_invites ADD COLUMN code_hint TEXT').run();
+  }
+  await db
+    .prepare('CREATE UNIQUE INDEX IF NOT EXISTS idx_access_invites_code_hash ON access_invites(code_hash)')
+    .run();
+  // Migrate legacy plain-text invite codes to hashes. The usable code is
+  // never stored again; only a masked hint remains for display.
+  const legacyInvites = await db
+    .prepare(
+      "SELECT id, code FROM access_invites WHERE code_hash IS NULL AND code NOT LIKE 'masked:%'",
+    )
+    .all<{ id: string; code: string }>();
+  for (const invite of legacyInvites.results) {
+    const normalized = invite.code.trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(normalized));
+    const codeHash = Array.from(new Uint8Array(digest), (byte) =>
+      byte.toString(16).padStart(2, '0'),
+    ).join('');
+    const hint =
+      normalized.length > 5
+        ? `${normalized.slice(0, 3)}•••${normalized.slice(-2)}`
+        : '•••';
+    await db
+      .prepare('UPDATE access_invites SET code = ?, code_hash = ?, code_hint = ? WHERE id = ?')
+      .bind(`masked:${invite.id}`, codeHash, hint, invite.id)
+      .run();
   }
 
   const now = Date.now();

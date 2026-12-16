@@ -7,6 +7,7 @@ import {
   writeAudit,
 } from '@/lib/user-service';
 import { validateInvitePayload } from '@/lib/invite-validation';
+import { sha256Hex } from '@/lib/local-auth';
 import { assertSameOrigin, jsonError, ValidationError } from '@/lib/validation';
 import type { AccessInviteStatus } from '@/lib/user-types';
 
@@ -24,22 +25,40 @@ export async function PATCH(
     const operation = String(body.operation || 'details');
     const db = getD1();
     const current = await db
-      .prepare('SELECT id FROM access_invites WHERE id = ? AND deleted_at IS NULL')
+      .prepare('SELECT id, role FROM access_invites WHERE id = ? AND deleted_at IS NULL')
       .bind(id)
-      .first<{ id: string }>();
+      .first<{ id: string; role: string }>();
     if (!current) throw new ApiAccessError(404, 'Convite não encontrado.');
+    if (actor.role === 'manager' && ['admin', 'manager'].includes(current.role)) {
+      throw new ApiAccessError(403, 'Gerente não altera convites de gerente ou administrador.');
+    }
     const now = Date.now();
 
     if (operation === 'details') {
-      const payload = validateInvitePayload(body, actor.role);
+      const payload = validateInvitePayload(body, actor.role, { codeOptional: true });
+      if (payload.code) {
+        const codeHash = await sha256Hex(payload.code);
+        const duplicate = await db
+          .prepare(
+            'SELECT id FROM access_invites WHERE code_hash = ? AND id != ? AND deleted_at IS NULL',
+          )
+          .bind(codeHash, id)
+          .first<{ id: string }>();
+        if (duplicate) throw new ApiAccessError(409, 'Já existe um convite com este código.');
+        await db
+          .prepare(
+            'UPDATE access_invites SET code_hash = ?, code_hint = ? WHERE id = ?',
+          )
+          .bind(codeHash, `${payload.code.slice(0, 3)}•••${payload.code.slice(-2)}`, id)
+          .run();
+      }
       await db
         .prepare(
-          `UPDATE access_invites SET code = ?, email = ?, role = ?, professional_type = ?,
+          `UPDATE access_invites SET email = ?, role = ?, professional_type = ?,
             license_type = ?, max_uses = ?, expires_at = ?, notes = ?, updated_at = ?
            WHERE id = ?`,
         )
         .bind(
-          payload.code,
           payload.email || null,
           payload.role,
           payload.professionalType,

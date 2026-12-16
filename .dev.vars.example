@@ -1,0 +1,18 @@
+# Copie para .dev.vars (nunca versione o arquivo real com segredos).
+# E-mail do proprietário / administrador inicial
+OWNER_EMAIL=
+INITIAL_ADMIN_EMAIL=
+# Token único para criar/assumir o admin inicial em /cadastro?setup=1
+# Gere um valor longo e aleatório, use uma vez e remova.
+INITIAL_ADMIN_SETUP_TOKEN=
+# Endereço público usado nos links de recuperação de senha
+APP_BASE_URL=http://localhost:3000
+# E-mail transacional (recuperação de senha). Sem isto, nenhum e-mail é enviado.
+RESEND_API_KEY=
+EMAIL_FROM=
+# Somente desenvolvimento: mostrar link de redefinição na tela
+AUTH_EXPOSE_RESET_LINK_IN_DEV=
+# Somente atrás do proxy OpenAI Sites que injeta/limpa os cabeçalhos oai-*
+TRUST_CHATGPT_AUTH_HEADERS=
+# Somente desenvolvimento local: prévia admin de curadoria
+LOCAL_PREVIEW_ADMIN=

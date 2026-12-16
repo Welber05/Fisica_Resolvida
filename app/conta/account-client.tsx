@@ -19,12 +19,10 @@ export default function AccountClient({
   initialUser,
   initialBilling,
   initialSchools,
-  signOutPath,
 }: {
   initialUser: SafeUser;
   initialBilling: BillingProfile;
   initialSchools: TeacherSchool[];
-  signOutPath: string;
 }) {
   const [tab, setTab] = useState<Tab>('perfil');
   const [user, setUser] = useState(initialUser);
@@ -144,7 +142,8 @@ export default function AccountClient({
           <Link href="/">Banco de questões</Link>
           <Link href="/ajuda">Guia de uso</Link>
         </nav>
-        <a className="signout" href={signOutPath}>Sair da conta</a>
+        <Link href="/conta/senha">Senha da conta</Link>
+        <form method="post" action="/api/auth/logout"><button type="submit" className="signout link-button">Sair da conta</button></form>
       </aside>
       <section className="account-content">
         {tab === 'perfil' ? (

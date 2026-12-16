@@ -2,13 +2,24 @@ import { normalizeInviteCode } from '@/lib/user-service';
 import { ValidationError } from '@/lib/validation';
 import type { AppRole, ProfessionalType } from '@/lib/user-types';
 
-export function validateInvitePayload(value: unknown, actorRole: AppRole) {
+export function validateInvitePayload(
+  value: unknown,
+  actorRole: AppRole,
+  options: { codeOptional?: boolean } = {},
+) {
   const input = value && typeof value === 'object' && !Array.isArray(value)
     ? (value as Record<string, unknown>)
     : {};
-  const code = normalizeInviteCode(input.code || generateInviteCode());
-  if (code.length < 6 || code.length > 32) {
-    throw new ValidationError('O código deve ter entre 6 e 32 caracteres.');
+  const rawCode = String(input.code ?? '').trim();
+  // On edit, an empty code keeps the current one (only its hash is stored,
+  // so the plain code cannot be shown or re-submitted).
+  const code = rawCode
+    ? normalizeInviteCode(rawCode)
+    : options.codeOptional
+      ? ''
+      : generateInviteCode();
+  if (code && (code.length < 10 || code.length > 40)) {
+    throw new ValidationError('O código deve ter entre 10 e 40 caracteres.');
   }
   const email = String(input.email ?? '').trim().toLowerCase();
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -47,5 +58,5 @@ export function validateInvitePayload(value: unknown, actorRole: AppRole) {
 }
 
 function generateInviteCode() {
-  return 'FR-' + crypto.randomUUID().replace(/-/g, '').slice(0, 10).toUpperCase();
+  return 'FR-' + crypto.randomUUID().replace(/-/g, '').slice(0, 16).toUpperCase();
 }

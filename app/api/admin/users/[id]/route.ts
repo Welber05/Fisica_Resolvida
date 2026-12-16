@@ -5,7 +5,7 @@ import {
   canManageTarget,
   getUserById,
   requireApiUser,
-  safeUser,
+  safeUserForViewer,
   writeAudit,
 } from '@/lib/user-service';
 import {
@@ -163,7 +163,7 @@ export async function PATCH(
     }
 
     const updated = await getUserById(target.id);
-    return NextResponse.json({ user: updated ? safeUser(updated) : null });
+    return NextResponse.json({ user: updated ? safeUserForViewer(updated, actor) : null });
   } catch (error) {
     return jsonError(error);
   }

@@ -62,8 +62,29 @@ export default function InvitesManager({
 
   async function createInvite(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    await submit('/api/admin/invites', 'POST', invitePayload(new FormData(event.currentTarget)), 'Convite criado.');
-    event.currentTarget.reset();
+    const form = event.currentTarget;
+    setBusy(true);
+    setMessage('');
+    try {
+      const response = await fetch('/api/admin/invites', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(invitePayload(new FormData(form))),
+      });
+      const data = (await response.json()) as { invites?: AccessInvite[]; createdCode?: string; error?: string };
+      if (!response.ok) throw new Error(data.error || 'Não foi possível criar o convite.');
+      await refresh(undefined, data);
+      setMessage(
+        data.createdCode
+          ? `Convite criado. Código (mostrado só agora, copie e compartilhe): ${data.createdCode}`
+          : 'Convite criado.',
+      );
+      form.reset();
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : 'Erro inesperado.');
+    } finally {
+      setBusy(false);
+    }
   }
 
   async function updateInvite(event: React.FormEvent<HTMLFormElement>) {
@@ -108,7 +129,7 @@ export default function InvitesManager({
         <div>
           <p className="eyebrow">ACESSO CONTROLADO</p>
           <h1>Convites e códigos</h1>
-          <p>Crie códigos para liberar cadastro e já definir o perfil de acesso da pessoa.</p>
+          <p>Crie códigos para liberar cadastro e já definir o perfil de acesso da pessoa. Por segurança, o código completo só aparece na criação; depois fica apenas a referência mascarada.</p>
         </div>
       </div>
       {message && <p className={`toast ${message.toLowerCase().includes('não') || message.toLowerCase().includes('erro') ? 'error' : 'success'}`}>{message}</p>}
@@ -142,7 +163,6 @@ export default function InvitesManager({
                   <p>{invite.email || 'Código geral'} · {roleLabels[invite.role]} · {invite.licenseType}</p>
                 </div>
                 <small className={`state ${invite.status === 'active' ? 'active' : 'inactive'}`}>{statusLabels[invite.status]}</small>
-                <button type="button" onClick={() => { navigator.clipboard?.writeText(invite.code); setMessage('Código copiado.'); }}>Copiar</button>
                 <button type="button" onClick={() => setSelectedId(invite.id)}>Editar</button>
               </article>
             ))}
@@ -178,7 +198,7 @@ function InviteFields({ invite, allowedRoles }: { invite?: AccessInvite; allowed
   const expiresValue = invite?.expiresAt ? new Date(invite.expiresAt).toISOString().slice(0, 10) : '';
   return (
     <div className="admin-form-grid">
-      <label>Código<input name="code" defaultValue={invite?.code ?? ''} placeholder="Gerar automático se vazio" /></label>
+      <label>Código<input name="code" defaultValue="" placeholder={invite ? `Manter atual (${invite.code}) ou digitar novo` : 'Gerar automático se vazio'} /></label>
       <label>E-mail vinculado<input name="email" type="email" defaultValue={invite?.email ?? ''} placeholder="opcional" /></label>
       <label>Perfil<select name="role" defaultValue={invite?.role ?? 'user'}>{allowedRoles.map((role) => <option key={role} value={role}>{roleLabels[role]}</option>)}</select></label>
       <label>Classificação<select name="professionalType" defaultValue={invite?.professionalType ?? 'student'}>

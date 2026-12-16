@@ -1,5 +1,4 @@
 import AccountClient from './account-client';
-import { chatGPTSignOutPath } from '@/app/chatgpt-auth';
 import { getBillingProfile, listTeacherSchools, requirePageUser, safeUser } from '@/lib/user-service';
 import type { BillingProfile, TeacherSchool } from '@/lib/user-types';
 
@@ -24,7 +23,6 @@ export default async function AccountPage() {
       initialUser={safeUser(user)}
       initialBilling={billing}
       initialSchools={schools}
-      signOutPath={chatGPTSignOutPath('/login')}
     />
   );
 }

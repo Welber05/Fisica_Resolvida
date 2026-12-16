@@ -15,13 +15,13 @@ export default function PrivacyPage() {
         <p>A plataforma Física Resolvida atua como controladora dos dados cadastrais usados na operação do acervo. O canal oficial para solicitações de privacidade será informado antes da abertura do cadastro ao público.</p>
 
         <h2>2. Dados coletados</h2>
-        <p>São obrigatórios nome, e-mail autenticado, telefone, nível escolar e endereço. Imagem, Currículo Lattes, ORCID e redes sociais são opcionais. A área financeira pode receber dados cadastrais do pagador e endereço de cobrança; cartão e CVV não são coletados.</p>
+        <p>São obrigatórios nome, e-mail, senha (guardada somente como resumo criptográfico com salt, nunca em texto puro), telefone e nível escolar. Imagem, Currículo Lattes, ORCID e redes sociais são opcionais. A área financeira pode receber dados cadastrais do pagador e endereço de cobrança; cartão e CVV não são coletados.</p>
 
         <h2>3. Finalidades</h2>
         <ul><li>identificar a pessoa e controlar o acesso;</li><li>personalizar o atendimento e a experiência acadêmica;</li><li>administrar papéis, bloqueios, suspensões e segurança;</li><li>preparar cadastro e suporte para futura assinatura;</li><li>manter registros de consentimento e auditoria.</li></ul>
 
         <h2>4. Compartilhamento e infraestrutura</h2>
-        <p>A identidade de acesso é confirmada pelo ChatGPT. O site utiliza a infraestrutura OpenAI Sites/Cloudflare para execução, banco e armazenamento de imagens. Dados financeiros de pagamento só serão enviados a um provedor especializado quando essa função for ativada e comunicada.</p>
+        <p>O acesso é feito com e-mail e senha próprios; sessões são registradas de forma resumida (hash) e podem ser revogadas. O site utiliza infraestrutura de hospedagem e banco de dados para execução e armazenamento de imagens. Quando configurado, um provedor de e-mail transacional envia apenas mensagens de recuperação de senha. Dados financeiros de pagamento só serão enviados a um provedor especializado quando essa função for ativada e comunicada.</p>
 
         <h2>5. Conservação e segurança</h2>
         <p>Os dados são mantidos enquanto a conta estiver ativa ou enquanto necessários às finalidades informadas e às obrigações aplicáveis. A plataforma aplica controle de acesso por papel, trilha de auditoria, arquivos privados e anonimização administrativa. Nenhum sistema elimina todos os riscos; incidentes serão avaliados e tratados conforme as regras aplicáveis.</p>

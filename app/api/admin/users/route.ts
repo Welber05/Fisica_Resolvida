@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getD1 } from '@/db';
-import { ApiAccessError, listUsers, requireApiUser, safeUser, writeAudit } from '@/lib/user-service';
+import { ApiAccessError, listUsers, requireApiUser, safeUserForViewer, writeAudit } from '@/lib/user-service';
 import { assertSameOrigin, jsonError, validateAdminUserPayload } from '@/lib/validation';
 import type { AppRole } from '@/lib/user-types';
 
@@ -8,8 +8,10 @@ export const dynamic = 'force-dynamic';
 
 export async function GET() {
   try {
-    await requireApiUser({ roles: ['admin', 'manager'] });
-    return NextResponse.json({ users: (await listUsers()).map(safeUser) });
+    const { user: actor } = await requireApiUser({ roles: ['admin', 'manager'] });
+    return NextResponse.json({
+      users: (await listUsers()).map((user) => safeUserForViewer(user, actor)),
+    });
   } catch (error) {
     return jsonError(error);
   }
@@ -76,7 +78,10 @@ export async function POST(request: Request) {
       .run();
     await writeAudit(actor.id, id, 'user.created', { role: profile.role });
     const created = (await listUsers()).find((user) => user.id === id);
-    return NextResponse.json({ user: created ? safeUser(created) : null }, { status: 201 });
+    return NextResponse.json(
+      { user: created ? safeUserForViewer(created, actor) : null },
+      { status: 201 },
+    );
   } catch (error) {
     return jsonError(error);
   }

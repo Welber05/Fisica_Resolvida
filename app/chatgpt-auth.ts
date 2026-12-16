@@ -47,22 +47,23 @@ export function isLocalPreviewEnabled(): boolean {
   return process.env.NODE_ENV !== 'production' && envFlag('LOCAL_PREVIEW_ADMIN');
 }
 
-export async function getChatGPTUser(): Promise<ChatGPTUser | null> {
+export function getLocalPreviewUser(): ChatGPTUser | null {
+  if (!isLocalPreviewEnabled()) return null;
+  return {
+    userId: LOCAL_PREVIEW_USER_ID,
+    displayName: 'Prévia local (admin)',
+    email: 'preview@local.invalid',
+    fullName: 'Prévia local (admin)',
+  };
+}
+
+/** Identity from platform headers only, and only when explicitly trusted. */
+export async function getChatGPTHeaderUser(): Promise<ChatGPTUser | null> {
+  if (!trustsChatGPTAuthHeaders()) return null;
   const requestHeaders = await headers();
   const userId = requestHeaders.get(USER_ID_HEADER);
   const email = requestHeaders.get(USER_EMAIL_HEADER);
-
-  if (!userId || !email || !trustsChatGPTAuthHeaders()) {
-    if (isLocalPreviewEnabled()) {
-      return {
-        userId: LOCAL_PREVIEW_USER_ID,
-        displayName: 'Prévia local (admin)',
-        email: 'preview@local.invalid',
-        fullName: 'Prévia local (admin)',
-      };
-    }
-    return null;
-  }
+  if (!userId || !email) return null;
 
   const encodedFullName = requestHeaders.get(USER_FULL_NAME_HEADER);
   const fullName =
@@ -77,6 +78,20 @@ export async function getChatGPTUser(): Promise<ChatGPTUser | null> {
     email: email.trim().toLowerCase(),
     fullName,
   };
+}
+
+export async function getChatGPTUser(): Promise<ChatGPTUser | null> {
+  return (await getChatGPTHeaderUser()) ?? getLocalPreviewUser();
+}
+
+export function loginPath(returnTo: string): string {
+  return `/login?return_to=${encodeURIComponent(safeRelativeReturnPath(returnTo))}`;
+}
+
+export function safeReturnPath(value: string | null | undefined, fallback = '/acervo'): string {
+  if (!value) return fallback;
+  const path = safeRelativeReturnPath(value);
+  return path === '/' ? fallback : path;
 }
 
 export async function requireChatGPTUser(returnTo: string): Promise<ChatGPTUser> {
@@ -106,7 +121,7 @@ function safeRelativeReturnPath(value: string): string {
 }
 
 function isReservedAuthPath(pathname: string): boolean {
-  return [SIGN_IN_PATH, SIGN_OUT_PATH, CALLBACK_PATH].includes(pathname);
+  return [SIGN_IN_PATH, SIGN_OUT_PATH, CALLBACK_PATH, '/login', '/cadastro', '/esqueci-senha', '/redefinir-senha', '/api/auth/logout'].includes(pathname);
 }
 
 function safeDecodeURIComponent(value: string): string | null {

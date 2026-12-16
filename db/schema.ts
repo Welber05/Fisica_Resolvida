@@ -74,6 +74,35 @@ export const localAuthSessions = sqliteTable(
   ],
 );
 
+export const passwordResetTokens = sqliteTable(
+  'password_reset_tokens',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id').notNull().references(() => users.id),
+    tokenHash: text('token_hash').notNull(),
+    expiresAt: integer('expires_at').notNull(),
+    usedAt: integer('used_at'),
+    createdAt: integer('created_at').notNull(),
+  },
+  (table) => [
+    uniqueIndex('idx_password_reset_token_hash').on(table.tokenHash),
+    index('idx_password_reset_user').on(table.userId, table.usedAt),
+    index('idx_password_reset_expiry').on(table.expiresAt),
+  ],
+);
+
+export const authRateLimits = sqliteTable(
+  'auth_rate_limits',
+  {
+    key: text('key').primaryKey(),
+    attempts: integer('attempts').notNull().default(0),
+    windowStartedAt: integer('window_started_at').notNull(),
+    lockedUntil: integer('locked_until'),
+    updatedAt: integer('updated_at').notNull(),
+  },
+  (table) => [index('idx_auth_rate_limits_updated').on(table.updatedAt)],
+);
+
 export const teacherSchools = sqliteTable(
   'teacher_schools',
   {
@@ -298,7 +327,11 @@ export const accessInvites = sqliteTable(
   'access_invites',
   {
     id: text('id').primaryKey(),
+    // Internal placeholder only (`masked:<id>`); the usable code is never
+    // stored in plain text. Verification uses codeHash, display codeHint.
     code: text('code').notNull(),
+    codeHash: text('code_hash'),
+    codeHint: text('code_hint'),
     email: text('email'),
     role: text('role').notNull().default('user'),
     professionalType: text('professional_type').notNull().default('student'),
@@ -315,6 +348,7 @@ export const accessInvites = sqliteTable(
   },
   (table) => [
     uniqueIndex('idx_access_invites_code').on(table.code),
+    uniqueIndex('idx_access_invites_code_hash').on(table.codeHash),
     index('idx_access_invites_email').on(table.email),
     index('idx_access_invites_status').on(table.status),
     check('access_invites_role_check', sql`${table.role} IN ('user','professor','manager','admin')`),

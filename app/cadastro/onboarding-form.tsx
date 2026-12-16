@@ -4,13 +4,16 @@ import { useState } from 'react';
 import { educationLevels, professionalTypeLabels, type SafeUser } from '@/lib/user-types';
 import { LEGAL_DOCUMENT_VERSION } from '@/lib/legal';
 
-export default function OnboardingForm({ initialUser }: { initialUser: SafeUser }) {
+export default function OnboardingForm({
+  initialUser,
+  requiresInvite,
+}: {
+  initialUser: SafeUser;
+  requiresInvite: boolean;
+}) {
   const [step, setStep] = useState(1);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
-  const requiresInvite = initialUser.role === 'user' &&
-    !initialUser.profileComplete &&
-    initialUser.email.toLowerCase() !== 'welber05@gmail.com';
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -88,11 +91,11 @@ export default function OnboardingForm({ initialUser }: { initialUser: SafeUser 
       </aside>
       <section className="onboarding-form-wrap">
         <form className="account-form" onSubmit={submit} noValidate>
-          <header><span>Etapa {step} de 3</span><a href="/api/auth/logout">Sair</a></header>
+          <header><span>Etapa {step} de 3</span><form method="post" action="/api/auth/logout"><button type="submit" className="link-button">Sair</button></form></header>
 
           <div hidden={step !== 1} className="form-step">
             <p className="eyebrow">DADOS OBRIGATÓRIOS</p><h2>Informações pessoais</h2>
-            <p>O e-mail vem da identidade usada no login e não pode ser alterado aqui.</p>
+            <p>O e-mail é o da sua conta e não pode ser alterado aqui.</p>
             <div className="account-grid">
               {requiresInvite && (
                 <label className="wide">Código de acesso
