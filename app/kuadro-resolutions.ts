@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.655 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.729 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -18,6 +18,12 @@
 // UERJ: 2019 a 1997 completas no acervo — UERJ fechada: 30 de 30.
 // UECE: 2020 a 2008 completas no acervo — UECE fechada: 23 de 23.
 // UEL: 2020 a 1994 completas no acervo — UEL fechada: 23 de 23.
+// UFMG: 2010 a 1994 completas no acervo — UFMG fechada: 20 de 20.
+// FGV: 2020 a 2001 completas no acervo — FGV fechada: 16 de 16.
+// UFPE: 2010 a 1995 completas no acervo — UFPE fechada: 15 de 15.
+// FAMEMA 5/5, FAMERP 5/5, INSPER 4/4, IFCE 3/3 e avulsas IFBA, IFSC,
+// IFSP, UEM, UFSC e UFV 1/1 — objetivas do Kuadro fechadas: 1.729/1.729.
+// Restam as 573 discursivas do Kuadro.
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -11150,5 +11156,538 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Chame de $V$ o potencial do nó onde se encontram os resistores de $6{,}0\\ \\Omega$, $4{,}0\\ \\Omega$ e o ramo do amperímetro; as duas fontes de $12\\ \\text{V}$ têm o positivo para cima e o negativo comum embaixo.",
     "Nesse nó, a corrente que entra pelo resistor de $6{,}0\\ \\Omega$ sai pelos outros dois ramos: $\\dfrac{12-V}{6}=\\dfrac{V}{4}+\\dfrac{V-12}{12}$, donde $24-2V=4V-12$ e $V=6\\ \\text{V}$.",
     "A corrente no ramo do amperímetro vale $\\dfrac{V-12}{12}=\\dfrac{6-12}{12}=-0{,}50\\ \\text{A}$, ou seja, $0{,}50\\ \\text{A}$ em módulo, da direita para a esquerda: **alternativa D**",
+  ],
+  // UFMG 2010 · Q1
+  "800045257": [
+    "No gráfico distância × tempo, a inclinação da reta é a velocidade. Tânia percorre $20\\ \\text{km}$ em $50\\ \\text{min}$, ou seja, $0{,}40\\ \\text{km/min}$; Ângela percorre $15\\ \\text{km}$ em $50\\ \\text{min}$, ou seja, $0{,}30\\ \\text{km/min}$.",
+    "Aos $30\\ \\text{min}$, Tânia está em $0{,}40 \\cdot 30 = 12\\ \\text{km}$: essa é a posição da igreja ao longo do percurso.",
+    "Ângela chega aos $12\\ \\text{km}$ em $t = \\dfrac{12}{0{,}30} = 40\\ \\text{min}$, isto é, $10\\ \\text{min}$ depois do telefonema. A observação I está correta.",
+    "Nesse instante, Tânia já está em $0{,}40 \\cdot 40 = 16\\ \\text{km}$, portanto $16 - 12 = 4\\ \\text{km}$ à frente de Ângela. A observação II também está correta.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFMG 2009
+  "800041592": [
+    "Corrente induzida aparece quando o fluxo magnético através da espira varia no tempo, como diz a lei de Faraday: $\\varepsilon = -\\dfrac{\\Delta \\Phi_B}{\\Delta t}$.",
+    "Na situação I, o fio é perpendicular ao plano da espira. O campo magnético ao redor do fio é tangencial, ou seja, fica deitado no plano da espira e não atravessa a sua área: o fluxo é nulo e continua nulo, mesmo com a corrente alternada.",
+    "Na situação II, o fio é paralelo a um lado da espira e está no plano dela. Aí o campo magnético atravessa perpendicularmente a área da espira e, como a corrente é alternada, esse campo varia com o tempo.",
+    "Fluxo variando significa força eletromotriz induzida e, com a espira fechada, corrente induzida — só na situação II.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFMG 2008
+  "800003609": [
+    "Repare na figura que N e P estão na mesma altura (a linha tracejada que os liga é horizontal). Logo, a energia potencial gravitacional do carrinho é a mesma nos dois pontos.",
+    "Entre N e P, porém, o carrinho percorre um trecho de trilho com atrito e perde energia mecânica. Como a potencial não mudou, quem diminuiu foi a cinética: $E_{cn} > E_{cp}$.",
+    "O mesmo raciocínio vale de P até Q: o atrito dissipa energia ao longo de todo o percurso, então a energia mecânica total diminui com o tempo: $E_{tp} > E_{tq}$. É justamente por isso que o carrinho, solto de M, só consegue subir até Q, bem abaixo de M.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 2008
+  "800003815": [
+    "A esfera isolante negativa, colocada entre R e S, repele os elétrons livres das duas esferas metálicas: em cada uma, os elétrons fogem para o lado mais distante da carga negativa. Isso é só separação de cargas — R e S continuam neutras no total.",
+    "Ao tocar o dedo na esfera S, ela é ligada à terra. Os elétrons excedentes, repelidos para o lado direito de S, escoam pelo dedo e vão embora.",
+    "Retirando o dedo antes de afastar a esfera negativa, S fica com falta de elétrons, ou seja, com carga positiva aprisionada nela.",
+    "A esfera R nunca foi tocada nem ligada a S; quando a esfera negativa é afastada, os elétrons de R apenas se redistribuem e ela volta a ficar neutra, sem carga líquida.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 2007
+  "800003818": [
+    "O desenho mental é o seguinte: se as duas esferas ficarem com cargas de mesmo sinal, elas se repelem e os fios se inclinam para fora; se só uma estiver carregada, não há repulsão e os fios ficam verticais.",
+    "Na montagem I, as esferas se afastam uma da outra, sinal de repulsão entre cargas de mesmo sinal: a carga transferida a uma delas se espalhou para a outra, logo o fio que as liga é condutor e ambas estão carregadas.",
+    "Na montagem II, os fios permanecem verticais, sem repulsão: a carga ficou só na esfera que a recebeu, porque o fio de ligação é isolante e não deixou a carga passar.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFMG 2007
+  "800004099": [
+    "Pela figura, o barco I sobe na vertical e o barco II vai para a esquerda na horizontal, ambos com velocidades de mesmo módulo $v$.",
+    "A velocidade de II medida por quem está em I é a velocidade relativa $\\vec{v}_{II/I} = \\vec{v}_{II} - \\vec{v}_{I}$: é como se, para o observador em I, o barco II tivesse a sua própria velocidade para a esquerda mais uma velocidade para baixo, que cancela a subida de I.",
+    "Somando um vetor para a esquerda com outro, de mesmo módulo, para baixo, o resultado aponta na diagonal para baixo e para a esquerda — exatamente o vetor R da figura.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFMG 2007
+  "800005740": [
+    "Um fio com corrente elétrica cria um campo magnético ao seu redor, e é esse campo que desvia a agulha da bússola: ao estabelecer a corrente, a agulha passa a apontar para outra direção.",
+    "Já a esfera carregada está parada, pendurada. A força magnética sobre uma carga é $F = |q|\\,v\\,B\\,\\sin\\theta$ e, com a esfera em repouso, $v = 0$: força magnética nula.",
+    "Além disso, o fio com corrente constante continua eletricamente neutro, sem criar campo elétrico que atraia ou repila a esfera. Portanto, ela permanece na mesma posição.",
+    "Conclusão: **alternativa A**",
+  ],
+  // UFMG 2007 · Q1
+  "800046299": [
+    "Para quem está parado no acostamento, a bola sai da mão do passageiro com duas componentes: a velocidade horizontal que a caminhonete tinha ao passar por P e a velocidade vertical do lançamento para cima.",
+    "Desprezando o ar, nenhuma força horizontal atua na bola depois do lançamento, então a componente horizontal da velocidade dela fica constante; já a vertical diminui na subida e aumenta na descida, por causa da gravidade. Isso desenha uma trajetória parabólica, como num lançamento oblíquo comum.",
+    "A caminhonete, ao contrário da bola, continua acelerando para a frente durante todo o voo. Por isso, quando a bola volta à altura da carroceria, o veículo já avançou mais do que ela: a bola cai atrás do ponto de onde foi lançada em relação à caminhonete.",
+    "A alternativa correta é a que mostra a parábola da bola com a caminhonete adiantada em relação a ela no segundo instante.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFMG 2005
+  "800015790": [
+    "Sem atrito, a energia potencial gravitacional de cada um vira energia cinética ao chegar ao solo. Chamando de $m$ a massa de André e de $h$ a altura dele, a energia cinética de André no solo é $E_{cA} = mgh$.",
+    "Daniel tem o dobro da massa, $2m$, mas está na metade da altura, $h/2$. A energia cinética dele no solo é $E_{cD} = (2m)g\\dfrac{h}{2} = mgh$: exatamente igual à de André.",
+    "A velocidade, porém, depende só da altura de queda: $v = \\sqrt{2gh}$. André cai de $h$ e chega com $v_A = \\sqrt{2gh}$; Daniel cai de $h/2$ e chega com $v_D = \\sqrt{gh}$, menor. A massa maior de Daniel compensa a velocidade menor na energia, mas não iguala as velocidades.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 2004
+  "800004505": [
+    "Sem atrito, a energia mecânica de Rita se conserva: quando a energia cinética aumenta, a potencial gravitacional diminui na mesma medida, e vice-versa.",
+    "No gráfico, Q é o ponto de menor energia cinética, logo de menor velocidade. Com pouca energia cinética, sobra o máximo para a potencial: Q é o ponto de altura máxima do trecho.",
+    "R é o ponto de maior energia cinética do gráfico, portanto é onde Rita atinge a velocidade máxima — e, pela conservação, a menor altura desse trecho.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFMG 2003
+  "800003608": [
+    "Ao soltar o sistema, o bloco K desliza na horizontal, sem mudar de altura, e o bloco L desce. Sem atrito, a energia potencial que L perde vira energia cinética do conjunto.",
+    "Imediatamente antes de L tocar o solo, ele desceu exatamente a altura inicial dele, $h$. A perda de energia potencial é $mgh$, e é esse o valor da energia cinética dos dois blocos somados: $E_c = mgh$.",
+    "A altura $H$ da mesa não entra na conta, porque L nunca esteve a $H$ do solo — ele já começa a $h$ do solo, pendurado abaixo do tampo.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFMG 2003
+  "800005543": [
+    "Use a regra da mão direita: polegar no sentido da corrente, dedos curvados no sentido do campo magnético ao redor do fio. O fio da esquerda tem corrente para cima e o da direita, para baixo.",
+    "No ponto L, entre os fios, o campo do fio da esquerda entra no papel (lado direito de uma corrente que sobe) e o campo do fio da direita também entra no papel (lado esquerdo de uma corrente que desce). Os dois se somam: em L, o campo entra no papel.",
+    "No ponto K, à esquerda dos dois fios, os campos têm sentidos opostos: o do fio da esquerda sai do papel e o do fio da direita entra. Como K está mais perto do fio da esquerda, o campo dele é mais intenso ($B = \\dfrac{\\mu_0 i}{2\\pi r}$ diminui com a distância) e vence: em K, o campo resultante sai do papel.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 2003
+  "800047212": [
+    "Subindo com velocidade constante e sem perdas por atrito, o trabalho de André é o trabalho contra a gravidade para elevar o próprio corpo até o segundo andar: $W = mgh$, onde $h$ é o desnível entre os andares.",
+    "O desnível é o mesmo pela escada ou pela rampa — a rampa é só um caminho mais longo e menos inclinado. Logo, $W_E = W_R$.",
+    "A potência média é $P = \\dfrac{W}{\\Delta t}$. O trabalho é igual, mas pela escada ele leva $10\\ \\text{s}$ e pela rampa, $15\\ \\text{s}$: fazendo o mesmo trabalho em menos tempo, a potência na escada é maior, $P_E > P_R$ (na razão $15/10 = 1{,}5$).",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 2001
+  "800004101": [
+    "As duas boias são arrastadas pela mesma correnteza, com a mesma velocidade. Para o menino, é como se a água estivesse parada e a outra boia também: a correnteza carrega os dois juntos e não muda a posição de um em relação ao outro.",
+    "Portanto, ele deve nadar em linha reta em direção à segunda boia, sem compensar correnteza nenhuma — compensar seria necessário se o alvo estivesse fixo na margem, o que não é o caso.",
+    "Na figura, a linha que aponta diretamente do menino para a outra boia, que está acima e à esquerda dele, é a linha K.",
+    "Conclusão: **alternativa A**",
+  ],
+  // UFMG 2001
+  "800004294": [
+    "Num diagrama pressão × volume, o trabalho realizado pelo gás é numericamente igual à área sob a curva do processo, entre o volume inicial e o final.",
+    "No processo I, o gás se expande mantendo a pressão alta do estado inicial: a área sob a curva é a maior das três, um retângulo alto. No processo III, ele primeiro perde pressão a volume constante e só depois se expande com a pressão baixa do estado final: a área sob a curva é a menor.",
+    "O processo II é a curva que liga diretamente i a f, com área intermediária entre os dois retângulos. Comparando as áreas: $W_I > W_{II} > W_{III}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 1998
+  "800045258": [
+    "Num gráfico velocidade × tempo, a distância percorrida é numericamente igual à área sob a curva entre os instantes considerados.",
+    "Nos primeiros $12\\ \\text{s}$, a velocidade cresce linearmente de $0$ até $24\\ \\text{m/s}$, formando um triângulo de base $12\\ \\text{s}$ e altura $24\\ \\text{m/s}$.",
+    "A área desse triângulo é $\\Delta s = \\dfrac{12 \\cdot 24}{2} = 144\\ \\text{m}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 1997
+  "800003842": [
+    "Ao aproximar o bastão positivo da esfera metálica, os elétrons livres do metal são atraídos para o lado próximo do bastão, deixando o lado oposto positivo — é a separação de cargas mostrada na figura.",
+    "Essa redistribuição continua até que o campo criado pelas cargas induzidas cancele, dentro do metal, o campo do bastão. Em equilíbrio eletrostático, não pode restar campo no interior de um condutor, senão os elétrons livres continuariam se movendo.",
+    "Portanto, o campo elétrico é nulo em todos os pontos do interior da esfera, e não apenas no centro.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 1997
+  "800004145": [
+    "Decomponha o movimento do barco em duas direções independentes: atravessando o rio (perpendicular às margens) e descendo com a correnteza (paralela às margens).",
+    "Quem faz o barco atravessar é só a componente perpendicular, de $3{,}0\\ \\text{km/h}$ em relação à água. Para vencer a largura de $1{,}0\\ \\text{km}$: $\\Delta t = \\dfrac{1{,}0}{3{,}0} = \\dfrac{1}{3}\\ \\text{h} = 20\\ \\text{min}$.",
+    "A correnteza de $4{,}0\\ \\text{km/h}$ só arrasta o barco rio abaixo durante a travessia, mudando o ponto de chegada na outra margem — ela não atrasa nem impede a travessia.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFMG 1994
+  "800004298": [
+    "Uma transformação adiabática é, por definição, aquela em que o sistema não troca calor com o meio externo: ele está termicamente isolado ou a transformação é rápida demais para haver troca apreciável.",
+    "Logo, o calor recebido pelo gás é nulo: $\\Delta Q = 0$. Pela Primeira Lei, $\\Delta U = \\Delta Q - \\Delta W = -\\Delta W$; como na compressão o trabalho realizado pelo gás é negativo ($\\Delta W < 0$), a energia interna aumenta e o gás esquenta.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFMG 1994
+  "800004299": [
+    "Pelo gráfico, o ciclo é: de 1 para 2, compressão isobárica; de 2 para 3, aquecimento isovolumétrico; de 3 para 1, expansão isotérmica, voltando ao estado inicial.",
+    "Numa transformação isotérmica de um gás ideal, a temperatura não muda e, com ela, a energia interna também não: $\\Delta U = 0$.",
+    "Pela Primeira Lei da Termodinâmica, $\\Delta U = \\Delta Q - \\Delta W = 0$, ou seja, $\\Delta Q = \\Delta W$: todo o calor absorvido pelo gás na expansão isotérmica se converte em trabalho realizado por ele.",
+    "Conclusão: **alternativa C**",
+  ],
+  // FGV 2020 · 800054534
+  "800054534": [
+    "Desenhe o triângulo retângulo: A e B estão na margem, C é o barco, com $AB=30\\ \\text{m}$, $BC=40\\ \\text{m}$ e a hipotenusa $AC=50\\ \\text{m}$. Tempo é distância dividida pela velocidade em cada trecho.",
+    "Marcos nada direto: $t_M=\\dfrac{50\\ \\text{m}}{1{,}0\\ \\text{m/s}}=50\\ \\text{s}$.",
+    "Pedro corre até B e depois nada: $t_P=\\dfrac{30\\ \\text{m}}{3{,}0\\ \\text{m/s}}+\\dfrac{40\\ \\text{m}}{1{,}0\\ \\text{m/s}}=10\\ \\text{s}+40\\ \\text{s}=50\\ \\text{s}$.",
+    "Os tempos são iguais: ninguém ganha, apesar de Pedro correr parte do caminho, porque o trecho nadado dele continua longo.",
+    "Conclusão: **alternativa E**",
+  ],
+  // FGV 2020 · 800054600
+  "800054600": [
+    "Leia o gráfico na altitude de $3500\\ \\text{m}$: a pressão atmosférica vale aproximadamente $0{,}65\\ \\text{atm}$, contra $1{,}0\\ \\text{atm}$ ao nível do mar.",
+    "Para um gás ideal a temperatura constante, a densidade é proporcional à pressão: comprimindo menos, o ar fica proporcionalmente mais rarefeito, ou seja, $\\dfrac{d}{d_0}=\\dfrac{p}{p_0}$.",
+    "Substituindo: $d=1{,}30\\ \\text{kg/m}^3\\cdot\\dfrac{0{,}65}{1{,}0}\\approx0{,}85\\ \\text{kg/m}^3$.",
+    "Conclusão: **alternativa C**",
+  ],
+  // FGV 2020 · Q5
+  "800054506": [
+    "A tabela dá a equivalência no pneu dianteiro: $2{,}0\\ \\text{kgf/cm}^2$ correspondem a $29\\ \\text{lbf/pol}^2$. É uma regra de três direta entre as duas unidades.",
+    "Para o traseiro: $x=1{,}8\\cdot\\dfrac{29}{2{,}0}=26{,}1\\approx26\\ \\text{lbf/pol}^2$.",
+    "No Sistema Internacional, pressão é força por área, $p=\\dfrac{F}{A}$, cuja unidade é o pascal ($\\text{Pa}=\\text{N/m}^2$).",
+    "Conclusão: **alternativa A**",
+  ],
+  // FGV 2018 · 800035683
+  "800035683": [
+    "Um líquido ferve quando sua pressão de vapor iguala a pressão externa sobre ele. É por isso que, ao nível do mar, a água ferve a $100\\ ^\\circ\\text{C}$.",
+    "A bomba de vácuo retira o ar da campânula e a pressão sobre a água diminui continuamente, sem aquecer nada.",
+    "Com a pressão externa cada vez menor, chega o instante em que a pressão de vapor da água à temperatura ambiente já basta para formar bolhas em todo o líquido: ela entra em ebulição a frio.",
+    "Conclusão: **alternativa A**",
+  ],
+  // FGV 2018 · 800037337
+  "800037337": [
+    "A água morna do Caribe é menos densa que a água gelada argentina: ao aquecer, a água se dilata e a mesma massa ocupa volume maior.",
+    "O empuxo é o peso da água deslocada, $E=d_{\\text{água}}\\,V_{\\text{sub}}\\,g$. Na mesma profundidade e com o mesmo volume submerso, densidade menor significa empuxo menor no Caribe.",
+    "A pressão hidrostática também depende da densidade: $p=p_{\\text{atm}}+d_{\\text{água}}\\,g\\,h$. Com $d$ menor e o mesmo $h$, a pressão sobre a pessoa também é menor no Caribe.",
+    "Conclusão: **alternativa D**",
+  ],
+  // FGV 2018 · 800037354
+  "800037354": [
+    "Num condutor em equilíbrio eletrostático, as cargas se distribuem pela superfície externa de modo a anular o campo no interior do material e da cavidade.",
+    "É a blindagem eletrostática: as cargas induzidas na gaiola criam um campo que cancela exatamente o campo externo dentro dela, em todos os pontos, não só no centro.",
+    "Por isso a pessoa dentro da gaiola não sofre descarga: o campo elétrico interior é inteiramente nulo.",
+    "Conclusão: **alternativa E**",
+  ],
+  // FGV 2017 · 800005645
+  "800005645": [
+    "Na relatividade, o relógio em movimento anda mais devagar: o tempo medido a bordo é o tempo da Terra multiplicado pelo fator $\\sqrt{1-\\dfrac{v^2}{c^2}}$.",
+    "Com $v=0{,}80\\,c$: $\\sqrt{1-0{,}80^2}=\\sqrt{1-0{,}64}=\\sqrt{0{,}36}=0{,}60$.",
+    "Logo, $\\Delta t_{\\text{nave}}=9\\ \\text{anos}\\cdot0{,}60=5{,}4\\ \\text{anos}$ para o astronauta.",
+    "Conclusão: **alternativa B**",
+  ],
+  // FGV 2015 · 800003812
+  "800003812": [
+    "Carga negativa em excesso significa elétrons a mais: cada elétron acrescentado contribui com $-e$ para a carga do objeto.",
+    "O número de elétrons é $n=\\dfrac{|Q|}{e}=\\dfrac{3{,}2\\cdot10^{-6}\\ \\text{C}}{1{,}6\\cdot10^{-19}\\ \\text{C}}=2{,}0\\cdot10^{13}$.",
+    "$2{,}0\\cdot10^{13}$ é o mesmo que $20\\cdot10^{12}$, ou seja, 20 trilhões de elétrons acrescentados ao objeto.",
+    "Conclusão: **alternativa C**",
+  ],
+  // FGV 2015 · 800005384
+  "800005384": [
+    "Perto da superfície, a energia potencial é $E_p=m\\,g_{\\text{planeta}}\\,h$; o que muda em relação à Terra é só a gravidade superficial do planeta. A distância ao Sol não entra nessa conta.",
+    "A gravidade superficial é $g=\\dfrac{GM}{R^2}$: massa $4$ vezes maior multiplica $g$ por $4$, e raio metade multiplica $g$ por $\\dfrac{1}{(1/2)^2}=4$.",
+    "Juntando os dois efeitos: $g_{\\text{planeta}}=4\\cdot4\\,g=16\\,g$, e portanto $E_p=16\\,m\\,g\\,h$.",
+    "Conclusão: **alternativa B**",
+  ],
+  // FGV 2015 · 800032717
+  "800032717": [
+    "A velocidade média é $v=\\dfrac{\\Delta s}{\\Delta t}=\\dfrac{1030{,}0\\ \\text{m}}{25{,}0\\ \\text{s}}=41{,}2\\ \\text{m/s}$ na conta crua.",
+    "Mas o resultado não pode ser mais preciso que a medida menos precisa: $25{,}0\\ \\text{s}$ tem três algarismos significativos, enquanto $1030{,}0\\ \\text{m}$ tem cinco.",
+    "Então a velocidade deve ser expressa com três algarismos significativos: $41{,}2\\ \\text{m/s}$, sem zeros extras inventando precisão.",
+    "Conclusão: **alternativa C**",
+  ],
+  // FGV 2010 · 800005341
+  "800005341": [
+    "Numa órbita circular, a gravidade faz o papel de força centrípeta; disso sai a terceira lei de Kepler na forma $r^3=\\dfrac{GM}{4\\pi^2}\\,T^2$, com $r$ medido do centro da Terra e $T=24\\ \\text{h}$ para o satélite geoestacionário.",
+    "Isolando $r$ e usando os dados: $r=\\left(\\dfrac{GM}{4\\pi^2}\\right)^{1/3}T^{2/3}=(2{,}2\\cdot10^4)\\cdot(2{,}0\\cdot10^3)=4{,}4\\cdot10^7\\ \\text{m}=44000\\ \\text{km}$ do centro da Terra.",
+    "A altura sobre a superfície desconta o raio terrestre: $h=r-R=44000\\ \\text{km}-6400\\ \\text{km}=37600\\ \\text{km}$.",
+    "Conclusão: **alternativa A**",
+  ],
+  // FGV 2010 · 800005836
+  "800005836": [
+    "Sem molas, o elemento X precisa ser atraído para armar a plaqueta e repelido para desarmá-la, só invertendo o sentido da corrente no eletroímã. Pela figura, corrente de A para B deixa o polo norte do eletroímã voltado para a plaqueta; de B para A, fica o polo sul.",
+    "Em I, um material ferromagnético é sempre atraído pelo eletroímã, qualquer que seja o sentido da corrente: arma, mas nunca é repelido para desarmar. Falsa.",
+    "Em II e III, X é um ímã permanente com o norte voltado para o eletroímã. Ele é atraído quando a face do eletroímã é sul (corrente de B para A, armando) e repelido quando é norte (corrente de A para B, desarmando): é o descrito em III, não em II.",
+    "Em IV, a segunda bobina está ligada terminal a terminal com a primeira, então inverte a polaridade junto com ela: as faces voltadas uma para a outra são sempre polos opostos e a atração nunca vira repulsão. Falsa.",
+    "Só a suposição III funciona. Conclusão: **alternativa B**",
+  ],
+  // FGV 2009 · 800005479
+  "800005479": [
+    "Para acelerar os prótons ao longo do eixo $y$ positivo, a força sobre eles deve apontar para $+y$. Como o próton tem carga positiva e $\\vec{F}=q\\vec{E}$, o campo elétrico aponta para o positivo de $y$.",
+    "Além de acelerar, o feixe precisa curvar para acompanhar o anel: pela figura, o centro da curva fica do lado negativo de $x$, logo a força magnética centrípeta aponta para $-x$.",
+    "Com velocidade em $+y$, a força magnética $\\vec{F}=q\\,\\vec{v}\\times\\vec{B}$ só aponta para $-x$ se $\\vec{B}$ apontar para $-z$, pois $\\hat{y}\\times(-\\hat{z})=-\\hat{x}$.",
+    "Portanto, campo elétrico para o positivo de $y$ e campo magnético para o negativo de $z$. Conclusão: **alternativa A**",
+  ],
+  // FGV 2007 · 800003816
+  "800003816": [
+    "Um pêndulo eletrostático neutro, ao ser aproximado de um corpo carregado, sofre indução: as cargas nele se separam e a face voltada para o corpo fica com sinal oposto ao dele.",
+    "Como a face de sinal oposto está mais perto, a atração vence a repulsão da face afastada — e isso vale tanto para corpo positivo quanto negativo. A primeira afirmação é a correta.",
+    "As demais tropeçam em pontos básicos: fio terra entre os corpos descarregaria o atrito; corpo positivo tem falta, não excesso, de elétrons; potencial é escalar, sem direção; e no contato as cargas se repartem conforme a capacitância de cada corpo, não necessariamente em partes iguais.",
+    "Conclusão: **alternativa A**",
+  ],
+  // FGV 2005 · 800004335
+  "800004335": [
+    "Em I: o campo de uma carga pontual cai com $E=\\dfrac{k|Q|}{r^2}$, enquanto o potencial cai com $V=\\dfrac{kQ}{r}$. Dobrar a distância divide o campo por quatro e o potencial só por dois: o campo diminui mais rápido. Verdadeira.",
+    "Em II: força elétrica $F=\\dfrac{kQq}{r^2}$ e força gravitacional $F=\\dfrac{GMm}{r^2}$ têm a mesma estrutura matemática, e campo elétrico $\\vec{E}=\\dfrac{\\vec{F}}{q}$ faz o papel da aceleração da gravidade $\\vec{g}=\\dfrac{\\vec{F}}{m}$. Verdadeira.",
+    "Em III: campo resultante é soma vetorial dos campos, com direção e sentido; potencial resultante é soma algébrica de escalares, com sinal. Verdadeira.",
+    "As três afirmações estão corretas. Conclusão: **alternativa E**",
+  ],
+  // FGV 2001 · 800003779
+  "800003779": [
+    "O posto comprou $4000$ litros de gasolina a $35\\ ^\\circ\\text{C}$ e vendeu tudo a $15\\ ^\\circ\\text{C}$: o combustível contraiu com a queda de $\\Delta\\theta=20\\ ^\\circ\\text{C}$, e é essa contração o prejuízo.",
+    "A variação de volume é $\\Delta V=V_0\\,\\gamma\\,\\Delta\\theta=4000\\ \\text{L}\\cdot1{,}0\\cdot10^{-3}\\ ^\\circ\\text{C}^{-1}\\cdot20\\ ^\\circ\\text{C}$.",
+    "Fazendo a conta: $\\Delta V=4000\\cdot0{,}020=80\\ \\text{L}$ a menos para vender.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFPE 2010 · 800005256
+  "800005256": [
+    "Imagine o jato saindo pelo orifício: quanto maior a altura da coluna de água acima dele, maior a velocidade de saída. Como o recipiente é cilíndrico, o volume é proporcional à altura; passar de $40\\ \\text{litros}$ para $10\\ \\text{litros}$ significa reduzir a altura a um quarto.",
+    "Pela relação de Torricelli, a velocidade de escoamento é $v=\\sqrt{2gh}$. Se $h$ cai para $h/4$, a velocidade cai para $v/2$, pois $\\sqrt{1/4}=1/2$.",
+    "O copo tem o mesmo volume e a vazão fica metade; logo, o tempo dobra: $\\Delta t=2\\cdot 12\\ \\text{s}=24\\ \\text{s}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFPE 2008 · 800005812
+  "800005812": [
+    "Pela lei de Faraday, o módulo da força eletromotriz induzida é proporcional à rapidez com que o fluxo magnético muda. Como a área da espira é fixa e o campo é perpendicular a ela, basta olhar a inclinação do gráfico $B(t)$: $\\left|\\mathcal{E}\\right|\\propto\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$.",
+    "No intervalo I o campo é nulo e em III é constante, de modo que não há indução. Nos intervalos IV e V o campo varia, mas com inclinações suaves.",
+    "No intervalo II a reta sobe de forma bem mais inclinada que nos demais trechos de variação, ou seja, é ali que $\\left|\\Delta B/\\Delta t\\right|$ — e portanto a fem induzida — é maior.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFPE 2008 · 800015871
+  "800015871": [
+    "Desenhe as duas torres: à esquerda há 3 cubos (C embaixo, B no meio, A em cima) e à direita há 5 cubos (F embaixo, E no terceiro nível e D no topo). Como os cubos são idênticos, o centro de massa horizontal fica mais perto da torre mais pesada: a $5/8$ do caminho da torre esquerda para a direita.",
+    "Na vertical, medindo as alturas dos centros em lados de cubo, a torre esquerda contribui com $0{,}5+1{,}5+2{,}5=4{,}5$ e a direita com $0{,}5+1{,}5+2{,}5+3{,}5+4{,}5=12{,}5$. A altura do centro de massa é $y_{CM}=\\dfrac{4{,}5+12{,}5}{8}=\\dfrac{17}{8}=2{,}125$ lados de cubo.",
+    "Confira o segmento BE: B está a $1{,}5$ e E a $2{,}5$ lados de altura. A $5/8$ do caminho de B para E, a altura é $1{,}5+\\dfrac{5}{8}\\cdot 1=2{,}125$, exatamente a altura do centro de massa, e a posição horizontal também coincide. Logo, o centro de massa está sobre BE.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFPE 2006 · 800015600
+  "800015600": [
+    "O calor atravessa a parede por condução; quanto mais espessa a camada de lã, menor o fluxo. A taxa de calor por unidade de área é $\\dfrac{1}{A}\\dfrac{\\Delta Q}{\\Delta t}=k\\dfrac{\\Delta T}{L}$.",
+    "A diferença de temperatura entre fora e dentro é $\\Delta T=35-20=15\\ \\text{K}$ e o fluxo máximo permitido é $10\\ \\text{W/m}^2$. Isolando a espessura: $L=k\\dfrac{\\Delta T}{\\text{fluxo}}=0{,}04\\cdot\\dfrac{15}{10}=0{,}06\\ \\text{m}$.",
+    "Convertendo, $0{,}06\\ \\text{m}=6\\ \\text{cm}$; essa é a espessura mínima, pois uma camada mais fina deixaria passar mais calor que o permitido.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFPE 2005 · 800004353
+  "800004353": [
+    "Desenhe as duas cargas, $+q$ de um lado e $-q$ do outro, e marque o ponto médio: ele está à mesma distância $d/2$ de cada carga.",
+    "Os campos elétricos das duas cargas no ponto médio têm o mesmo módulo e apontam no mesmo sentido — para longe da carga positiva e em direção à negativa. Eles se somam, logo $E\\ne 0$.",
+    "Já o potencial é escalar: $V=\\dfrac{kq}{d/2}+\\dfrac{k(-q)}{d/2}=0$, pois as contribuições se cancelam. Portanto, $E\\ne 0$ e $V=0$.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFPE 2003 · 800003666
+  "800003666": [
+    "Durante os $4{,}0\\ \\text{s}$ de distração, o carro segue se movendo praticamente com velocidade constante; a distância percorrida é $\\Delta x=v\\,\\Delta t$.",
+    "Converta a velocidade: $72\\ \\text{km/h}=\\dfrac{72}{3{,}6}=20\\ \\text{m/s}$.",
+    "Então $\\Delta x=20\\cdot 4{,}0=80\\ \\text{m}$ — quase um quarteirão percorrido sem atenção ao trânsito.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFPE 2003 · 800003846
+  "800003846": [
+    "Leia um ponto bem marcado do gráfico: quando a distância entre as esferas é $r=2{,}0\\ \\text{m}$, a força vale $F=40\\ \\mu\\text{N}=40\\times 10^{-6}\\ \\text{N}$ (confere com outro ponto: $r=4{,}0\\ \\text{m}$ e $F=10\\ \\mu\\text{N}$, um quarto da força ao dobrar a distância).",
+    "Pela lei de Coulomb, com cargas iguais a $q$ e usando $k_0=9\\times 10^{9}\\ \\text{N}\\cdot\\text{m}^2/\\text{C}^2$, temos $F=k_0\\dfrac{q^2}{r^2}$, ou seja, $q=\\sqrt{\\dfrac{F r^2}{k_0}}$.",
+    "Substituindo: $q=\\sqrt{\\dfrac{40\\times 10^{-6}\\cdot (2{,}0)^2}{9\\times 10^{9}}}=\\sqrt{1{,}78\\times 10^{-14}}\\approx 1{,}3\\times 10^{-7}\\ \\text{C}=0{,}13\\ \\mu\\text{C}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFPE 2003 · 800004048
+  "800004048": [
+    "Faça a conta do que o gelo 'pede' de calor: derreter $36\\ \\text{g}$ de gelo consome $36\\cdot 80=2880\\ \\text{cal}$ e aquecer essa água de $0\\ ^\\circ\\text{C}$ até os $20\\ ^\\circ\\text{C}$ finais consome $36\\cdot 1{,}0\\cdot 20=720\\ \\text{cal}$. Total: $2880+720=3600\\ \\text{cal}$.",
+    "Quem fornece esse calor é o conjunto jarra + água inicial, cuja capacidade térmica total é $60+300\\cdot 1{,}0=360\\ \\text{cal}/^\\circ\\text{C}$.",
+    "A queda de temperatura desse conjunto é $\\Delta T=\\dfrac{3600\\ \\text{cal}}{360\\ \\text{cal}/^\\circ\\text{C}}=10\\ ^\\circ\\text{C}$ (a água partiu de $30\\ ^\\circ\\text{C}$ e chegou a $20\\ ^\\circ\\text{C}$).",
+    "Conclusão: **alternativa A**",
+  ],
+  // UFPE 2003 · 800015496
+  "800015496": [
+    "Um ano-luz é a distância que a luz percorre em um ano. Um ano tem cerca de $3{,}2\\times 10^{7}\\ \\text{s}$, logo $1\\ \\text{ano-luz}\\approx 3{,}0\\times 10^{5}\\ \\text{km/s}\\cdot 3{,}2\\times 10^{7}\\ \\text{s}\\approx 9{,}5\\times 10^{12}\\ \\text{km}$.",
+    "Para $293$ anos-luz: $293\\cdot 9{,}5\\times 10^{12}\\approx 2{,}8\\times 10^{15}\\ \\text{km}$.",
+    "A ordem de grandeza é a potência de dez mais próxima; como $2{,}8<\\sqrt{10}\\approx 3{,}2$, arredonda-se para $10^{15}\\ \\text{km}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFPE 2000 · 800015854
+  "800015854": [
+    "A mola empurra os dois blocos com forças de mesmo módulo (ação e reação) e sentidos opostos — por isso as acelerações têm sinais contrários. Sem atrito, essa é a única força horizontal sobre cada bloco.",
+    "Igualando os módulos, $M\\,a_M=M_x\\,|a_x|$, isto é, $1{,}0\\cdot 2{,}0=M_x\\cdot 1{,}0$.",
+    "Logo $M_x=2{,}0\\ \\text{kg}$: o bloco desconhecido é duas vezes mais pesado, e por isso acelera com metade da aceleração.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFPE 1996 · 800003667
+  "800003667": [
+    "No gráfico distância × tempo, cada reta é uma onda se afastando do epicentro com velocidade constante; a reta mais inclinada é a onda mais rápida.",
+    "Trace a horizontal em $x=1500\\ \\text{km}$: ela cruza a reta rápida em $t=3\\ \\text{min}$ e a reta lenta em $t=5\\ \\text{min}$.",
+    "A diferença de chegada é $5-3=2\\ \\text{min}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFPE 1996 · 800005252
+  "800005252": [
+    "O líquido é incompressível e a vazão se conserva: tudo que entra pelo tubo único sai repartido pelos quatro tubos idênticos. Admitindo a mesma velocidade de escoamento na entrada e nas saídas, a área da seção de entrada deve igualar a soma das áreas das quatro saídas.",
+    "A área de um tubo de diâmetro $D$ é $\\pi D^2/4$. Então $\\dfrac{\\pi\\cdot 8^2}{4}=4\\cdot\\dfrac{\\pi d^2}{4}$, ou seja, $64=4d^2$.",
+    "Daí $d^2=16$ e $d=4\\ \\text{cm}$ para cada tubo de saída.",
+    "Conclusão: **alternativa D**",
+  ],
+  // UFPE 1996 · 800015847
+  "800015847": [
+    "Na explosão, as forças são internas, então a quantidade de movimento total se conserva. Como o corpo estava em repouso, a quantidade de movimento final também é zero: os dois pedaços saem em sentidos opostos.",
+    "O pedaço maior tem massa $\\dfrac{3}{4}M$ e velocidade $V$ para a direita; o menor tem massa $M-\\dfrac{3}{4}M=\\dfrac{1}{4}M$. Escrevendo a conservação: $0=\\dfrac{3}{4}M\\,V+\\dfrac{1}{4}M\\,v$.",
+    "Isolando, $v=-3V$: o sinal negativo indica sentido contrário ao do pedaço maior, ou seja, velocidade $3V$ para a esquerda — o pedaço leve sai três vezes mais rápido para compensar a massa três vezes menor.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFPE 1995 · 800004254
+  "800004254": [
+    "Leia o diagrama: o gás parte de $(P_1,V_1)$, é comprimido a pressão constante até $(P_1,V_2)$, com $V_2<V_1$, e depois a pressão sobe a volume constante até $(P_2,V_2)$.",
+    "No trecho isobárico a força sobre o pistão, $F=P_1A$, é constante; no trecho isocórico não há deslocamento do pistão, logo não há trabalho, e o aumento de pressão a volume constante eleva a temperatura e a energia interna. Essas afirmações estão corretas.",
+    "O trabalho total é só o do trecho isobárico, $W=P_1(V_2-V_1)$, que é negativo (compressão) — e não $P_2V_2-P_1V_1$. É essa a afirmação errada.",
+    "Conclusão: **alternativa C**",
+  ],
+  // UFPE 1995 · 800004255
+  "800004255": [
+    "Para o balão decolar, o empuxo do ar deslocado precisa ao menos equilibrar o peso do gás interno mais o peso da lona. O empuxo cresce com o volume ($\\propto R^3$) e o peso da lona com a área ($\\propto R^2$); por isso existe um raio mínimo.",
+    "No limite, $(\\rho_{ar}-\\rho_{gás})\\cdot\\dfrac{4}{3}\\pi R^3=0{,}9\\cdot 4\\pi R^2$, onde o lado esquerdo já desconta o peso do gás do empuxo e o direito é a massa da lona (o fator $g$ cancela dos dois lados).",
+    "Com $\\rho_{ar}-\\rho_{gás}=1-0{,}1=0{,}9\\ \\text{kg/m}^3$, simplificando: $0{,}9\\cdot\\dfrac{4}{3}\\pi R^3=0{,}9\\cdot 4\\pi R^2$, donde $\\dfrac{R}{3}=1$ e $R=3\\ \\text{m}$.",
+    "Conclusão: **alternativa B**",
+  ],
+  // FAMEMA 2021 · 800067716
+  "800067716": [
+    "Desenhe as duas cargas e repare só na distância: ela cai de $1{,}2\\times10^{-2}\\,\\text{m}$ para $0{,}4\\times10^{-2}\\,\\text{m}$, ou seja, fica $3$ vezes menor.",
+    "Na lei de Coulomb a força é inversamente proporcional ao quadrado da distância, $F=\\dfrac{k|Qq|}{d^{2}}$; distância $3$ vezes menor significa força $3^{2}=9$ vezes maior.",
+    "Refazendo a conta, $F'=9\\cdot20\\,\\text{N}=180\\,\\text{N}$, ainda repulsiva, pois as cargas não mudaram.",
+    "Conclusão: **alternativa C**",
+  ],
+  // FAMEMA 2019 · 800054264
+  "800054264": [
+    "Separe a viagem em três tempos: ida, corte da folha e volta. A distância é $8\\,\\text{m}=800\\,\\text{cm}$ em cada trecho.",
+    "Na ida, a $8\\,\\text{cm/s}$, o tempo é $t=\\dfrac{800}{8}=100\\,\\text{s}$; cortando a folha, são mais $40\\,\\text{s}$.",
+    "Na volta, a $4\\,\\text{cm/s}$ (metade da velocidade, o dobro do tempo), $t=\\dfrac{800}{4}=200\\,\\text{s}$.",
+    "Somando tudo, $100+40+200=340\\,\\text{s}$.",
+    "Conclusão: **alternativa A**",
+  ],
+  // FAMEMA 2018 · 800062057
+  "800062057": [
+    "Pela figura, o raio da órbita não é só $d$: é a distância do centro da Terra ao satélite, $R+d$.",
+    "Em uma volta completa o satélite percorre o comprimento da circunferência, $2\\pi(R+d)$, no período $T=24\\,\\text{h}$.",
+    "Logo, $v=\\dfrac{2\\pi(R+d)}{T}$; adotando $\\pi=3$, $v=\\dfrac{2\\cdot3(R+d)}{24}=\\dfrac{R+d}{4}$, com $R$ e $d$ em quilômetros e $v$ em km/h.",
+    "Conclusão: **alternativa B**",
+  ],
+  // FAMEMA 2017 · 800004628
+  "800004628": [
+    "Pela figura, o ponto objeto $O$ é virtual, atrás do espelho, a $40\\,\\text{cm}$ do vértice; na convenção de Gauss, $p=-40\\,\\text{cm}$. A imagem $I$ forma-se na frente do espelho, a $p'=f/4$.",
+    "Escreva a equação de Gauss como no quadro: $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}=-\\dfrac{1}{40}+\\dfrac{4}{f}$.",
+    "Passando os termos com $f$ para um lado, $\\dfrac{1}{f}-\\dfrac{4}{f}=-\\dfrac{1}{40}$, isto é, $\\dfrac{3}{f}=\\dfrac{1}{40}$.",
+    "Portanto, $f=3\\cdot40=120\\,\\text{cm}$.",
+    "Conclusão: **alternativa C**",
+  ],
+  // FAMEMA 2017 · 800028004
+  "800028004": [
+    "A espira é a mesma nas duas figuras, só girada: os lados medem $25\\,\\text{cm}$ e $10\\,\\text{cm}$. Na figura 1 o lado de baixo, imerso no campo, mede $10\\,\\text{cm}$; na figura 2, mede $25\\,\\text{cm}$.",
+    "Nos trechos verticais imersos as forças magnéticas são horizontais, iguais e opostas, e se cancelam; o lado de cima está fora do campo. Sobra só a força vertical sobre o lado de baixo, $F_{\\text{mag}}=BiL$.",
+    "Como a massa é desprezível, a força aplicada equilibra a magnética: $F=BiL$. Com $B$ e $i$ iguais, $F$ é proporcional a $L$.",
+    "Assim, $\\dfrac{F_{2}}{F_{1}}=\\dfrac{25}{10}=2{,}5$ e $F_{2}=2{,}5\\cdot10\\,\\text{N}=25\\,\\text{N}$.",
+    "Conclusão: **alternativa E**",
+  ],
+  // FAMERP 2020 · 800054476
+  "800054476": [
+    "Pense no balanço: o calor que a água perde esfriando de $80\\,^{\\circ}\\text{C}$ para $70\\,^{\\circ}\\text{C}$ é o mesmo que o alumínio ganha subindo de $20\\,^{\\circ}\\text{C}$ para $70\\,^{\\circ}\\text{C}$.",
+    "O alumínio ganha $Q=mc\\Delta T=0{,}420\\cdot9{,}0\\times10^{2}\\cdot50=18\\,900\\,\\text{J}$.",
+    "A água perde $Q=m_{\\text{água}}\\cdot4{,}2\\times10^{3}\\cdot10=42\\,000\\,m_{\\text{água}}$ (com a massa em kg). Igualando, $m_{\\text{água}}=\\dfrac{18\\,900}{42\\,000}=0{,}45\\,\\text{kg}$.",
+    "Ou seja, foram colocados $450\\,\\text{g}$ de água.",
+    "Conclusão: **alternativa B**",
+  ],
+  // FAMERP 2019 · 800061656
+  "800061656": [
+    "Cada trecho de $400\\,\\text{m}$ pode crescer, no máximo, os $12\\,\\text{cm}=0{,}12\\,\\text{m}$ da junta antes de encostar no trecho vizinho.",
+    "Pela dilatação linear, $\\Delta L=\\alpha L\\Delta T$, ou seja, $0{,}12=1{,}2\\times10^{-5}\\cdot400\\cdot\\Delta T$.",
+    "Isolando, $\\Delta T=\\dfrac{0{,}12}{4{,}8\\times10^{-3}}=25\\,^{\\circ}\\text{C}$ de aquecimento permitido.",
+    "Partindo de $25\\,^{\\circ}\\text{C}$, a temperatura máxima é $25+25=50\\,^{\\circ}\\text{C}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // FAMERP 2018 · 800036833
+  "800036833": [
+    "Desenhe o bloco no plano inclinado: a componente do peso ao longo da carroceria, $P\\sin\\theta$, tenta fazê-lo descer; o atrito estático máximo, $\\mu_{e}N$, segura.",
+    "Na iminência de deslizar, $P\\sin\\theta=\\mu_{e}N$ e, como $N=P\\cos\\theta$, o peso cancela: $\\mu_{e}=\\dfrac{\\sin\\theta}{\\cos\\theta}$.",
+    "Substituindo os valores dados, $\\mu_{e}=\\dfrac{0{,}60}{0{,}80}=0{,}75$ (o peso de $5\\,000\\,\\text{N}$ é só distração).",
+    "Conclusão: **alternativa E**",
+  ],
+  // FAMERP 2018 · 800037093
+  "800037093": [
+    "Pela figura, o objeto está a $p=20\\,\\text{cm}$ do espelho e a imagem nítida forma-se na parede, que está $40\\,\\text{cm}$ além do objeto: logo, $p'=20+40=60\\,\\text{cm}$ do espelho.",
+    "Aplique a equação de Gauss: $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}=\\dfrac{1}{20}+\\dfrac{1}{60}$.",
+    "Somando as frações, $\\dfrac{1}{f}=\\dfrac{3+1}{60}=\\dfrac{4}{60}$, portanto $f=15\\,\\text{cm}$.",
+    "Conclusão: **alternativa A**",
+  ],
+  // FAMERP 2018 · 800037352
+  "800037352": [
+    "O elétron acelera de $X$ para $Y$, então a força elétrica sobre ele aponta de $X$ para $Y$.",
+    "Mas o elétron tem carga negativa, e a força sobre uma carga negativa é oposta ao campo: $\\vec{F}=q\\vec{E}$ com $q<0$. Logo, o campo aponta de $Y$ para $X$.",
+    "Como a aceleração é constante, a força é constante e, portanto, a intensidade do campo também é constante (é o campo uniforme entre placas paralelas da figura).",
+    "Conclusão: **alternativa C**",
+  ],
+  // INSPER 2019 · 800054657
+  "800054657": [
+    "Primeiro a velocidade do carro: $v=\\dfrac{7{,}2\\,\\text{km}}{12\\,\\text{min}}=\\dfrac{7\\,200\\,\\text{m}}{720\\,\\text{s}}=10\\,\\text{m/s}$.",
+    "Sem derrapar, cada volta da roda avança um comprimento de circunferência, $\\pi D$; a frequência é $f=\\dfrac{v}{\\pi D}$, com $\\pi=3$.",
+    "Roda dianteira ($D=0{,}60\\,\\text{m}$): $f=\\dfrac{10}{3\\cdot0{,}60}=\\dfrac{10}{1{,}8}\\approx5{,}6\\,\\text{Hz}$.",
+    "Rodas traseiras ($D=0{,}80\\,\\text{m}$): $f=\\dfrac{10}{3\\cdot0{,}80}=\\dfrac{10}{2{,}4}\\approx4{,}2\\,\\text{Hz}$ — roda maior gira mais devagar.",
+    "Conclusão: **alternativa C**",
+  ],
+  // INSPER 2019 · Q1 (800046296)
+  "800046296": [
+    "Desenhe o trajeto no tabuleiro: para leste são $2{,}0+1{,}0=3{,}0\\,\\text{km}$ e para o norte, $3{,}0+3{,}0=6{,}0\\,\\text{km}$; o deslocamento é a hipotenusa desse triângulo.",
+    "O módulo do deslocamento é $|\\Delta\\vec{r}|=\\sqrt{3{,}0^{2}+6{,}0^{2}}=\\sqrt{45}\\approx6{,}7\\,\\text{km}$, enquanto o caminho percorrido soma $2+3+1+3=9{,}0\\,\\text{km}$.",
+    "Como o tempo é o mesmo nas duas velocidades médias, a razão entre elas é a razão entre deslocamento e caminho: $\\dfrac{6{,}7}{9{,}0}\\approx0{,}74$, ou seja, cerca de $74\\%$.",
+    "Conclusão: **alternativa B**",
+  ],
+  // INSPER 2019 · Q1 (800054528)
+  "800054528": [
+    "Ao romper o cabo, elevador, pessoa e livro entram todos em queda livre, com a mesma aceleração $g$ para baixo (sem atrito com o ar).",
+    "Solto da mão, o livro continua caindo com aceleração $g$, exatamente como o piso do elevador; não há aceleração de um em relação ao outro.",
+    "Para um observador inercial, o livro cai em queda livre junto com o elevador, mantendo a distância ao piso, sem atingi-lo enquanto o elevador não tocar o chão.",
+    "Conclusão: **alternativa C**",
+  ],
+  // INSPER 2018 · 800062058
+  "800062058": [
+    "O diâmetro que importa é o da roda completa, aro mais pneu: em F, $13+7=20$ polegadas; em R, $16+8=24$ polegadas.",
+    "A frequência de giro é $f=\\dfrac{v}{\\pi D}$: cresce com a velocidade e cai com o diâmetro.",
+    "Comparando, $\\dfrac{f_{R}}{f_{F}}=\\dfrac{v_{R}}{v_{F}}\\cdot\\dfrac{D_{F}}{D_{R}}=1{,}20\\cdot\\dfrac{20}{24}=1{,}20\\cdot\\dfrac{5}{6}=1{,}0$.",
+    "Os $20\\%$ a mais de velocidade compensam exatamente a roda maior: as frequências são praticamente iguais.",
+    "Conclusão: **alternativa C**",
+  ],
+  // IFCE 2020 · 800056517
+  "800056517": [
+    "Abandonado do repouso e sem resistência do ar, toda a energia potencial gravitacional vira energia cinética ao chegar ao solo.",
+    "Com $g=10\\,\\text{m/s}^{2}$, $E_{c}=mgh=4\\cdot10\\cdot320$.",
+    "Refazendo, $E_{c}=12\\,800\\,\\text{J}$.",
+    "Conclusão: **alternativa A**",
+  ],
+  // IFCE 2020 · 800060235
+  "800060235": [
+    "Converta a velocidade: $72\\,\\text{km/h}=\\dfrac{72}{3{,}6}=20\\,\\text{m/s}$.",
+    "Freando uniformemente até parar em $4\\,\\text{s}$, a velocidade média no trecho é metade da inicial, $10\\,\\text{m/s}$ (média entre $20$ e $0$).",
+    "A distância é $\\Delta s=v_{\\text{m}}\\Delta t=10\\cdot4=40\\,\\text{m}$.",
+    "Conclusão: **alternativa D**",
+  ],
+  // IFCE 2019 · 800059788
+  "800059788": [
+    "Monte a escala do termômetro defeituoso: ele marca $30$ a $0\\,^{\\circ}\\text{C}$ e $214$ a $100\\,^{\\circ}\\text{C}$, ou seja, sobe $184$ divisões para cada $100\\,^{\\circ}\\text{C}$; a leitura é $L=30+1{,}84\\,T$, com $T$ em graus Celsius.",
+    "A leitura coincide com a Fahrenheit correta, $F=32+1{,}8\\,T$, quando $30+1{,}84\\,T=32+1{,}8\\,T$.",
+    "Resolvendo, $0{,}04\\,T=2$, logo $T=50\\,^{\\circ}\\text{C}$ (conferindo: os dois marcam $122$ nessa temperatura).",
+    "Conclusão: **alternativa E**",
+  ],
+  // IFBA 2012 · Q1
+  "800045259": [
+    "Variação de temperatura não se converte somando $32$; só vale a proporção entre os tamanhos dos graus: $100$ graus Celsius correspondem a $180$ graus Fahrenheit.",
+    "Logo, $\\dfrac{\\Delta T_{C}}{100}=\\dfrac{\\Delta T_{F}}{180}$, isto é, $\\Delta T_{C}=\\dfrac{5}{9}\\Delta T_{F}$.",
+    "Para $\\Delta T_{F}=36$, $\\Delta T_{C}=\\dfrac{5}{9}\\cdot36=20\\,^{\\circ}\\text{C}$.",
+    "Conclusão: **alternativa C**",
+  ],
+  // IFSC 2012 · 800055140
+  "800055140": [
+    "A regra de ouro: a normal é sempre perpendicular à superfície de contato, apontando para fora dela, sobre o corpo.",
+    "Em I, o bloco sobre a mesa recebe $\\vec{N}$ vertical para cima: correta. Em II, o bloco está sob a superfície, e a normal aponta para baixo, para fora da superfície: também correta.",
+    "Em III, o bloco está num plano inclinado, mas $\\vec{N}$ foi desenhada vertical; o correto seria perpendicular ao plano inclinado: representação errada.",
+    "Em IV, o bloco está encostado numa parede vertical e $\\vec{N}$ é horizontal, para fora da parede: correta. Assim, estão certas I, II e IV.",
+    "Conclusão: **alternativa A**",
+  ],
+  // IFSP 2011 · 800037447
+  "800037447": [
+    "A intensidade do campo é maior onde as linhas estão mais juntas. Pela figura, as linhas estão mais próximas em $B$ do que em $C$: a afirmação I é verdadeira.",
+    "O potencial diminui no sentido das linhas (as setas apontam para a esquerda, em direção a $A$). Como $D$ está mais 'rio acima' que $C$, $V_{D}>V_{C}$: a II é falsa. E carga negativa abandonada move-se espontaneamente para potenciais maiores, não menores: a III também é falsa.",
+    "De $B$ para $A$ acompanha-se o sentido das linhas, o potencial diminui e a energia potencial de uma carga positiva, $E_{p}=qV$, diminui junto: a IV é verdadeira.",
+    "São corretas apenas I e IV.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UEM 2016 · Q12
+  "800054522": [
+    "Para o observador A, dentro do trem, a bola só tem o movimento vertical do lançamento: sobe em linha reta e cai nas mãos do garoto, pois garoto e bola compartilham a velocidade horizontal do trem. A proposição (01) é correta.",
+    "Para o observador B, na plataforma, a bola tem a velocidade horizontal do trem somada ao movimento vertical: descreve uma parábola e, mesmo assim, cai nas mãos do garoto, que avança junto. A (02) é correta.",
+    "As trajetórias vistas pelos dois são diferentes (reta para A, parábola para B), e nenhuma das descrições de (08) e (16) acontece: (04), (08) e (16) são falsas.",
+    "A soma pedida é $01+02=3$.",
+    "Conclusão: **alternativa A**",
+  ],
+  // UFSC 2013 · 800056611
+  "800056611": [
+    "Na série triboelétrica da figura, o vidro (posição 4) vem antes da seda (posição 9); atritados, o vidro fica positivo e a seda, negativa.",
+    "Cargas de sinais opostos se atraem, logo vidro e seda eletrizados por atrito, aproximados, irão se atrair.",
+    "As demais falham: quem se move no atrito são elétrons, não prótons; dois bastões de vidro ficam com o mesmo sinal e se repelem; e materiais iguais atritados não se eletrizam.",
+    "Conclusão: **alternativa B**",
+  ],
+  // UFV 2003 · 800003562
+  "800003562": [
+    "Entre o resistor e a parede do recipiente há vácuo: sem matéria, não há condução nem convecção nesse trecho; o calor só atravessa por radiação (ondas eletromagnéticas).",
+    "Ao atingir a parede metálica, o calor se propaga pelo metal até o termômetro incrustado na parede externa por condução térmica.",
+    "A ordem dos processos é, portanto, primeiro radiação e depois condução.",
+    "Conclusão: **alternativa D**",
   ],
 };
