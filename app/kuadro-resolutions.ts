@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.415 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.532 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -12,6 +12,8 @@
 // UFRGS: 2020 a 1996 completas no acervo — UFRGS fechada: 75 de 75.
 // UFU: 2022 a 2007 completas no acervo — UFU fechada: 74 de 74.
 // MACKENZIE: 2019 a 1996 completas no acervo — MACKENZIE fechada: 71 de 71.
+// EFOMM: 2021 a 2016 completas no acervo — EFOMM fechada: 69 de 69.
+// EEAR: 2021 a 2016 completas no acervo — EEAR fechada: 48 de 48.
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -24,7 +26,9 @@
 // enunciado ao final (resolução explicita a correção e fecha na C).
 // UFRGS 2014 equipotenciais (id 800015569): gabarito corrigido B→C em
 // 16/12/2026 seguindo a derivação (I e II corretas); nota de curadoria
-// registrada na questão.
+// registrada na questão. EFOMM 2019 barra magnética (id 800040562):
+// gabarito corrigido C→D em 16/12/2026 (i=5 A para a direita); nota de
+// curadoria registrada na questão.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -9630,5 +9634,773 @@ export const kuadroResolutions: Record<number, string[]> = {
     "A chapa vai de $20\\ ^\\circ\\text{C}$ a $270\\ ^\\circ\\text{C}$, uma variação de $\\Delta\\theta=250\\ ^\\circ\\text{C}$.",
     "A dilatação superficial relativa é $\\beta\\Delta\\theta=4{,}4\\times10^{-5}\\cdot250=0{,}011$, ou seja, $1{,}1\\%$.",
     "Portanto, a área aumenta $1{,}1\\%$ em relação à inicial: **alternativa B**",
+  ],
+  // EFOMM 2021
+  "800064451": [
+    "No pêndulo cônico, o fio fica inclinado: o raio da circunferência é $L/3$, então $\\sin\\theta=\\dfrac{L/3}{L}=\\dfrac{1}{3}$ e $\\cos\\theta=\\dfrac{2\\sqrt{2}}{3}$, onde $\\theta$ é o ângulo com a vertical.",
+    "A tração se reparte: a componente vertical segura o peso, $T\\cos\\theta=mg$, e a horizontal faz o papel de centrípeta, $T\\sin\\theta=m\\omega^2\\dfrac{L}{3}$.",
+    "Dividindo uma pela outra, $\\tan\\theta=\\dfrac{\\omega^2 L}{3g}$; como $\\tan\\theta=\\dfrac{1}{2\\sqrt{2}}$, vem $\\omega^2=\\dfrac{3g}{2\\sqrt{2}\\,L}$.",
+    "O período é $T=\\dfrac{2\\pi}{\\omega}$, logo $T=\\left(\\dfrac{8\\sqrt{2}\\,\\pi^2 L}{3g}\\right)^{1/2}$: **alternativa A**",
+  ],
+  // EFOMM 2021
+  "800066343": [
+    "A amplitude é $A=20\\ \\text{cm}$, então $X=-10\\ \\text{cm}$ é o ponto $-A/2$: no círculo de referência, passar por $-A/2$ indo para a esquerda e voltar por $-A/2$ indo para a direita corresponde a varrer $120^\\circ$, ou seja, um terço do período.",
+    "Como esse trecho levou $1\\ \\text{s}$, o período inteiro é $T=3\\ \\text{s}$ e $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\cdot 3}{3}=2\\ \\text{rad/s}$ (com $\\pi=3$).",
+    "No sistema massa-mola, $\\omega^2=\\dfrac{k}{m}$, então $k=m\\omega^2=0{,}2\\cdot 2^2=0{,}8\\ \\text{N/m}$: **alternativa C**",
+  ],
+  // EFOMM 2021
+  "800066709": [
+    "A gravidade cai com o quadrado da distância ao centro do planeta: na superfície ela vale $g=\\dfrac{GM}{R^2}$.",
+    "A uma altura $h$, a distância ao centro vira $R+h$, então $g'=\\dfrac{GM}{(R+h)^2}$.",
+    "Dividindo as duas expressões, $GM$ cancela e sobra $g'=g\\dfrac{R^2}{(R+h)^2}$: **alternativa B**",
+  ],
+  // EFOMM 2020
+  "800056756": [
+    "Com $90^\\circ$ entre os fios, cada fio faz $45^\\circ$ com a vertical e a distância entre as esferas é a hipotenusa do triângulo isósceles: $d=D\\sqrt{2}=0{,}30\\sqrt{2}\\ \\text{m}$.",
+    "A repulsão elétrica vale $F_e=\\dfrac{kq^2}{d^2}=\\dfrac{9{,}0\\cdot 10^9\\cdot (2{,}0\\cdot 10^{-6})^2}{(0{,}30\\sqrt{2})^2}=\\dfrac{0{,}036}{0{,}18}=0{,}20\\ \\text{N}$.",
+    "No equilíbrio, o triângulo de forças dá $\\tan 45^\\circ=\\dfrac{F_e}{mg}$, ou seja, $mg=F_e=0{,}20\\ \\text{N}$.",
+    "Com $g=10\\ \\text{m/s}^2$, $m=0{,}020\\ \\text{kg}=20\\ \\text{g}$: **alternativa A**",
+  ],
+  // EFOMM 2020
+  "800060618": [
+    "Primeiro, veja se o gelo derrete todo: aquecer o gelo até $0^\\circ\\text{C}$ pede $100\\cdot 0{,}53\\cdot 20=1060\\ \\text{cal}$ e derretê-lo pede $100\\cdot 79{,}5=7950\\ \\text{cal}$, total $9010\\ \\text{cal}$.",
+    "A água, esfriando até $0^\\circ\\text{C}$, liberaria $300\\cdot 1{,}0\\cdot 65=19500\\ \\text{cal}$, bem mais que o necessário: o gelo derrete todo e sobra calor para aquecer a mistura.",
+    "Chamando de $T$ a temperatura final, o balanço é $300(65-T)=9010+100T$, pois os $100\\ \\text{g}$ de gelo derretido também aquecem até $T$.",
+    "Resolvendo, $400T=10490$, ou seja, $T\\approx 26^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // EFOMM 2020
+  "800060661": [
+    "O bloco precisa de aceleração tangencial $a_t=\\alpha d$ (constante) e centrípeta $a_c=\\omega^2 d=(\\alpha t)^2 d$ (crescente); quem fornece as duas é o atrito, cuja resultante máxima é $\\mu g$.",
+    "Ele começa a deslizar quando $\\sqrt{a_t^2+a_c^2}=\\mu g$, isto é, $\\alpha^2 d^2+\\alpha^4 t^4 d^2=\\mu^2 g^2$.",
+    "Isolando o tempo, $t^4=\\dfrac{\\mu^2 g^2}{\\alpha^4 d^2}-\\dfrac{1}{\\alpha^2}=\\left(\\dfrac{\\mu g}{\\alpha^2 d}\\right)^2-\\dfrac{1}{\\alpha^2}$.",
+    "Logo $t=\\left[\\left(\\dfrac{\\mu g}{\\alpha^2 d}\\right)^2-\\dfrac{1}{\\alpha^2}\\right]^{1/4}$: **alternativa D**",
+  ],
+  // EFOMM 2020
+  "800061397": [
+    "Em Carnot, as temperaturas entram em kelvin: fonte quente a $200+273=473\\ \\text{K}$ e fria a $100+273=373\\ \\text{K}$.",
+    "O rendimento é $\\eta=1-\\dfrac{373}{473}=\\dfrac{100}{473}\\approx 0{,}21$: de cada $100\\ \\text{J}$ absorvidos, só uns $21\\ \\text{J}$ viram trabalho.",
+    "Para entregar $200\\ \\text{J}$ de trabalho por segundo, ela precisa absorver $Q=\\dfrac{200}{\\eta}=200\\cdot\\dfrac{473}{100}=946\\ \\text{J}$ por segundo, aproximadamente $950\\ \\text{J}$: **alternativa E**",
+  ],
+  // EFOMM 2020
+  "800062644": [
+    "Ao desligar da fonte, a carga do capacitor de $150\\ \\text{pF}$ fica presa: $Q=150\\cdot 100=15000\\ \\text{pC}$.",
+    "Ligado em paralelo com o desconhecido, essa mesma carga se reparte pelos dois, agora sob $60\\ \\text{V}$: $Q=(150+C)\\cdot 60$.",
+    "Igualando, $150+C=\\dfrac{15000}{60}=250\\ \\text{pF}$, donde $C=100\\ \\text{pF}$: **alternativa C**",
+  ],
+  // EFOMM 2020
+  "800063750": [
+    "Pela figura, entram $1{,}0\\ \\text{A}$ pelo ramo de cima e $2{,}0\\ \\text{A}$ pelo ramo do meio, ambos para a esquerda; pela conservação da carga no nó da direita, o ramo de baixo carrega $3{,}0\\ \\text{A}$ para a direita.",
+    "O resistor de $2{,}0\\ \\Omega$ do ramo de baixo fica então com $3{,}0\\cdot 2{,}0=6{,}0\\ \\text{V}$ entre os lados esquerdo e direito do circuito.",
+    "No ramo do meio, essa mesma diferença é $E-2{,}0\\cdot 1{,}0=E-2{,}0$ (a fonte $E$ menos a queda no resistor de $1{,}0\\ \\Omega$), logo $E=8{,}0\\ \\text{V}$.",
+    "No ramo de cima, $6{,}0=10{,}0-1{,}0\\cdot R$, donde $R=4{,}0\\ \\Omega$: **alternativa C**",
+  ],
+  // EFOMM 2020
+  "800066344": [
+    "Para o bloco acompanhar a mesa sem deslizar, o atrito precisa fornecer a aceleração máxima do MHS, $a_{\\text{máx}}=A\\omega^2$, e o atrito estático máximo vale $\\mu mg$.",
+    "No limite, $A\\omega^2=\\mu g$, ou seja, $0{,}10\\,\\omega^2=0{,}6\\cdot 10=6$, donde $\\omega^2=60$ e $\\omega=2\\sqrt{15}\\ \\text{rad/s}$.",
+    "A frequência é $f=\\dfrac{\\omega}{2\\pi}=\\dfrac{\\sqrt{15}}{\\pi}\\ \\text{Hz}$: **alternativa D**",
+  ],
+  // EFOMM 2019
+  "800040382": [
+    "O shunt fica em paralelo com o galvanômetro e desvia o excesso de corrente: dos $200\\ \\text{mA}$ do fundo de escala, só $20\\ \\text{mA}$ passam pelo galvanômetro e $180\\ \\text{mA}$ vão pelo shunt.",
+    "A tensão sobre o galvanômetro no fundo de escala é $U=0{,}80\\cdot 0{,}020=0{,}016\\ \\text{V}$, a mesma sobre o shunt, então $R_s=\\dfrac{0{,}016}{0{,}180}=\\dfrac{0{,}2}{2{,}25}\\ \\Omega\\approx 0{,}089\\ \\Omega$.",
+    "A resistência do miliamperímetro é a tensão dividida pela corrente total: $\\dfrac{0{,}016}{0{,}200}=0{,}08\\ \\Omega$: **alternativa A**",
+  ],
+  // EFOMM 2019
+  "800040562": [
+    "Adotando $g=10\\ \\text{m/s}^2$, o peso da barra é $30\\cdot 10=300\\ \\text{N}$, mas as duas molas deformadas de $0{,}100\\ \\text{m}$ só sustentam $2\\cdot 500\\cdot 0{,}100=100\\ \\text{N}$.",
+    "Para a deformação não mudar, a força magnética precisa empurrar a barra para cima com os $200\\ \\text{N}$ que faltam: $BiL=200$, ou seja, $8{,}0\\cdot i\\cdot 5=200$ e $i=5\\ \\text{A}$.",
+    "Com o campo entrando na página ($\\otimes$ na figura), a regra da mão esquerda mostra que força para cima pede corrente para a direita na barra.",
+    "A corrente deve ser de $5\\ \\text{A}$, para a direita: **alternativa D**",
+  ],
+  // EFOMM 2019
+  "800057263": [
+    "Em $B$, a mola mede o diâmetro $2R$ e seu comprimento natural é $R$, então a deformação inicial é $R$ e a energia elástica guardada é $\\dfrac{1}{2}kR^2$.",
+    "Num ponto $P$ qualquer, a corda $AP$ vale $2R\\cos\\theta$ (triângulo retângulo inscrito na circunferência), e a deformação da mola passa a ser $2R\\cos\\theta-R=R(2\\cos\\theta-1)$.",
+    "Conservando a energia mecânica (sem atrito), $\\dfrac{1}{2}kR^2=\\dfrac{1}{2}kR^2(2\\cos\\theta-1)^2+\\dfrac{1}{2}mv^2$.",
+    "Simplificando, $v^2=\\dfrac{4kR^2}{m}(\\cos\\theta-\\cos^2\\theta)$, ou seja, $v=2R\\sqrt{\\dfrac{k}{m}(\\cos\\theta-\\cos^2\\theta)}$: **alternativa D**",
+  ],
+  // EFOMM 2019
+  "800062254": [
+    "Galvanômetro sem corrente é ponte de Wheatstone equilibrada: a razão entre os resistores de um lado iguala a do outro, $\\dfrac{5}{y}=\\dfrac{2+8}{3+5}=\\dfrac{10}{8}$, donde $y=4\\ \\Omega$.",
+    "A ponte vira dois ramos em paralelo, $(5+4)\\ \\Omega$ e $(2+8+3+5)\\ \\Omega$, isto é, $9\\ \\Omega$ em paralelo com $18\\ \\Omega$, equivalente a $6\\ \\Omega$.",
+    "Somando os resistores em série com a fonte, $5+1+4=10\\ \\Omega$, a resistência total é $16\\ \\Omega$ e a corrente é $i=\\dfrac{48}{16}=3{,}0\\ \\text{A}$: **alternativa D**",
+  ],
+  // EFOMM 2019
+  "800066361": [
+    "Os blocos $m_1$ e $m_2$ formam uma máquina de Atwood: a tração no fio vale $T=\\dfrac{2m_1m_2}{m_1+m_2}g$.",
+    "A roldana pendurada na extremidade direita da barra é puxada para baixo pelos dois lados do fio, com força $2T$.",
+    "Para a barra equilibrar sobre o vértice, os torques se igualam: $m_3gL_1=2TL_2=\\dfrac{4m_1m_2}{m_1+m_2}gL_2$.",
+    "Cancelando $g$, $m_3=\\dfrac{4m_1m_2}{m_1+m_2}\\dfrac{L_2}{L_1}$: **alternativa A**",
+  ],
+  // EFOMM 2019
+  "800066711": [
+    "Pela segunda lei de Kepler, o planeta varre áreas iguais em tempos iguais; num intervalo $\\Delta t$ bem pequeno, a área varrida é proporcional ao produto da distância ao Sol pelo deslocamento.",
+    "Como $\\Delta t$ é o mesmo no afélio e no periélio, $r_{\\text{af}}\\,v_{\\text{af}}=r_{\\text{per}}\\,v_{\\text{per}}$ (conservação do momento angular).",
+    "Se a distância no afélio é o dobro da do periélio, a velocidade lá é a metade: $\\dfrac{v_{\\text{af}}}{v_{\\text{per}}}=\\dfrac{1}{2}$: **alternativa A**",
+  ],
+  // EFOMM 2019
+  "800070002": [
+    "O tempo das $53$ voltas foi $1\\ \\text{h}\\ 16\\ \\text{min}\\ 54\\ \\text{s}=4614\\ \\text{s}$, então cada volta levou em média $\\dfrac{4614}{53}\\approx 87\\ \\text{s}$.",
+    "Em $2$ horas ($7200\\ \\text{s}$), mantendo esse ritmo, ele completaria $\\dfrac{7200}{4614}\\cdot 53\\approx 82{,}7$ voltas, ou seja, $82$ voltas completas.",
+    "São $82-53=29$ voltas a mais que as $53$ originais: **alternativa A**",
+  ],
+  // EFOMM 2018
+  "800022399": [
+    "Chamando de $t$ o tempo de queda do primeiro objeto, ele cai $H=\\dfrac{1}{2}gt^2=5t^2$; o segundo cai $120\\ \\text{m}$ a menos em $2{,}0\\ \\text{s}$ a menos: $H-120=5(t-2)^2$.",
+    "Subtraindo as duas equações, $120=5t^2-5(t-2)^2=20t-20$, donde $t=7\\ \\text{s}$.",
+    "Voltando à primeira, $H=5\\cdot 7^2=245\\ \\text{m}$: **alternativa D**",
+  ],
+  // EFOMM 2018
+  "800024287": [
+    "Ao sair da mesa, a esfera cai $1{,}25\\ \\text{m}$ em queda livre: $1{,}25=5t^2$ dá $t=0{,}5\\ \\text{s}$ de voo.",
+    "Nesse tempo ela avança $5\\ \\text{m}$ na horizontal, logo saiu da mola com $v=\\dfrac{5}{0{,}5}=10\\ \\text{m/s}$.",
+    "A energia da mola comprimida de $0{,}10\\ \\text{m}$ virou energia cinética: $\\dfrac{1}{2}k(0{,}10)^2=\\dfrac{1}{2}\\cdot 0{,}050\\cdot 10^2$.",
+    "Resolvendo, $k=\\dfrac{0{,}050\\cdot 100}{0{,}010}=500\\ \\text{N/m}$: **alternativa E**",
+  ],
+  // EFOMM 2018
+  "800024357": [
+    "O pneu gira a $900$ rotações por minuto, ou seja, $f=\\dfrac{900}{60}=15\\ \\text{Hz}$.",
+    "Rolando sem deslizar, o carro avança com a velocidade da borda do pneu: $v=2\\pi Rf$, com $\\pi=3{,}1$ como indica a figura.",
+    "Substituindo, $v=2\\cdot 3{,}1\\cdot 0{,}3\\cdot 15=27{,}9\\ \\text{m/s}$, aproximadamente $28\\ \\text{m/s}$: **alternativa B**",
+  ],
+  // EFOMM 2018
+  "800024363": [
+    "Pela figura, o gerador de $18\\ \\text{V}$ está em série com a bateria de $10\\ \\text{V}$ em oposição, então os ramos da direita ficam sob $18-10=8\\ \\text{V}$.",
+    "No ramo do amperímetro, $I_A=\\dfrac{8}{12}=\\dfrac{2}{3}\\ \\text{A}$; como a razão entre a leitura do voltímetro e a do amperímetro vale $2$, a tensão sobre $R$ é $\\dfrac{4}{3}\\ \\text{V}$.",
+    "Sobram $8-\\dfrac{4}{3}=\\dfrac{20}{3}\\ \\text{V}$ no resistor de $2\\ \\Omega$, que carrega $\\dfrac{10}{3}\\ \\text{A}$; a corrente total do gerador é $\\dfrac{2}{3}+\\dfrac{10}{3}=4\\ \\text{A}$.",
+    "A potência elétrica entregue é $18\\cdot 4=72\\ \\text{W}$, e o rendimento frente aos $80\\ \\text{W}$ luminosos é $\\dfrac{72}{80}=90\\%$: **alternativa D**",
+  ],
+  // EFOMM 2018
+  "800024741": [
+    "Com $2/3$ da régua de $30\\ \\text{cm}$ sobre a mesa, sobram $10\\ \\text{cm}$ suspensos e o centro de massa da régua, no seu meio, fica $5\\ \\text{cm}$ para dentro da borda da mesa.",
+    "O corpo de massa $2M$, a uma distância $x$ da borda livre, fica a $10-x$ centímetros para fora da borda da mesa.",
+    "No limite do equilíbrio, os torques em torno da borda se igualam: $Mg\\cdot 5=2Mg(10-x)$, donde $10-x=2{,}5$ e $x=7{,}5\\ \\text{cm}$: **alternativa D**",
+  ],
+  // EFOMM 2018
+  "800025486": [
+    "Fechando a chave $K$, o capacitor das placas ($5\\ \\mu\\text{F}$) fica em paralelo com $20\\ \\mu\\text{F}$ e $15\\ \\mu\\text{F}$, formando $40\\ \\mu\\text{F}$ em série com o capacitor de $20\\ \\mu\\text{F}$ sob $60\\ \\text{V}$; a tensão nas placas é a do conjunto de $40\\ \\mu\\text{F}$, $20\\ \\text{V}$.",
+    "O campo entre as placas, afastadas de $4\\ \\text{cm}$, vale $E=\\dfrac{20}{0{,}04}=500\\ \\text{V/m}$ e acelera o corpo na horizontal com $a=\\dfrac{qE}{m}=\\dfrac{4\\cdot 10^{-6}\\cdot 500}{0{,}002}=1\\ \\text{m/s}^2$.",
+    "Partindo do meio, ele percorre $2\\ \\text{cm}$ até a placa em $0{,}02=\\dfrac{1}{2}\\cdot 1\\cdot t^2$, ou seja, $t=0{,}2\\ \\text{s}$ depois do fechamento da chave.",
+    "Na vertical, ele já caíra $\\dfrac{1}{2}\\cdot 10\\cdot 0{,}6^2=1{,}8\\ \\text{m}$ antes da chave e cai mais $6\\cdot 0{,}2+5\\cdot 0{,}2^2=1{,}4\\ \\text{m}$ depois, total $3{,}2\\ \\text{m}$; como as placas têm $4\\ \\text{m}$, o choque ocorre a $0{,}8\\ \\text{m}$ da borda inferior: **alternativa D**",
+  ],
+  // EFOMM 2018
+  "800025918": [
+    "Chamando de $V_1$ o volume imerso no líquido leve, o volume total do corpo é $V_1+10{,}0\\ \\text{cm}^3$ e seu peso é $0{,}6(V_1+10{,}0)g$.",
+    "O empuxo vem dos dois líquidos: $0{,}4V_1g$ da parte de cima e $1{,}0\\cdot 10{,}0\\,g$ da parte de baixo.",
+    "Igualando peso e empuxo, $0{,}6V_1+6{,}0=0{,}4V_1+10{,}0$, donde $0{,}2V_1=4{,}0$ e $V_1=20{,}0\\ \\text{cm}^3$: **alternativa D**",
+  ],
+  // EFOMM 2018
+  "800028482": [
+    "Pulando com a mesma velocidade inicial, a altura alcançada é inversamente proporcional à gravidade do planeta; se no segundo planeta ele sobe $6$ vezes mais, lá $g_2=\\dfrac{g_1}{6}$.",
+    "Para um planeta de densidade uniforme, $g=\\dfrac{GM}{R^2}$ com $M$ proporcional a $\\rho R^3$, ou seja, $g$ é proporcional a $\\rho R$.",
+    "Então $\\dfrac{g_2}{g_1}=\\dfrac{2\\mu/3}{\\mu}\\cdot\\dfrac{R_2}{R_1}=\\dfrac{2}{3}\\dfrac{R_2}{R_1}=\\dfrac{1}{6}$, donde $\\dfrac{R_2}{R_1}=\\dfrac{1}{4}$: **alternativa B**",
+  ],
+  // EFOMM 2018
+  "800028483": [
+    "No terceiro harmônico de um fio preso nas duas extremidades cabem três meios comprimentos de onda: $2\\ \\text{m}=3\\dfrac{\\lambda}{2}$, logo $\\lambda=\\dfrac{4}{3}\\ \\text{m}$.",
+    "Com pulsos de $100\\ \\text{Hz}$, a velocidade da onda é $v=100\\cdot\\dfrac{4}{3}\\approx 133\\ \\text{m/s}$, e $v=\\sqrt{\\dfrac{T}{\\mu}}$ dá a tração $T=10^{-3}\\cdot 133^2\\approx 17{,}8\\ \\text{N}$.",
+    "Essa tração sustenta panela mais água: massa total $\\dfrac{17{,}8}{10}\\approx 1{,}78\\ \\text{kg}$; tirando os $0{,}5\\ \\text{kg}$ da panela, restam aproximadamente $1{,}28\\ \\text{kg}$ de água: **alternativa A**",
+  ],
+  // EFOMM 2018
+  "800028484": [
+    "O tubo de ensaio é fechado numa extremidade e aberto na outra; no harmônico fundamental cabe um quarto de onda no seu comprimento: $L=\\dfrac{\\lambda}{4}=\\dfrac{340}{4\\cdot 1020}\\approx 0{,}083\\ \\text{m}=8{,}3\\ \\text{cm}$.",
+    "Tratando o tubo como cilindro de volume $100\\ \\text{cm}^3$, $\\pi R^2 L=100$ com $\\pi=3$ dá $R^2=\\dfrac{100}{3\\cdot 8{,}3}\\approx 4{,}0$.",
+    "Logo $R\\approx 2{,}0\\ \\text{cm}$, dentro do intervalo de $1{,}9$ a $2{,}1\\ \\text{cm}$: **alternativa C**",
+  ],
+  // EFOMM 2018
+  "800029563": [
+    "A esfera pesa $0{,}5\\cdot 10=5\\ \\text{N}$, mas imersa na água recebe empuxo igual ao peso da água deslocada: $1000\\cdot 0{,}1\\cdot 10^{-3}\\cdot 10=1\\ \\text{N}$ (o volume é $0{,}1\\ \\text{dm}^3$).",
+    "A tração na corda é o que sobra, $T=5-1=4\\ \\text{N}$.",
+    "Com densidade linear $1{,}2\\ \\text{g/m}=1{,}2\\cdot 10^{-3}\\ \\text{kg/m}$, a onda se propaga a $v=\\sqrt{\\dfrac{T}{\\mu}}=\\sqrt{\\dfrac{4}{1{,}2\\cdot 10^{-3}}}\\approx 57{,}7\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // EFOMM 2018
+  "800030426": [
+    "Força e peso têm dimensão $[M][L][T]^{-2}$, velocidade $[L][T]^{-1}$ e aceleração $[L][T]^{-2}$.",
+    "O numerador, força vezes velocidade, fica $[M][L]^2[T]^{-3}$; o denominador, peso ao quadrado vezes aceleração ao cubo, fica $[M]^2[L]^5[T]^{-10}$.",
+    "Dividindo, a grandeza tem dimensão $[M]^{-1}[L]^{-3}[T]^7$, ou seja, $[L]^{-3}[M]^{-1}[T]^7$: **alternativa E**",
+  ],
+  // EFOMM 2018
+  "800037698": [
+    "A água esfriando até $0^\\circ\\text{C}$ libera $1000\\cdot 1{,}0\\cdot 40=40000\\ \\text{cal}$; aquecer o gelo de $-10^\\circ\\text{C}$ até $0^\\circ\\text{C}$ consome $500\\cdot 0{,}55\\cdot 10=2750\\ \\text{cal}$.",
+    "Sobram $37250\\ \\text{cal}$ para derreter gelo, o que derrete $\\dfrac{37250}{80}\\approx 466\\ \\text{g}$ dos $500\\ \\text{g}$: o equilíbrio fica a $0^\\circ\\text{C}$, com um pouco de gelo restante.",
+    "A massa de água no calorímetro é $1000+466=1466\\ \\text{g}$: **alternativa E**",
+  ],
+  // EFOMM 2018 · 800040563
+  "800040563": [
+    "Imagine a partícula desenhando um arco de circunferência no campo: ela entra em $(0,0)$ e sai em $(0,3R)$, ou seja, percorreu um diâmetro igual a $3R$.",
+    "Logo o raio da trajetória é $r=\\dfrac{3R}{2}=1{,}5R$ e a velocidade angular vale $\\omega=\\dfrac{v}{r}=\\dfrac{v}{1{,}5R}$.",
+    "A componente $x$ da velocidade é a projeção que começa máxima e oscila como cosseno: $v_x=v\\cos(\\omega t)$.",
+    "Substituindo $\\omega$, $v_x=v\\cos\\left(\\dfrac{vt}{1{,}5R}\\right)$: **alternativa D**",
+  ],
+  // EFOMM 2017 · 800004792
+  "800004792": [
+    "Imagine P indo para a direita e T para a esquerda: a quantidade de movimento inicial é $15\\cdot 5-13\\cdot 3=36\\ \\text{kg}\\cdot\\text{m/s}$, e ela se conserva no choque.",
+    "A velocidade de aproximação é $5+3=8\\ \\text{m/s}$; com restituição $e=3/4$, a velocidade de afastamento depois é $\\dfrac{3}{4}\\cdot 8=6\\ \\text{m/s}$.",
+    "Chamando de $v_P'$ e $v_T'$ as velocidades finais com sinal, $15v_P'+13v_T'=36$ e $v_T'-v_P'=6$.",
+    "Resolvendo, $v_P'=-1{,}5\\ \\text{m/s}$ (P volta) e $v_T'=4{,}5\\ \\text{m/s}$ (T volta): **alternativa B**",
+  ],
+  // EFOMM 2017 · 800005378
+  "800005378": [
+    "Imagine a elipse com a Terra num foco: a distância do foco ao centro é $c=\\sqrt{a^2-b^2}=\\sqrt{(16\\times 10^3)^2-(9\\times 10^3)^2}\\approx 13{,}2\\times 10^3\\ \\text{km}$.",
+    "No perigeu, o satélite está o mais perto possível da Terra: $r_p=a-c\\approx 2{,}77\\times 10^6\\ \\text{m}$.",
+    "A energia mecânica é cinética mais potencial: $E_c=E-\\left(-\\dfrac{GMm}{r_p}\\right)=-2{,}0\\times 10^{10}+\\dfrac{G\\cdot 6\\times 10^{24}\\cdot 300}{2{,}77\\times 10^6}$.",
+    "Isso dá $E_c\\approx -2{,}0\\times 10^{10}+6{,}5\\times 10^{20}G=2\\times 10^{10}\\left(3{,}25\\times 10^{10}G-1\\right)\\ \\text{J}$: **alternativa A**",
+  ],
+  // EFOMM 2017 · 800022226
+  "800022226": [
+    "Imagine o calor do aquecedor primeiro esquentando os $30\\ \\text{g}$ de água de $0^\\circ\\text{C}$ até $100^\\circ\\text{C}$: $Q_1=30\\cdot 1{,}0\\cdot 100=3000\\ \\text{cal}=12600\\ \\text{J}$.",
+    "Sobram $24200-12600=11600\\ \\text{J}$ para vaporizar parte da água: $m_v=\\dfrac{11600}{540\\cdot 4{,}2}\\approx 5{,}11\\ \\text{g}$, ou seja, $n=\\dfrac{5{,}11}{18}\\approx 0{,}284\\ \\text{mol}$ de vapor.",
+    "Esse vapor a $1\\ \\text{atm}$ e $373\\ \\text{K}$ ocupa $V=\\dfrac{nRT}{p}=0{,}284\\cdot 0{,}082\\cdot 373\\approx 8{,}7\\ \\text{L}=8700\\ \\text{cm}^3$.",
+    "O pistão sobe $h=\\dfrac{V}{S}=\\dfrac{8700}{512}\\approx 17\\ \\text{cm}$: **alternativa C**",
+  ],
+  // EFOMM 2017 · 800022227
+  "800022227": [
+    "Imagine o suco pagando a conta do gelo: são $194\\ \\text{g}$ de suco a $30^\\circ\\text{C}$ e $2\\cdot 15=30\\ \\text{g}$ de gelo a $-4^\\circ\\text{C}$.",
+    "Para o gelo chegar a $0^\\circ\\text{C}$ e fundir, ele recebe $30\\cdot 0{,}5\\cdot 4+30\\cdot 80=60+2400=2460\\ \\text{cal}$, e depois a água formada ainda aquece até a temperatura final $T$.",
+    "Balanço térmico: o que o suco perde, o gelo ganha: $194\\cdot 1\\cdot (30-T)=2460+30\\cdot 1\\cdot T$.",
+    "Logo $5820-2460=224T$, isto é, $T=\\dfrac{3360}{224}=15^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // EFOMM 2017 · 800022277
+  "800022277": [
+    "Imagine o gráfico velocidade × tempo do trem: ele acelera, anda no teto de velocidade e freia, formando um trapézio cuja área é os $4\\ \\text{km}$.",
+    "A velocidade máxima é $72\\ \\text{km/h}=20\\ \\text{m/s}$; com aceleração de $5\\ \\text{m/s}^2$, ele leva $\\dfrac{20}{5}=4\\ \\text{s}$ para chegar lá, percorrendo $\\dfrac{20\\cdot 4}{2}=40\\ \\text{m}$, e o mesmo na frenagem.",
+    "Sobram $4000-80=3920\\ \\text{m}$ em velocidade constante: $\\dfrac{3920}{20}=196\\ \\text{s}$.",
+    "Tempo total $4+196+4=204\\ \\text{s}=3{,}4\\ \\text{min}$: **alternativa E**",
+  ],
+  // EFOMM 2017 · 800022278
+  "800022278": [
+    "Imagine o painel como uma torneira de energia: ele recebe $2{,}0\\times 10^3\\ \\text{W/m}^2$ em $20\\ \\text{m}^2$, ou seja, $40000\\ \\text{W}$, e aproveita $60\\%$, restando $24000\\ \\text{W}$ para a água.",
+    "A vazão é $6{,}0$ litros por minuto, isto é, $0{,}10\\ \\text{kg}$ de água aquecida a cada segundo.",
+    "Em um segundo, $24000\\ \\text{J}$ aquecem $0{,}10\\ \\text{kg}$: $\\Delta T=\\dfrac{24000}{0{,}10\\cdot 4200}$, usando $c=1{,}0\\ \\text{cal/g}^\\circ\\text{C}=4200\\ \\text{J/kg}^\\circ\\text{C}$.",
+    "Resulta $\\Delta T\\approx 57{,}1^\\circ\\text{C}$: **alternativa E**",
+  ],
+  // EFOMM 2017 · 800024359
+  "800024359": [
+    "Imagine dois pontos no mesmo raio da polia: quem está mais longe do centro anda mais rápido, e a diferença de velocidades denuncia a rotação.",
+    "A está na borda com $60\\ \\text{cm/s}=0{,}60\\ \\text{m/s}$ e B, $10\\ \\text{cm}$ mais para dentro, com $0{,}30\\ \\text{m/s}$: $\\omega=\\dfrac{0{,}60-0{,}30}{0{,}10}=3{,}0\\ \\text{rad/s}$.",
+    "O raio da polia sai da velocidade da borda: $R=\\dfrac{v_A}{\\omega}=\\dfrac{0{,}60}{3{,}0}=0{,}20\\ \\text{m}$.",
+    "Logo o diâmetro é $40\\ \\text{cm}$ e a velocidade angular é $3{,}0\\ \\text{rad/s}$: **alternativa C**",
+  ],
+  // EFOMM 2017 · 800025481
+  "800025481": [
+    "Imagine a lente encolhendo o poste: a ampliação é a razão entre imagem e objeto, $\\dfrac{4{,}0}{270}=\\dfrac{p'}{p}$, onde $p$ é a distância do poste e $p'$ a da imagem.",
+    "Da equação de Gauss, $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}$, com $f=8{,}0\\ \\text{cm}$.",
+    "Como $p'=\\dfrac{4{,}0}{270}p$, fica $\\dfrac{1}{8}=\\dfrac{1}{p}+\\dfrac{270}{4p}=\\dfrac{68{,}5}{p}$.",
+    "Portanto $p=68{,}5\\cdot 8=548\\ \\text{cm}$ do poste: **alternativa E**",
+  ],
+  // EFOMM 2017 · 800026047
+  "800026047": [
+    "Imagine a bolinha no ponto mais baixo: para cima puxam a tração e o empuxo, para baixo o peso, e a sobra é a força centrípeta.",
+    "A massa é $10\\ \\text{cm}^3\\cdot 2{,}5\\ \\text{g/cm}^3=25\\ \\text{g}$, peso $0{,}25\\ \\text{N}$; o empuxo vale $\\rho Vg=1000\\cdot 10\\times 10^{-6}\\cdot 10=0{,}10\\ \\text{N}$.",
+    "Com tração de $0{,}25\\ \\text{N}$: $T+E-P=\\dfrac{mv^2}{L}$, ou seja, $0{,}25+0{,}10-0{,}25=0{,}10=\\dfrac{mv^2}{0{,}12}$.",
+    "A energia cinética é metade disso vezes o comprimento: $E_c=\\dfrac{1}{2}mv^2=\\dfrac{0{,}10\\cdot 0{,}12}{2}=0{,}006\\ \\text{J}$: **alternativa B**",
+  ],
+  // EFOMM 2017 · 800029564
+  "800029564": [
+    "Imagine o cubo afundando um pouquinho a mais: o empuxo extra funciona como uma mola, empurrando o cubo de volta para cima.",
+    "Se ele desce $x$, o volume submerso aumenta de $A\\cdot x$, com $A=5{,}0^2=25\\ \\text{m}^2$, e a força restauradora é $\\rho gAx$ (com $\\rho=1000\\ \\text{kg/m}^3$ e $g=10\\ \\text{m/s}^2$).",
+    "Comparando com a mola, $k=\\rho gA=1000\\cdot 10\\cdot 25=250000\\ \\text{N/m}$ e $\\omega=\\sqrt{\\dfrac{k}{m}}=\\sqrt{\\dfrac{250000}{25}}$.",
+    "Logo $\\omega=100\\ \\text{rad/s}$: **alternativa B**",
+  ],
+  // EFOMM 2017 · 800029566
+  "800029566": [
+    "Imagine a partícula ganhando energia na placa e depois fazendo curva no campo magnético: as duas informações juntas revelam a massa.",
+    "Na aceleração, $qU=\\dfrac{1}{2}mv^2$, ou seja, $5{,}0\\times 10^{-6}\\cdot 100=5{,}0\\times 10^{-4}\\ \\text{J}$ de energia cinética.",
+    "Na curva de raio $0{,}20\\ \\text{m}$, $mv=qBr=5{,}0\\times 10^{-6}\\cdot 2{,}0\\times 10^{-2}\\cdot 0{,}20=2{,}0\\times 10^{-8}\\ \\text{kg}\\cdot\\text{m/s}$.",
+    "Como $E_c=\\dfrac{(mv)^2}{2m}$, vem $m=\\dfrac{(2{,}0\\times 10^{-8})^2}{2\\cdot 5{,}0\\times 10^{-4}}=4{,}0\\times 10^{-13}\\ \\text{kg}$: **alternativa E**",
+  ],
+  // EFOMM 2017 · 800029567
+  "800029567": [
+    "Imagine o quadrado entrando no campo: o fluxo magnético cresce de zero até $B\\cdot A$ e essa variação induz uma corrente no fio.",
+    "A área é $0{,}60^2=0{,}36\\ \\text{m}^2$, logo a fem induzida é $\\dfrac{\\Delta\\Phi}{\\Delta t}=\\dfrac{10{,}0\\cdot 0{,}36}{0{,}90}=4{,}0\\ \\text{V}$ e $i_1=\\dfrac{4{,}0}{5}=0{,}80\\ \\text{A}$.",
+    "No fio reto, a força magnética é $F=Bi_2L$: $8{,}0=10{,}0\\cdot i_2\\cdot 2{,}0$, donde $i_2=0{,}40\\ \\text{A}$.",
+    "A razão é $\\dfrac{i_1}{i_2}=\\dfrac{0{,}80}{0{,}40}=2{,}0$: **alternativa D**",
+  ],
+  // EFOMM 2017 · 800029568
+  "800029568": [
+    "Imagine a corda com 6 ventres em $3{,}0\\ \\text{m}$: cada ventre é meio comprimento de onda, então $6\\cdot\\dfrac{\\lambda_1}{2}=3{,}0$ e $\\lambda_1=1{,}0\\ \\text{m}$.",
+    "A tração é o peso do corpo, $2{,}5\\cdot 10=25\\ \\text{N}$ (com $g=10\\ \\text{m/s}^2$), e a velocidade da onda na corda é $v=\\sqrt{\\dfrac{T}{\\mu}}=\\sqrt{\\dfrac{25}{0{,}250}}=10\\ \\text{m/s}$, logo $f_1=\\dfrac{10}{1{,}0}=10\\ \\text{Hz}$.",
+    "No tubo com água, a primeira ressonância acontece quando a coluna de ar vale um quarto de onda: $0{,}425=\\dfrac{\\lambda_2}{4}$, ou seja, $\\lambda_2=1{,}70\\ \\text{m}$.",
+    "Com a velocidade do som de $340\\ \\text{m/s}$, $f_2=\\dfrac{340}{1{,}70}=200\\ \\text{Hz}$ e a razão é $\\dfrac{f_2}{f_1}=\\dfrac{200}{10}=20$: **alternativa C**",
+  ],
+  // EFOMM 2017 · 800037942
+  "800037942": [
+    "Imagine o quadrado entrando no campo: o fluxo magnético cresce de zero até $B\\cdot A$ e essa variação induz uma corrente no fio.",
+    "A área é $0{,}60^2=0{,}36\\ \\text{m}^2$, logo a fem induzida é $\\dfrac{\\Delta\\Phi}{\\Delta t}=\\dfrac{10{,}0\\cdot 0{,}36}{0{,}90}=4{,}0\\ \\text{V}$ e $i_1=\\dfrac{4{,}0}{5}=0{,}80\\ \\text{A}$.",
+    "No fio reto, a força magnética é $F=Bi_2L$: $8{,}0=10{,}0\\cdot i_2\\cdot 2{,}0$, donde $i_2=0{,}40\\ \\text{A}$.",
+    "A razão é $\\dfrac{i_1}{i_2}=\\dfrac{0{,}80}{0{,}40}=2{,}0$: **alternativa D**",
+  ],
+  // EFOMM 2017 · 800038662
+  "800038662": [
+    "Imagine o raio entrando na borda do aquário e se aproximando da normal: por Snell, $1\\cdot\\sin 60^\\circ=\\sqrt{3}\\sin r$, donde $\\sin r=\\dfrac{1}{2}$ e $r=30^\\circ$ com a normal horizontal.",
+    "Ao passar da borda para o líquido sem desvio, o líquido tem o mesmo índice da borda, $n=\\sqrt{3}$, e o raio segue fazendo $30^\\circ$ com a horizontal.",
+    "Na superfície do líquido, a normal é vertical, então o ângulo de incidência em C é $90^\\circ-30^\\circ=60^\\circ$.",
+    "Tentando sair para o ar, $\\sin r'=\\sqrt{3}\\sin 60^\\circ=\\dfrac{3}{2}>1$, maior que o seno do ângulo limite: há reflexão total e o feixe não emerge: **alternativa E**",
+  ],
+  // EFOMM 2017 · 800040105
+  "800040105": [
+    "Imagine a balança equilibrada: do lado da esfera mergulhada, quem puxa o fio não é o peso inteiro, pois a água ajuda com o empuxo.",
+    "O empuxo equivale ao peso de $1{,}2\\ \\text{cm}^3$ de água, ou seja, $1{,}2\\ \\text{g}$ de massa aparente a menos.",
+    "A esfera 2, de $2{,}0\\ \\text{g}$, pesa na água como se tivesse $2{,}0-1{,}2=0{,}8\\ \\text{g}$.",
+    "Para equilibrar, a esfera 1 tem $m_1=0{,}8\\ \\text{g}$: **alternativa D**",
+  ],
+  // EFOMM 2017 · 800040107
+  "800040107": [
+    "Imagine o manômetro em U: o lado do gás está mais baixo, sinal de que o gás empurra mais forte que a atmosfera.",
+    "A diferença de nível do mercúrio é $h_2-h_1=8{,}0-5{,}0=3{,}0\\ \\text{cm}=0{,}030\\ \\text{m}$.",
+    "Essa coluna a mais mede a pressão manométrica: $p=\\rho g\\Delta h=13{,}6\\times 10^3\\cdot 10\\cdot 0{,}030$.",
+    "Logo $p=4{,}08\\times 10^3\\ \\text{Pa}$: **alternativa B**",
+  ],
+  // EFOMM 2017 · 800040305
+  "800040305": [
+    "Imagine a chave aberta e tudo parado: capacitor carregado bloqueia a corrente, então não há queda de tensão nos resistores.",
+    "Assim, o nó esquerdo fica a $10\\ \\text{V}$ e o direito a $0\\ \\text{V}$; o capacitor $C_1$, entre $10\\ \\text{V}$ e o nó direito, guarda $Q_1=C_1\\cdot 10=2{,}0\\times 10^{-9}\\cdot 10=20\\ \\text{nC}$.",
+    "Fechando a chave, os nós laterais viram um só e $R_1$ e $R_2$ ficam em série entre $10\\ \\text{V}$ e o terra: o nó comum fica a $10\\cdot\\dfrac{R_2}{R_1+R_2}=10\\cdot\\dfrac{1{,}5}{4{,}0}=3{,}75\\ \\text{V}$.",
+    "Agora $C_1$ fica com $10-3{,}75=6{,}25\\ \\text{V}$ e carga $2{,}0\\times 10^{-9}\\cdot 6{,}25=12{,}5\\ \\text{nC}$; a variação é $12{,}5-20=-7{,}5\\ \\text{nC}$: **alternativa A**",
+  ],
+  // EFOMM 2017 · 800060621
+  "800060621": [
+    "Imagine a água quente tentando derreter todo o gelo: esfriando até $0^\\circ\\text{C}$, ela entrega $1000\\cdot 1{,}0\\cdot 40=40000\\ \\text{cal}$.",
+    "O gelo precisa de $500\\cdot 0{,}55\\cdot 10=2750\\ \\text{cal}$ só para chegar a $0^\\circ\\text{C}$ e de $500\\cdot 80=40000\\ \\text{cal}$ para fundir inteiro: total $42750\\ \\text{cal}$, mais do que a água tem.",
+    "Faltam $42750-40000=2750\\ \\text{cal}$, que correspondem a $\\dfrac{2750}{80}\\approx 34{,}4\\ \\text{g}$ de gelo que não derrete; o equilíbrio fica a $0^\\circ\\text{C}$.",
+    "A massa de água final é $1000+(500-34{,}4)\\approx 1466\\ \\text{g}$: **alternativa E**",
+  ],
+  // EFOMM 2016 · 800004793
+  "800004793": [
+    "Imagine a balsa como um tabuleiro sem atrito com a água: sem força externa horizontal, a quantidade de movimento total continua zero, como no início.",
+    "Antes de colidirem, os dois carros já atingiram $20\\ \\text{m/s}$ em relação à balsa (eles levam no máximo $4\\ \\text{s}$ para isso e nesse tempo se aproximam bem menos que os $200\\ \\text{m}$ iniciais).",
+    "Chamando de $V$ a velocidade da balsa, com A indo para um lado e B para o outro: $(2000+800+900)V+800\\cdot 20-900\\cdot 20=0$.",
+    "Logo $3700V=2000$ e $V\\approx 0{,}540\\ \\text{m/s}$: **alternativa B**",
+  ],
+  // EFOMM 2016 · 800015922
+  "800015922": [
+    "Imagine a proveta como um tubo fechado pela água: o som reforça pela primeira vez quando a coluna de ar cabe um quarto do comprimento de onda.",
+    "O comprimento de onda do diapasão é $\\lambda=\\dfrac{v}{f}=\\dfrac{320}{400}=0{,}80\\ \\text{m}$.",
+    "A primeira altura de ressonância é $h=\\dfrac{\\lambda}{4}=\\dfrac{0{,}80}{4}=0{,}20\\ \\text{m}$.",
+    "Ou seja, $h=20\\ \\text{cm}$: **alternativa D**",
+  ],
+  // EFOMM 2016 · 800022228
+  "800022228": [
+    "Imagine o gráfico velocidade × tempo: para gastar o menor tempo, o carro acelera no máximo ($2{,}0\\ \\text{m/s}^2$) e logo freia no máximo ($3{,}0\\ \\text{m/s}^2$), formando um triângulo de área $375\\ \\text{m}$.",
+    "Se a velocidade máxima é $v$, a distância acelerando é $\\dfrac{v^2}{2\\cdot 2{,}0}$ e freando é $\\dfrac{v^2}{2\\cdot 3{,}0}$.",
+    "Somando: $\\dfrac{v^2}{4}+\\dfrac{v^2}{6}=375$, ou seja, $\\dfrac{5v^2}{12}=375$ e $v=30\\ \\text{m/s}$.",
+    "O tempo total é $\\dfrac{30}{2{,}0}+\\dfrac{30}{3{,}0}=15+10=25\\ \\text{s}$: **alternativa B**",
+  ],
+  // EFOMM 2016 · 800022229
+  "800022229": [
+    "Imagine aquecer a chaleira e a água juntas de $20^\\circ\\text{C}$ para $30^\\circ\\text{C}$: são $10^\\circ\\text{C}$ de subida para os dois.",
+    "O calor necessário é $Q=(0{,}50\\cdot 0{,}39+5{,}0\\cdot 4{,}18)\\cdot 10\\approx 211\\ \\text{kJ}$, quase tudo para a água.",
+    "Cada metro cúbico de gás libera $37\\ \\text{MJ}$ na combustão, então $V=\\dfrac{211\\times 10^3}{37\\times 10^6}\\approx 5{,}7\\times 10^{-3}\\ \\text{m}^3$.",
+    "Convertendo, $V\\approx 5{,}7$ litros de gás: **alternativa B**",
+  ],
+  // EFOMM 2016 · 800022279
+  "800022279": [
+    "Imagine os dois aparelhos em lados opostos da Terra: pelo cabo, o sinal precisa dar meia volta ao planeta para chegar e outra meia volta para voltar.",
+    "O percurso total é a circunferência inteira, $2\\pi R$, com $R=\\dfrac{1}{15}\\times 10^8\\ \\text{m}$.",
+    "O tempo é $t=\\dfrac{2\\pi R}{c}=\\dfrac{2\\pi\\cdot\\dfrac{1}{15}\\times 10^8}{3\\times 10^8}=\\dfrac{2\\pi}{45}\\approx 0{,}14\\ \\text{s}$.",
+    "Isso é aproximadamente $\\dfrac{2}{15}\\ \\text{s}$: **alternativa C**",
+  ],
+  // EFOMM 2016 · 800022280
+  "800022280": [
+    "Imagine a gotinha flutuando parada entre as placas: a força elétrica para cima equilibra exatamente o peso.",
+    "A massa é $1{,}60\\ \\text{pg}=1{,}60\\times 10^{-15}\\ \\text{kg}$, peso $1{,}60\\times 10^{-14}\\ \\text{N}$ com $g=10\\ \\text{m/s}^2$, e a carga é $4\\cdot 1{,}60\\times 10^{-19}=6{,}40\\times 10^{-19}\\ \\text{C}$.",
+    "Do equilíbrio, $qE=mg$, logo $E=\\dfrac{1{,}60\\times 10^{-14}}{6{,}40\\times 10^{-19}}=2{,}5\\times 10^4\\ \\text{V/m}$.",
+    "Com placas a $1{,}8\\ \\text{cm}$, $V=E\\cdot d=2{,}5\\times 10^4\\cdot 0{,}018=450\\ \\text{V}$: **alternativa D**",
+  ],
+  // EFOMM 2016 · 800022408
+  "800022408": [
+    "Imagine o oxigênio que saiu do tanque expandindo até a pressão atmosférica: é esse volume que a questão pede.",
+    "A pressão caiu de $30$ para $25\\ \\text{atm}$, ou seja, saiu o equivalente a $5\\ \\text{atm}$ dentro do tanque de $1{,}0\\ \\text{m}^3$, sem mudar a temperatura.",
+    "Expandindo esse gás até $1\\ \\text{atm}$, por Boyle: $5\\cdot 1{,}0=1\\cdot V$.",
+    "Logo o volume consumido, medido à pressão atmosférica, é $V=5{,}0\\ \\text{m}^3$: **alternativa A**",
+  ],
+  // EFOMM 2016 · 800022410
+  "800022410": [
+    "Imagine a esfera pequena ligada à cúpula: condutores ligados ficam no mesmo potencial, como dois reservatórios ligados por um cano.",
+    "Para uma esfera, $V=\\dfrac{kQ}{R}$ e a densidade superficial é $\\sigma=\\dfrac{Q}{4\\pi R^2}$; juntando, $V=4\\pi k\\sigma R$, ou seja, no mesmo potencial a densidade é inversamente proporcional ao raio.",
+    "A esfera tem raio $R_1=\\dfrac{R_0}{4}$, quatro vezes menor que o da cúpula.",
+    "Portanto $\\dfrac{\\sigma_1}{\\sigma_0}=\\dfrac{R_0}{R_1}=4$: **alternativa A**",
+  ],
+  // EFOMM 2016 · 800022623
+  "800022623": [
+    "Imagine dois caminhos de A até D no diagrama: a variação de energia interna só depende dos pontos inicial e final, então dá para calcular pelo caminho conhecido, ABD.",
+    "Nesse caminho o calor recebido é $120+500=620\\ \\text{J}$ e o trabalho é só o da expansão BD, a $70\\ \\text{kPa}$: $W=70\\times 10^3\\cdot(4000-2500)\\times 10^{-6}=105\\ \\text{J}$.",
+    "Pela primeira lei, $\\Delta U=Q-W=620-105=515\\ \\text{J}$ de A até D.",
+    "Como o processo ACD liga os mesmos pontos, sua variação de energia interna também é $515\\ \\text{J}$: **alternativa C**",
+  ],
+  // EFOMM 2016 · 800022626
+  "800022626": [
+    "Pela figura, passam $9{,}00\\times 10^{22}$ elétrons por hora; corrente é carga por tempo, então primeiro transformamos esse número de elétrons em carga, com $e=1{,}6\\times 10^{-19}\\ \\text{C}$.",
+    "A carga que atravessa a seção em uma hora é $Q=ne=9{,}00\\times 10^{22}\\cdot 1{,}6\\times 10^{-19}=1{,}44\\times 10^{4}\\ \\text{C}$.",
+    "Uma hora são $3600\\ \\text{s}$, logo $i=\\dfrac{Q}{\\Delta t}=\\dfrac{1{,}44\\times 10^{4}}{3600}=4{,}00\\ \\text{A}$.",
+    "A corrente média vale $4{,}00\\ \\text{A}$: **alternativa D**",
+  ],
+  // EFOMM 2016 · 800023780
+  "800023780": [
+    "No espelho plano, o raio que sai do topo da árvore e chega aos olhos faz $10^\\circ$ com a normal horizontal; dado da figura: $\\tan 10^\\circ\\approx 0{,}18$, ou seja, a cada metro horizontal o raio sobe cerca de $0{,}18\\ \\text{m}$.",
+    "Dos olhos (a $1{,}50\\ \\text{m}$) até o espelho são $2{,}00\\ \\text{m}$: o raio atinge o espelho a $1{,}50+2{,}00\\cdot 0{,}18=1{,}86\\ \\text{m}$ de altura.",
+    "A árvore está a $18{,}0\\ \\text{m}$ do observador, do lado oposto ao espelho, logo a $20{,}0\\ \\text{m}$ do espelho; nesse trecho o raio sobe mais $20{,}0\\cdot 0{,}18=3{,}60\\ \\text{m}$.",
+    "Somando: $H=1{,}86+3{,}60=5{,}46\\approx 5{,}5\\ \\text{m}$: **alternativa C**",
+  ],
+  // EFOMM 2016 · 800024099
+  "800024099": [
+    "A bola avança com velocidade horizontal constante de $5{,}0\\ \\text{m/s}$ enquanto cai; se ela atinge o barranco a uma distância horizontal $D$ da torre, o tempo de voo é $t=\\dfrac{D}{5}$.",
+    "Na vertical ela cai de $85\\ \\text{m}$ com $g=10\\ \\text{m/s}^2$: sua altura no impacto é $y=85-\\dfrac{1}{2}\\cdot 10\\cdot t^2=85-\\dfrac{D^2}{5}$.",
+    "Pela figura, o barranco começa a $10\\ \\text{m}$ da torre e sobe $8\\ \\text{m}$ para cada $1\\ \\text{m}$ horizontal, ou seja, na distância $D$ sua altura é $y=8(D-10)$.",
+    "Igualando as alturas: $85-\\dfrac{D^2}{5}=8D-80$, que vira $D^2+40D-825=0$, com raiz positiva $D=15\\ \\text{m}$.",
+    "A distância horizontal até o ponto de impacto é $15\\ \\text{m}$: **alternativa A**",
+  ],
+  // EFOMM 2016 · 800024366
+  "800024366": [
+    "Enquanto desce com velocidade constante, o bloco está em equilíbrio na mola; quando o elevador para de repente, o bloco continua descendo a $2{,}0\\ \\text{m/s}$ em relação ao novo equilíbrio, e é essa velocidade que vira oscilação.",
+    "Numa oscilação, a velocidade máxima é $v_{\\text{máx}}=\\omega A$, com $\\omega=\\sqrt{\\dfrac{k}{m}}=\\sqrt{\\dfrac{200}{0{,}500}}=\\sqrt{400}=20\\ \\text{rad/s}$.",
+    "Logo a amplitude é $A=\\dfrac{v_{\\text{máx}}}{\\omega}=\\dfrac{2{,}0}{20}=0{,}10\\ \\text{m}=10{,}0\\ \\text{cm}$.",
+    "A amplitude da oscilação é $10{,}0\\ \\text{cm}$: **alternativa D**",
+  ],
+  // EFOMM 2016 · 800025181
+  "800025181": [
+    "Num meio de índice $n$, a luz anda mais devagar: $v=\\dfrac{c}{n}$, então atravessar um comprimento $L$ leva $t=\\dfrac{nL}{c}$ — quanto maior o índice, maior o tempo.",
+    "A diferença entre os dois líquidos é $t_2-t_1=\\dfrac{(n_2-n_1)L}{c}=\\dfrac{(1{,}63-1{,}47)\\cdot 20}{3{,}0\\times 10^{8}}$, usando $c=3{,}0\\times 10^{8}\\ \\text{m/s}$.",
+    "Calculando: $t_2-t_1=\\dfrac{0{,}16\\cdot 20}{3{,}0\\times 10^{8}}\\approx 1{,}07\\times 10^{-8}\\ \\text{s}\\approx 11\\ \\text{ns}$.",
+    "A diferença de tempos é de aproximadamente $11$ nanossegundos: **alternativa E**",
+  ],
+  // EFOMM 2016 · 800026023
+  "800026023": [
+    "No tubo em U em equilíbrio, a pressão no nível da superfície de separação tem de ser a mesma dos dois lados, senão o líquido se moveria.",
+    "De um lado essa pressão é a da coluna A, $\\rho_A g H_A$; do outro, a da coluna B, $\\rho_B g H_B$ (a pressão atmosférica, igual nas duas bocas, cancela).",
+    "Igualando e cortando $g$: $\\rho_B=\\rho_A\\dfrac{H_A}{H_B}=1{,}4\\cdot\\dfrac{35{,}0}{50{,}0}=0{,}980\\ \\text{g/cm}^3$.",
+    "A densidade do líquido B é $0{,}980\\ \\text{g/cm}^3$: **alternativa A**",
+  ],
+  // EFOMM 2016 · 800029795
+  "800029795": [
+    "Corrente induzida só aparece quando o fluxo magnético através da espira varia no tempo; fluxo constante, sem corrente.",
+    "Aqui a espira está totalmente imersa num campo uniforme e constante, sem girar nem mudar de área: o fluxo $\\Phi=BA$ é o mesmo em todos os instantes, mesmo com a espira se movendo.",
+    "É a uniformidade e a constância de $\\vec{B}$ que mantêm o fluxo invariável (o fluxo não é nulo, só não muda).",
+    "A corrente é nula porque o vetor $\\vec{B}$ é uniforme e constante no tempo: **alternativa B**",
+  ],
+  // EFOMM 2016 · 800037767
+  "800037767": [
+    "Pela figura, A está num plano de $30^\\circ$ e B num de $60^\\circ$, ambos pesando $1000\\ \\text{N}$; a componente do peso ao longo do plano vale $1000\\sin 60^\\circ\\approx 870\\ \\text{N}$ para B e $1000\\sin 30^\\circ=500\\ \\text{N}$ para A, então B tende a descer puxando A plano acima.",
+    "Como B está na iminência de movimento, o atrito nele é máximo e aponta plano acima: $f_B=\\mu N_B=0{,}60\\cdot 1000\\cos 60^\\circ=0{,}60\\cdot 500=300\\ \\text{N}$.",
+    "No equilíbrio de B, tração mais atrito seguram a componente do peso: $T=870-300=570\\ \\text{N}$.",
+    "Em A, a tração de $570\\ \\text{N}$ plano acima equilibra os $500\\ \\text{N}$ do peso plano abaixo mais o atrito, que se opõe à tendência de subir: $f_A=570-500=70\\ \\text{N}$.",
+    "A força de atrito entre A e o plano vale $70\\ \\text{N}$: **alternativa B**",
+  ],
+  // EFOMM 2016 · 800040103
+  "800040103": [
+    "O empuxo do ar revela o volume da pessoa: $E=\\rho_{\\text{ar}}Vg$, ou seja, $V=\\dfrac{0{,}900}{1{,}20\\cdot g}$ (com $g=10\\ \\text{m/s}^2$, $V=0{,}0750\\ \\text{m}^3$).",
+    "Flutuando completamente submersa e imóvel no lago, o empuxo do lago iguala o peso: $\\rho_{\\text{lago}}Vg=mg$, logo $\\rho_{\\text{lago}}=\\dfrac{m}{V}=\\dfrac{100}{0{,}0750}\\approx 1333\\ \\text{kg/m}^3$.",
+    "Em relação à água, de densidade $1000\\ \\text{kg/m}^3$, a densidade relativa é $\\dfrac{1333}{1000}\\approx 1{,}33$.",
+    "A densidade relativa do lago é $1{,}33$: **alternativa C**",
+  ],
+  // EFOMM 2016 · 800040304
+  "800040304": [
+    "Ao fechar a chave, os dois capacitores ficam em paralelo; se a tensão $V_1$ não mudou nada, é porque $C_2$ já estava exatamente com a mesma tensão de $C_1$, sem precisar trocar carga.",
+    "Num capacitor plano, o campo entre as placas é $E=\\dfrac{V}{d}$; como os dois têm a mesma distância $d$ e a mesma tensão, o campo é o mesmo nos dois.",
+    "Já carga, capacitância e energia dependem também da área das placas, que o enunciado não garante ser igual — só o campo fica assegurado.",
+    "Os dois capacitores têm o mesmo valor do campo elétrico uniforme entre as placas: **alternativa E**",
+  ],
+  // EEAR 2021 · 800065361
+  "800065361": [
+    "Da figura, as coordenadas são $A(4,2)$, $B(2,1)$ e $C(6,3)$, com massas $1\\ \\text{kg}$, $2\\ \\text{kg}$ e $2\\ \\text{kg}$; o centro de massa é a média das posições ponderada pelas massas.",
+    "Em $x$: $x_{CM}=\\dfrac{1\\cdot 4+2\\cdot 2+2\\cdot 6}{1+2+2}=\\dfrac{20}{5}=4\\ \\text{m}$.",
+    "Em $y$: $y_{CM}=\\dfrac{1\\cdot 2+2\\cdot 1+2\\cdot 3}{1+2+2}=\\dfrac{10}{5}=2\\ \\text{m}$.",
+    "As coordenadas do centro de massa são $(4,2)$: **alternativa C**",
+  ],
+  // EEAR 2020 · 800061872
+  "800061872": [
+    "Na subida até parar, o objeto percorre $\\Delta x_S=\\dfrac{1}{2}gt_S^2$ — é a mesma distância que ele cairia, do repouso, no tempo $t_S$.",
+    "Na descida a partir do repouso, em apenas $\\dfrac{t_S}{4}$ ele cai $\\Delta x_D=\\dfrac{1}{2}g\\left(\\dfrac{t_S}{4}\\right)^2=\\dfrac{1}{16}\\cdot\\dfrac{1}{2}gt_S^2$: tempo quatro vezes menor, distância dezesseis vezes menor, porque a queda cresce com o quadrado do tempo.",
+    "Portanto $\\dfrac{\\Delta x_S}{\\Delta x_D}=16$.",
+    "A razão entre os deslocamentos é $16$: **alternativa D**",
+  ],
+  // EEAR 2020 · 800062083
+  "800062083": [
+    "Calor sempre flui espontaneamente do corpo mais quente para o mais frio.",
+    "A pele está mais quente que a camada de ar renovada pelo vento, então ela perde calor continuamente para essa camada — é por isso que o vento aumenta a sensação de frio.",
+    "Há troca constante de calor da pele para a camada de ar: **alternativa C**",
+  ],
+  // EEAR 2019 · 800039002
+  "800039002": [
+    "No contato entre esferas metálicas idênticas, a carga total se reparte igualmente entre as duas.",
+    "C ($-Q$) encosta em A ($3Q$): somam $2Q$ e cada uma fica com $Q$; depois C ($Q$) encosta em B, neutra: cada uma fica com $\\dfrac{Q}{2}$.",
+    "Por fim C ($\\dfrac{Q}{2}$) encosta em D, neutra: reparte de novo e fica com $\\dfrac{Q}{4}$.",
+    "A carga final da esfera C é $\\dfrac{Q}{4}$: **alternativa A**",
+  ],
+  // EEAR 2019 · 800039884
+  "800039884": [
+    "Num condutor em equilíbrio eletrostático, a carga em excesso vai toda para a superfície externa, qualquer que seja o sinal (I correta), e o campo no interior é nulo.",
+    "Logo fora da superfície o campo não é nulo: ele é perpendicular (normal) à superfície (III correta, II falsa).",
+    "E como não há campo tangencial para mover cargas ao longo da superfície, ela inteira está no mesmo potencial: a diferença de potencial entre dois pontos dela é nula (IV correta).",
+    "Estão corretas I, III e IV: **alternativa C**",
+  ],
+  // EEAR 2019 · 800039893
+  "800039893": [
+    "Um ponto material não gira, só translada; para ele ficar em equilíbrio, basta que as forças se cancelem.",
+    "Isso significa resultante nula: sem força resultante, não há aceleração e o ponto permanece em repouso ou em movimento retilíneo uniforme.",
+    "É necessário e suficiente que a resultante das forças seja nula: **alternativa A**",
+  ],
+  // EEAR 2019 · 800040117
+  "800040117": [
+    "Do gráfico, a reta passa por $100\\ \\text{V}$ com $200\\ \\text{mA}$: a resistência é $R=\\dfrac{V}{i}=\\dfrac{100}{0{,}200}=500\\ \\Omega$.",
+    "Pela segunda lei de Ohm, $R=\\rho\\dfrac{L}{A}$, a área é $A=\\dfrac{\\rho L}{R}=\\dfrac{1{,}75\\times 10^{-6}\\cdot 2}{500}=7{,}0\\times 10^{-9}\\ \\text{m}^2$.",
+    "Convertendo para centímetros quadrados ($1\\ \\text{m}^2=10^{4}\\ \\text{cm}^2$): $A=0{,}7\\times 10^{-4}\\ \\text{cm}^2$.",
+    "A área é $0{,}7\\times 10^{-4}\\ \\text{cm}^2$ e a resistência é $500\\ \\Omega$: **alternativa B**",
+  ],
+  // EEAR 2019 · 800040307
+  "800040307": [
+    "Cada quadradinho tem lado $1$ (área numericamente $1$), e um ciclo completo da onda ocupa $8$ quadradinhos no eixo do tempo: o período é $T=8\\ \\text{s}$.",
+    "A velocidade de propagação é o comprimento de onda dividido pelo período: $v=\\dfrac{\\lambda}{T}=\\dfrac{8}{8}=1\\ \\text{m/s}$.",
+    "A velocidade de propagação é $1\\ \\text{m/s}$: **alternativa B**",
+  ],
+  // EEAR 2019 · 800040386
+  "800040386": [
+    "Nas substâncias diamagnéticas, os ímãs elementares se orientam em sentido contrário ao campo aplicado, e o material é repelido pelo ímã.",
+    "É o comportamento oposto ao das paramagnéticas e ferromagnéticas, que se orientam a favor do campo e são atraídas.",
+    "O termo correto é diamagnéticas: **alternativa A**",
+  ],
+  // EEAR 2019 · 800040559
+  "800040559": [
+    "Lançada perpendicularmente ao campo, a partícula sofre força magnética $F=qvB$, com tudo perpendicular.",
+    "Isolando o campo: $B=\\dfrac{F}{qv}=\\dfrac{1{,}6\\times 10^{2}}{3{,}2\\times 10^{-6}\\cdot 2\\times 10^{4}}=\\dfrac{1{,}6\\times 10^{2}}{6{,}4\\times 10^{-2}}=2{,}5\\times 10^{3}\\ \\text{T}$.",
+    "A intensidade do campo magnético é $2{,}5\\times 10^{3}\\ \\text{T}$: **alternativa B**",
+  ],
+  // EEAR 2019 · 800040802
+  "800040802": [
+    "Onda mecânica precisa de meio material para se propagar, então a I é falsa; o som, por exemplo, não se propaga no vácuo e é uma onda longitudinal, não transversal, o que torna a IV falsa também.",
+    "Nas ondas longitudinais, a vibração ocorre na mesma direção da propagação (II verdadeira), e as ondas eletromagnéticas se propagam até no vácuo (III verdadeira).",
+    "As afirmações verdadeiras são II e III: **alternativa C**",
+  ],
+  // EEAR 2019 · 800040803
+  "800040803": [
+    "Voz fina ou grossa é questão de frequência: sons agudos têm frequência alta, sons graves têm frequência baixa.",
+    "Essa qualidade do som, ligada à frequência, chama-se altura — diferente do timbre (que distingue as fontes) e da intensidade (volume).",
+    "A qualidade referida é a altura: **alternativa A**",
+  ],
+  // EEAR 2019 · 800054471
+  "800054471": [
+    "Caindo do repouso de $5\\ \\text{m}$, o atleta troca altura por velocidade: $mgh=\\dfrac{1}{2}mv^2$, e a massa cancela.",
+    "Logo $v=\\sqrt{2gh}=\\sqrt{2\\cdot 10\\cdot 5}=\\sqrt{100}=10\\ \\text{m/s}$.",
+    "Ele atinge a água com $10\\ \\text{m/s}$: **alternativa A**",
+  ],
+  // EEAR 2019 · 800054482
+  "800054482": [
+    "Na curva de aquecimento, os trechos horizontais são mudanças de estado: o segundo patamar, a $85^\\circ\\text{C}$, é a vaporização, que vai de $11000\\ \\text{cal}$ a $15000\\ \\text{cal}$.",
+    "O calor gasto só nessa mudança é $Q=15000-11000=4000\\ \\text{cal}$, sem variar a temperatura.",
+    "Para a amostra de $200\\ \\text{g}$: $L=\\dfrac{Q}{m}=\\dfrac{4000}{200}=20\\ \\text{cal/g}$.",
+    "O calor latente de vaporização é aproximadamente $20\\ \\text{cal/g}$: **alternativa B**",
+  ],
+  // EEAR 2018 · 800035687
+  "800035687": [
+    "Velocidade média é distância total sobre tempo total — não é a média simples das velocidades, porque o trecho lento dura mais tempo.",
+    "Chamando o percurso de $d$: o primeiro terço leva $\\dfrac{d/3}{2}=\\dfrac{d}{6}$ e o restante leva $\\dfrac{2d/3}{8}=\\dfrac{d}{12}$, totalizando $\\dfrac{d}{6}+\\dfrac{d}{12}=\\dfrac{d}{4}$.",
+    "Logo $v_m=\\dfrac{d}{d/4}=4\\ \\text{km/h}$.",
+    "A velocidade média em todo o percurso foi $4\\ \\text{km/h}$: **alternativa A**",
+  ],
+  // EEAR 2018 · 800037676
+  "800037676": [
+    "Chamando os módulos de $a$ e $b$: na mesma direção e sentido eles somam, $a+b=8$; perpendiculares, a resultante é a hipotenusa, $a^2+b^2=(4\\sqrt{2})^2=32$.",
+    "Elevando a soma ao quadrado: $(a+b)^2=a^2+b^2+2ab$, ou seja, $64=32+2ab$, donde $ab=16$.",
+    "Dois números com soma $8$ e produto $16$ são iguais: $a=b=4$ (de fato, $(a-b)^2=64-4\\cdot 16=0$).",
+    "Os módulos dos vetores são $4$ e $4$: **alternativa D**",
+  ],
+  // EEAR 2018 · 800037683
+  "800037683": [
+    "O gráfico é uma parábola com raízes em $t=3\\ \\text{s}$ e $t=5\\ \\text{s}$, então a posição tem a forma $x=k(t-3)(t-5)$.",
+    "Num movimento com aceleração constante, o coeficiente de $t^2$ é $\\dfrac{a}{2}$; como $|a|=2\\ \\text{m/s}^2$ e a parábola abre para cima, $k=1$, ou seja, $x=(t-3)(t-5)=t^2-8t+15$.",
+    "A posição inicial é o valor em $t=0$: $x_0=15\\ \\text{m}$.",
+    "A posição inicial do móvel era $15\\ \\text{m}$: **alternativa C**",
+  ],
+  // EEAR 2018 · 800037685
+  "800037685": [
+    "Com velocidade angular de $10\\ \\text{rad/s}$ durante $100\\ \\text{s}$, o ângulo total percorrido é $\\Delta\\theta=10\\cdot 100=1000\\ \\text{rad}$.",
+    "Cada volta completa vale $2\\pi\\approx 6\\ \\text{rad}$ (com $\\pi=3$), logo o número de voltas é $\\dfrac{1000}{6}\\approx 166{,}7$.",
+    "Voltas completas são só as inteiras: $166$.",
+    "O ponto completa $166$ voltas: **alternativa B**",
+  ],
+  // EEAR 2018 · 800039892
+  "800039892": [
+    "Pela figura, o trecho $AB$ avança $40\\ \\text{cm}$ na horizontal e desce $30\\ \\text{cm}$: é um triângulo $3$-$4$-$5$, com $AB=50\\ \\text{cm}$, e a componente vertical da tração é a fração $\\dfrac{30}{50}=0{,}6$ dela.",
+    "Por simetria, os trechos $AB$ e $CB$ têm a mesma tração $T$, e suas componentes horizontais se cancelam; as verticais, juntas, seguram o peso da luminária, $6\\cdot 10=60\\ \\text{N}$.",
+    "Então $2\\cdot T\\cdot 0{,}6=60$, ou seja, $T=\\dfrac{60}{1{,}2}=50\\ \\text{N}$.",
+    "A tração no pedaço $AB$ vale $50\\ \\text{N}$: **alternativa C**",
+  ],
+  // EEAR 2018 · 800040115
+  "800040115": [
+    "Pense no caminho da corrente: ela atravessa a barra no comprimento de $20\\ \\text{cm}=0{,}20\\ \\text{m}$, entrando por uma face e saindo pela outra.",
+    "A área dessa face, pela figura, é $A=5{,}0\\cdot 2{,}0=10\\ \\text{mm}^2$.",
+    "Pela segunda lei de Ohm, $R=\\rho\\dfrac{L}{A}=75\\cdot\\dfrac{0{,}20}{10}=1{,}5\\ \\Omega$.",
+    "A resistência entre A e B vale $1{,}5\\ \\Omega$: **alternativa C**",
+  ],
+  // EEAR 2018 · 800040116
+  "800040116": [
+    "O amperímetro ideal tem resistência nula: ligado em paralelo com $R_2$, ele funciona como um fio que desvia toda a corrente, curto-circuitando $R_2$.",
+    "Sobram no circuito apenas $R_1=10\\ \\Omega$ e $R_3=30\\ \\Omega$ em série: $R_{eq}=10+30=40\\ \\Omega$.",
+    "A corrente da fonte, que é a que passa pelo amperímetro, vale $i=\\dfrac{V_t}{R_{eq}}=\\dfrac{12}{40}=0{,}3\\ \\text{A}$.",
+    "O amperímetro indica $0{,}3\\ \\text{A}$: **alternativa C**",
+  ],
+  // EEAR 2018 · 800040308
+  "800040308": [
+    "Quem manda na frequência é a fonte que produziu a onda: ao trocar de meio, a frequência não muda.",
+    "Como $v=\\lambda f$, se a velocidade aumenta e $f$ fica igual, o comprimento de onda precisa aumentar na mesma proporção.",
+    "No novo meio, mais rápido, a onda fica mais 'esticada': **alternativa C**",
+  ],
+  // EEAR 2018 · 800040309
+  "800040309": [
+    "Na extremidade fixa, a corda não pode se mover: o pulso refletido precisa cancelar o deslocamento no ponto de fixação.",
+    "Para isso, ele volta de cabeça para baixo, isto é, com a fase invertida, mantendo velocidade, frequência e comprimento de onda, pois o meio é o mesmo.",
+    "O pulso retorna em sentido contrário e com inversão de fase: **alternativa A**",
+  ],
+  // EEAR 2018 · 800040387
+  "800040387": [
+    "Repare no sinal da reação: ser repelido pelos dois polos significa que o material cria um campo contrário ao campo aplicado.",
+    "Essa é a assinatura dos materiais diamagnéticos, fracamente repelidos por um ímã intenso, ao contrário dos paramagnéticos e ferromagnéticos, que são atraídos.",
+    "As substâncias descritas são as diamagnéticas: **alternativa A**",
+  ],
+  // EEAR 2018 · 800040389
+  "800040389": [
+    "Primeiro o raio: o diâmetro é $10\\pi\\ \\text{cm}$, logo $r=5\\pi\\ \\text{cm}=0{,}05\\pi\\ \\text{m}$, e a corrente é $500\\ \\text{mA}=0{,}5\\ \\text{A}$.",
+    "No centro da espira, $B=\\dfrac{\\mu_0 i}{2r}=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 0{,}5}{2\\cdot 0{,}05\\pi}$.",
+    "Os $\\pi$ cancelam e sobra $B=2\\cdot 10^{-6}\\ \\text{T}$, ou seja, o número que completa a lacuna é $2$: **alternativa B**",
+  ],
+  // EEAR 2018 · 800040782
+  "800040782": [
+    "Força eletromotriz induzida só aparece quando o fluxo magnético através da espira varia com o tempo.",
+    "Aqui nada varia: o campo é uniforme e constante, a espira está imóvel e sua área não muda, por maior que seja o valor de $B$.",
+    "Com fluxo constante, $\\varepsilon=-\\dfrac{\\Delta\\Phi}{\\Delta t}=0$: **alternativa A**",
+  ],
+  // EEAR 2018 · 800040804
+  "800040804": [
+    "A mesma nota significa mesma frequência (altura) e pode ter a mesma intensidade nos dois instrumentos.",
+    "O que muda é a forma da onda, a mistura de harmônicos característica de cada instrumento: isso é o timbre.",
+    "A qualidade que permite distinguir a viola do violino é o timbre: **alternativa B**",
+  ],
+  // EEAR 2016 · 800022108
+  "800022108": [
+    "O marcador saiu do nível máximo sem vazamento: o volume do diesel passou a ocupar uma fração menor da capacidade do tanque.",
+    "Isso acontece quando, ao aquecer de $10^\\circ\\text{C}$ para $30^\\circ\\text{C}$, a capacidade do tanque cresce proporcionalmente mais do que o volume do combustível.",
+    "Entre as afirmações, a que descreve essa situação é a de que o tanque tem coeficiente de dilatação maior que o do combustível: **alternativa C**",
+  ],
+  // EEAR 2016 · 800022270
+  "800022270": [
+    "O portão pode crescer no máximo o tamanho do vão: $\\Delta L=48\\ \\text{mm}=0{,}048\\ \\text{m}$, sobre um comprimento de $4\\ \\text{m}$.",
+    "Da dilatação linear, $\\Delta L=L_0\\alpha\\Delta T$, vem $\\Delta T=\\dfrac{0{,}048}{4\\cdot 12\\cdot 10^{-6}}=1000^\\circ\\text{C}$.",
+    "Somando à temperatura inicial: $T=25+1000=1025^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // EEAR 2016 · 800022404
+  "800022404": [
+    "Na subida, a velocidade vai sendo 'gasta' pela gravidade até zerar no ponto mais alto, a $9{,}8\\ \\text{m}$.",
+    "Por Torricelli, $0=v_0^2-2g\\Delta h$, ou seja, $v_0=\\sqrt{2\\cdot 10\\cdot 9{,}8}=\\sqrt{196}$.",
+    "A velocidade de lançamento foi de $14\\ \\text{m/s}$: **alternativa B**",
+  ],
+  // EEAR 2016 · 800022798
+  "800022798": [
+    "Na tirinha, o Cebolinha puxa a toalha de uma vez e os pratos ficam praticamente onde estavam, sem acompanhar a toalha.",
+    "Um corpo em repouso tende a permanecer em repouso se nenhuma força resultante agir sobre ele por tempo suficiente: é a inércia.",
+    "A lei usada pelo personagem é a 1ª Lei de Newton: **alternativa A**",
+  ],
+  // EEAR 2016 · 800022799
+  "800022799": [
+    "Ao cair, o paraquedista ganha velocidade e, com ela, cresce a força de resistência do ar, contrária ao movimento.",
+    "Chega um instante em que essa força iguala o peso: a resultante zera e a velocidade para de aumentar, ficando constante.",
+    "A explicação é o equilíbrio entre atrito com o ar e peso: **alternativa B**",
+  ],
+  // EEAR 2016 · 800022800
+  "800022800": [
+    "Os raios de Sol chegam paralelos, então a haste e a torre formam triângulos semelhantes com suas sombras.",
+    "A proporção é altura sobre sombra: $\\dfrac{H}{30}=\\dfrac{1}{2}$.",
+    "Logo $H=15\\ \\text{m}$: **alternativa B**",
+  ],
+  // EEAR 2016 · 800022801
+  "800022801": [
+    "De cabeça para baixo, o mostrador $12:25$ já aparece virado, como na figura: lê-se $52:21$.",
+    "O espelho plano ainda troca esquerda e direita: a ordem dos algarismos se inverte e cada algarismo aparece espelhado.",
+    "Aplicando essa inversão ao mostrador virado, a leitura na imagem é $15:52$: **alternativa C**",
+  ],
+  // EEAR 2016 · 800022802
+  "800022802": [
+    "Em curto-circuito, os terminais da bateria são ligados por um fio ideal e toda a tensão cai na resistência interna de $0{,}1\\ \\Omega$.",
+    "A corrente fica limitada só por ela: $i_{cc}=\\dfrac{\\varepsilon}{r}=\\dfrac{9}{0{,}1}$.",
+    "A corrente de curto-circuito vale $90\\ \\text{A}$: **alternativa C**",
+  ],
+  // EEAR 2016 · 800022803
+  "800022803": [
+    "Tratando o caminho do raio como um resistor, vale a lei de Ohm: $R=\\dfrac{U}{i}$.",
+    "Com $U=3\\cdot 10^{8}\\ \\text{V}$ e corrente da ordem de $10^{5}\\ \\text{A}$, temos $R=\\dfrac{3\\cdot 10^{8}}{10^{5}}=3\\cdot 10^{3}\\ \\Omega$.",
+    "A resistência média do ar é de cerca de $3.000\\ \\Omega$: **alternativa C**",
+  ],
+  // EEAR 2016 · 800024101
+  "800024101": [
+    "Segurar o elástico esticado (trecho 1) é usar força para guardar energia potencial elástica.",
+    "Soltar (trecho 2) converte essa energia elástica em cinética; subindo (trecho 3), a cinética vira potencial gravitacional.",
+    "Na queda (trecho 4), a potencial gravitacional volta a virar cinética, por isso o acerto é violento.",
+    "A sequência é $2-3-4-1$: **alternativa B**",
+  ],
+  // EEAR 2016 · 800024360
+  "800024360": [
+    "A correia não desliza, então a borda das duas polias anda com a mesma velocidade linear: $v=2\\pi r f$ é igual para as duas.",
+    "Logo $r_1 f_1=r_2 f_2$, ou seja, $f_2=\\dfrac{20\\cdot 3600}{50}$.",
+    "A polia maior gira a $1.440\\ \\text{rpm}$, mais devagar por ser maior: **alternativa C**",
+  ],
+  // EEAR 2016 · 800024768
+  "800024768": [
+    "Os garotos estão à mesma distância do apoio, $d=1\\ \\text{m}$ (metade da gangorra de $2\\ \\text{m}$), então sobra um desequilíbrio de $40-35=5\\ \\text{kg}$ a $1\\ \\text{m}$ do apoio.",
+    "O saco de areia, do lado do garoto mais leve, precisa compensar esse torque: $10\\cdot x=5\\cdot 1$ (o $g$ cancela dos dois lados).",
+    "Portanto $x=0{,}5\\ \\text{m}$ do apoio: **alternativa D**",
+  ],
+  // EEAR 2016 · 800025182
+  "800025182": [
+    "O índice de refração compara a velocidade da luz no vácuo com a do meio: $n=\\dfrac{c}{v}$.",
+    "Assim, $v=\\dfrac{c}{n}=\\dfrac{3\\cdot 10^{8}}{1{,}5}=2{,}0\\cdot 10^{8}\\ \\text{m/s}$.",
+    "Convertendo para quilômetros por segundo, $v=2{,}0\\cdot 10^{5}\\ \\text{km/s}$: **alternativa B**",
+  ],
+  // EEAR 2016 · 800026019
+  "800026019": [
+    "A força sobre o êmbolo precisa vencer a pressão do pneu agindo na área do êmbolo: $F=pA$.",
+    "O raio é metade do diâmetro, $r=3\\ \\text{cm}=0{,}03\\ \\text{m}$, e com $\\pi=3$ a área vale $A=3\\cdot(0{,}03)^2=27\\cdot 10^{-4}\\ \\text{m}^2$.",
+    "Logo $F=2{,}5\\cdot 10^{5}\\cdot 27\\cdot 10^{-4}=675\\ \\text{N}$: **alternativa C**",
+  ],
+  // EEAR 2016 · 800026035
+  "800026035": [
+    "Entrando perpendicular ao campo, a força magnética faz o papel de centrípeta: $F_{cp}=qvB=20\\cdot 10^{-6}\\cdot 500\\cdot 400=4\\ \\text{N}$.",
+    "Igualando à centrípeta, $qvB=\\dfrac{mv^2}{r}$, o raio fica $r=\\dfrac{mv}{qB}=\\dfrac{0{,}010\\cdot 500}{20\\cdot 10^{-6}\\cdot 400}$.",
+    "Resulta $F_{cp}=4\\ \\text{N}$ e $r=625\\ \\text{m}$: **alternativa D**",
+  ],
+  // EEAR 2016 · 800028999
+  "800028999": [
+    "No SI, frequência é medida em hertz, ou seja, rotações por segundo; basta trocar minutos por segundos.",
+    "$f=\\dfrac{2800}{60}\\approx 46{,}7\\ \\text{Hz}$ (o valor de $\\pi$ não entra nesta conta).",
+    "A frequência da hélice é de aproximadamente $46{,}7\\ \\text{Hz}$: **alternativa D**",
+  ],
+  // EEAR 2016 · 800029000
+  "800029000": [
+    "Como $\\lambda=\\dfrac{v}{f}$, o menor comprimento de onda corresponde à maior frequência audível, $20.000\\ \\text{Hz}$.",
+    "$\\lambda_{\\text{mín}}=\\dfrac{340}{20.000}=0{,}017\\ \\text{m}$.",
+    "Em notação científica, $1{,}7\\cdot 10^{-2}\\ \\text{m}$: **alternativa D**",
+  ],
+  // EEAR 2016 · 800037773
+  "800037773": [
+    "No plano inclinado, quem aperta o bloco contra a superfície é a componente do peso perpendicular ao plano: $N=mg\\cos 60^\\circ$.",
+    "Adotando $g=10\\ \\text{m/s}^2$, $N=2\\cdot 10\\cdot 0{,}5=10\\ \\text{N}$.",
+    "O atrito dinâmico vale $F_{at}=\\mu N=0{,}2\\cdot 10=2\\ \\text{N}$: **alternativa A**",
+  ],
+  // EEAR 2016 · 800039885
+  "800039885": [
+    "Campo elétrico é vetor: o resultante é a soma vetorial $\\vec{E}_p=\\vec{E}_1+\\vec{E}_2$, e não a soma dos módulos, ainda mais com $\\vec{E}_1$ e $\\vec{E}_2$ perpendiculares na figura.",
+    "Potencial elétrico é escalar: o resultante é a soma algébrica $V_p=V_1+V_2$, sem seta de vetor.",
+    "Assim, as expressões são F, V, V e F, nessa ordem: **alternativa D**",
+  ],
+  // EEAR 2016 · 800040005
+  "800040005": [
+    "Chame de $x$ a distância do apoio ao garoto de $60\\ \\text{kg}$; o outro garoto fica a $4-x$ do apoio e o centro da prancha, a $2-x$, do lado do garoto leve.",
+    "Equilibrando os torques (o $g$ cancela): $60x=10(4-x)+30(2-x)$.",
+    "Resolvendo, $60x=100-40x$, ou seja, $x=1\\ \\text{m}$: **alternativa A**",
+  ],
+  // EEAR 2016 · 800040057
+  "800040057": [
+    "Para começar a fundir, o gelo só precisa chegar a $0^\\circ\\text{C}$: aquecer $1\\ \\text{kg}=1000\\ \\text{g}$ de $2^\\circ\\text{C}$ pede $Q=mc\\Delta T=1000\\cdot 0{,}5\\cdot 2=1000\\ \\text{cal}$.",
+    "Em joules, $Q=1000\\cdot 4{,}2=4200\\ \\text{J}$, recebidos a $14\\ \\text{J}$ por segundo.",
+    "O tempo é $\\dfrac{4200}{14}=300\\ \\text{s}=5\\ \\text{min}$: **alternativa C**",
   ],
 };

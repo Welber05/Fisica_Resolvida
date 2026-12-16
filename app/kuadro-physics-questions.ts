@@ -12338,8 +12338,8 @@ export const kuadroPhysicsQuestions: Question[] = [
       "5 A, direita",
       "10 A, direita"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 3,
+    "answerLabel": "D",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -12356,7 +12356,8 @@ export const kuadroPhysicsQuestions: Question[] = [
       "CN-H19",
       "CN-H21"
     ],
-    "paebesDescriptorCodes": []
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Gabarito corrigido C→D em 16/12/2026 seguindo a derivação registrada: peso 300 N, molas sustentam 100 N na deformação de 100 mm, faltam 200 N para cima; BiL=200 dá i=5 A e, com B entrando na página, força para cima pede corrente para a direita."
   },
   {
     "id": 800057263,
