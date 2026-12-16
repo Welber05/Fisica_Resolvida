@@ -29,6 +29,7 @@ export type Question = {
   sourceFile: string;
   sourceImage: string;
   sourceImages?: string[];
+  figureImages?: string[];
   essentialFigure: boolean;
   bnccCodes?: string[];
   computingSkillCodes?: string[];
