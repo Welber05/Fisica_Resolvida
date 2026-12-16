@@ -1,0 +1,413 @@
+{
+ "92024091": [
+  "/sources/enem-2024/figures/q-091.svg"
+ ],
+ "92024096": [
+  "/sources/enem-2024/figures/q-096.svg"
+ ],
+ "92024100": [
+  "/sources/enem-2024/figures/q-100-1.svg",
+  "/sources/enem-2024/figures/q-100-2.svg"
+ ],
+ "92024103": [
+  "/sources/enem-2024/figures/q-103.svg"
+ ],
+ "92024119": [
+  "/sources/enem-2024/figures/q-119-1.svg",
+  "/sources/enem-2024/figures/q-119-2.svg"
+ ],
+ "92024121": [
+  "/sources/enem-2024/figures/q-121-1.svg",
+  "/sources/enem-2024/figures/q-121-2.svg",
+  "/sources/enem-2024/figures/q-121-3.svg"
+ ],
+ "92024122": [
+  "/sources/enem-2024/figures/q-122.svg"
+ ],
+ "92024127": [
+  "/sources/enem-2024/figures/q-127-1.svg",
+  "/sources/enem-2024/figures/q-127-2.svg",
+  "/sources/enem-2024/figures/q-127-3.svg",
+  "/sources/enem-2024/figures/q-127-4.svg"
+ ],
+ "92024130": [
+  "/sources/enem-2024/figures/q-130-1.svg",
+  "/sources/enem-2024/figures/q-130-2.svg"
+ ],
+ "92024131": [
+  "/sources/enem-2024/figures/q-131.svg"
+ ],
+ "92024132": [
+  "/sources/enem-2024/figures/q-132.svg"
+ ],
+ "92023091": [
+  "/sources/enem-2023/figures/q-091.svg"
+ ],
+ "92023098": [
+  "/sources/enem-2023/figures/q-098.svg"
+ ],
+ "92023102": [
+  "/sources/enem-2023/figures/q-102.svg"
+ ],
+ "92023106": [
+  "/sources/enem-2023/figures/q-106.svg"
+ ],
+ "92023114": [
+  "/sources/enem-2023/figures/q-114.svg"
+ ],
+ "92023119": [
+  "/sources/enem-2023/figures/q-119-1.svg",
+  "/sources/enem-2023/figures/q-119-2.svg",
+  "/sources/enem-2023/figures/q-119-3.svg"
+ ],
+ "92023130": [
+  "/sources/enem-2023/figures/q-130.svg"
+ ],
+ "92022099": [
+  "/sources/enem-2022/figures/q-099.svg"
+ ],
+ "92022111": [
+  "/sources/enem-2022/figures/q-111.svg"
+ ],
+ "92022118": [
+  "/sources/enem-2022/figures/q-118-1.svg",
+  "/sources/enem-2022/figures/q-118-2.svg",
+  "/sources/enem-2022/figures/q-118-3.svg",
+  "/sources/enem-2022/figures/q-118-4.svg"
+ ],
+ "92022119": [
+  "/sources/enem-2022/figures/q-119-1.svg",
+  "/sources/enem-2022/figures/q-119-2.svg",
+  "/sources/enem-2022/figures/q-119-3.svg",
+  "/sources/enem-2022/figures/q-119-4.svg",
+  "/sources/enem-2022/figures/q-119-5.svg",
+  "/sources/enem-2022/figures/q-119-6.svg"
+ ],
+ "92022132": [
+  "/sources/enem-2022/figures/q-132-1.svg",
+  "/sources/enem-2022/figures/q-132-2.svg"
+ ],
+ "92021093": [
+  "/sources/enem-2021/figures/q-093.svg"
+ ],
+ "92021099": [
+  "/sources/enem-2021/figures/q-099.svg"
+ ],
+ "92021104": [
+  "/sources/enem-2021/figures/q-104.svg"
+ ],
+ "92021105": [
+  "/sources/enem-2021/figures/q-105-1.svg",
+  "/sources/enem-2021/figures/q-105-2.svg",
+  "/sources/enem-2021/figures/q-105-3.svg"
+ ],
+ "92021107": [
+  "/sources/enem-2021/figures/q-107.svg"
+ ],
+ "92021111": [
+  "/sources/enem-2021/figures/q-111-1.svg",
+  "/sources/enem-2021/figures/q-111-2.svg"
+ ],
+ "92021116": [
+  "/sources/enem-2021/figures/q-116.svg"
+ ],
+ "92021117": [
+  "/sources/enem-2021/figures/q-117.svg"
+ ],
+ "92021121": [
+  "/sources/enem-2021/figures/q-121-1.svg",
+  "/sources/enem-2021/figures/q-121-2.svg",
+  "/sources/enem-2021/figures/q-121-3.svg",
+  "/sources/enem-2021/figures/q-121-4.svg",
+  "/sources/enem-2021/figures/q-121-5.svg"
+ ],
+ "92021127": [
+  "/sources/enem-2021/figures/q-127-1.svg",
+  "/sources/enem-2021/figures/q-127-2.svg",
+  "/sources/enem-2021/figures/q-127-3.svg",
+  "/sources/enem-2021/figures/q-127-4.svg"
+ ],
+ "92021128": [
+  "/sources/enem-2021/figures/q-128.svg"
+ ],
+ "92021134": [
+  "/sources/enem-2021/figures/q-134.svg"
+ ],
+ "92020096": [
+  "/sources/enem-2020/figures/q-096.svg"
+ ],
+ "92019091": [
+  "/sources/enem-2019/figures/q-091.svg"
+ ],
+ "92019109": [
+  "/sources/enem-2019/figures/q-109.svg"
+ ],
+ "92019117": [
+  "/sources/enem-2019/figures/q-117.svg"
+ ],
+ "92019131": [
+  "/sources/enem-2019/figures/q-131.svg"
+ ],
+ "92019135": [
+  "/sources/enem-2019/figures/q-135-1.svg",
+  "/sources/enem-2019/figures/q-135-2.svg"
+ ],
+ "92018098": [
+  "/sources/enem-2018/figures/q-098.svg"
+ ],
+ "92018106": [
+  "/sources/enem-2018/figures/q-106.svg"
+ ],
+ "92018109": [
+  "/sources/enem-2018/figures/q-109.svg"
+ ],
+ "92018110": [
+  "/sources/enem-2018/figures/q-110-1.svg",
+  "/sources/enem-2018/figures/q-110-2.svg",
+  "/sources/enem-2018/figures/q-110-3.svg",
+  "/sources/enem-2018/figures/q-110-4.svg",
+  "/sources/enem-2018/figures/q-110-5.svg",
+  "/sources/enem-2018/figures/q-110-6.svg"
+ ],
+ "92018118": [
+  "/sources/enem-2018/figures/q-118.svg"
+ ],
+ "92018122": [
+  "/sources/enem-2018/figures/q-122.svg"
+ ],
+ "92018124": [
+  "/sources/enem-2018/figures/q-124-1.svg",
+  "/sources/enem-2018/figures/q-124-2.svg"
+ ],
+ "92018127": [
+  "/sources/enem-2018/figures/q-127-1.svg",
+  "/sources/enem-2018/figures/q-127-2.svg"
+ ],
+ "92018128": [
+  "/sources/enem-2018/figures/q-128-1.svg",
+  "/sources/enem-2018/figures/q-128-2.svg"
+ ],
+ "92017093": [
+  "/sources/enem-2017/figures/q-093.svg"
+ ],
+ "92017099": [
+  "/sources/enem-2017/figures/q-099.svg"
+ ],
+ "92017101": [
+  "/sources/enem-2017/figures/q-101.svg"
+ ],
+ "92017103": [
+  "/sources/enem-2017/figures/q-103.svg"
+ ],
+ "92017108": [
+  "/sources/enem-2017/figures/q-108.svg"
+ ],
+ "92017111": [
+  "/sources/enem-2017/figures/q-111.svg"
+ ],
+ "92017113": [
+  "/sources/enem-2017/figures/q-113.svg"
+ ],
+ "92017123": [
+  "/sources/enem-2017/figures/q-123.svg"
+ ],
+ "92017124": [
+  "/sources/enem-2017/figures/q-124-1.svg",
+  "/sources/enem-2017/figures/q-124-2.svg",
+  "/sources/enem-2017/figures/q-124-3.svg",
+  "/sources/enem-2017/figures/q-124-4.svg",
+  "/sources/enem-2017/figures/q-124-5.svg"
+ ],
+ "92017134": [
+  "/sources/enem-2017/figures/q-134.svg"
+ ],
+ "92016049": [
+  "/sources/enem-2016/figures/q-049-1.svg",
+  "/sources/enem-2016/figures/q-049-2.svg",
+  "/sources/enem-2016/figures/q-049-3.svg",
+  "/sources/enem-2016/figures/q-049-4.svg"
+ ],
+ "92016055": [
+  "/sources/enem-2016/figures/q-055-1.svg",
+  "/sources/enem-2016/figures/q-055-2.svg"
+ ],
+ "92016059": [
+  "/sources/enem-2016/figures/q-059-1.svg",
+  "/sources/enem-2016/figures/q-059-2.svg"
+ ],
+ "92016063": [
+  "/sources/enem-2016/figures/q-063-1.svg",
+  "/sources/enem-2016/figures/q-063-2.svg",
+  "/sources/enem-2016/figures/q-063-3.svg",
+  "/sources/enem-2016/figures/q-063-4.svg",
+  "/sources/enem-2016/figures/q-063-5.svg"
+ ],
+ "92016066": [
+  "/sources/enem-2016/figures/q-066-1.svg",
+  "/sources/enem-2016/figures/q-066-2.svg"
+ ],
+ "92016074": [
+  "/sources/enem-2016/figures/q-074.svg"
+ ],
+ "92016077": [
+  "/sources/enem-2016/figures/q-077-1.svg",
+  "/sources/enem-2016/figures/q-077-2.svg"
+ ],
+ "92016082": [
+  "/sources/enem-2016/figures/q-082.svg"
+ ],
+ "92016086": [
+  "/sources/enem-2016/figures/q-086.svg"
+ ],
+ "92016089": [
+  "/sources/enem-2016/figures/q-089.svg"
+ ],
+ "92015049": [
+  "/sources/enem-2015/figures/q-049-1.svg",
+  "/sources/enem-2015/figures/q-049-2.svg"
+ ],
+ "92015050": [
+  "/sources/enem-2015/figures/q-050-1.svg",
+  "/sources/enem-2015/figures/q-050-2.svg"
+ ],
+ "92015053": [
+  "/sources/enem-2015/figures/q-053.svg"
+ ],
+ "92015065": [
+  "/sources/enem-2015/figures/q-065.svg"
+ ],
+ "92015068": [
+  "/sources/enem-2015/figures/q-068-1.svg",
+  "/sources/enem-2015/figures/q-068-2.svg",
+  "/sources/enem-2015/figures/q-068-3.svg",
+  "/sources/enem-2015/figures/q-068-4.svg",
+  "/sources/enem-2015/figures/q-068-5.svg"
+ ],
+ "92015085": [
+  "/sources/enem-2015/figures/q-085.svg"
+ ],
+ "92015088": [
+  "/sources/enem-2015/figures/q-088.svg"
+ ],
+ "92014057": [
+  "/sources/enem-2014/figures/q-057.svg"
+ ],
+ "92014062": [
+  "/sources/enem-2014/figures/q-062.svg"
+ ],
+ "92014067": [
+  "/sources/enem-2014/figures/q-067.svg"
+ ],
+ "92014072": [
+  "/sources/enem-2014/figures/q-072.svg"
+ ],
+ "92013046": [
+  "/sources/enem-2013/figures/q-046.svg"
+ ],
+ "92013057": [
+  "/sources/enem-2013/figures/q-057-1.svg",
+  "/sources/enem-2013/figures/q-057-2.svg",
+  "/sources/enem-2013/figures/q-057-3.svg",
+  "/sources/enem-2013/figures/q-057-4.svg"
+ ],
+ "92013065": [
+  "/sources/enem-2013/figures/q-065.svg"
+ ],
+ "92013072": [
+  "/sources/enem-2013/figures/q-072-1.svg",
+  "/sources/enem-2013/figures/q-072-2.svg",
+  "/sources/enem-2013/figures/q-072-3.svg",
+  "/sources/enem-2013/figures/q-072-4.svg"
+ ],
+ "92013083": [
+  "/sources/enem-2013/figures/q-083.svg"
+ ],
+ "92013087": [
+  "/sources/enem-2013/figures/q-087-1.svg",
+  "/sources/enem-2013/figures/q-087-2.svg",
+  "/sources/enem-2013/figures/q-087-3.svg"
+ ],
+ "92012067": [
+  "/sources/enem-2012/figures/q-067.svg"
+ ],
+ "92012074": [
+  "/sources/enem-2012/figures/q-074.svg"
+ ],
+ "92011046": [
+  "/sources/enem-2011/figures/q-046.svg"
+ ],
+ "92011054": [
+  "/sources/enem-2011/figures/q-054.svg"
+ ],
+ "92011060": [
+  "/sources/enem-2011/figures/q-060.svg"
+ ],
+ "92011063": [
+  "/sources/enem-2011/figures/q-063-1.svg",
+  "/sources/enem-2011/figures/q-063-2.svg"
+ ],
+ "92011067": [
+  "/sources/enem-2011/figures/q-067.svg"
+ ],
+ "92011070": [
+  "/sources/enem-2011/figures/q-070.svg"
+ ],
+ "92011077": [
+  "/sources/enem-2011/figures/q-077.svg"
+ ],
+ "92011078": [
+  "/sources/enem-2011/figures/q-078.svg"
+ ],
+ "92011086": [
+  "/sources/enem-2011/figures/q-086-1.svg",
+  "/sources/enem-2011/figures/q-086-2.svg"
+ ],
+ "92010048": [
+  "/sources/enem-2010/figures/q-048.svg"
+ ],
+ "92010056": [
+  "/sources/enem-2010/figures/q-056.svg"
+ ],
+ "92010063": [
+  "/sources/enem-2010/figures/q-063.svg"
+ ],
+ "92010070": [
+  "/sources/enem-2010/figures/q-070.svg"
+ ],
+ "92010084": [
+  "/sources/enem-2010/figures/q-084-1.svg",
+  "/sources/enem-2010/figures/q-084-2.svg",
+  "/sources/enem-2010/figures/q-084-3.svg",
+  "/sources/enem-2010/figures/q-084-4.svg",
+  "/sources/enem-2010/figures/q-084-5.svg"
+ ],
+ "92009014": [
+  "/sources/enem-2009/figures/q-014.svg"
+ ],
+ "92009018": [
+  "/sources/enem-2009/figures/q-018.svg"
+ ],
+ "92009019": [
+  "/sources/enem-2009/figures/q-019-1.svg",
+  "/sources/enem-2009/figures/q-019-2.svg",
+  "/sources/enem-2009/figures/q-019-3.svg"
+ ],
+ "92009020": [
+  "/sources/enem-2009/figures/q-020.svg"
+ ],
+ "92009024": [
+  "/sources/enem-2009/figures/q-024.svg"
+ ],
+ "92009027": [
+  "/sources/enem-2009/figures/q-027.svg"
+ ],
+ "92009032": [
+  "/sources/enem-2009/figures/q-032.svg"
+ ],
+ "92009039": [
+  "/sources/enem-2009/figures/q-039.svg"
+ ],
+ "92009045": [
+  "/sources/enem-2009/figures/q-045.svg"
+ ]
+}
