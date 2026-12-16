@@ -1,9 +1,11 @@
-// Resoluções textuais do Kuadro: 233 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 325 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
-// FUVEST 2015-2009 (69 questões) e FUVEST 2008-2001 (83 questões; sem 2006
-// no acervo). FUVEST: 233 de 301; restam 2000 para trás.
+// FUVEST 2015-2009 (69 questões), FUVEST 2008-2001 (83 questões; sem 2006
+// no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
+// AFA começada: 2023 completa e 2022 Q17-Q25 (24 questões); AFA 2022 Q21
+// anulada na prova original, sem alternativa válida, candidata a adaptação.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -1608,5 +1610,652 @@ export const kuadroResolutions: Record<number, string[]> = {
     "O fio de cima, X, tem corrente entrando; no centro, abaixo dele, seu campo também aponta para a esquerda, reforçando a soma.",
     "Resultante horizontal é a direção da reta $AA'$ da figura, e é nela que a agulha da bússola se alinha.",
     "Portanto a direção da agulha é a da reta $AA'$: **alternativa A**",
+  ],
+  // FUVEST 2000
+  "800003705": [
+    "Desenhe a situação depois que o objeto entra na jarra B: sai água transbordando, mas entra um objeto mais denso que a água, ou seja, o peso que entra é maior que o peso da água que sai — o lado B fica mais pesado que o lado A.",
+    "Sem os fios, o lado B desceria e o lado A subiria, girando a balança. Os fios, presos embaixo de cada prato, só conseguem segurar um lado que tenta subir; um lado que tenta descer apenas afrouxa o fio.",
+    "Quem tenta subir é o lado A, logo o fio $f_1$ fica esticado e com tensão, enquanto $f_2$, do lado que desceria, fica frouxo, sem tensão.",
+    "Portanto, há tensão apenas no fio $f_1$: **alternativa C**",
+  ],
+  // FUVEST 2000
+  "800003706": [
+    "Velocidade constante significa aceleração nula: ao longo da rampa, a força $F$ equilibra exatamente a componente do peso, $F=mg\\,\\text{sen}\\,30^\\circ=\\dfrac{mg}{2}$.",
+    "Em $\\Delta t$ o caixote anda $\\Delta s=v\\Delta t$ na direção de $F$, então o trabalho de $F$ é $\\tau_F=F\\cdot\\Delta s=Fv\\Delta t$ — afirmação I correta.",
+    "Substituindo $F=\\dfrac{mg}{2}$, esse mesmo trabalho vale $\\tau_F=\\dfrac{mgv\\Delta t}{2}$ — afirmação II também correta.",
+    "A altura ganha é $\\Delta h=\\Delta s\\,\\text{sen}\\,30^\\circ=\\dfrac{v\\Delta t}{2}$, logo a energia potencial varia de $\\Delta E_p=mg\\Delta h=\\dfrac{mgv\\Delta t}{2}$ — afirmação III correta, e repare que é o próprio trabalho de $F$ virando altura, pois a energia cinética não muda.",
+    "As três afirmações estão corretas: **alternativa E**",
+  ],
+  // FUVEST 2000
+  "800003876": [
+    "No gráfico velocidade de crescimento × tempo, a altura final é a área sob a curva: cada pedacinho de área é velocidade vezes tempo, ou seja, um pedacinho de altura.",
+    "A planta A cresce devagar, com velocidade baixa (cerca de 1 unidade da grade) por muito tempo; a planta B demora a engrenar, mas depois cresce rápido, com velocidade cerca de 3 vezes maior durante um bom trecho.",
+    "Comparando as áreas sob as duas curvas, a de B é claramente maior que a de A — B acumulou mais altura no total.",
+    "Cuidado com as pegadinhas: em $t_0$ as velocidades se igualam, não as alturas; e entre $t_1$ e $t_2$ a velocidade é constante, o que significa altura crescendo de forma uniforme, não altura constante.",
+    "Logo, B atinge uma altura final maior do que A: **alternativa B**",
+  ],
+  // FUVEST 2000
+  "800004049": [
+    "Pense em termos de 'orçamento de calor': com 2 cubos, a água esfriou de $25\\ ^\\circ\\text{C}$ até $1\\ ^\\circ\\text{C}$ e esse calor foi todo gasto para derreter os 2 cubos e aquecer a água derretida até $1\\ ^\\circ\\text{C}$.",
+    "Se a água esfriasse até $0\\ ^\\circ\\text{C}$, ela liberaria só um pouquinho mais de calor (proporcional a $25$ graus em vez de $24$, uns $4\\%$ a mais) — nada perto do dobro que 4 cubos exigiriam para derreter por completo.",
+    "Então, com 4 cubos, o calor da água não basta para derreter todo o gelo: parte derrete, a temperatura cai até $0\\ ^\\circ\\text{C}$ e para aí, pois enquanto houver gelo e água juntos a temperatura fica travada em $0\\ ^\\circ\\text{C}$.",
+    "No equilíbrio haverá gelo e água a $0\\ ^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // FUVEST 2000
+  "800004249": [
+    "Primeiro conte quantos mols há no bujão: $n=\\dfrac{13000\\ \\text{g}}{52\\ \\text{g/mol}}=250\\ \\text{mol}$.",
+    "Fora do bujão, esse gás se expande até a pressão atmosférica; trate-o como gás ideal: $PV=nRT$.",
+    "Com $P=1\\ \\text{atm}$, $R=0{,}082\\ \\text{atm}\\cdot\\ell/(\\text{mol}\\cdot\\text{K})$ e $T=300\\ \\text{K}$: $V=\\dfrac{nRT}{P}=250\\cdot 0{,}082\\cdot 300=6150\\ \\ell$.",
+    "Convertendo, $6150\\ \\ell\\approx 6{,}2\\ \\text{m}^3$ — um balão do tamanho de um quartinho, a partir de um bujãozinho: **alternativa B**",
+  ],
+  // FUVEST 2000
+  "800004385": [
+    "A esfera A está ligada à terra por um fio condutor, então ela fica presa ao potencial da terra: $V_A=0$. A afirmação I está correta.",
+    "Mas potencial nulo não significa carga nula: a esfera B, com carga $+Q$, atrai elétrons da terra para A (indução), e A fica com carga total negativa, concentrada do lado voltado para B. A afirmação II é falsa.",
+    "Com carga negativa em A e positiva em B, as esferas se atraem: a força elétrica total sobre A não é nula, aponta para B. A afirmação III também é falsa.",
+    "Está correto apenas o que se afirma em I: **alternativa A**",
+  ],
+  // FUVEST 2000
+  "800005545": [
+    "A lâmpada acende por indução: o que gera corrente na bobina não é o campo do ímã em si, e sim a rapidez com que o fluxo magnético através dela varia, $|\\varepsilon|=\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.",
+    "No gráfico $x\\times t$, o movimento do ímã é oscilatório: nos extremos $x=+x_0$ e $x=-x_0$ ele para instantaneamente para inverter o sentido — velocidade nula, fluxo parado, lâmpada apagada, mesmo estando mais perto do carretel.",
+    "A velocidade do ímã é máxima ao passar pelo centro da oscilação, próximo de $x=0$ (é onde a curva $x\\times t$ está mais inclinada), e é aí que o fluxo varia mais depressa.",
+    "Portanto, a luminosidade depende da velocidade do ímã e é máxima quando seu ponto médio passa próximo a $x=0$: **alternativa E**",
+  ],
+  // FUVEST 2000
+  "800015739": [
+    "Desenhe a pista: A é o fundo de um vale (centro de curvatura acima do carrinho) e B é o topo de uma lombada (centro de curvatura abaixo dele).",
+    "Em A, a resultante centrípeta aponta para o centro da curva, ou seja, para cima: a normal vence o peso. A afirmação I, que diz resultante para baixo, é falsa.",
+    "Descendo até A o carrinho ganha velocidade e subindo até B ele perde; como os raios de curvatura são iguais, $F_{cp}=\\dfrac{mv^2}{R}$ é maior onde a velocidade é maior, em A. A afirmação II é verdadeira.",
+    "Em B, quem faz o papel de centrípeta é a diferença $P-N=\\dfrac{mv^2}{R}>0$, logo o peso é maior que a normal. A afirmação III também é verdadeira.",
+    "Estão corretas II e III: **alternativa E**",
+  ],
+  // FUVEST 2000
+  "800015789": [
+    "O consumo extra de oxigênio é a área do gráfico que fica acima da linha de base da caminhada, $1\\ \\ell/\\text{min}$: é o que ele consumiu a mais por ter corrido.",
+    "Do gráfico, o consumo sobe de $1$ para $2\\ \\ell/\\text{min}$ entre os minutos $2$ e $3$, fica em $2$ até o minuto $12$ e volta a $1$ no minuto $13$. A região extra é um trapézio de altura $1\\ \\ell/\\text{min}$, base maior $11\\ \\text{min}$ (de $2$ a $13$) e base menor $9\\ \\text{min}$ (de $3$ a $12$).",
+    "Área extra: $\\dfrac{(11+9)}{2}\\cdot 1=10\\ \\ell$ de oxigênio consumidos a mais.",
+    "Como cada litro de $\\text{O}_2$ fornece $20\\ \\text{kJ}$, a energia extra foi $10\\cdot 20=200\\ \\text{kJ}$: **alternativa C**",
+  ],
+  // FUVEST 1999
+  "800003612": [
+    "Separe o movimento em duas partes: sobre a rampa (sem atrito, a normal não realiza trabalho e vale a conservação da energia) e no voo entre A e C, que é um lançamento oblíquo comum.",
+    "No voo, a componente horizontal da velocidade nunca muda: $V_{Ax}=V_{Bx}=V_{Cx}$, e em B, ponto mais alto, a componente vertical some, logo $V_B=V_{Ax}$. Isso torna a afirmação II verdadeira; já a I é falsa, pois ao subir a rampa o corpo perde velocidade e $V_{Ax}<V_0$.",
+    "Conservando a energia entre A e B: $\\dfrac{mV_B^2}{2}=\\dfrac{mV_A^2}{2}-mg(h_B-h_A)$ — afirmação III verdadeira.",
+    "A IV é falsa: em B o corpo ainda se move na horizontal, então nem toda a energia cinética inicial virou altura, $\\dfrac{mV_0^2}{2}>mgh_B$.",
+    "E a V é verdadeira: é só a componente vertical que 'paga' a subida de A até B, $\\dfrac{mV_{Ay}^2}{2}=mg(h_B-h_A)$, enquanto a horizontal segue intacta.",
+    "São corretas somente II, III e V: **alternativa E**",
+  ],
+  // FUVEST 1999
+  "800003613": [
+    "Desenhe as forças no objeto descendo com velocidade constante (adotando $g=10\\ \\text{m/s}^2$): peso para baixo, empuxo e resistência viscosa para cima, tudo se equilibrando.",
+    "Peso: $P=mg=8{,}0\\cdot 10=80\\ \\text{N}$. Empuxo: o objeto desloca $1{,}0\\ \\ell$ de líquido com densidade da água, ou seja, $1{,}0\\ \\text{kg}$, logo $E=1{,}0\\cdot 10=10\\ \\text{N}$.",
+    "Para equilibrar, a resistência viscosa vale $F=80-10=70\\ \\text{N}$ — é ela que 'freia' a descida e dissipa energia em calor.",
+    "A potência dissipada é $F\\cdot v=70\\cdot 0{,}20=14\\ \\text{W}$, ou seja, $14\\ \\text{J}$ transformados em calor a cada segundo: **alternativa D**",
+  ],
+  // FUVEST 1999
+  "800003707": [
+    "Chame de $E$ o empuxo do ar sobre o balão (ele não muda com o lastro, pois o volume do balão é o mesmo) e de $M_B+M$ a massa total inicial.",
+    "Ao soltar as cordas, o balão sobe com $a=0{,}2\\ \\text{m/s}^2$ (adotando $g=10\\ \\text{m/s}^2$): $E-(M_B+M)g=(M_B+M)a$, ou seja, sobra uma força para cima de $(M_B+M)\\cdot 0{,}2$.",
+    "O lastro de massa $m$ precisa ter peso exatamente igual a essa sobra, para o balão ficar parado sem cordas: $mg=(M_B+M)a$.",
+    "Logo $m=(M_B+M)\\dfrac{a}{g}=(M_B+M)\\dfrac{0{,}2}{10}=0{,}02\\,(M_B+M)$: **alternativa D**",
+  ],
+  // FUVEST 1999
+  "800003875": [
+    "No gráfico $v\\times t$, a distância percorrida é a área sob a curva. O treino A acelera até $11\\ \\text{m/s}$ em $4\\ \\text{s}$ e mantém; o B chega a $10\\ \\text{m/s}$ já em $3\\ \\text{s}$ e mantém.",
+    "Treino A: na aceleração ele cobre $\\dfrac{4\\cdot 11}{2}=22\\ \\text{m}$; faltam $78\\ \\text{m}$ a $11\\ \\text{m/s}$, que levam $\\dfrac{78}{11}\\approx 7{,}1\\ \\text{s}$. Tempo total: $\\approx 11{,}1\\ \\text{s}$.",
+    "Treino B: na aceleração cobre $\\dfrac{3\\cdot 10}{2}=15\\ \\text{m}$; faltam $85\\ \\text{m}$ a $10\\ \\text{m/s}$, que levam $8{,}5\\ \\text{s}$. Tempo total: $11{,}5\\ \\text{s}$.",
+    "Ou seja, apesar de engrenar mais devagar, o treino A vence pela velocidade final maior: levou cerca de $0{,}4\\ \\text{s}$ a menos que o B: **alternativa B**",
+  ],
+  // FUVEST 1999
+  "800004014": [
+    "Cada curva do gráfico entrega a capacidade térmica de um dos corpos: basta ver quanto calor corresponde a uma variação de temperatura conhecida.",
+    "Curva I (bloco): ao ceder $5\\ \\text{kJ}$, o bloco esfria de $180$ para $80\\ ^\\circ\\text{C}$, ou seja, $100\\ ^\\circ\\text{C}$. Logo $C_{bloco}=\\dfrac{5000}{100}=50\\ \\text{J/}^\\circ\\text{C}$.",
+    "Curva II (líquido): ao receber $9\\ \\text{kJ}$, o líquido aquece de $0$ para $60\\ ^\\circ\\text{C}$. Logo $C_{líq}=\\dfrac{9000}{60}=150\\ \\text{J/}^\\circ\\text{C}$ — o líquido 'pesa' termicamente o triplo do bloco.",
+    "No equilíbrio, o calor que o bloco perde é o que o líquido ganha: $50\\,(100-T)=150\\,(T-20)$, donde $100-T=3T-60$ e $T=40\\ ^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // FUVEST 1999
+  "800004250": [
+    "Conte o 'ar' em unidades de pressão vezes volume (processo isotérmico, então $PV$ mede a quantidade de gás): a bomba cheia tem $V=24\\ \\text{cm}^2\\cdot 30\\ \\text{cm}=720\\ \\text{cm}^3=0{,}72\\ \\ell$ a $1\\ \\text{atm}$.",
+    "O pneu já tem $2{,}4\\ \\ell$ a $3\\ \\text{atm}$. Somando as quantidades: $1\\cdot 0{,}72+3\\cdot 2{,}4=0{,}72+7{,}2=7{,}92\\ \\text{atm}\\cdot\\ell$.",
+    "Ao empurrar o êmbolo até o fim, todo esse gás fica confinado no volume do pneu, $2{,}4\\ \\ell$: $P_{final}=\\dfrac{7{,}92}{2{,}4}=3{,}3\\ \\text{atm}$.",
+    "A pressão final do pneu será de aproximadamente $3{,}3\\ \\text{atm}$: **alternativa C**",
+  ],
+  // FUVEST 1998
+  "800003708": [
+    "Desenhe o sistema: A e C pendem de um lado de cada polia, e B, no meio, é segurado pelos outros dois lados. Se B desce um tanto, A e C sobem o mesmo tanto, e vice-versa — as acelerações têm o mesmo módulo, com B em sentido oposto ao de A e C.",
+    "Por simetria, as duas trações sobre B são iguais, chame-as de $T$. Para o corpo A (descendo com aceleração $a$): $mg-T=ma$. Para B (subindo com a mesma aceleração $a$): $2T-mg=ma$.",
+    "Somando as ideias: de A, $T=mg-ma$; substituindo em B, $2(mg-ma)-mg=ma$, ou seja, $mg=3ma$ e $a=\\dfrac{g}{3}$.",
+    "O sinal confirma o desenho: A e C descem e B sobe, com aceleração $\\dfrac{g}{3}$ — repare que B é puxado para cima por dois fios, por isso ele é quem sobe.",
+    "A aceleração do corpo B será para cima: **alternativa C**",
+  ],
+  // FUVEST 1998
+  "800003780": [
+    "A dilatação do líquido aparece como a coluninha que sobe no tubo: $\\Delta V=\\text{área}\\times\\text{altura}=1\\ \\text{mm}^2\\cdot 12\\ \\text{mm}=12\\ \\text{mm}^3=0{,}012\\ \\text{cm}^3$.",
+    "Esse aumento ocorreu sobre um volume inicial de $1\\ \\text{cm}^3$ (o bulbo cheio) ao aquecer de $20$ para $50\\ ^\\circ\\text{C}$, ou seja, $\\Delta T=30\\ ^\\circ\\text{C}$.",
+    "O coeficiente de dilatação volumétrica é $\\gamma=\\dfrac{\\Delta V}{V_0\\,\\Delta T}=\\dfrac{0{,}012}{1\\cdot 30}=0{,}0004\\ ^\\circ\\text{C}^{-1}$.",
+    "Ou seja, $\\gamma=4\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$: **alternativa B**",
+  ],
+  // FUVEST 1998
+  "800003874": [
+    "No gráfico $v\\times t$, o deslocamento de cada trem é a área sob sua curva, contando área abaixo do eixo como negativa (marcha à ré).",
+    "Trem A: de $0$ a $50\\ \\text{s}$ anda para frente, $\\dfrac{50\\cdot 5}{2}=125\\ \\text{m}$; de $50$ a $100\\ \\text{s}$ volta $125\\ \\text{m}$; de $100$ a $150\\ \\text{s}$ volta outros $125\\ \\text{m}$. Deslocamento total: $125-125-125=-125\\ \\text{m}$.",
+    "Trem B faz o caminho espelhado: volta $125\\ \\text{m}$ no primeiro trecho e avança $125+125\\ \\text{m}$ nos dois seguintes. Deslocamento total: $+125\\ \\text{m}$.",
+    "Como partiram lado a lado e terminaram um $125\\ \\text{m}$ para trás e o outro $125\\ \\text{m}$ para frente, a distância entre eles é $125+125=250\\ \\text{m}$: **alternativa D**",
+  ],
+  // FUVEST 1998
+  "800004015": [
+    "Primeiro meça a 'força' do forno: ele aqueceu $3000\\ \\text{g}$ de água de $40\\ ^\\circ\\text{C}$ em $14\\ \\text{min}=840\\ \\text{s}$, entregando $Q=3000\\cdot 1\\cdot 40=120000\\ \\text{cal}$ nesse tempo.",
+    "Ao colocar o corpo frio na água a $50\\ ^\\circ\\text{C}$, a temperatura do conjunto cai; para trazê-la de volta a $50\\ ^\\circ\\text{C}$, o forno precisa repor exatamente o calor que falta ao corpo para ir de $0$ a $50\\ ^\\circ\\text{C}$: $Q'=1000\\cdot 0{,}2\\cdot 50=10000\\ \\text{cal}$ (a água, no fim, volta ao estado inicial).",
+    "Como a potência é a mesma, o tempo é proporcional ao calor: $\\Delta t=840\\cdot\\dfrac{10000}{120000}=70\\ \\text{s}$.",
+    "Será necessário manter o forno ligado por mais $70\\ \\text{s}$: **alternativa C**",
+  ],
+  // FUVEST 1998
+  "800004456": [
+    "As duas rodas rolam sem deslizar com a mesma velocidade do velocípede: a borda de cada roda anda a $v=\\dfrac{2\\pi R}{T}$, onde $T$ é o tempo de uma volta.",
+    "Com $v$ igual para as duas, o período é proporcional ao raio: roda menor gira mais rápido e completa a volta em menos tempo, $\\dfrac{T_{trás}}{T_{frente}}=\\dfrac{R_{trás}}{R_{frente}}$.",
+    "Logo $T_{trás}=1\\ \\text{s}\\cdot\\dfrac{16\\ \\text{cm}}{24\\ \\text{cm}}=\\dfrac{2}{3}\\ \\text{s}$: **alternativa B**",
+  ],
+  // FUVEST 1997
+  "800003863": [
+    "Na figura da prova, $+Q$ e $q_1$ estão nos vértices de cima (esquerda e direita) e $-Q$ e $q_2$ nos de baixo, e a força sobre a carga de prova positiva, no centro, é horizontal, apontando para a direita. Todas as cargas estão à mesma distância do centro, então compare só as cargas.",
+    "Trabalhe por diagonais. Na diagonal $+Q$–$q_2$: $+Q$ empurra a carga de prova para baixo e para a direita, e $q_2$ empurra ou puxa ao longo da mesma diagonal; o efeito líquido nessa diagonal é proporcional a $(Q-q_2)$, para baixo e para a direita.",
+    "Na outra diagonal, $q_1$–$-Q$: $-Q$ puxa a carga de prova para baixo e para a esquerda, e $q_1$ atua ao longo da mesma diagonal; o efeito líquido é proporcional a $(q_1+Q)$, para baixo e para a esquerda.",
+    "Para a resultante ser puramente horizontal para a direita, a componente horizontal da primeira diagonal tem de vencer a da segunda: $(Q-q_2)>(q_1+Q)$, o que simplifica para $q_1+q_2<0$.",
+    "Portanto, podemos afirmar que $q_1+q_2<0$: **alternativa D**",
+  ],
+  // FUVEST 1997
+  "800003873": [
+    "A inclinação do gráfico $v\\times t$ é a aceleração: de $t=10\\ \\text{s}$ a $t=15\\ \\text{s}$ a velocidade vai de $3$ para $8\\ \\text{m/s}$, logo $a=\\dfrac{8-3}{15-10}=1\\ \\text{m/s}^2$, constante desde a partida do repouso.",
+    "Partindo do repouso com $a=1\\ \\text{m/s}^2$, o carro atinge $6\\ \\text{m/s}$ em $\\Delta t=\\dfrac{6}{1}=6\\ \\text{s}$.",
+    "Nesse intervalo a velocidade média é a média entre $0$ e $6\\ \\text{m/s}$, ou seja, $3\\ \\text{m/s}$; a distância percorrida é $\\Delta s=3\\cdot 6=18\\ \\text{m}$ (o mesmo que a área do triângulo sob o gráfico).",
+    "A distância desde a partida até atingir $6\\ \\text{m/s}$ vale $18{,}0\\ \\text{m}$: **alternativa B**",
+  ],
+  // FUVEST 1997
+  "800004016": [
+    "Compare as capacidades térmicas: a água de cada recipiente tem $10\\ \\text{g}$ com calor específico $10c$, logo $C_{água}=100c$; o bloco tem $100\\ \\text{g}$ com calor específico $c$, logo $C_{bloco}=100c$. Elas são iguais — cada grau que o bloco perde aquece a água de um grau.",
+    "Chame de $T$ a temperatura final comum dos dois recipientes e de $T_x$ a temperatura do bloco na transferência. No segundo recipiente, o bloco esfria de $T_x$ até $T$ e a água aquece de $0$ até $T$: como as capacidades são iguais, $T_x-T=T$, ou seja, $T_x=2T$.",
+    "No primeiro recipiente, o bloco esfriou de $90$ até $T_x$ e a água aqueceu de $0$ até o mesmo $T$: $90-T_x=T$.",
+    "Juntando: $90-2T=T$, donde $T=30\\ ^\\circ\\text{C}$ e $T_x=60\\ ^\\circ\\text{C}$.",
+    "A temperatura do bloco na transferência deve ser $60\\ ^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // FUVEST 1997
+  "800004052": [
+    "Desenhe o gráfico na cabeça: enquanto a substância está fundindo, ela 'segura' a temperatura de equilíbrio no valor da fusão, por mais quente que o ferro chegue. O patamar horizontal está em $T_e=60\\ ^\\circ\\text{C}$, logo $T_{\\text{fusão}}=60\\ ^\\circ\\text{C}$.",
+    "O patamar começa quando o ferro chega a $T=200\\ ^\\circ\\text{C}$: nesse ponto a substância só esquentou de $20$ até $60\\ ^\\circ\\text{C}$, sem ainda fundir. Igualando o calor cedido pelo ferro ao recebido pela substância, $m_f\\cdot 0{,}1\\cdot(200-60)=m_s\\,c_s\\cdot(60-20)$.",
+    "Com $\\dfrac{m_f}{m_s}=0{,}8$, fica $0{,}8\\cdot 0{,}1\\cdot 140=40\\,c_s$, ou seja, $c_s=\\dfrac{11{,}2}{40}=0{,}28\\ \\text{cal/(g}\\ ^\\circ\\text{C)}$.",
+    "O patamar termina com o ferro a $T=450\\ ^\\circ\\text{C}$: agora a substância esquentou e fundiu por completo. O ferro cede, por grama de substância, $0{,}8\\cdot 0{,}1\\cdot(450-60)=31{,}2\\ \\text{cal/g}$.",
+    "Desse total, $0{,}28\\cdot 40=11{,}2\\ \\text{cal/g}$ foram para esquentar o sólido; o restante é a fusão: $L=31{,}2-11{,}2=20\\ \\text{cal/g}$. Portanto, $T_{\\text{fusão}}=60\\ ^\\circ\\text{C}$, $c_s=0{,}28\\ \\text{cal/(g}\\ ^\\circ\\text{C)}$ e $L=20\\ \\text{cal/g}$: **alternativa D**",
+  ],
+  // FUVEST 1997
+  "800004506": [
+    "Separe os dois referenciais, que é o coração da questão: dentro do elevador, o atleta só levanta a massa de $2{,}0\\ \\text{m}$ em relação ao piso; para a Terra, a massa sobe os $27{,}0\\ \\text{m}$ do elevador mais esses $2{,}0\\ \\text{m}$.",
+    "O esforço do atleta é sustentar o peso $mg=100\\cdot 10=1.000\\ \\text{N}$ ao longo dos $2{,}0\\ \\text{m}$ que ele levanta a massa em relação ao elevador: $W=1.000\\cdot 2{,}0=2.000\\ \\text{J}$.",
+    "Já a energia potencial gravitacional é medida em relação à Terra, e a altura total ganha é $27{,}0+2{,}0=29{,}0\\ \\text{m}$: $\\Delta U=mg\\Delta h=100\\cdot 10\\cdot 29{,}0=29.000\\ \\text{J}$.",
+    "A diferença não vem dos músculos do atleta: quem fornece essa parte é o motor do elevador, que empurra o piso (e o atleta com a massa) para cima. Logo, $W=2.000\\ \\text{J}$ e $\\Delta U=29.000\\ \\text{J}$: **alternativa B**",
+  ],
+  // FUVEST 1997 · Q20
+  "800054523": [
+    "Numa perseguição no mesmo sentido, o que importa é a velocidade com que a distância entre os carros diminui: a velocidade relativa.",
+    "Convertendo para $\\text{m/s}$ (dividir por $3{,}6$): $72\\ \\text{km/h}=20\\ \\text{m/s}$ e $54\\ \\text{km/h}=15\\ \\text{m/s}$, logo o primeiro se aproxima a $20-15=5\\ \\text{m/s}$.",
+    "Para fechar os $200\\ \\text{m}$ de distância inicial a $5\\ \\text{m/s}$: $t=\\dfrac{200}{5}=40\\ \\text{s}$.",
+    "Portanto, o primeiro fica ao lado do segundo em $t=40\\ \\text{s}$: **alternativa D**",
+  ],
+  // FUVEST 1996
+  "800003711": [
+    "Desenhe o corpo no plano de $30^\\circ$ (ângulo dado na figura): ao longo do plano, quem puxa o corpo para baixo é a componente do peso $mg\\,\\text{sen}\\,30^\\circ$, e quem segura é a tração do fio, igual à força da mola.",
+    "Em equilíbrio, $F_{\\text{mola}}=mg\\,\\text{sen}\\,30^\\circ$. Adotando $g=10\\ \\text{m/s}^2$: $F_{\\text{mola}}=3\\cdot 10\\cdot 0{,}5=15\\ \\text{N}$.",
+    "A mola esticou de $L_0=1{,}2\\ \\text{m}$ para $L=1{,}5\\ \\text{m}$, ou seja, $\\Delta L=0{,}3\\ \\text{m}$. Pela lei de Hooke, $k=\\dfrac{F}{\\Delta L}=\\dfrac{15}{0{,}3}=50\\ \\text{N/m}$.",
+    "Portanto, a constante elástica vale $50\\ \\text{N/m}$: **alternativa C**",
+  ],
+  // FUVEST 1996
+  "800003872": [
+    "No gráfico $v\\times t$, a área sob a curva é a distância percorrida. Os veículos voltam a ficar lado a lado quando as áreas acumuladas de A e de B se igualarem.",
+    "Até $400\\ \\text{s}$, A anda $30\\cdot 300+\\dfrac{30+20}{2}\\cdot 100=11.500\\ \\text{m}$, enquanto B anda $10\\cdot 300+\\dfrac{10+20}{2}\\cdot 100=4.500\\ \\text{m}$: A está $7.000\\ \\text{m}$ na frente.",
+    "De $400$ a $500\\ \\text{s}$ os papéis se invertem: B ganha $1.000\\ \\text{m}$ sobre A, restando $6.000\\ \\text{m}$ de vantagem para A.",
+    "De $500\\ \\text{s}$ em diante, B vai a $30\\ \\text{m/s}$ e A a $10\\ \\text{m/s}$: B desconta $20\\ \\text{m}$ por segundo, e $\\dfrac{6.000}{20}=300\\ \\text{s}$ depois, isto é, em $t=800\\ \\text{s}$, as distâncias se igualam pela primeira vez.",
+    "Portanto, eles ficam novamente lado a lado em $800\\ \\text{s}$: **alternativa D**",
+  ],
+  // FUVEST 1996
+  "800004017": [
+    "Pense no corpo como uma máquina ligada o dia inteiro: a energia consumida num dia é a potência multiplicada pelo tempo.",
+    "Um dia tem $24\\cdot 3.600=86.400\\ \\text{s}$, logo $E=120\\cdot 86.400\\approx 1{,}04\\times 10^7\\ \\text{J}$ por dia.",
+    "Cada 'caloria alimentar' vale cerca de $4\\times 10^3\\ \\text{J}$, então o número necessário é $\\dfrac{1{,}04\\times 10^7}{4\\times 10^3}\\approx 2{,}6\\times 10^3$.",
+    "Portanto, devemos ingerir cerca de $2{,}6\\times 10^3$ calorias alimentares por dia: **alternativa C**",
+  ],
+  // FUVEST 1996
+  "800004024": [
+    "Compare as duas 'contas' de energia: fundir o gelo custa o mesmo que esquentar a mesma massa de água de $80\\ ^\\circ\\text{C}$, pois fundir $1\\ \\text{g}$ exige $80$ vezes a energia de elevar $1\\ \\text{g}$ de água de $1\\ ^\\circ\\text{C}$.",
+    "O aquecedor entrega calor a taxa constante, então em metade do tempo ele entrega metade da energia da fusão.",
+    "Metade da energia de fusão, aplicada agora só para esquentar a água já líquida, eleva sua temperatura de metade de $80\\ ^\\circ\\text{C}$, isto é, $40\\ ^\\circ\\text{C}$.",
+    "Como a água parte de $0\\ ^\\circ\\text{C}$, ela chega a $40\\ ^\\circ\\text{C}$: **alternativa B**",
+  ],
+  // FUVEST 1996
+  "800004041": [
+    "Olhe o trecho inicial do gráfico: até $t=50\\ \\text{s}$ a temperatura da liga fica constante em $307\\ ^\\circ\\text{C}$, mesmo recebendo calor do aquecedor.",
+    "Temperatura constante significa que a liga não está acumulando energia: tudo o que entra do aquecedor sai para o ambiente, no mesmo ritmo.",
+    "Nesse trecho a potência recebida é $P_0=30\\ \\text{W}$, ou seja, entram $30\\ \\text{J}$ a cada segundo — e são esses $30\\ \\text{J}$ que a liga perde por segundo, taxa que o enunciado diz ser constante durante todo o processo.",
+    "Portanto, a liga perde $30\\ \\text{J}$ a cada segundo: **alternativa D**",
+  ],
+  // FUVEST 1996
+  "800004252": [
+    "Depois de fechado, o ar do freezer está preso num volume fixo: é uma transformação a volume constante, em que pressão e temperatura absoluta variam na mesma proporção.",
+    "O ar entrou à temperatura ambiente, $27\\ ^\\circ\\text{C}=300\\ \\text{K}$, com pressão igual à atmosférica; ao esfriar até $-18\\ ^\\circ\\text{C}=255\\ \\text{K}$, a pressão cai na razão $\\dfrac{255}{300}=0{,}85$.",
+    "Ou seja, a pressão interna fica em torno de $85\\%$ da pressão atmosférica — é por isso que a porta do freezer 'gruda' um pouco ao fechar.",
+    "Portanto, a pressão será cerca de $85\\%$ da atmosférica: **alternativa D**",
+  ],
+  // FUVEST 1996
+  "800004455": [
+    "A fita sai do carretel A com velocidade linear constante $v=4{,}80\\ \\text{cm/s}$; o que muda é o raio do rolo, que encolhe conforme a fita se desenrola. Quanto menor o rolo, mais voltas por segundo para manter a mesma velocidade da fita.",
+    "A frequência de rotação é $f=\\dfrac{v}{\\pi D}$, usando o diâmetro $D$ do rolo e $\\pi\\approx 3$. No início, com o rolo cheio, $D=5{,}0\\ \\text{cm}$: $f=\\dfrac{4{,}80}{3\\cdot 5{,}0}=0{,}32\\ \\text{rps}$.",
+    "No fim, resta só o núcleo, $D=2{,}0\\ \\text{cm}$: $f=\\dfrac{4{,}80}{3\\cdot 2{,}0}=0{,}80\\ \\text{rps}$.",
+    "Portanto, a rotação do carretel A varia de $0{,}32$ a $0{,}80\\ \\text{rps}$: **alternativa A**",
+  ],
+  // FUVEST 1996
+  "800015800": [
+    "Faça o balanço de energia da descida: o corpo perde energia potencial $mgh$ (sendo $h$ o desnível entre A e B), parte vira energia cinética e parte é 'gasta' vencendo o atrito ao longo da distância $d$.",
+    "Em B a velocidade é $v=\\sqrt{gh}$, logo a energia cinética final é $\\dfrac{1}{2}mv^2=\\dfrac{1}{2}mgh$ — só metade do $mgh$ inicial.",
+    "A outra metade foi dissipada pelo trabalho da força de atrito, suposta constante: $F_{\\text{at}}\\,d=mgh-\\dfrac{1}{2}mgh=\\dfrac{mgh}{2}$.",
+    "Isolando, $F_{\\text{at}}=\\dfrac{mgh}{2d}$: **alternativa D**",
+  ],
+  // FUVEST 1995
+  "800003871": [
+    "As gotas saem em intervalos de tempo iguais, digamos $\\tau$: no instante da figura, a gota mais nova acabou de se soltar, a seguinte já caiu durante $\\tau$ e a outra durante $2\\tau$.",
+    "Em queda livre a partir do repouso, a distância caída cresce com o quadrado do tempo: $h=\\dfrac{1}{2}gt^2$. Dobrar o tempo quadruplica a distância.",
+    "Na figura, $B$ é a distância da torneira até a gota que caiu por um intervalo, e $A$ até a que caiu por dois intervalos: $\\dfrac{A}{B}=\\dfrac{(2\\tau)^2}{\\tau^2}=4$.",
+    "Portanto, a razão entre as distâncias vale $4$: **alternativa C**",
+  ],
+  // FUVEST 1995
+  "800003992": [
+    "Quem empurra o sistema é o atrito estático entre as rodas da locomotiva e os trilhos — repare que só o peso da locomotiva 'aperta' essas rodas, pois o vagão não traciona.",
+    "A força máxima de atrito, sem patinar, é $F_{\\text{máx}}=\\mu Mg$, e ela precisa acelerar o conjunto inteiro, de massa $M+\\dfrac{2M}{3}=\\dfrac{5M}{3}$.",
+    "Pela segunda lei de Newton, $a_{\\text{máx}}=\\dfrac{\\mu Mg}{5M/3}=\\dfrac{3\\mu g}{5}$.",
+    "Portanto, a máxima aceleração do sistema é $\\dfrac{3\\mu g}{5}$: **alternativa A**",
+  ],
+  // FUVEST 1995
+  "800004253": [
+    "O êmbolo desliza livremente, então a pressão do gás fica constante (pressão atmosférica mais o peso do êmbolo): é uma expansão a pressão constante, e o volume cresce na mesma proporção da temperatura absoluta.",
+    "Como o cilindro tem seção constante, a altura $h$ acompanha o volume: $\\dfrac{h_2}{h_1}=\\dfrac{T_2}{T_1}$, com as temperaturas em kelvin.",
+    "De $30\\ ^\\circ\\text{C}=303\\ \\text{K}$ para $60\\ ^\\circ\\text{C}=333\\ \\text{K}$: $\\dfrac{333}{303}\\approx 1{,}10$, ou seja, $h$ cresce cerca de $10\\%$ (de $20\\ \\text{cm}$ para uns $22\\ \\text{cm}$).",
+    "Portanto, $h$ varia de aproximadamente $10\\%$: **alternativa B**",
+  ],
+  // FUVEST 1995
+  "800004572": [
+    "Imagine o Sol não como um ponto, mas como um disco: cada ponto do disco projeta a sombra da esfera numa posição ligeiramente deslocada, e a sombra total é a superposição de todas elas.",
+    "Perto do chão, esses deslocamentos são minúsculos e a sombra fica bem definida; afastando a esfera, a região de penumbra — onde só parte do Sol é encoberta — cresce e 'borra' as bordas.",
+    "É o efeito de uma fonte extensa de luz, e não de difração, cores ou refração do ar, que seriam desprezíveis nessa escala.",
+    "Portanto, a causa é o Sol ser uma fonte extensa de luz: **alternativa A**",
+  ],
+  // FUVEST 1995
+  "800005737": [
+    "Os dois trechos longos do circuito são percorridos pela mesma corrente $I$, mas em sentidos opostos: a corrente vai por um fio e volta pelo outro.",
+    "Fios paralelos com correntes em sentidos opostos se repelem magneticamente (correntes no mesmo sentido se atrairiam).",
+    "A força entre fios é proporcional ao produto das correntes, $F\\propto I_1 I_2$; como $I_1=I_2=I$, resulta $F\\propto I^2$.",
+    "Portanto, a força é repulsiva e proporcional a $I^2$: **alternativa E**",
+  ],
+  // FUVEST 1994
+  "800003636": [
+    "Nos três gráficos, o corpo parte da origem e termina na mesma posição $a/2$ no mesmo instante $b$: o deslocamento total e o tempo total são idênticos nas três situações.",
+    "A velocidade média é $v_m=\\dfrac{\\Delta x}{\\Delta t}=\\dfrac{a/2}{b}$, a mesma nos três casos — o que muda é apenas o instante do pico ($b/3$, $b/2$ ou $2b/3$).",
+    "Como o pico acontece em tempos diferentes, as inclinações dos trechos — velocidades inicial, máxima e final — são diferentes em cada gráfico.",
+    "Portanto, o que é igual nas três situações são as velocidades médias: **alternativa A**",
+  ],
+  // FUVEST 1994
+  "800003924": [
+    "Sob ação exclusiva da gravidade, todo corpo tem a mesma aceleração $g$, qualquer que seja a massa: no gráfico $v\\times t$, isso significa que as curvas de A e de B devem ter a mesma inclinação, e descendo (velocidade diminuindo na subida, no referencial adotado).",
+    "De $0$ a $T_1$ as duas velocidades são constantes (aceleração nula), e nos intervalos seguintes as inclinações de A e B são diferentes — em alguns até com sinais opostos.",
+    "Só de $T_1$ a $T_2$ as duas retas descem paralelas, com a mesma inclinação negativa: mesma aceleração para os dois corpos, apesar de B ter massa $3M$ e A massa $M$.",
+    "Portanto, o intervalo em que ambos estão só sob a gravidade é de $T_1$ a $T_2$: **alternativa B**",
+  ],
+  // FUVEST 1994
+  "800004256": [
+    "A bola é impermeável: a quantidade de ar dentro dela não muda, nem o seu peso. O que muda é o volume, que cresce conforme o ar de fora é retirado e a bola recupera a forma esférica.",
+    "À temperatura constante, vale a lei de Boyle: $PV=\\text{constante}$. Se o volume do ar interno aumenta, a pressão interna diminui.",
+    "Com a mesma massa ocupando volume maior, a densidade do ar dentro da bola também diminui — e não aumenta.",
+    "Portanto, a pressão do ar dentro da bola diminuiu: **alternativa A**",
+  ],
+  // FUVEST 1994
+  "800004800": [
+    "A mola empurra os dois corpos com forças iguais e opostas, e não há forças externas horizontais: a quantidade de movimento total, inicialmente nula, continua nula.",
+    "Logo, $Mv_A=3Mv_B$, ou seja, o corpo leve sai três vezes mais rápido: $v_A=3v_B$.",
+    "Comparando as energias cinéticas: $T_A=\\dfrac{1}{2}M(3v_B)^2=\\dfrac{9}{2}Mv_B^2$ e $T_B=\\dfrac{1}{2}(3M)v_B^2=\\dfrac{3}{2}Mv_B^2$.",
+    "Dividindo, $\\dfrac{T_A}{T_B}=3$, isto é, $T_A=3T_B$: **alternativa D**",
+  ],
+  // FUVEST 1993
+  "800003844": [
+    "A luz violeta arranca elétrons da placa M (efeito fotoelétrico): as 'partículas elementares' retiradas são elétrons, e a placa, perdendo carga negativa, fica eletrizada positivamente.",
+    "A esferinha P, neutra, é atraída pela placa positiva — é a situação (3), em que P encosta em M.",
+    "Ao tocar a placa, P cede elétrons para M e fica também positiva; com cargas de mesmo sinal, passa a ser repelida, como mostra a situação (4).",
+    "Portanto, na situação (4), M e P estão eletrizadas positivamente: **alternativa A**",
+  ],
+  // FUVEST 1993
+  "800004257": [
+    "Numa transformação isotérmica de um gás perfeito, a temperatura não muda e o produto $PV$ fica constante (lei de Boyle): basta multiplicar cada par e procurar produtos iguais.",
+    "Na primeira opção, $4\\cdot 2=8$ e $8\\cdot 1=8$: produtos iguais. Nas demais, $3\\cdot 9\\ne 4\\cdot 16$, $2\\cdot 2\\ne 6\\cdot 6$, $3\\cdot 1\\ne 6\\cdot 2$ e $1\\cdot 2\\ne 2\\cdot 8$.",
+    "Portanto, o par que representa a isoterma é $P=4$, $V=2$ e $P=8$, $V=1$: **alternativa A**",
+  ],
+  // FUVEST 1993
+  "800004573": [
+    "Mesmo um vidro transparente não deixa passar toda a luz: uma parte da radiação solar é refletida nas superfícies do vidro (e outra pequena parte é absorvida).",
+    "Ao abrir a janela, essa reflexão deixa de acontecer no caminho da luz que entra, e uma fração maior da radiação solar penetra na sala.",
+    "Não se trata de difração nem de concentração dos raios pelo vidro plano, que não funciona como lente.",
+    "Portanto, a intensidade aumenta, porque parte da luz solar não mais se reflete na janela: **alternativa E**",
+  ],
+  // FUVEST 1993
+  "800015799": [
+    "Desenhe a cena: o corpo desce de A (altura $h$) até B sem atrito, ganhando velocidade, e depois o atrito vai 'gastando' essa energia ao longo dos $5\\ \\text{m}$ até parar em C.",
+    "Como ele parte do repouso em A e para em C, toda a energia potencial inicial vira trabalho do atrito: $mgh=F\\cdot 5$.",
+    "Com $g=10\\ \\text{m/s}^2$: $F=\\dfrac{mgh}{5}=\\dfrac{m\\cdot 10\\cdot h}{5}=2mh$, em newtons com $m$ em kg e $h$ em m.",
+    "Portanto, a força de atrito vale $2mh$: **alternativa C**",
+  ],
+  // FUVEST 1992
+  "800003637": [
+    "Pense no elevador como um relógio de andares: se ele leva $36\\ \\text{s}$ para subir 20 andares com velocidade constante, cada andar 'custa' $\\dfrac{36}{20}=1{,}8\\ \\text{s}$.",
+    "A pessoa chama no andar X e desce até o térreo: o elevador faz o trajeto duas vezes, subindo X andares e descendo X andares, num total de $2X$ andares em $39{,}6\\ \\text{s}$.",
+    "Logo $2X\\cdot 1{,}8=39{,}6$, ou seja, $X=\\dfrac{39{,}6}{3{,}6}=11$.",
+    "O andar da chamada é o 11º: **alternativa B**",
+  ],
+  // FUVEST 1992
+  "800003638": [
+    "Acompanhe o som pelo desenho do triângulo: ele sai de A, reflete em B, depois em C e volta a A, percorrendo os três lados: $3\\cdot 340=1020\\ \\text{m}$.",
+    "Com a velocidade do som de $340\\ \\text{m/s}$ (dada na figura), esse passeio dura $\\Delta t=\\dfrac{1020}{340}=3\\ \\text{s}$.",
+    "É exatamente o tempo que o corredor tem para chegar a A correndo a $10\\ \\text{m/s}$: $AX=10\\cdot 3=30\\ \\text{m}$.",
+    "Portanto, a distância AX é de $30\\ \\text{m}$: **alternativa C**",
+  ],
+  // FUVEST 1992
+  "800003763": [
+    "Ao esfriar, o fio encolhe: a variação de comprimento é proporcional ao comprimento inicial, ao coeficiente de dilatação e à variação de temperatura, $\\Delta L=L_0\\,\\alpha\\,\\Delta\\theta$.",
+    "A temperatura caiu de $35\\ ^\\circ\\text{C}$ para $10\\ ^\\circ\\text{C}$, ou seja, $\\Delta\\theta=-25\\ ^\\circ\\text{C}$ (o sinal negativo já avisa que é contração).",
+    "Então $\\Delta L=2000\\cdot 2\\times10^{-5}\\cdot(-25)=-1{,}0\\ \\text{m}$: o fio mede $1{,}0\\ \\text{m}$ a menos.",
+    "A nova medição indica $1999\\ \\text{m}$, isto é, $1{,}0\\ \\text{m}$ a menos: **alternativa A**",
+  ],
+  // FUVEST 1992
+  "800003826": [
+    "A regra do contato entre esferas idênticas é simples: somam-se as cargas e divide-se meio a meio. Começamos com A $=+Q$, B $=-Q$ e C neutra.",
+    "1ª operação, C toca B: $(0-Q)/2=-Q/2$ para cada uma. Ficamos com A $=+Q$, B $=-Q/2$, C $=-Q/2$.",
+    "2ª operação, C toca A: $(+Q-Q/2)/2=+Q/4$ para cada uma. Ficamos com A $=+Q/4$, B $=-Q/2$, C $=+Q/4$.",
+    "3ª operação, A toca B: $(+Q/4-Q/2)/2=-Q/8$ para cada uma.",
+    "A carga final da esfera A é $-\\dfrac{Q}{8}$: **alternativa E**",
+  ],
+  // FUVEST 1992
+  "800003993": [
+    "Leia a figura: o bloco de $10\\ \\text{kg}$ é puxado para a esquerda pelo peso do corpo de $4\\ \\text{kg}$ e para a direita pelo peso do corpo de $6\\ \\text{kg}$ (polias ideais só mudam a direção da tração).",
+    "Adotando $g=10\\ \\text{m/s}^2$, as puxadas valem $4\\cdot 10=40\\ \\text{N}$ para a esquerda e $6\\cdot 10=60\\ \\text{N}$ para a direita: sobra uma tendência de $20\\ \\text{N}$ para a direita.",
+    "Como o sistema está em repouso, o atrito precisa cancelar exatamente essa sobra, agindo para a esquerda com $60-40=20\\ \\text{N}$.",
+    "O valor da força de atrito é $20\\ \\text{N}$: **alternativa A**",
+  ],
+  // FUVEST 1992
+  "800004018": [
+    "Primeiro, quanta energia a água entrega ao esfriar $1\\ ^\\circ\\text{C}$: $Q=mc\\Delta\\theta=1000\\cdot 1{,}0\\cdot 1=1000\\ \\text{cal}$.",
+    "Essa mesma energia aquece o bloco de $2{,}0\\ \\text{kg}=2000\\ \\text{g}$ em $10\\ ^\\circ\\text{C}$: $Q=m_{\\text{bloco}}\\,c_{\\text{bloco}}\\,\\Delta\\theta$.",
+    "Isolando o calor específico: $c_{\\text{bloco}}=\\dfrac{1000}{2000\\cdot 10}=0{,}05\\ \\text{cal/(g}\\cdot^\\circ\\text{C)}$. Repare que ele esquenta muito com pouca energia: calor específico pequeno.",
+    "O calor específico do bloco é $0{,}05\\ \\text{cal/(g}\\cdot^\\circ\\text{C)}$: **alternativa D**",
+  ],
+  // FUVEST 1992
+  "800004377": [
+    "Numa esfera condutora, a carga fica na superfície e o potencial é o mesmo em todo o interior: $V=\\dfrac{kQ}{R}$, como se a carga estivesse no centro.",
+    "Queremos $V=0{,}90\\ \\text{V}$ com $R=1{,}6\\ \\text{cm}=1{,}6\\times10^{-2}\\ \\text{m}$: $Q=\\dfrac{VR}{k}=\\dfrac{0{,}90\\cdot 1{,}6\\times10^{-2}}{9\\times10^{9}}=1{,}6\\times10^{-12}\\ \\text{C}$ (positiva, pois retiramos elétrons).",
+    "Cada elétron retirado deixa $1{,}6\\times10^{-19}\\ \\text{C}$ de carga positiva, então $n=\\dfrac{1{,}6\\times10^{-12}}{1{,}6\\times10^{-19}}=10^{7}$ elétrons. A massa da esfera é só um distrator.",
+    "Devem ser retirados $n=10^{7}$ elétrons: **alternativa D**",
+  ],
+  // FUVEST 1992
+  "800004454": [
+    "Desenhe o disco de frente: a marca A parte do ponto B (extremidade esquerda) e, quando a esfera chega à periferia, a marca está em C (extremidade direita) — ou seja, o disco deu meia volta mais voltas inteiras.",
+    "Esse giro todo leva $6\\ \\text{s}$, o tempo da esfera: $6=\\left(n+\\dfrac{1}{2}\\right)T$, com $n$ voltas inteiras.",
+    "O enunciado diz que $6\\ \\text{s}$ é mais que um período e menos que dois: $T<6<2T$, isto é, $3\\ \\text{s}<T<6\\ \\text{s}$. Testando $n=1$: $T=\\dfrac{6}{1{,}5}=4\\ \\text{s}$, que está no intervalo ($n=0$ daria $12\\ \\text{s}$ e $n=2$ daria $2{,}4\\ \\text{s}$, ambos fora).",
+    "O período de rotação do disco é de $4\\ \\text{s}$: **alternativa C**",
+  ],
+  // FUVEST 1992
+  "800015782": [
+    "Lado a lado e com a mesma velocidade, pai e filho sobem a mesma altura no mesmo tempo — o que muda é só a massa: $70\\ \\text{kg}$ contra $50\\ \\text{kg}$.",
+    "O trabalho contra a gravidade é $W=mgh$ e a energia cinética é $E_c=\\dfrac{1}{2}mv^2$: com $h$ e $v$ iguais, ambos são maiores para quem tem mais massa, o pai. Logo o filho fez menos trabalho e tinha menos energia cinética.",
+    "A potência é $P=\\dfrac{W}{t}$: mesmo tempo de subida e trabalho menor para o filho significam potência mecânica menor.",
+    "Em relação ao pai, o filho desenvolveu potência mecânica menor: **alternativa E**",
+  ],
+  // FUVEST 1991
+  "800004019": [
+    "Primeiro, a energia guardada no bujão: cada quilo de gás libera $6000\\ \\text{kcal}$, então $13\\ \\text{kg}$ liberam $13\\cdot 6000=78000\\ \\text{kcal}$.",
+    "Agora o 'preço' de aquecer um litro de água (cerca de $1\\ \\text{kg}$) de $20\\ ^\\circ\\text{C}$ a $100\\ ^\\circ\\text{C}$: $Q=mc\\Delta\\theta=1\\cdot 1\\cdot 80=80\\ \\text{kcal}$ por litro.",
+    "Dividindo o total pelo preço por litro: $\\dfrac{78000}{80}=975$ litros, aproximadamente $1000$ litros.",
+    "Dá para aquecer cerca de $1000$ litros de água: **alternativa D**",
+  ],
+  // FUVEST 1991
+  "800004026": [
+    "A água ferve quando a pressão de vapor dela consegue vencer a pressão externa — é por isso que, no alto de uma montanha, a água ferve abaixo de $100\\ ^\\circ\\text{C}$.",
+    "Ao puxar o êmbolo com o bico fechado, o volume aumenta e a pressão dentro da seringa cai bruscamente.",
+    "Com a pressão menor, a temperatura de ebulição também cai e fica abaixo da temperatura em que a água já estava (um pouco abaixo da ebulição normal): ela entra em ebulição sem precisar esquentar.",
+    "A explicação é a queda da temperatura de ebulição com a diminuição da pressão: **alternativa B**",
+  ],
+  // FUVEST 1991
+  "800004814": [
+    "Leia os gráficos: antes da colisão (por volta de $t=2{,}5$), o objeto A anda com velocidade $v$ e o B está parado; depois, os dois andam juntos com $v/2$. As massas são iguais, chame de $m$.",
+    "Quantidade de movimento: antes $p=mv$; depois $p=m\\cdot\\dfrac{v}{2}+m\\cdot\\dfrac{v}{2}=mv$. Conservou-se.",
+    "Energia cinética: antes $E=\\dfrac{1}{2}mv^2$; depois $E=2\\cdot\\dfrac{1}{2}m\\left(\\dfrac{v}{2}\\right)^2=\\dfrac{1}{4}mv^2$, metade da inicial — parte virou calor, deformação e som.",
+    "Na colisão, $p$ se conservou e $E$ não se conservou: **alternativa A**",
+  ],
+  // FUVEST 1990
+  "800003865": [
+    "Na descida, A está positiva e B, neutra: por indução, cargas negativas de B são atraídas para o lado voltado para A, e surge uma atração elétrica puxando A para baixo, somando-se ao peso.",
+    "Descendo com velocidade constante, a tração equilibra peso mais atração: $T_1=P+F_{\\text{el}}$, ou seja, $T_1>P$.",
+    "Após o toque, as esferas idênticas dividem a carga e as duas ficam positivas: agora há repulsão, que empurra A para cima e ajuda a sustentá-la.",
+    "Subindo com velocidade constante: $T_2+F_{\\text{el}}'=P$, ou seja, $T_2<P$. Juntando tudo: $T_2<P<T_1$.",
+    "Portanto, vale $T_2<P<T_1$: **alternativa D**",
+  ],
+  // FUVEST 1990
+  "800004020": [
+    "A água esfriou de $90\\ ^\\circ\\text{C}$ para $42\\ ^\\circ\\text{C}$, uma queda de $48\\ ^\\circ\\text{C}$: a energia perdida é $Q=mc\\Delta\\theta=600\\cdot 1{,}0\\cdot 48=28800\\ \\text{cal}$.",
+    "Essa perda se espalhou por $4$ horas $=4\\cdot 3600=14400\\ \\text{s}$.",
+    "A perda média por segundo é $\\dfrac{28800}{14400}=2{,}0\\ \\text{cal/s}$.",
+    "A perda média de energia é de $2{,}0\\ \\text{cal/s}$: **alternativa A**",
+  ],
+  // FUVEST 1990
+  "800004815": [
+    "Sem atrito com o gelo, não há impulso externo horizontal: a quantidade de movimento total dos dois se conserva no 'abraço'.",
+    "Antes: $p=m\\cdot 3{,}5+m\\cdot 1{,}5=5{,}0\\,m$ (massas iguais). Depois, os dois juntos, massa $2m$, com velocidade $v$: $p=2m\\,v$.",
+    "Igualando: $2v=5{,}0$, logo $v=2{,}5\\ \\text{m/s}$ — bem no meio das duas velocidades, como manda a média de massas iguais.",
+    "A velocidade final dos dois é $v=2{,}5\\ \\text{m/s}$: **alternativa C**",
+  ],
+  // FUVEST 1989
+  "800003610": [
+    "Faça o balanço de energia da descida: o bloco começa com energia cinética mais potencial e termina parado, pois o atrito 'come' tudo ao longo dos $10\\ \\text{m}$ da rampa (figura).",
+    "Energia inicial: $\\dfrac{1}{2}mv^2+mgH=\\dfrac{1}{2}\\cdot 2{,}0\\cdot 5{,}0^2+2{,}0\\cdot 10\\cdot H=25+20H$ (adotando $g=10\\ \\text{m/s}^2$).",
+    "Trabalho do atrito: $F_{\\text{at}}\\cdot d=7{,}5\\cdot 10=75\\ \\text{J}$. Igualando: $25+20H=75$, donde $20H=50$ e $H=2{,}50\\ \\text{m}$.",
+    "A altura é $H=2{,}50\\ \\text{m}$: **alternativa C**",
+  ],
+  // FUVEST 1989
+  "800004021": [
+    "Em contato e isolados, o calor que A cede é exatamente o calor que B absorve — ninguém 'fica' com calor a mais.",
+    "A esfriou de $90\\ ^\\circ\\text{C}$ para $45\\ ^\\circ\\text{C}$ (queda de $45\\ ^\\circ\\text{C}$) e B esquentou de $20\\ ^\\circ\\text{C}$ para $45\\ ^\\circ\\text{C}$ (subida de $25\\ ^\\circ\\text{C}$).",
+    "Como $Q=C\\,\\Delta\\theta$ é o mesmo para os dois, quem variou mais a temperatura tem menor capacidade térmica: $C_A\\cdot 45=C_B\\cdot 25$, logo $C_A<C_B$. (Sobre massa e calor específico separados, nada se pode concluir.)",
+    "O corpo A tem capacidade térmica menor que a de B: **alternativa B**",
+  ],
+  // FUVEST 1989
+  "800005739": [
+    "Corrente saindo do papel (em direção ao leitor) gera campo magnético circular em torno do fio, no sentido anti-horário — regra da mão direita: polegar para você, dedos enrolando no sentido anti-horário.",
+    "Desenhe as tangentes desse círculo: em A (à esquerda) o campo do fio aponta para baixo; em B (em cima), para a esquerda; em C (à direita), para cima; em D (embaixo), para a direita.",
+    "As agulhas apontavam inicialmente para cima (norte terrestre, como na figura). Só em C o campo do fio aponta também para cima, reforçando o campo terrestre sem girar a agulha; nas demais, o campo do fio é perpendicular ou contrário e desvia a bússola.",
+    "Permanece praticamente inalterada somente a posição da bússola C: **alternativa D**",
+  ],
+  // FUVEST 1989
+  "800015676": [
+    "Subindo com velocidade praticamente constante, o macaco puxa a tira com força igual ao próprio peso o tempo todo: a tensão na tira não muda, e por isso as alternativas sobre a força no teto estão erradas.",
+    "O truque está no comprimento esticado: à medida que o macaco sobe pela tira, o trecho de borracha acima das mãos dele fica cada vez mais curto.",
+    "Trecho mais curto, sob a mesma tensão, alonga menos no total — então a extremidade inferior da tira vai sendo 'puxada para cima' e se afasta do chão.",
+    "A distância da extremidade inferior da tira ao chão aumenta: **alternativa C**",
+  ],
+  // FUVEST 1987
+  "800004022": [
+    "Primeiro, quanta água há na piscina: volume $=40\\ \\text{m}^2\\cdot 1{,}0\\ \\text{m}=40\\ \\text{m}^3$, ou seja, $40000\\ \\text{kg}=4\\times10^{7}\\ \\text{g}$.",
+    "Para aquecê-la de $17\\ ^\\circ\\text{C}$ a $19\\ ^\\circ\\text{C}$ ($\\Delta\\theta=2\\ ^\\circ\\text{C}$), com $c=1\\ \\text{cal/(g}\\cdot^\\circ\\text{C)}$: $Q=4\\times10^{7}\\cdot 1\\cdot 2=8\\times10^{7}\\ \\text{cal}\\approx 8\\times10^{7}\\cdot 4{,}2=3{,}36\\times10^{8}\\ \\text{J}$.",
+    "O Sol entrega $836\\ \\text{W/m}^2$ sobre $40\\ \\text{m}^2$: potência total $P=836\\cdot 40\\approx 3{,}3\\times10^{4}\\ \\text{W}$.",
+    "O tempo é $\\Delta t=\\dfrac{Q}{P}\\approx\\dfrac{3{,}36\\times10^{8}}{3{,}3\\times10^{4}}\\approx 10000\\ \\text{s}$.",
+    "O tempo de exposição necessário é de aproximadamente $10.000$ segundos: **alternativa B**",
+  ],
+  // FUVEST 1987
+  "800004051": [
+    "Faça as contas por etapas, como um orçamento de calor. Para o gelo chegar a $0\\ ^\\circ\\text{C}$: $Q=150\\cdot 0{,}50\\cdot 20=1500\\ \\text{cal}$. Para derreter todo ele: $Q=150\\cdot 80=12000\\ \\text{cal}$.",
+    "Quem paga a conta é a água, esfriando até $0\\ ^\\circ\\text{C}$: $Q=400\\cdot 1{,}0\\cdot 22=8800\\ \\text{cal}$ disponíveis.",
+    "Pagando o aquecimento do gelo ($1500\\ \\text{cal}$), sobram $8800-1500=7300\\ \\text{cal}$, que derretem só $\\dfrac{7300}{80}\\approx 91\\ \\text{g}$ dos $150\\ \\text{g}$ de gelo.",
+    "Como sobra gelo sem derreter, o equilíbrio fica travado em $0\\ ^\\circ\\text{C}$: mistura de sólido e líquido a $0\\ ^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // AFA 2023 · Q17
+  "800073711": [
+    "Desenhe a trajetória: A sai da origem para a direita e B vem de $3{,}0\\ \\text{m}$ para a esquerda; eles se encontram após $2\\ \\text{s}$, com B tendo percorrido o dobro da distância de A.",
+    "Somando os percursos, eles fecham os $3{,}0\\ \\text{m}$ iniciais: se A andou $d$, B andou $2d$, e $d+2d=3{,}0$, logo A percorreu $d=1{,}0\\ \\text{m}$ em $2\\ \\text{s}$.",
+    "A partiu do repouso em movimento uniformemente variado: sua velocidade média foi $\\dfrac{1{,}0}{2}=0{,}50\\ \\text{m/s}$, e no MUV a velocidade final é o dobro da média, $v=2\\cdot 0{,}50=1{,}0\\ \\text{m/s}$.",
+    "No encontro, a velocidade de A é $1{,}0\\ \\text{m/s}$: **alternativa C**",
+  ],
+  // AFA 2023 · Q18
+  "800073712": [
+    "Pense no nível da água como um medidor de volume deslocado: se um corpo flutuante desloca um volume $V_{desl}$, o nível sobe $V_{desl}/S$; e corpo flutuando desloca um volume de água cujo peso é o peso dele, $V_{desl}=\\dfrac{m}{\\mu_A}$.",
+    "Na Figura B flutuam barquinho e esfera juntos: $y-x=\\dfrac{m_{barco}+m_{esfera}}{\\mu_A S}$, com $m_{esfera}=\\mu_E V$.",
+    "Na Figura C o barquinho flutua sozinho, deslocando $\\dfrac{m_{barco}}{\\mu_A}$, e a esfera afundada ocupa simplesmente o seu volume $V$ dentro da água: $z-x=\\dfrac{1}{S}\\left(\\dfrac{m_{barco}}{\\mu_A}+V\\right)$.",
+    "Subtraindo, o barquinho cancela e sobra $y-z=\\dfrac{1}{S}\\left(\\dfrac{\\mu_E V}{\\mu_A}-V\\right)=\\left(\\dfrac{\\mu_E}{\\mu_A}-1\\right)\\dfrac{V}{S}$ — o nível cai, pois a esfera é mais densa que a água: **alternativa B**",
+  ],
+  // AFA 2023 · Q19
+  "800073713": [
+    "Desenhe o balanço de energia do gás: o calor recebido vira variação de energia interna mais o trabalho da expansão, e esse trabalho fica guardado como energia elástica da mola, $\\dfrac{1}{2}k(\\text{deformação})^2$.",
+    "Na primeira expansão: $Q=\\Delta U+\\dfrac{1}{2}k\\Delta x^2$.",
+    "Na segunda, com o dobro do calor e o dobro da deformação, mas a mesma variação de energia interna: $2Q=\\Delta U+\\dfrac{1}{2}k(2\\Delta x)^2=\\Delta U+2k\\Delta x^2$.",
+    "Subtraindo as duas, o $\\Delta U$ cancela: $Q=\\dfrac{3}{2}k\\Delta x^2$, ou seja, $k=\\dfrac{2Q}{3\\Delta x^2}$: **alternativa C**",
+  ],
+  // AFA 2023 · Q20
+  "800073714": [
+    "A espira entra no campo de ponta, pelo vértice E: quando E está em $x=15\\ \\text{cm}$, só a parte do triângulo com $x>0$ está dentro do campo, pois a altura do triângulo é $\\ell\\dfrac{\\sqrt{3}}{2}=10\\sqrt{3}\\ \\text{cm}\\approx17{,}3\\ \\text{cm}$ e o lado CD ainda está fora.",
+    "Por semelhança de triângulos, o trecho cortado pela fronteira $x=0$ — o 'comprimento útil' que varre o campo — vale $L_{ef}=\\ell\\cdot\\dfrac{15}{10\\sqrt{3}}=10\\sqrt{3}\\ \\text{cm}=0{,}1\\sqrt{3}\\ \\text{m}$.",
+    "A força eletromotriz induzida é $\\varepsilon=BL_{ef}v=2\\cdot0{,}1\\sqrt{3}\\cdot0{,}30=0{,}06\\sqrt{3}\\ \\text{V}\\approx0{,}104\\ \\text{V}$, e a corrente na espira, $i=\\dfrac{\\varepsilon}{R}\\approx0{,}104\\ \\text{A}$.",
+    "Essa corrente sofre a força magnética de frenagem $F=BiL_{ef}=2\\cdot0{,}06\\sqrt{3}\\cdot0{,}1\\sqrt{3}=0{,}036\\ \\text{N}=36\\ \\text{mN}$; para manter a velocidade constante, o agente externo precisa aplicar exatamente isso: **alternativa D**",
+  ],
+  // AFA 2023 · Q22
+  "800073716": [
+    "Sem atrito com a água, não há força horizontal externa: o centro de massa do conjunto fica parado e a prancha recua enquanto o carrinho avança, e vice-versa.",
+    "O carrinho vai de uma extremidade à outra da prancha, logo o movimento dele em relação à prancha tem amplitude $\\dfrac{L}{2}$; repartindo pelo centro de massa parado ($mA_{carrinho}=MA_{prancha}$), a amplitude do carrinho em relação à terra é $A=\\dfrac{M}{M+m}\\cdot\\dfrac{L}{2}$.",
+    "No MHS, a aceleração máxima do carrinho é $a_{máx}=\\omega^2A$, e quem a fornece é o atrito com a prancha, limitado a $\\mu g$ (pois $ma\\leq\\mu mg$).",
+    "No limite do escorregamento, $\\omega^2\\dfrac{ML}{2(M+m)}=\\mu g$, donde $f=\\dfrac{\\omega}{2\\pi}=\\dfrac{1}{\\pi}\\sqrt{\\dfrac{\\mu g(M+m)}{2ML}}$: **alternativa D**",
+  ],
+  // AFA 2023 · Q23
+  "800073717": [
+    "Os fios e a barra têm inicialmente o mesmo comprimento $\\ell$; ao aquecer, o fio B dilata mais que o A (é o que inclina a barra), e a diferença de alongamentos sobre o comprimento da barra dá a inclinação: $\\tan\\varphi=\\dfrac{\\Delta L_B-\\Delta L_A}{\\ell}=(\\alpha_B-\\alpha_A)\\Delta\\theta$.",
+    "Para o paralelepípedo, tombar na iminência significa que a vertical pelo centro de massa passa exatamente pela quina da base: $\\tan\\varphi=\\dfrac{b/2}{h/2}=\\dfrac{b}{h}$ (a iminência de escorregar apenas confirma que esse é o ângulo limite).",
+    "Igualando as duas expressões do mesmo $\\tan\\varphi$: $\\dfrac{b}{h}=(\\alpha_B-\\alpha_A)\\Delta\\theta$, ou seja, $\\dfrac{h}{b}=\\dfrac{1}{(\\alpha_B-\\alpha_A)\\Delta\\theta}$: **alternativa D**",
+  ],
+  // AFA 2023 · Q24
+  "800073718": [
+    "Troque a reflexão pela imagem virtual: a lâmpada L tem imagem $L'$ simétrica atrás do espelho, e os raios refletidos são como se viessem de $L'$ em linha reta, passando pelas bordas A e B do espelho até a parede.",
+    "Por semelhança de triângulos, $L'$ está a $2x$ da parede e o espelho a $x$, logo a mancha iluminada é a projeção ampliada do espelho: $A'B'=2\\cdot AB$, qualquer que seja $x$.",
+    "Como o espelho só se move perpendicularmente à parede, sem deslocamento lateral, as bordas da mancha nem sequer mudam de lugar: A' e B' permanecem parados, com a mesma velocidade (nula).",
+    "Portanto, a velocidade de A' em relação a B' tem módulo nulo: **alternativa A**",
+  ],
+  // AFA 2023 · Q25
+  "800073719": [
+    "Sem atrito, a energia mecânica se conserva: subindo, a partícula troca velocidade por altura; descendo abaixo do nível de lançamento, ganha velocidade. Do gráfico, $v_A=3\\ \\text{m/s}$, no topo B $v_B=1\\ \\text{m/s}$ e no fundo C $v_C=7\\ \\text{m/s}$.",
+    "Tomando o nível de A como referência, entre A e o topo: $\\dfrac{1}{2}m\\cdot3^2=\\dfrac{1}{2}m\\cdot1^2+mgh_1$, donde $gh_1=\\dfrac{9-1}{2}=4$.",
+    "Entre A e o fundo, que está $h_2$ abaixo do nível de referência: $\\dfrac{1}{2}m\\cdot3^2+mgh_2=\\dfrac{1}{2}m\\cdot7^2$, donde $gh_2=\\dfrac{49-9}{2}=20$.",
+    "Dividindo, o $g$ cancela: $\\dfrac{h_2}{h_1}=\\dfrac{20}{4}=5$: **alternativa C**",
+  ],
+  // AFA 2023 · Q26
+  "800073720": [
+    "O fator relativístico aparece direto nos tempos: $\\gamma=\\dfrac{\\Delta t}{\\Delta t'}=\\dfrac{15{,}9\\,\\Delta t'}{\\Delta t'}=15{,}9$ — é a dilatação do tempo de vida do méson vista da Terra.",
+    "Os $660\\ \\text{m}$ são a distância méson–superfície medida no referencial do méson, já contraída pelo movimento; no referencial da Terra essa distância é maior pelo mesmo fator $\\gamma$: $L=\\gamma\\cdot660\\ \\text{m}$.",
+    "Logo $L=15{,}9\\cdot660=10\\,494\\ \\text{m}$: **alternativa D**",
+  ],
+  // AFA 2023 · Q27
+  "800073723": [
+    "Desenhe as forças no gelo submerso e preso ao fundo: empuxo para cima, peso e tração para baixo, $E=P+T$. Como $E=\\mu_A\\dfrac{m}{\\mu_g}g$, vem $T=mg\\left(\\dfrac{\\mu_A}{\\mu_g}-1\\right)$; com $T=1{,}0\\ \\text{N}$, $\\mu_A=1{,}0\\ \\text{g/cm}^3$, $\\mu_g=0{,}92\\ \\text{g/cm}^3$ e $g=10\\ \\text{m/s}^2$, a massa inicial do gelo é $m=1{,}15\\ \\text{kg}$.",
+    "A água esfriando de $16\\ ^\\circ\\text{C}$ até $0\\ ^\\circ\\text{C}$ libera $3450\\cdot1\\cdot16=55\\,200\\ \\text{cal}$, que derrete $\\dfrac{55\\,200}{80}=690\\ \\text{g}$ de gelo; sobram $1{,}15-0{,}69=0{,}46\\ \\text{kg}$ de gelo, e o equilíbrio fica em $0\\ ^\\circ\\text{C}$.",
+    "A tração é proporcional à massa de gelo que resta, então $T'=\\dfrac{0{,}46}{1{,}15}\\cdot1{,}0=0{,}4\\ \\text{N}$: **alternativa B**",
+  ],
+  // AFA 2023 · Q28
+  "800073724": [
+    "Numa esfera metálica carregada, campo e potencial na superfície andam juntos: $E=\\dfrac{kQ}{R^2}$ e $V=\\dfrac{kQ}{R}$, ou seja, $V=ER$ — basta multiplicar o campo máximo pelo raio.",
+    "O raio é metade do diâmetro: $R=5\\ \\text{cm}=0{,}05\\ \\text{m}$; com a rigidez dielétrica do ar, $E_{máx}=3\\cdot10^6\\ \\text{N/C}$, vem $V_{máx}=3\\cdot10^6\\cdot0{,}05=1{,}5\\cdot10^5\\ \\text{V}$.",
+    "Em quilovolts, $V_{máx}=150\\ \\text{kV}$: **alternativa D**",
+  ],
+  // AFA 2023 · Q29
+  "800073725": [
+    "Acompanhe as direções nas canaletas: A parte para cima, faz a semicircunferência e chega a B descendo com velocidade $v$; a colisão com B, de mesma massa e perfeitamente elástica, troca as velocidades — A para e B sai descendo com $v$.",
+    "B faz a semicircunferência inferior e chega a C subindo com $v$; na colisão com C, de massa $2m$ e restituição $0{,}5$, conservação da quantidade de movimento e restituição dão $mv=mv_B'+2mv_C'$ e $v_C'-v_B'=0{,}5v$, donde $v_C'=\\dfrac{v}{2}$ e $v_B'=0$.",
+    "C percorre o quarto de circunferência e sai na horizontal com $\\dfrac{v}{2}$; assim, a quantidade de movimento final do conjunto é $2m\\cdot\\dfrac{v}{2}=mv$ na horizontal, enquanto a inicial era $mv$ na vertical.",
+    "O impulso total é a variação vetorial $\\Delta\\vec{p}$, de módulo $\\sqrt{(mv)^2+(mv)^2}=\\sqrt{2}\\,mv$: **alternativa C**",
+  ],
+  // AFA 2023 · Q30
+  "800073726": [
+    "No ponto mais alto, a partícula subiu $H_{máx}=\\dfrac{(v_0\\sin\\theta)^2}{2g}$ e avançou na horizontal durante a subida, que dura $t_s=\\dfrac{v_0\\sin\\theta}{g}$.",
+    "O avanço até o topo é $\\Delta x=v_0\\cos\\theta\\cdot t_s=\\dfrac{v_0^2\\sin\\theta\\cos\\theta}{g}$.",
+    "O vetor posição $\\vec{H}$ aponta para esse ponto, logo $\\tan\\alpha=\\dfrac{H_{máx}}{\\Delta x}=\\dfrac{\\sin\\theta}{2\\cos\\theta}=\\dfrac{\\tan\\theta}{2}$.",
+    "Portanto $\\dfrac{\\tan\\theta}{\\tan\\alpha}=2{,}0$: **alternativa B**",
+  ],
+  // AFA 2023 · Q31
+  "800073727": [
+    "Subindo o plano, o bloco é freado pela componente do peso ao longo do plano e pelo atrito cinético, ambos contrários ao movimento: $a=g(\\sin\\theta+\\mu_c\\cos\\theta)$, com $\\mu_c=\\dfrac{\\sqrt{3}}{2}$; o tempo até parar é $t=\\dfrac{v_0}{a}$.",
+    "Para $\\theta=30^\\circ$: $a=g\\left(\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{\\sqrt{3}}{2}\\right)=g\\left(\\dfrac{1}{2}+\\dfrac{3}{4}\\right)=\\dfrac{5g}{4}$.",
+    "Para $\\theta=60^\\circ$: $a'=g\\left(\\dfrac{\\sqrt{3}}{2}+\\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{1}{2}\\right)=\\dfrac{3\\sqrt{3}\\,g}{4}$ — freia mais, para em menos tempo.",
+    "Como $t$ é inversamente proporcional à desaceleração, $\\dfrac{t}{t'}=\\dfrac{a'}{a}=\\dfrac{3\\sqrt{3}/4}{5/4}=\\dfrac{3\\sqrt{3}}{5}$: **alternativa A**",
+  ],
+  // AFA 2023 · Q32
+  "800073728": [
+    "O comprimento de onda na cuba é $\\lambda=\\dfrac{v}{f}=\\dfrac{10\\ \\text{cm/s}}{5\\ \\text{Hz}}=2\\ \\text{cm}$.",
+    "Em P, a diferença de caminho entre as fontes é $70-40=30\\ \\text{cm}=15\\lambda$, um número inteiro de comprimentos de onda — pelo caminho, as ondas chegariam em fase.",
+    "Mas os estiletes vibram em oposição de fase, o que inverte uma delas: o resultado em P é interferência destrutiva total, com amplitude resultante nula, e a rolha fica parada na superfície.",
+    "Medindo $y$ a partir do fundo, a rolha permanece na altura da água, $y=20\\ \\text{cm}$ para todo $t$: **alternativa A**",
+  ],
+  // AFA 2022 · Q17
+  "800063957": [
+    "As partículas se mantêm sempre alinhadas com o centro C, ou seja, giram juntas, com a mesma velocidade angular $\\omega$; quem está mais longe do centro anda mais rápido: $v=\\omega R$.",
+    "Como $R_B=4R_A$, a velocidade de lançamento de B é o quádruplo da de A: $v_B=4v_A$.",
+    "Ao cair da mesa, as duas têm o mesmo tempo de queda (mesma altura, lançamento horizontal), e o alcance horizontal é $X=v\\cdot t_{queda}$, proporcional à velocidade de saída.",
+    "Logo $\\dfrac{X_B}{X_A}=\\dfrac{v_B}{v_A}=4$: **alternativa D**",
+  ],
+  // AFA 2022 · Q18
+  "800063959": [
+    "Leia cada gráfico pela sua inclinação: em (I), espaço × tempo é uma reta, logo a velocidade é constante e a aceleração é nula — é um movimento uniforme.",
+    "Em (II), velocidade × tempo é uma reta inclinada: a velocidade cresce uniformemente, com aceleração constante e não nula.",
+    "Em (III), a aceleração é constante e não nula, exatamente o que o gráfico (II) descreve; já o gráfico (I), de aceleração nula, é incompatível com os dois.",
+    "Podem representar o mesmo movimento apenas os gráficos II e III: **alternativa C**",
+  ],
+  // AFA 2022 · Q19
+  "800063960": [
+    "Cada volta tem $400\\ \\text{m}$ (são $2\\,000\\ \\text{m}$ em 5 voltas): $2L+2\\pi R=400$.",
+    "O tempo da volta soma os trechos: retas a $\\dfrac{3}{2}v$ e semicircunferências a $v$, ou seja, $t=\\dfrac{2L}{3v/2}+\\dfrac{2\\pi R}{v}=\\dfrac{1}{v}\\left(\\dfrac{4L}{3}+2\\pi R\\right)$.",
+    "A velocidade média dada, $\\dfrac{6}{5}v=\\dfrac{400}{t}$, fixa $t=\\dfrac{1000}{3v}$, donde $\\dfrac{4L}{3}+2\\pi R=\\dfrac{1000}{3}$; usando $2\\pi R=400-2L$, vem $\\dfrac{4L}{3}+400-2L=\\dfrac{1000}{3}$, isto é, $\\dfrac{2L}{3}=\\dfrac{200}{3}$.",
+    "Portanto $L=100\\ \\text{m}$: **alternativa B**",
+  ],
+  // AFA 2022 · Q20
+  "800063984": [
+    "Os dois blocos partem do repouso e são observados após o mesmo tempo: como a distância é $\\dfrac{1}{2}at^2$, quem andou mais tem aceleração proporcionalmente maior. Pela figura, A andou $L$ e B andou $L+\\dfrac{L}{3}=\\dfrac{4L}{3}$, logo $\\dfrac{a_B}{a_A}=\\dfrac{4}{3}$.",
+    "No plano inclinado, $a=g(\\sin30^\\circ-\\mu\\cos30^\\circ)=g\\left(\\dfrac{1}{2}-\\mu\\dfrac{\\sqrt{3}}{2}\\right)$: mais atrito, menos aceleração.",
+    "Com $\\mu_A=2\\mu_B$, escrevendo $\\mu_B=\\mu$: $\\dfrac{1/2-\\mu\\sqrt{3}/2}{1/2-\\sqrt{3}\\mu}=\\dfrac{4}{3}$, donde $3\\left(\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}\\mu\\right)=4\\left(\\dfrac{1}{2}-\\sqrt{3}\\mu\\right)$ e $\\dfrac{5\\sqrt{3}}{2}\\mu=\\dfrac{1}{2}$.",
+    "Logo $\\mu_B=\\dfrac{1}{5\\sqrt{3}}=\\dfrac{\\sqrt{3}}{15}$: **alternativa A**",
+  ],
+  // AFA 2022 · Q21
+  "800064003": [
+    "Equilíbrio de torques em torno da articulação A (o peso da viga não é dado, então é desprezado): a mola 1, horizontal e a $2\\ \\text{m}$ de A, tem braço vertical $2\\cos\\theta$; a carga em C, a $3\\ \\text{m}$ de A, tem braço horizontal $3\\sin\\theta$. Assim, $kx\\cdot2\\cos\\theta=P\\cdot3\\sin\\theta$, ou seja, $kx\\cdot1{,}6=P\\cdot1{,}8$ e $kx=\\dfrac{9}{8}P$.",
+    "Na queda, a carga desce $2\\ \\text{m}$ até o aparador e mais $0{,}40\\ \\text{m}$ comprimindo a mola 2 até parar: $P(2+0{,}40)=\\dfrac{1}{2}k(0{,}40)^2$, donde $k=30P$ (com $P$ em newtons, $k$ em N/m).",
+    "Juntando as duas: $x=\\dfrac{9P/8}{30P}=0{,}0375\\ \\text{m}=3{,}75\\ \\text{cm}$.",
+    "Esse valor não aparece entre as alternativas ($7{,}5$ é o dobro dele): a questão, como está, não tem alternativa válida — foi anulada na prova original — e o resultado correto, desprezando a massa da viga, é $x=3{,}75\\ \\text{cm}$",
+  ],
+  // AFA 2022 · Q22
+  "800064008": [
+    "Com a tração nula, a barra está em equilíbrio só com peso e empuxo, e o empuxo soma as duas partes submersas: chamando de $V_A$ o volume da barra no líquido de cima (densidade $\\rho_A$) e de $V$ o volume total, a parte no líquido de baixo é $V-V_A$.",
+    "O equilíbrio $E=P$ fica $\\rho_A V_A g+\\rho_B(V-V_A)g=\\rho V g$, e o $g$ cancela.",
+    "Isolando: $(\\rho_A-\\rho_B)V_A=(\\rho-\\rho_B)V$, ou seja, $\\dfrac{V_A}{V}=\\dfrac{\\rho-\\rho_B}{\\rho_A-\\rho_B}$: **alternativa D**",
+  ],
+  // AFA 2022 · Q23
+  "800064012": [
+    "A umidade relativa compara o vapor presente com o máximo que o ar suporta naquela temperatura: a $32\\ ^\\circ\\text{C}$, a tabela dá concentração máxima $35$, e com UR de $40\\%$ o vapor presente é $0{,}40\\cdot35=14$ (nas unidades da tabela).",
+    "O copo 'sua' quando o ar encostado nele, resfriado até a temperatura do copo, fica saturado com esse vapor: é a temperatura em que a concentração máxima da tabela vale $14$.",
+    "Pela tabela, concentração máxima $14$ corresponde a $15\\ ^\\circ\\text{C}$; copo mais quente que isso não condensa, logo essa é a temperatura máxima do copo: **alternativa C**",
+  ],
+  // AFA 2022 · Q24
+  "800064015": [
+    "O calor atravessa a porta de vidro por condução, e o aquecedor precisa repor exatamente esse fluxo para manter a temperatura: $\\Phi=\\dfrac{kA\\Delta\\theta}{e}$.",
+    "A área da porta é $A=2\\cdot1=2\\ \\text{m}^2$, a diferença de temperatura é $\\Delta\\theta=20-(-4)=24\\ ^\\circ\\text{C}$ e a espessura, $e=12\\ \\text{mm}=0{,}012\\ \\text{m}$.",
+    "Logo $\\Phi=\\dfrac{0{,}8\\cdot2\\cdot24}{0{,}012}=3\\,200\\ \\text{W}$: **alternativa C**",
+  ],
+  // AFA 2022 · Q25
+  "800064017": [
+    "Cada bombeada empurra para o pneu o ar contido no cilindro: $V_{bomba}=A\\cdot H=20\\ \\text{cm}^2\\cdot36\\ \\text{cm}=720\\ \\text{cm}^3=0{,}72\\ \\text{L}$, à pressão de $1\\ \\text{atm}$.",
+    "No processo isotérmico, o que se conserva é o produto pressão × volume do ar transferido: elevar o pneu, de volume fixo $2{,}4\\ \\text{L}$, de $0{,}3$ para $6{,}3\\ \\text{atm}$ exige um acréscimo de $(6{,}3-0{,}3)\\cdot2{,}4=14{,}4\\ \\text{atm}\\cdot\\text{L}$.",
+    "Cada repetição entrega $1\\ \\text{atm}\\cdot0{,}72\\ \\text{L}=0{,}72\\ \\text{atm}\\cdot\\text{L}$, logo o número de repetições é $n=\\dfrac{14{,}4}{0{,}72}=20$: **alternativa A**",
   ],
 };

@@ -729,6 +729,7 @@ export const kuadroPhysicsQuestions: Question[] = [
     "answer": 0,
     "answerLabel": "A",
     "status": "Importada",
+    "curationNotes": "Questão anulada na prova original da AFA 2022: a derivação dá x = 3,75 cm (metade da alternativa A) e a massa da viga não é dada; sem alternativa válida, candidata a adaptação ao final (trocar A para 3,75 e explicitar massa da viga desprezível). Registrado em 16/12/2026.",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 0,
