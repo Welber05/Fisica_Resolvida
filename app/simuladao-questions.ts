@@ -811,7 +811,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000027,
-    "code": "Simuladão Física · Q27",
+    "code": "Simuladão Física · Q27 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -820,25 +820,25 @@ export const simuladaoQuestions: Question[] = [
     "number": 27,
     "topic": "Cinemática",
     "level": "Médio",
-    "title": "UEPG-PR - problema 27",
-    "text": "Um passageiro anotou, a cada minuto, a velocidade indicada pelo velocímetro do táxi\nem que viajava; o resultado foi 12 km/h, 18 km/h,\n24 km/h e 30 km/h. Pode-se afirmar que:",
+    "title": "(adaptada_Simuladao) UEPG-PR - problema 27",
+    "text": "(adaptada_Simuladao) Um passageiro anotou, a cada minuto, a velocidade indicada pelo velocímetro do táxi\nem que viajava; o resultado foi 12 km/h, 18 km/h,\n24 km/h e 30 km/h. Pode-se afirmar que:",
     "options": [
       "o movimento do carro é uniforme;",
       "a aceleração média do carro é de 6 km/h, por minuto;",
       "o movimento do carro é retardado;",
       "a aceleração do carro é $6\\ \\text{km/h}^2$;",
-      "a aceleração do carro é 0,1 km/h, por segundo"
+      "a aceleração do carro é 0,2 km/h, por segundo"
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 5,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-005.jpg",
     "essentialFigure": false,
-    "curationNotes": "Questão ambígua: B e E dizem o mesmo em unidades diferentes; mantido gabarito B, adaptação da E é decisão do curador."
+    "curationNotes": "Adaptada: alternativa E alterada de 0,1 para 0,2 km/h por segundo. Como impressa, B e E diziam o mesmo em unidades diferentes (6 km/h por minuto = 0,1 km/h por segundo); gabarito B mantido."
   },
   {
     "id": 80000028,
@@ -3962,7 +3962,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000133,
-    "code": "Simuladão Física · Q133",
+    "code": "Simuladão Física · Q133 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -3971,18 +3971,18 @@ export const simuladaoQuestions: Question[] = [
     "number": 133,
     "topic": "Dinâmica",
     "level": "Médio",
-    "title": "UFPel-RS - problema 133",
-    "text": "Em um parque de diversões, existe um carrossel que gira com velocidade angular constante, como mostra a figura. Analisando o movimento de um dos cavalinhos, visto de cima e de fora do carrossel, um estudante tenta fazer uma figura onde apareçam a velocidade $\\vec{v}$, a aceleração $\\vec{a}$ e a resultante das forças que atuam sobre o cavalinho, $\\vec{R}$. Certamente a figura correta é:",
+    "title": "(adaptada_Simuladao) UFPel-RS - problema 133",
+    "text": "(adaptada_Simuladao) Em um parque de diversões, existe um carrossel que gira com velocidade angular constante, como mostra a figura. Analisando o movimento de um dos cavalinhos, visto de cima e de fora do carrossel, um estudante tenta fazer uma figura onde apareçam a velocidade $\\vec{v}$, a aceleração $\\vec{a}$ e a resultante das forças que atuam sobre o cavalinho, $\\vec{R}$. Certamente a figura correta é:",
     "options": [
-      "Alternativa A conforme a figura/página original.",
-      "Alternativa B conforme a figura/página original.",
-      "Alternativa C conforme a figura/página original.",
-      "Alternativa D conforme a figura/página original.",
-      "Alternativa E conforme a figura/página original."
+      "$\\vec{v}$, $\\vec{a}$ e $\\vec{R}$ todos tangentes à trajetória, no sentido do movimento",
+      "$\\vec{v}$ tangente à trajetória; $\\vec{a}$ e $\\vec{R}$ radiais, apontando para o centro do carrossel",
+      "$\\vec{v}$ radial, apontando para fora do carrossel; $\\vec{a}$ e $\\vec{R}$ tangentes à trajetória",
+      "$\\vec{v}$ tangente à trajetória; $\\vec{a}$ e $\\vec{R}$ radiais, apontando para fora do carrossel",
+      "$\\vec{v}$ e $\\vec{R}$ tangentes à trajetória; $\\vec{a}$ radial, apontando para o centro do carrossel"
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Objetiva incompleta",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 23,
@@ -3992,7 +3992,7 @@ export const simuladaoQuestions: Question[] = [
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-133.svg"
     ],
-    "curationNotes": "Nenhuma alternativa correta no livro (a e b idênticas); mantido B pretendido, redesenho da letra b é decisão do curador."
+    "curationNotes": "Adaptada: alternativas gráficas substituídas por descrições textuais dos esquemas, com a B correta (v tangente; a e R para o centro). Na figura impressa, as letras a e b eram idênticas e nenhuma alternativa estava correta; a figura deve ser redesenhada ou removida, valendo as descrições das alternativas."
   },
   {
     "id": 80000134,
@@ -5093,7 +5093,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000171,
-    "code": "Simuladão Física · Q171",
+    "code": "Simuladão Física · Q171 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -5102,8 +5102,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 171,
     "topic": "Dinâmica",
     "level": "Médio",
-    "title": "MACK-SP - problema 171",
-    "text": "No conjunto abaixo, os fios e as polias são ideais e o coeficiente de atrito cinético entre\no bloco B e a mesa é µ = 0,2. Num dado instante,\nesse corpo passa pelo ponto X com velocidade\n0,50 m/s. No instante em que ele passar pelo ponto\nY, a energia cinética do corpo A será:\n5,0 kg\nB\nX Y\n0,25 m\nA\nC\n2,0 kg\n2,0 kg",
+    "title": "(adaptada_Simuladao) MACK-SP - problema 171",
+    "text": "(adaptada_Simuladao) No conjunto abaixo, os fios e as polias são ideais e o coeficiente de atrito cinético entre\no bloco B e a mesa é µ = 0,045. Num dado instante,\nesse corpo passa pelo ponto X com velocidade\n0,50 m/s. No instante em que ele passar pelo ponto\nY, a energia cinética do corpo A será:\n5,0 kg\nB\nX Y\n0,25 m\nA\nC\n2,0 kg\n2,0 kg",
     "options": [
       "0,125 J",
       "1,25 J",
@@ -5111,9 +5111,9 @@ export const simuladaoQuestions: Question[] = [
       "12,5 J",
       "17 J"
     ],
-    "answer": 1,
-    "answerLabel": "B",
-    "status": "Importada",
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 30,
@@ -5123,7 +5123,7 @@ export const simuladaoQuestions: Question[] = [
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-171.svg"
     ],
-    "curationNotes": "Sem alternativa válida: o atrito dissipa mais que a energia cinética inicial e o conjunto para antes de B chegar a Y; gabarito B do livro não se sustenta. Candidata a adaptação."
+    "curationNotes": "Adaptada: coeficiente de atrito cinético alterado de µ = 0,2 para µ = 0,045. Com µ = 0,2, o atrito dissiparia 2,5 J, mais que a energia cinética inicial do conjunto (≈1,1 J), e B pararia antes de Y, sem alternativa válida. Com o novo valor, a energia cinética de A em Y é 0,125 J (alternativa A)."
   },
   {
     "id": 80000172,
@@ -7856,6 +7856,7 @@ export const simuladaoQuestions: Question[] = [
     "answer": null,
     "answerLabel": null,
     "status": "Discursiva",
+    "curationNotes": "Conferida sem adaptação do enunciado: as proposições verdadeiras são (02), (04) e (08), soma 14. O livro indica 30 por contar também a (16), mas a normal do suporte inclui o peso da prancha: N = (40+30+25+20)×10 = 1 150 N, e não 950 N; a (16) é falsa. Resolução mantida com a soma 14.",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 45,
@@ -12428,7 +12429,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000418,
-    "code": "Simuladão Física · Q418",
+    "code": "Simuladão Física · Q418 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -12437,8 +12438,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 418,
     "topic": "Termologia",
     "level": "Médio",
-    "title": "UFV-MG - problema 418",
-    "text": "A figura ilustra uma bolha de ar que\nse move de baixo para cima em um recipiente fechado e totalmente cheio de um líquido. O diâmetro da bolha é desprezível, durante todo seu movimento, quando comparado\nh\ncom a distância percorrida. 6\nE\nh\nConsiderando o comportamen6\nD\nto do ar dentro da bolha como h\n6\num gás perfeito e desprezando- h h C\nse as diferenças de temperatu- 6 B\nh\nra dentro do líquido, pode-se 6\nA\nafirmar que o volume de bolha h\n6\ntriplicará próximo do ponto:",
+    "title": "(adaptada_Simuladao) UFV-MG - problema 418",
+    "text": "(adaptada_Simuladao) A figura ilustra uma bolha de ar que\nse move de baixo para cima em um recipiente fechado e totalmente cheio de um líquido. O diâmetro da bolha é desprezível, durante todo seu movimento, quando comparado\nh\ncom a distância percorrida. 6\nE\nh\nConsiderando o comportamen6\nD\nto do ar dentro da bolha como h\n6\num gás perfeito e desprezando- h h C\nse as diferenças de temperatu- 6 B\nh\nra dentro do líquido, pode-se 6\nA\nafirmar que o volume de bolha h\n6\ntriplicará próximo do ponto:\n(Considere desprezível a pressão no topo do recipiente em comparação com a pressão hidrostática.)",
     "options": [
       "D",
       "C",
@@ -12448,8 +12449,8 @@ export const simuladaoQuestions: Question[] = [
     ],
     "answer": 0,
     "answerLabel": "A",
-    "curationNotes": "Gabarito corrigido D→A em 16/12/2026 seguindo a derivação registrada (triplicar o volume exige profundidade h/3, ponto D; em B o volume cresceria no máximo 1,5 vez). Candidata a adaptação: explicitar no enunciado que a pressão no topo é desprezível diante da hidrostática.",
-    "status": "Importada",
+    "curationNotes": "Adaptada: explicitado no enunciado que a pressão no topo do recipiente é desprezível diante da pressão hidrostática, hipótese necessária para o volume triplicar a h/3 (ponto D, alternativa A; gabarito já corrigido de D para A seguindo a derivação).",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 69,
@@ -12642,7 +12643,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000425,
-    "code": "Simuladão Física · Q425",
+    "code": "Simuladão Física · Q425 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -12651,8 +12652,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 425,
     "topic": "Termologia",
     "level": "Médio",
-    "title": "Uneb-BA - problema 425",
-    "text": "Na montagem representada na figura a chama faz o pistão deslocar-se para a direita,\nmantendo o gás a pressão e temperatura constantes.\nO volume e a pressão iniciais eram, respectivamente,\nde 5,00 litros e 5,00 N/cm2.\nO volume foi aumentado\npara 7,50 litros. A fração de\nenergia da chama que o gás\nconverteu em energia mecânica é, em J, igual a:",
+    "title": "(adaptada_Simuladao) Uneb-BA - problema 425",
+    "text": "(adaptada_Simuladao) Na montagem representada na figura a chama faz o pistão deslocar-se para a direita,\nmantendo o gás a pressão constante, enquanto sua temperatura aumenta.\nO volume e a pressão iniciais eram, respectivamente,\nde 5,00 litros e 5,00 N/cm2.\nO volume foi aumentado\npara 7,50 litros. A fração de\nenergia da chama que o gás\nconverteu em energia mecânica é, em J, igual a:",
     "options": [
       "375",
       "125",
@@ -12662,7 +12663,8 @@ export const simuladaoQuestions: Question[] = [
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Importada",
+    "status": "Adaptada",
+    "curationNotes": "Adaptada: enunciado corrigido para pressão constante com temperatura aumentando. Como impresso (pressão e temperatura constantes com volume aumentando) era impossível para o gás confinado; o cálculo τ = pΔV = 125 J e o gabarito B foram mantidos.",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 70,
@@ -12904,7 +12906,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000434,
-    "code": "Simuladão Física · Q434",
+    "code": "Simuladão Física · Q434 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -12913,8 +12915,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 434,
     "topic": "Termologia",
     "level": "Médio",
-    "title": "Unimep-SP - problema 434",
-    "text": "Uma máquina térmica, operando\nem ciclos, executa 10 ciclos por segundo. Em cada\nciclo retira 800 J da fonte quente e cede 400 J para\na fonte fria.\nSabe-se que a máquina opera com a fonte fria a\n27 °C. Com esses dados, afirma-se que o rendimento da máquina e a temperatura da fonte quente valem, respectivamente:",
+    "title": "(adaptada_Simuladao) Unimep-SP - problema 434",
+    "text": "(adaptada_Simuladao) Uma máquina térmica de Carnot (rendimento máximo), operando\nem ciclos, executa 10 ciclos por segundo. Em cada\nciclo retira 800 J da fonte quente e cede 400 J para\na fonte fria.\nSabe-se que a máquina opera com a fonte fria a\n27 °C. Com esses dados, afirma-se que o rendimento da máquina e a temperatura da fonte quente valem, respectivamente:",
     "options": [
       "60%, 500 K",
       "50%, 600 K",
@@ -12924,7 +12926,8 @@ export const simuladaoQuestions: Question[] = [
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Importada",
+    "status": "Adaptada",
+    "curationNotes": "Adaptada: explicitado no enunciado que a máquina é de Carnot (rendimento máximo), hipótese necessária para obter a temperatura da fonte quente (600 K) a partir do rendimento de 50%; gabarito B mantido.",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 71,
@@ -17620,7 +17623,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000589,
-    "code": "Simuladão Física · Q589",
+    "code": "Simuladão Física · Q589 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -17629,25 +17632,25 @@ export const simuladaoQuestions: Question[] = [
     "number": 589,
     "topic": "Ondulatória",
     "level": "Médio",
-    "title": "Unitau-SP - problema 589",
-    "text": "O ouvido externo do homem pode\nser considerado um tubo sonoro com 2,5 cm de\ncomprimento, aberto em uma das extremidades e\nfechado na outra pelo tímpano. A freqüência fundamental de ressonância do ouvido é de:\n(Dado: v = 330 m/s.)\nsom",
+    "title": "(adaptada_Simuladao) Unitau-SP - problema 589",
+    "text": "(adaptada_Simuladao) O ouvido externo do homem pode\nser considerado um tubo sonoro com 2,5 cm de\ncomprimento, aberto em uma das extremidades e\nfechado na outra pelo tímpano. A freqüência fundamental de ressonância do ouvido é de:\n(Dado: v = 330 m/s.)\nsom",
     "options": [
       "$3,4 \\times 10^{2} Hz$",
       "$1,3 \\times 10^{2} Hz$",
       "$0,8 \\times 10^{2} Hz$",
       "$4,0 \\times 10^{2} Hz$",
-      "$6,6 \\times 10^{3} Hz$"
+      "$3,3 \\times 10^{3} Hz$"
     ],
     "answer": 4,
     "answerLabel": "E",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 94,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-094.jpg",
     "essentialFigure": false,
-    "curationNotes": "Sem alternativa válida: f = v/(4L) = 3,3×10³ Hz, ausente das alternativas (gabarito E é o dobro); candidata a adaptação ao final."
+    "curationNotes": "Adaptada: alternativa E alterada de 6,6×10³ Hz para 3,3×10³ Hz, valor de f = v/(4L) para o tubo fechado de 2,5 cm; o valor impresso era o dobro do correto e nenhuma alternativa fechava."
   },
   {
     "id": 80000590,
@@ -19374,7 +19377,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000646,
-    "code": "Simuladão Física · Q646",
+    "code": "Simuladão Física · Q646 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -19383,25 +19386,25 @@ export const simuladaoQuestions: Question[] = [
     "number": 646,
     "topic": "Eletrostática",
     "level": "Médio",
-    "title": "Fafeod-MG - problema 646",
-    "text": "Duas cargas elétricas positivas, de\nvalor q, estão colocadas nos pontos A e B, cujas respectivas coordenadas, em metros, são (3, 0) e (-3,\n0). Qual é o módulo e a direção do campo elétrico no\nponto P, situado a (0, 3 3 )?\n3",
+    "title": "(adaptada_Simuladao) Fafeod-MG - problema 646",
+    "text": "(adaptada_Simuladao) Duas cargas elétricas positivas, de\nvalor q, estão colocadas nos pontos A e B, cujas respectivas coordenadas, em metros, são (3, 0) e (-3,\n0). Qual é o módulo e a direção do campo elétrico no\nponto P, situado a (0, $3\\sqrt{3}$)?",
     "options": [
-      "E = kq N/C, direção y positivo 36 1",
-      "E = kq N/C, direção y negativo 12 3",
-      "E = kq N/C, direção x positivo 36 3",
-      "E = kq N/C, direção y positivo 36",
-      "E = 5 4 3 q N/C, direção x negativo"
+      "$E = \\dfrac{\\sqrt{3}}{36}kq$ N/C, direção y positivo",
+      "$E = \\dfrac{\\sqrt{3}}{12}kq$ N/C, direção y negativo",
+      "$E = \\dfrac{\\sqrt{3}}{36}kq$ N/C, direção x positivo",
+      "$E = \\dfrac{\\sqrt{3}}{18}kq$ N/C, direção y positivo",
+      "$E = \\dfrac{kq}{36}$ N/C, direção x negativo"
     ],
     "answer": 0,
     "answerLabel": "A",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 104,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-104.jpg",
     "essentialFigure": false,
-    "curationNotes": "Sem alternativa válida: a derivação fecha em E = (√3/36)kq na direção y positivo, mas as alternativas impressas trazem √(3/36)kq (6× maior) e A e D são idênticas no livro; candidata a adaptação ao final."
+    "curationNotes": "Adaptada: alternativas reescritas. A derivação fecha em E = (√3/36)kq na direção y positivo, mas as alternativas impressas traziam √(3/36)kq (6× maior) e A e D eram idênticas; a correta passou a constar na A e as demais foram diferenciadas. Coordenada de P explicitada como (0, 3√3)."
   },
   {
     "id": 80000647,
@@ -19465,7 +19468,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000649,
-    "code": "Simuladão Física · Q649",
+    "code": "Simuladão Física · Q649 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -19474,18 +19477,18 @@ export const simuladaoQuestions: Question[] = [
     "number": 649,
     "topic": "Eletrostática",
     "level": "Médio",
-    "title": "Unicruz-RS - problema 649",
-    "text": "Quatro cargas elétricas puntiformes\nde mesma carga q estão dispostas nos vértices de\num losango, conforme indica a figura:\n-q\nL L\nd\nD\n+q +q\nL L\n-q\nSabendo-se que a diagonal maior D vale o dobro da\ndiagonal menor, d, qual a intensidade do vetor campo elétrico resultante no centro do losango? (k =\nconstante dielétrica do meio)\n32",
+    "title": "(adaptada_Simuladao) Unicruz-RS - problema 649",
+    "text": "(adaptada_Simuladao) Quatro cargas elétricas puntiformes\nde mesma carga q estão dispostas nos vértices de\num losango, conforme indica a figura:\n-q\nL L\nd\nD\n+q +q\nL L\n-q\nSabendo-se que a diagonal maior D vale o dobro da\ndiagonal menor, d, qual a intensidade do vetor campo elétrico resultante no centro do losango? (k =\nconstante dielétrica do meio)\n32",
     "options": [
-      "$1 0 2 \\frac{kq}{L2}$",
-      "$\\frac{kq}{L2}$",
-      "$\\frac{kq}{L2} 4$",
-      "$5 \\frac{kq}{L2} 5$",
-      "$10 \\frac{kq}{L2} 2 5$"
+      "$\\dfrac{\\sqrt{10}}{2}\\dfrac{kq}{L^2}$",
+      "$\\dfrac{kq}{L^2}$",
+      "$\\dfrac{kq}{4L^2}$",
+      "$\\dfrac{5}{\\sqrt{5}}\\dfrac{kq}{L^2}$",
+      "$0$"
     ],
     "answer": 4,
     "answerLabel": "E",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 104,
@@ -19495,7 +19498,7 @@ export const simuladaoQuestions: Question[] = [
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-649.svg"
     ],
-    "curationNotes": "Sem alternativa válida: os pares de cargas opostas geram campos que se cancelam no centro do losango (E = 0), valor ausente das alternativas; gabarito E do livro soma módulos sem considerar sentidos. Candidata a adaptação ao final."
+    "curationNotes": "Adaptada: alternativa E substituída por zero. Os pares de cargas opostas geram campos que se cancelam no centro do losango (E = 0), valor ausente das alternativas impressas; as demais alternativas foram retranscritas em notação legível."
   },
   {
     "id": 80000650,
@@ -20913,7 +20916,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000697,
-    "code": "Simuladão Física · Q697",
+    "code": "Simuladão Física · Q697 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -20922,8 +20925,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 697,
     "topic": "Eletrostática",
     "level": "Médio",
-    "title": "UEM-PR - problema 697",
-    "text": "Com relação aos gráficos e ao condutor esférico do exercício anterior, o ponto localizado\nexternamente à esfera (cujo campo tem a mesma\nintensidade que a da superfície) está distante do\ncentro aproximadamente:",
+    "title": "(adaptada_Simuladao) UEM-PR - problema 697",
+    "text": "(adaptada_Simuladao) Com relação aos gráficos e ao condutor esférico do exercício anterior, o ponto localizado\nexternamente à esfera (cujo campo tem intensidade igual à metade da intensidade do campo na superfície) está distante do\ncentro aproximadamente:",
     "options": [
       "2,8 cm",
       "1,4 cm",
@@ -20933,14 +20936,14 @@ export const simuladaoQuestions: Question[] = [
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 113,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-113.jpg",
     "essentialFigure": false,
-    "curationNotes": "Enunciado parece ter perdido a palavra metade: campo igual ao da superfície só em d = R = 1,0 cm (alternativa E, n.d.a.); o gabarito B (1,4 cm = √2 cm) corresponde a campo igual à metade do da superfície. Candidata a adaptação ao final (inserir metade no enunciado)."
+    "curationNotes": "Adaptada: inserida a palavra 'metade' no enunciado (campo igual à metade do campo na superfície). Como impresso, o ponto externo teria de estar na própria superfície (d = R = 1,0 cm, n.d.a.); com a correção, d = √2 cm ≈ 1,4 cm, alternativa B."
   },
   {
     "id": 80000698,
@@ -23545,7 +23548,7 @@ export const simuladaoQuestions: Question[] = [
   },
   {
     "id": 80000788,
-    "code": "Simuladão Física · Q788",
+    "code": "Simuladão Física · Q788 (adaptada_Simuladao)",
     "institution": "FTD",
     "institutionName": "Editora FTD",
     "edition": "Quase 2000 Problemas Resolvidos",
@@ -23554,8 +23557,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 788,
     "topic": "Eletrodinâmica",
     "level": "Médio",
-    "title": "Fatec-SP - problema 788",
-    "text": "No circuito, o amperímetro A indica\n1\numa corrente de 200 mA.\n12 ohm\nA\n1\n4 ohm 4 ohm 5 ohm 6 ohm 6 ohm\n5 ohm\nA\n1\nSupondo-se que todos os amperímetros sejam ideais, a indicação do amperímetro A e a resistência\n2\nequivalente do circuito são, respectivamente:",
+    "title": "(adaptada_Simuladao) Fatec-SP - problema 788",
+    "text": "(adaptada_Simuladao) No circuito, o amperímetro A indica\n1\numa corrente de 200 mA.\n20 ohm\nA\n1\n4 ohm 4 ohm 5 ohm 6 ohm 6 ohm\n5 ohm\nA\n1\nSupondo-se que todos os amperímetros sejam ideais, a indicação do amperímetro A e a resistência\n2\nequivalente do circuito são, respectivamente:",
     "options": [
       "200 mA e 40,5 Ω",
       "500 mA e 22,5 Ω",
@@ -23565,7 +23568,7 @@ export const simuladaoQuestions: Question[] = [
     ],
     "answer": 3,
     "answerLabel": "D",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 129,
@@ -23575,7 +23578,7 @@ export const simuladaoQuestions: Question[] = [
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-788.svg"
     ],
-    "curationNotes": "Sem alternativa válida com a figura como impressa (ramo de 12 Ω): a derivação dá 680 mA e ≈6,0 Ω, par ausente das alternativas. A resolução do livro usa 20 Ω nesse ramo e fecha na D; candidata a adaptação (corrigir o rótulo da figura para 20 Ω) ao final, como pediu o curador."
+    "curationNotes": "Adaptada: resistor do ramo do amperímetro A1 alterado de 12 Ω para 20 Ω no enunciado. Com 12 Ω (rótulo da figura impressa) obtêm-se 680 mA e ≈6,0 Ω, par ausente das alternativas; com 20 Ω, como na resolução do livro, fecha em 1 000 mA e 6,5 Ω (alternativa D). A figura ainda traz o rótulo 12 Ω e deve ser redesenhada; vale o dado do enunciado."
   },
   {
     "id": 80000789,
