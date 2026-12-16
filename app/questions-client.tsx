@@ -115,6 +115,8 @@ export default function QuestionsClient({
   const [bncc, setBncc] = useState('Todas');
   const [query, setQuery] = useState('');
   const [view, setView] = useState<View>('questoes');
+  // No celular os filtros nascem recolhidos: a questão abre primeiro.
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [selected, setSelected] = useState<number[]>(
     curatedQuestions.slice(0, 3).map((question) => question.id),
   );
@@ -538,8 +540,8 @@ export default function QuestionsClient({
             </button>
           )}
           {canManageContent && <a href="/painel">Painel</a>}
-          <a href="/ajuda">Ajuda</a>
-          <a href="/conta">Minha conta</a>
+          <a className="nav-secondary" href="/ajuda">Ajuda</a>
+          <a className="nav-secondary" href="/conta">Minha conta</a>
         </nav>
         <button
           type="button"
@@ -558,9 +560,22 @@ export default function QuestionsClient({
 
       {view === 'questoes' && (
         <div className="workspace">
-          <aside className="filters">
-            <p className="eyebrow">ACERVO OFICIAL</p>
-            <h2>Questões de Física</h2>
+          <aside className={filtersOpen ? 'filters open' : 'filters'}>
+            <div className="filters-head">
+              <div>
+                <p className="eyebrow">ACERVO OFICIAL</p>
+                <h2>Questões de Física</h2>
+              </div>
+              <button
+                type="button"
+                className="filters-toggle"
+                aria-expanded={filtersOpen}
+                onClick={() => setFiltersOpen((open) => !open)}
+              >
+                {filtersOpen ? 'Fechar filtros' : 'Filtros e busca'}
+              </button>
+            </div>
+            <div className="filters-body">
             <div className="search">
               <span>⌕</span>
               <input
@@ -708,6 +723,7 @@ export default function QuestionsClient({
               <button onClick={() => navigate('prova')}>
                 Criar atividade →
               </button>
+            </div>
             </div>
           </aside>
 

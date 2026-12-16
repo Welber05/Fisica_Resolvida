@@ -30,3 +30,146 @@
 /* Palco sem manchete de título: o enunciado abre a questão logo após os
    selos, sem o respiro que o título grande pedia. */
 .question .statement{margin-top:10px}
+
+/* ===== Revisão responsiva (16/12/2026) =====
+   Densidade compacta e uso da resolução em cada formato, preservando os
+   dois frames independentes no desktop/tablet (filtros à esquerda e palco
+   com rolagem própria) e o Modo quadro. Breakpoints:
+   >=1500 monitor grande · 1280-1499 desktop · 1024-1279 notebook ·
+   721-1023 tablet · <=720 celular (filtros recolhidos, questão primeiro). */
+:root{--topbar-h:60px;--content-max:960px}
+html,body{max-width:100%;overflow-x:hidden}
+img,svg,video{max-width:100%}
+main .topbar{height:var(--topbar-h);padding:0 20px;gap:20px}
+main .brand{gap:8px;flex:none}
+main .brand>span{width:36px;height:36px;border-radius:10px;font-size:24px}
+main .brand strong{font-size:15px}
+main .topbar nav{gap:18px;min-width:0}
+main .topbar nav button,main .topbar nav a{white-space:nowrap;font-size:13px}
+main .profile{width:34px;height:34px;flex:none}
+.workspace{grid-template-columns:248px minmax(0,1fr);height:calc(100dvh - var(--topbar-h))}
+.filters{position:sticky;top:var(--topbar-h);height:calc(100dvh - var(--topbar-h));padding:18px 16px}
+.filters-head h2{font-size:20px;margin:4px 0 14px}
+.filters-toggle{display:none}
+.search{height:38px;margin-bottom:14px}
+.label{margin:16px 0 6px}
+.institution-row{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.institution-filter{min-width:0;padding:6px 1px;font-size:9px;gap:2px}
+.institution-filter span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.difficulty{padding:7px 6px}
+.filter{min-height:34px;padding:0 8px}
+.year-select{padding:8px 10px}
+.generator-card{margin-top:18px;padding:14px}
+.generator-card h3{font-size:17px;margin:4px 0}
+.question{height:calc(100dvh - var(--topbar-h));padding:24px clamp(20px,3vw,48px) 36px}
+.question>*{max-width:var(--content-max);margin-left:auto;margin-right:auto}
+.chips{margin:14px auto 10px;gap:6px}
+.chips span{padding:5px 8px}
+.statement{font-size:17px;line-height:1.6;margin:8px auto 18px;max-width:var(--content-max)}
+.source-toggle{margin-bottom:14px}
+.source-panel{margin:0 auto 18px;padding:12px}
+.answers{gap:8px;max-width:var(--content-max)}
+.answers button{gap:12px;padding:10px 12px;min-width:0}
+.answers button b{min-width:30px;width:30px;height:30px}
+.answers button span{min-width:0;overflow-wrap:anywhere}
+.actions{margin-top:18px;max-width:var(--content-max)}
+.actions button,.actions a,.primary{padding:10px 14px}
+.feedback,.resolution-panel{max-width:var(--content-max)}
+.resolution-panel{padding:14px 16px;margin-top:14px}
+.resolution-panel li{font-size:15.5px;line-height:1.55}
+.question-nav{max-width:var(--content-max);margin-top:20px;padding-top:14px}
+.page{padding:32px clamp(18px,3.5vw,56px) 48px}
+.page-title h1{font-size:clamp(28px,3.4vw,42px)}
+.builder{grid-template-columns:minmax(280px,380px) minmax(0,1fr);gap:24px;margin-top:24px}
+.pick,.form{padding:18px}
+.paper{padding:34px;min-height:0}
+.script-paper{padding:30px}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0}
+
+/* Monitor grande: usa a largura com coluna de leitura mais larga e
+   alternativas em duas colunas, sem esticar a linha do enunciado. */
+@media(min-width:1500px){
+  :root{--content-max:1160px}
+  .workspace{grid-template-columns:264px minmax(0,1fr)}
+  .statement{max-width:1020px}
+  .answers{grid-template-columns:1fr 1fr}
+  .answers button{align-items:flex-start}
+}
+/* Notebook */
+@media(max-width:1279px){
+  .workspace{grid-template-columns:228px minmax(0,1fr)}
+  .question{padding:20px 28px 32px}
+  .statement{font-size:16.5px}
+}
+/* Tablet e notebook estreito: navegação secundária sai, frames seguem. */
+@media(max-width:1100px){
+  main .topbar nav .nav-secondary{display:none}
+  .builder{grid-template-columns:1fr}
+  .pick{max-height:none}
+}
+@media(max-width:1023px){
+  :root{--topbar-h:56px}
+  .workspace{grid-template-columns:204px minmax(0,1fr)}
+  .filters{padding:14px 12px}
+  .filters-head h2{font-size:18px}
+  .institution-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  main .topbar{gap:14px;padding:0 14px}
+  main .topbar nav{gap:14px;overflow-x:auto;scrollbar-width:none}
+  main .topbar nav::-webkit-scrollbar{display:none}
+  .question{padding:18px 20px 30px}
+  .statement{font-size:16px;line-height:1.58}
+}
+/* Celular: questão primeiro, filtros recolhidos atrás de um botão,
+   navegação rolável na horizontal sem estourar a tela. */
+@media(max-width:720px){
+  :root{--topbar-h:54px}
+  main .topbar{padding:0 10px;gap:10px}
+  main .brand strong{display:none}
+  main .brand>span{width:34px;height:34px}
+  main .topbar nav{justify-content:flex-start;gap:16px}
+  main .topbar nav button,main .topbar nav a{font-size:12.5px;padding:0}
+  main .topbar nav button:before{content:none}
+  .board-toggle{padding:7px 10px;font-size:0}
+  .board-toggle .board-toggle-dot{display:none}
+  .board-toggle:before{content:'✎';font-size:15px}
+  .workspace{display:block;height:auto}
+  .filters{position:static;height:auto;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line)}
+  .filters-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .filters-head h2{font-size:18px;margin:2px 0 0}
+  .filters-toggle{display:inline-flex;align-items:center;border:1px solid var(--navy);background:var(--navy);color:#fff;padding:9px 14px;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .filters-body{display:none;padding-top:12px}
+  .filters.open .filters-body{display:block}
+  .filters .filter,.filters .label{display:flex}
+  .filters .label{display:block}
+  .generator-card{display:block}
+  .institution-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .institution-filter{padding:8px 2px;font-size:10px}
+  .question{height:auto;overflow:visible;padding:16px 14px 28px}
+  .crumb{line-height:1.6}
+  .chips{margin:10px auto 8px}
+  .statement{font-size:16px;line-height:1.58}
+  .answers button{padding:10px;gap:10px}
+  .actions>*{flex:1 1 auto;text-align:center}
+  .question-nav{gap:8px}
+  .question-nav button{padding:10px 12px}
+  .page{padding:22px 14px 36px}
+  .paper,.script-paper{padding:18px 14px}
+  .grid,.options{grid-template-columns:1fr}
+  .pick-tools{grid-template-columns:1fr 1fr}
+}
+@media(max-width:400px){
+  .institution-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pick-tools{grid-template-columns:1fr}
+}
+/* Alinhamento fino da coluna do palco após inspeção visual. */
+.question>*{width:min(var(--content-max),100%)}
+.question>.source-toggle{width:max-content;max-width:100%;margin-left:max(0px,calc((100% - var(--content-max))/2));margin-right:0}
+.institution-filter{font-size:8.5px}
+@media(min-width:1500px){:root{--content-max:1080px}.statement{max-width:1080px}}
+@media(max-width:1023px){main .topbar nav{justify-content:flex-start}}
+@media(max-width:720px){
+  main .board-toggle{padding:7px 10px;font-size:0}
+  main .board-toggle .board-toggle-dot{display:none}
+  main .board-toggle:before{content:'✎';font-size:15px}
+  .institution-filter{font-size:10px}
+}
