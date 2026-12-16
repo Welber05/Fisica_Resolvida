@@ -5925,7 +5925,7 @@ const enemQuestionsBase: Question[] = [
   },
   {
     "id": 92012054,
-    "code": "ENEM 2012 · Q54",
+    "code": "ENEM 2012 · Q54 (adaptada_ENEM_2012)",
     "institution": "ENEM",
     "institutionName": "Exame Nacional do Ensino Médio",
     "edition": "2012",
@@ -5934,8 +5934,8 @@ const enemQuestionsBase: Question[] = [
     "number": 54,
     "topic": "Ondulatória",
     "level": "Médio",
-    "title": "Frequência e comprimento de onda na piscina",
-    "text": "Em um dia de chuva muito forte, constatou-se uma goteira sobre o centro de uma piscina coberta, formando um padrão de ondas circulares. Nessa situação, observou-se que caíam duas gotas a cada segundo. A distância entre duas cristas consecutivas era de 25 cm e cada uma delas se aproximava da borda da piscina com velocidade de 1,0 m/s. Após algum tempo a chuva diminuiu e a goteira passou a cair uma vez por segundo. Com a diminuição da chuva, a distância entre as cristas e a velocidade de propagação da onda se tornaram, respectivamemente,",
+    "title": "(adaptada_ENEM_2012) Frequência e comprimento de onda na piscina",
+    "text": "(adaptada_ENEM_2012) Em um dia de chuva muito forte, constatou-se uma goteira sobre o centro de uma piscina coberta, formando um padrão de ondas circulares. Nessa situação, observou-se que caíam quatro gotas a cada segundo. A distância entre duas cristas consecutivas era de 25 cm e cada uma delas se aproximava da borda da piscina com velocidade de 1,0 m/s. Após algum tempo a chuva diminuiu e a goteira passou a cair uma vez por segundo. Com a diminuição da chuva, a distância entre as cristas e a velocidade de propagação da onda se tornaram, respectivamemente,",
     "options": [
       "maior que 25 cm e maior que 1,0 m/s.",
       "maior que 25 cm e igual a 1,0 m/s.",
@@ -5945,13 +5945,14 @@ const enemQuestionsBase: Question[] = [
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 19,
     "sourceFile": "ENEM 2012 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2012/page-19.png",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Adaptada em 16/12/2026: na prova, f=2 Hz e λ=25 cm dariam v=λf=0,50 m/s, incompatível com v=1,0 m/s dado no enunciado e repetido nas alternativas. Frequência inicial alterada para quatro gotas por segundo (4 Hz), de modo que v=0,25×4=1,0 m/s; ao cair para 1 Hz, λ=1,0 m (maior que 25 cm) e v segue 1,0 m/s, fechando no gabarito oficial B sem tocar nas alternativas."
   },
   {
     "id": 92012055,
@@ -6431,7 +6432,8 @@ const enemQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/enem-2011/figures/q-054.svg"
-    ]
+    ],
+    "curationNotes": "Avaliado em 16/12/2026, sem adaptação: o gabarito C só fecha pela média ponderada aritmética das densidades pelas frações em massa, modelo pretendido pela prova. Pela aditividade de volumes, 1/d=wSn/dSn+wPb/dPb, as densidades seriam aproximadamente 8,50; 8,44; 8,33; 8,40 e 8,54 g/mL, todas abaixo do mínimo de 8,74 g/mL — nenhuma amostra atenderia. Corrigir a faixa normativa ou as densidades seria especulativo; mantida a questão original, com observação na resolução."
   },
   {
     "id": 92011056,

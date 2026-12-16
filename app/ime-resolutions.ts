@@ -1067,8 +1067,8 @@ export const imeResolutions: Record<number, string[]> = {
     "Separe os papéis do campo: a componente $B$ em $z$ faz a velocidade girar no plano $XY$ sem mudar seu módulo, com frequência angular $\\omega=\\dfrac{QB}{m}$; as componentes $(f(t),f(t))$ no plano são as que podem empurrar a partícula contra as lâminas.",
     "A força magnética em $z$ é $F_z=Q\\left(v_xB_y-v_yB_x\\right)=Qf(t)\\left(v_x-v_y\\right)$. É ela que a normal das lâminas precisa equilibrar, então a normal se anula quando $v_x=v_y$, qualquer que seja $f(t)$.",
     "Confira o sentido do giro: partindo de $(v,0,0)$ com $B$ em $+z$, a força inicial $Q\\vec v\\times\\vec B$ aponta em $-y$. Logo $v_x=v\\cos(\\omega t)$ e $v_y=-v\\operatorname{sen}(\\omega t)$, e $v_x-v_y=v\\left[\\cos(\\omega t)+\\operatorname{sen}(\\omega t)\\right]$.",
-    "Esse parêntese só zera pela primeira vez em $\\omega t=3\\pi/4$, ou seja, $t=\\dfrac{3\\pi}{4}\\dfrac{m}{QB}$ — valor que não está entre as opções. A banca aparentemente tomou o giro no sentido contrário, com $v_y=+v\\operatorname{sen}(\\omega t)$, o que dá $v_x=v_y$ já em $\\omega t=\\pi/4$.",
-    "Registrada a divergência de sinal, o gabarito oficial marca $t=\\left(\\dfrac{m}{QB}\\right)\\dfrac{\\pi}{4}$: **alternativa B**.",
+    "Esse parêntese só zera pela primeira vez em $\\omega t=3\\pi/4$, ou seja, $t=\\dfrac{3\\pi}{4}\\dfrac{m}{QB}$. Na prova original esse valor não estava entre as opções — a banca tomou o giro no sentido contrário, com $v_y=+v\\operatorname{sen}(\\omega t)$, e gabaritou $\\pi m/(4QB)$; nesta versão adaptada, a alternativa B traz o valor correto.",
+    "Portanto, a normal se anula primeiro em $t=\\dfrac{3\\pi m}{4QB}$: **alternativa B**.",
   ],
   "12016016": [
     "A ideia é fazer o balanço de energia do repouso inicial ao repouso final: tudo o que a mola e o campo elétrico entregam é gasto subindo a rampa e vencendo o atrito ao longo da distância $d$.",
@@ -1113,7 +1113,7 @@ export const imeResolutions: Record<number, string[]> = {
     "No vácuo e com êmbolo sem massa, quem equilibra a pressão do gás é só a mola comprimida: se $S$ é a área do êmbolo, $pS=kx$. Como o volume é $V=Sh$, multiplicando as duas relações vem $pV=kxh$.",
     "Para o gás ideal, $pV=nRT$, portanto $nRT=kxh$: a temperatura é proporcional ao produto $xh$, e a variação de energia interna, $\\Delta U\\propto\\Delta T$, é proporcional a $\\Delta(xh)$. É esse o raciocínio pretendido pela banca.",
     "Observação de rigor: o calor também paga o trabalho de comprimir a mola, $W=\\dfrac{k}{2}(x^2-x_0^2)$, de modo que, estritamente, $Q=\\Delta U+W$ não é exatamente proporcional a $\\Delta(xh)$ sem uma condição adicional sobre os dados; entre as alternativas, a grandeza ligada linearmente à temperatura (e a pretendida) é $xh$.",
-    "Portanto, a grandeza é $xh$. Alternativa E.",
+    "Portanto, a grandeza é $xh$: **alternativa E**.",
   ],
   "12015024": [
     "Enchendo devagar, o sistema passa por equilíbrios sucessivos: no fim, a força da mola equilibra o peso do fluido, $k\\Delta x=mg$. O trabalho é achar a massa de fluido no tronco de cone.",

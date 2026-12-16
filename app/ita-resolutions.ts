@@ -943,6 +943,7 @@ export const itaResolutions: Record<number, string[]> = {
     "Leia o gráfico por trechos do odômetro: $2\\ \\text{km}$ a $+30\\ \\text{km/h}$, depois $2\\ \\text{km}$ a $-60\\ \\text{km/h}$ (marcha a ré, o sinal negativo indica o sentido), depois $1\\ \\text{km}$ a $+60\\ \\text{km/h}$ e $1\\ \\text{km}$ a $+30\\ \\text{km/h}$. O odômetro marca $6\\ \\text{km}$ rodados no total.",
     "O deslocamento é a soma com sinal dos trechos: $+2 - 2 + 1 + 1 = +2\\ \\text{km}$. Ou seja, o ponto final fica a $2\\ \\text{km}$ do inicial — o trecho de ré cancelou o primeiro avanço.",
     "O tempo sai da velocidade escalar média dada: $36\\ \\text{km/h}$ é a distância total rodada dividida pelo tempo, logo $t = \\dfrac{6\\ \\text{km}}{36\\ \\text{km/h}} = \\dfrac{1}{6}\\ \\text{h} = 10\\ \\text{min}$.",
+    "Observação de curadoria: pelo gráfico, os tempos dos trechos seriam $4+2+1+2=9\\ \\text{min}$, média escalar de $40\\ \\text{km/h}$, incompatível com os $36\\ \\text{km/h}$ dados no enunciado. Sem uma correção única e confiável para o gráfico, vale o dado do enunciado, como no gabarito oficial.",
     "Tempo total de $10\\ \\text{min}$ e distância entre início e fim de $2\\ \\text{km}$: **alternativa B**.",
   ],
   "2017013": [

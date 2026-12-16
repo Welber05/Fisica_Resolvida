@@ -1382,7 +1382,7 @@ export const enemResolutions: Record<number, string[]> = {
   "92012054": [
     "Imagine as cristas como marquinhas que cada gota deixa na água: se as gotas caem com menos frequência, cada nova marquinha nasce mais tarde, e nesse tempo a anterior já andou mais longe. Resultado: as cristas ficam mais espaçadas.",
     "Já a velocidade com que cada crista viaja até a borda é decidida pela própria água da piscina, como a velocidade de uma ondinha numa corda depende da corda, e não de quantas vezes você balança a mão.",
-    "A relação que traduz esse desenho é $v=\\lambda f$: a frequência cai de $2\\ \\text{Hz}$ para $1\\ \\text{Hz}$, a velocidade $v$ continua a mesma, então o comprimento de onda $\\lambda$ precisa aumentar para compensar.",
+    "Confira os números da versão adaptada com $v=\\lambda f$: no início, $v=0{,}25\\ \\text{m}\\times 4\\ \\text{Hz}=1{,}0\\ \\text{m/s}$. Quando a frequência cai para $1\\ \\text{Hz}$ e a velocidade continua a mesma, $\\lambda=\\dfrac{v}{f}=\\dfrac{1{,}0}{1}=1{,}0\\ \\text{m}$, bem maior que os $25\\ \\text{cm}$ iniciais.",
     "Ou seja, a distância entre cristas fica maior que $25\\ \\text{cm}$ e a velocidade continua igual a $1{,}0\\ \\text{m/s}$.",
     "Portanto: **alternativa B**."
   ],
@@ -1500,6 +1500,7 @@ export const enemResolutions: Record<number, string[]> = {
     "Calculando uma a uma: I, $d=0{,}60\\cdot7{,}3+0{,}40\\cdot11{,}3=8{,}90$; II, $d=0{,}62\\cdot7{,}3+0{,}38\\cdot11{,}3=8{,}82$; III, $d=0{,}65\\cdot7{,}3+0{,}35\\cdot11{,}3=8{,}70$.",
     "Continuando: IV, $d=0{,}63\\cdot7{,}3+0{,}37\\cdot11{,}3=8{,}78$; V, $d=0{,}59\\cdot7{,}3+0{,}41\\cdot11{,}3=8{,}94$, tudo em $\\text{g/mL}$.",
     "A norma exige densidade entre $8{,}74\\ \\text{g/mL}$ e $8{,}82\\ \\text{g/mL}$. Dentro dessa faixa ficam apenas a amostra II ($8{,}82$) e a IV ($8{,}78$); I e V passam do máximo e III fica abaixo do mínimo.",
+    "Observação de curadoria: essa média ponderada é o modelo pretendido pela prova. Pela física estrita da mistura, com volumes aditivos, valeria $\\dfrac{1}{d}=\\dfrac{w_{Sn}}{d_{Sn}}+\\dfrac{w_{Pb}}{d_{Pb}}$, e as cinco densidades ficariam entre $8{,}33\\ \\text{g/mL}$ e $8{,}54\\ \\text{g/mL}$, todas abaixo do mínimo da norma — nenhuma amostra atenderia. Mantém-se, portanto, a conta da questão e o gabarito oficial.",
     "Portanto: **alternativa C (II e IV)**."
   ],
   "92011046": [
