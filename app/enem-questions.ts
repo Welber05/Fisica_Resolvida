@@ -1,8 +1,9 @@
 import type { Question } from './questions';
+import { enemResolutions } from './enem-resolutions';
 
 // Aplicações regulares do ENEM disponíveis no acervo local.
 // A seleção foi revisada para conter somente questões de Física.
-export const enemQuestions: Question[] = [
+const enemQuestionsBase: Question[] = [
   {
     "id": 92024091,
     "code": "ENEM 2024 · Q91",
@@ -7889,3 +7890,8 @@ export const enemQuestions: Question[] = [
     ]
   }
 ];
+
+export const enemQuestions: Question[] = enemQuestionsBase.map((question) => ({
+  ...question,
+  resolution: enemResolutions[question.id],
+}));

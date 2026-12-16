@@ -70,6 +70,7 @@ export function normalizeQuestionText(question: Question): Question {
     video: question.video.trim(),
     scriptStatus: normalizeCompactText(question.scriptStatus),
     sourceFile: normalizeCompactText(question.sourceFile),
+    resolution: question.resolution?.map(normalizeExtractedText),
     curationNotes: question.curationNotes
       ? normalizeExtractedText(question.curationNotes)
       : question.curationNotes,

@@ -415,10 +415,14 @@ export default function QuestionsClient({
         '. Apresente o princípio físico, as hipóteses e as grandezas relevantes antes das contas.',
       '',
       '4. RESOLUÇÃO PASSO A PASSO (1:40–5:00)',
-      '• Organize os dados e converta unidades.',
-      '• Escreva as equações fundamentais.',
-      '• Desenvolva a solução com uma justificativa por etapa.',
-      '• Compare o resultado com as alternativas.',
+      ...(question.resolution?.length
+        ? question.resolution.map((step, index) => (index + 1) + '. ' + step)
+        : [
+            '• Organize os dados e converta unidades.',
+            '• Escreva as equações fundamentais.',
+            '• Desenvolva a solução com uma justificativa por etapa.',
+            '• Compare o resultado com as alternativas.',
+          ]),
       '',
       '5. RESPOSTA (5:00–5:20)',
       (isDiscursive(question)
@@ -923,6 +927,16 @@ export default function QuestionsClient({
                       '.'}
                 </span>
               </div>
+            )}
+            {checked && active.resolution && active.resolution.length > 0 && (
+              <section className="resolution-panel" aria-label="Resolução passo a passo">
+                <h2>Resolução passo a passo</h2>
+                <ol>
+                  {active.resolution.map((step, index) => (
+                    <li key={index}><MathText text={step} /></li>
+                  ))}
+                </ol>
+              </section>
             )}
             <div className="question-nav">
               <button disabled={!previousQuestion} onClick={() => previousQuestion && openQuestion(previousQuestion)}>

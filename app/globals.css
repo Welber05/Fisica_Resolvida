@@ -19,3 +19,10 @@
 .chips .discursive{background:#e8eef7;color:#31527a}
 .figure-panel img{margin-bottom:12px}
 .paper-figure{display:block;max-width:100%;height:auto;margin:10px 0}
+
+/* Resolução textual: aparece após verificar a resposta; fórmulas via
+   MathText, então o Modo quadro vale aqui também. */
+.resolution-panel{margin-top:18px;max-width:900px;background:#fbfaf7;border:1px solid var(--line);border-left:4px solid var(--orange);padding:18px 20px}
+.resolution-panel h2{font:700 20px Georgia;margin:0 0 12px}
+.resolution-panel ol{margin:0;padding-left:22px;display:grid;gap:10px}
+.resolution-panel li{font:16px/1.6 Georgia;color:#344550}

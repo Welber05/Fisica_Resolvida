@@ -37,6 +37,8 @@ export type Question = {
   paebesDescriptorCodes?: string[];
   visibilityStatus?: 'active' | 'inactive' | 'deleted';
   curationNotes?: string;
+  /** Resolução textual passo a passo; fórmulas KaTeX inline em $...$. */
+  resolution?: string[];
   curatedAt?: number;
 };
 
