@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.532 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.655 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -14,6 +14,10 @@
 // MACKENZIE: 2019 a 1996 completas no acervo — MACKENZIE fechada: 71 de 71.
 // EFOMM: 2021 a 2016 completas no acervo — EFOMM fechada: 69 de 69.
 // EEAR: 2021 a 2016 completas no acervo — EEAR fechada: 48 de 48.
+// PUC: 2019 a 1995 completas no acervo — PUC fechada: 47 de 47.
+// UERJ: 2019 a 1997 completas no acervo — UERJ fechada: 30 de 30.
+// UECE: 2020 a 2008 completas no acervo — UECE fechada: 23 de 23.
+// UEL: 2020 a 1994 completas no acervo — UEL fechada: 23 de 23.
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -10402,5 +10406,749 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Para começar a fundir, o gelo só precisa chegar a $0^\\circ\\text{C}$: aquecer $1\\ \\text{kg}=1000\\ \\text{g}$ de $2^\\circ\\text{C}$ pede $Q=mc\\Delta T=1000\\cdot 0{,}5\\cdot 2=1000\\ \\text{cal}$.",
     "Em joules, $Q=1000\\cdot 4{,}2=4200\\ \\text{J}$, recebidos a $14\\ \\text{J}$ por segundo.",
     "O tempo é $\\dfrac{4200}{14}=300\\ \\text{s}=5\\ \\text{min}$: **alternativa C**",
+  ],
+  // PUC 2019 · 800061654
+  "800061654": [
+    "A área precisa crescer de $20\\ \\text{cm}^2$ para $20{,}8\\ \\text{cm}^2$, ou seja, $\\Delta A=0{,}8\\ \\text{cm}^2$, que é $4\\%$ da área inicial.",
+    "Na dilatação superficial o coeficiente é o dobro do linear: $\\beta=2\\alpha=2\\cdot 25\\cdot 10^{-6}=50\\cdot 10^{-6}\\ \\text{°C}^{-1}$.",
+    "Como $\\Delta A=A_0\\beta\\Delta T$, vem $0{,}8=20\\cdot 50\\cdot 10^{-6}\\cdot\\Delta T=10^{-3}\\Delta T$.",
+    "Portanto $\\Delta T=800\\ \\text{°C}$: **alternativa D**",
+  ],
+  // PUC 2015 · 800003658
+  "800003658": [
+    "A tartaruga anda sem parar: $t=\\dfrac{32\\ \\text{m}}{4{,}0\\ \\text{m/min}}=8\\ \\text{min}=480\\ \\text{s}$.",
+    "A lebre corre metade do percurso em $\\dfrac{16}{5{,}0}=3{,}2\\ \\text{s}$, dorme $7\\ \\text{min}\\ 55\\ \\text{s}=475\\ \\text{s}$ e corre a outra metade em mais $3{,}2\\ \\text{s}$.",
+    "O tempo da lebre é $3{,}2+475+3{,}2=481{,}4\\ \\text{s}$, ou seja, $1{,}4\\ \\text{s}$ a mais que a tartaruga: **alternativa A**",
+  ],
+  // PUC 2015 · 800003810
+  "800003810": [
+    "No contato entre condutores idênticos, a carga total se reparte igualmente entre eles.",
+    "A carga total é $9{,}0+9{,}0+0=18\\ \\mu\\text{C}$, dividida pelos três bastões em contato.",
+    "Cada bastão, inclusive o terceiro, fica com $\\dfrac{18}{3}=6{,}0\\ \\mu\\text{C}$: **alternativa C**",
+  ],
+  // PUC 2015 · 800004811
+  "800004811": [
+    "Na colisão totalmente inelástica as massas saem juntas e a quantidade de movimento se conserva.",
+    "Antes só a primeira se move: $p=10\\cdot 5{,}0=50$ (em $\\text{g}\\cdot\\text{m/s}$); depois a massa total é $10+15=25\\ \\text{g}$.",
+    "Logo $v=\\dfrac{50}{25}=2{,}0\\ \\text{m/s}$: **alternativa D**",
+  ],
+  // PUC 2015 · 800005760
+  "800005760": [
+    "Fora do ímã, o campo vai do polo N para o polo S, ou seja, da esquerda para a direita na figura.",
+    "Pela regra da mão direita, o lado da espira próximo ao N, com corrente saindo para a frente, sofre força para cima; o lado próximo ao S, com corrente entrando, sofre força para baixo.",
+    "Lado esquerdo subindo e lado direito descendo é rotação horária vista de frente: **alternativa C**",
+  ],
+  // PUC 2015 · 800036519
+  "800036519": [
+    "Na horizontal a velocidade é constante, então o tempo de queda é $t=\\dfrac{5{,}0}{2{,}5}=2{,}0\\ \\text{s}$.",
+    "Na vertical é queda livre a partir do repouso, com $g=10\\ \\text{m/s}^2$: $h=\\dfrac{g t^2}{2}=\\dfrac{10\\cdot 2{,}0^2}{2}$.",
+    "Resulta $h=20\\ \\text{m}$: **alternativa D**",
+  ],
+  // PUC 2015 · 800036836
+  "800036836": [
+    "No movimento circular uniforme a velocidade muda de direção, e quem faz isso é a tração do fio, apontando para o centro.",
+    "Essa resultante centrípeta vale $F=\\dfrac{mv^2}{R}=\\dfrac{0{,}50\\cdot 2{,}0^2}{0{,}40}=\\dfrac{2{,}0}{0{,}40}$.",
+    "Portanto $F=5{,}0\\ \\text{N}$: **alternativa B**",
+  ],
+  // PUC 2015 · 800036837
+  "800036837": [
+    "No ponto mais baixo, a tração para cima e o peso para baixo deixam uma resultante para o centro da trajetória, isto é, para cima.",
+    "Então $T-mg=\\dfrac{mv^2}{L}$, com $m=0{,}020\\ \\text{kg}$ e $L=0{,}10\\ \\text{m}$: $T=0{,}020\\cdot 10+\\dfrac{0{,}020\\cdot 2{,}0^2}{0{,}10}=0{,}20+0{,}80$.",
+    "Logo $T=1{,}0\\ \\text{N}$: **alternativa E**",
+  ],
+  // PUC 2014 · 800055236
+  "800055236": [
+    "Raios X não são partículas: são radiação eletromagnética, como a luz, mas muito mais energética.",
+    "No espectro, eles ficam além do ultravioleta, com frequências maiores que as do ultravioleta e comprimentos de onda bem menores.",
+    "Portanto são ondas eletromagnéticas de frequência maior que a ultravioleta: **alternativa C**",
+  ],
+  // PUC 2013 · 800036607
+  "800036607": [
+    "Os raios do Sol são paralelos: o muro de $4{,}0\\ \\text{m}$ projeta $6{,}0\\ \\text{m}$ de sombra, então a altura da sombra cai na proporção de $4$ para $6$ ao se afastar do muro.",
+    "A senhora fica totalmente coberta quando a altura da sombra a uma distância $d$ do muro iguala $1{,}6\\ \\text{m}$: $4{,}0-\\dfrac{4{,}0}{6{,}0}d=1{,}6$.",
+    "Daí $\\dfrac{2}{3}d=2{,}4$ e $d=3{,}6\\ \\text{m}$: **alternativa D**",
+  ],
+  // PUC 2012 · 800023240
+  "800023240": [
+    "Para $Q_3$ no ponto médio, as atrações ou repulsões de $Q_1$ e $Q_2$ já se cancelam; o equilíbrio que manda é o de $Q_1$ (ou $Q_2$).",
+    "Sobre $Q_1$, a repulsão de $Q_2$, a uma distância $d$, precisa ser cancelada pela força de $q$, que está à metade da distância, $d/2$; logo $q$ deve ser negativa, atraindo $Q_1$.",
+    "Igualando os módulos, $\\dfrac{kQ^2}{d^2}=\\dfrac{kQ|q|}{(d/2)^2}=\\dfrac{4kQ|q|}{d^2}$, donde $|q|=\\dfrac{Q}{4}$ e $q=-\\dfrac{1}{4}Q$: **alternativa C**",
+  ],
+  // PUC 2011 · 800061669
+  "800061669": [
+    "Ao aquecer, o anel dilata como se fosse maciço: cada dimensão linear cresce na mesma proporção, inclusive o diâmetro do orifício, que aumenta como se houvesse material ali.",
+    "Como todas as áreas crescem com o mesmo coeficiente superficial $\\beta=2\\alpha$, o aumento percentual é o mesmo para o anel e para o orifício.",
+    "Portanto a área do orifício aumenta o mesmo percentual que a área do anel: **alternativa E**",
+  ],
+  // PUC 2010 · 800005092
+  "800005092": [
+    "Pela figura, o veículo 1 tem $800\\ \\text{kg}$ a $90\\ \\text{km/h}=25\\ \\text{m/s}$ e o veículo 2 tem $450\\ \\text{kg}$ a $120\\ \\text{km/h}\\approx 33\\ \\text{m/s}$, em direções perpendiculares.",
+    "As quantidades de movimento são $p_1=800\\cdot 25=20.000$ e $p_2=450\\cdot\\dfrac{120}{3{,}6}=15.000\\ \\text{kg}\\cdot\\text{m/s}$; como são perpendiculares, a resultante é $\\sqrt{20.000^2+15.000^2}=25.000\\ \\text{kg}\\cdot\\text{m/s}$.",
+    "Na colisão inelástica os dois saem juntos, com massa $800+450=1250\\ \\text{kg}$: $v=\\dfrac{25.000}{1250}=20\\ \\text{m/s}$: **alternativa B**",
+  ],
+  // PUC 2010 · 800005245
+  "800005245": [
+    "Na sístole o coração se contrai, o volume diminui e a pressão sobe: pressão e volume variam em sentidos opostos, não são diretamente proporcionais; e ação e reação atuam em corpos diferentes, não se anulam.",
+    "A pressão sistólica de $120\\ \\text{mmHg}$ vale cerca de $120\\cdot 133\\approx 1{,}6\\cdot 10^{4}\\ \\text{Pa}$, e não $1{,}6\\cdot 10^{5}\\ \\text{Pa}$.",
+    "Se o calibre da artéria diminui, a resistência à passagem do sangue aumenta e a pressão, inclusive a diastólica, se eleva: **alternativa D**",
+  ],
+  // PUC 2010 · 800015872
+  "800015872": [
+    "Os dois planetas orbitam o centro de massa com o mesmo período, sempre em lados opostos; quem tem massa $4$ vezes maior fica $4$ vezes mais perto do centro de massa.",
+    "Logo o raio da órbita do planeta menor é $4$ vezes o do maior (I correta) e, com o mesmo período, sua velocidade $v=\\dfrac{2\\pi r}{T}$ também é $4$ vezes maior (II correta).",
+    "O período é o mesmo para os dois, então III é falsa; estão corretas somente I e II: **alternativa C**",
+  ],
+  // PUC 2010 · 800036840
+  "800036840": [
+    "Na parte mais baixa da depressão, a reação da pista para cima e o peso para baixo deixam resultante para o centro da curva, para cima.",
+    "A massa total é $800+60=860\\ \\text{kg}$ e $72\\ \\text{km/h}=20\\ \\text{m/s}$; então $N-mg=\\dfrac{mv^2}{R}$, ou seja, $N=860\\left(10+\\dfrac{20^2}{20}\\right)=860\\cdot 30$.",
+    "Resulta $N=25.800\\ \\text{N}$: **alternativa D**",
+  ],
+  // PUC 2008 · 800004140
+  "800004140": [
+    "O trecho de $100\\ \\text{km}$ para nordeste se reparte igualmente entre leste e norte: cada componente vale $\\dfrac{100}{\\sqrt{2}}\\approx 70\\ \\text{km}$, usando $\\sqrt{2}\\approx 1{,}40$.",
+    "Somando com os $70\\ \\text{km}$ iniciais para leste, o deslocamento total tem $140\\ \\text{km}$ para leste e $70\\ \\text{km}$ para norte.",
+    "O módulo é $\\sqrt{140^2+70^2}=70\\sqrt{5}\\approx 70\\cdot 2{,}20=154\\ \\text{km}$: **alternativa C**",
+  ],
+  // PUC 2008 · 800004795
+  "800004795": [
+    "Sem atrito com o gelo, a quantidade de movimento do conjunto patinador-pedra se conserva.",
+    "Antes: $(60+2{,}0)\\cdot 3{,}0=186\\ \\text{kg}\\cdot\\text{m/s}$; depois a pedra leva $2{,}0\\cdot 9{,}0=18\\ \\text{kg}\\cdot\\text{m/s}$ e sobram $168$ para o patinador.",
+    "Logo $v=\\dfrac{168}{60}=2{,}8\\ \\text{m/s}$, ainda para frente: **alternativa E**",
+  ],
+  // PUC 2008 · 800005838
+  "800005838": [
+    "A bobina $B_2$ só tem corrente induzida enquanto o fluxo magnético através dela está variando.",
+    "Ao fechar a chave, a corrente em $B_1$ cresce de zero até o valor final, o fluxo varia por um instante e aparece corrente induzida em $B_2$; depois o fluxo fica constante.",
+    "Por isso o galvanômetro indica corrente por um breve momento e volta à posição original: **alternativa D**",
+  ],
+  // PUC 2008 · 800015825
+  "800015825": [
+    "Interferência é a superposição de ondas da mesma natureza, gerando regiões de reforço e de cancelamento bem definidas.",
+    "Não é preciso mesma amplitude nem estar em fase: o padrão de máximos e mínimos aparece justamente com a diferença de fase variando de ponto a ponto.",
+    "O necessário é que sejam do mesmo tipo, ambas transversais ou ambas longitudinais: **alternativa B**",
+  ],
+  // PUC 2008 · 800030465
+  "800030465": [
+    "Três resistores iguais em paralelo equivalem a um só com um terço da resistência de cada um.",
+    "Assim $R_{eq}=\\dfrac{30}{3}=10\\ \\Omega$ e a corrente total fornecida pela bateria é $i=\\dfrac{12}{10}=1{,}2\\ \\text{A}$.",
+    "Portanto $R_{eq}=10\\ \\Omega$ e $i=1{,}2\\ \\text{A}$: **alternativa A**",
+  ],
+  // PUC 2007 · 800003793
+  "800003793": [
+    "A chapa é quadrada com área $100{,}0\\ \\text{cm}^2$, logo cada lado mede $10{,}0\\ \\text{cm}$ a $100\\ \\text{°C}$.",
+    "Ao esfriar até $0\\ \\text{°C}$, cada lado encolhe $\\Delta L=L\\alpha\\Delta T=10{,}0\\cdot 2{,}0\\cdot 10^{-3}\\cdot(-100)=-2{,}0\\ \\text{cm}$, passando a $8{,}0\\ \\text{cm}$.",
+    "A nova área é $8{,}0^2=64{,}0\\ \\text{cm}^2$: **alternativa B**",
+  ],
+  // PUC 2007 · 800003819
+  "800003819": [
+    "Na indução, primeiro as esferas são postas em contato (II), formando um único condutor.",
+    "Depois aproxima-se o bastão carregado de uma delas (I), separando as cargas induzidas: a esfera perto do bastão fica com sinal oposto e a outra, com o mesmo sinal do bastão.",
+    "Em seguida separam-se as esferas ainda com o bastão próximo (III) e só então ele é afastado (IV), na ordem II, I, III, IV: **alternativa A**",
+  ],
+  // PUC 2007 · 800004109
+  "800004109": [
+    "A favor do vento as velocidades se somam: $v_{\\text{avião}}+v_{\\text{vento}}=180\\ \\text{km/h}$; contra o vento elas se subtraem: $v_{\\text{avião}}-v_{\\text{vento}}=150\\ \\text{km/h}$.",
+    "Somando as duas equações, $2v_{\\text{avião}}=330$, ou seja, $v_{\\text{avião}}=165\\ \\text{km/h}$.",
+    "Daí $v_{\\text{vento}}=180-165=15\\ \\text{km/h}$: **alternativa A**",
+  ],
+  // PUC 2007 · 800004638
+  "800004638": [
+    "Com objeto a $30\\ \\text{cm}$ e imagem real a $60\\ \\text{cm}$, a distância focal sai de $\\dfrac{1}{f}=\\dfrac{1}{30}+\\dfrac{1}{60}=\\dfrac{1}{20}$, ou seja, $f=20\\ \\text{cm}$.",
+    "Colocando o objeto a $10\\ \\text{cm}$, dentro da distância focal: $\\dfrac{1}{p'}=\\dfrac{1}{20}-\\dfrac{1}{10}=-\\dfrac{1}{20}$, logo $p'=-20\\ \\text{cm}$.",
+    "O sinal negativo indica imagem virtual, a $20\\ \\text{cm}$ do espelho: **alternativa C**",
+  ],
+  // PUC 2007 · 800005814
+  "800005814": [
+    "A corrente no condutor 1 é $i_1=\\dfrac{12{,}0}{3}=4{,}0\\ \\text{A}$.",
+    "O campo de um fio longo a uma distância $d=1\\ \\text{cm}=0{,}01\\ \\text{m}$ é $B=\\dfrac{\\mu_0 i_1}{2\\pi d}=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 4{,}0}{2\\pi\\cdot 0{,}01}$.",
+    "Resulta $B=8\\cdot 10^{-5}\\ \\text{T}$: **alternativa B**",
+  ],
+  // PUC 2007 · 800015829
+  "800015829": [
+    "Interferência é superposição de ondas e não depende de elas serem transversais ou longitudinais.",
+    "O som, mesmo sendo longitudinal, interfere: dois alto-falantes podem produzir regiões de som reforçado e de silêncio, como a luz produz franjas claras e escuras.",
+    "Portanto a afirmação é falsa, pois a interferência se dá nos dois casos: **alternativa B**",
+  ],
+  // PUC 2007 · 800030470
+  "800030470": [
+    "Em série as resistências se somam: $R_1+R_2=6\\ \\Omega$.",
+    "Em paralelo, $\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{4}{3}$, o que dá $R_1R_2=8$; dois números com soma $6$ e produto $8$ são $4$ e $2$.",
+    "Logo as resistências são $4\\ \\Omega$ e $2\\ \\Omega$: **alternativa C**",
+  ],
+  // PUC 2006 · 800003688
+  "800003688": [
+    "Um escalar é só um número com unidade e pode ser negativo, como uma temperatura de $-5\\ \\text{°C}$ ou uma carga negativa.",
+    "Já o módulo de um vetor é o seu comprimento, sempre maior ou igual a zero; e componentes de vetor podem ser negativas ou nulas, conforme o eixo escolhido.",
+    "Portanto a opção correta é a de que um escalar pode ser negativo: **alternativa A**",
+  ],
+  // PUC 2006 · 800003820
+  "800003820": [
+    "A cada contato entre esferas idênticas, a carga se reparte metade para cada uma.",
+    "Contato 1-2: cada uma fica com $Q/2$; contato 1-3: a esfera 1 divide seus $Q/2$ com a 3, ficando ambas com $Q/4$; contato 1-4: a esfera 1 divide $Q/4$ com a 4, ficando ambas com $Q/8$.",
+    "No fim, $q_1=Q/8$, $q_2=Q/2$, $q_3=Q/4$ e $q_4=Q/8$: **alternativa A**",
+  ],
+  // PUC 2005 · 800004797
+  "800004797": [
+    "O impulso é a área sob o gráfico força-tempo, que aqui é um trapézio de bases $25\\ \\text{s}$ e $10\\ \\text{s}$ e altura $30\\ \\text{N}$.",
+    "A área vale $I=\\dfrac{(25+10)\\cdot 30}{2}=525\\ \\text{N}\\cdot\\text{s}$.",
+    "Uma força constante com o mesmo impulso em $25\\ \\text{s}$ vale $F=\\dfrac{525}{25}=21\\ \\text{N}$: **alternativa E**",
+  ],
+  // PUC 2004 · 800003835
+  "800003835": [
+    "As relações entre as cargas são $g+m=9\\ \\mu\\text{C}$, $g+p=8\\ \\mu\\text{C}$ e $m+p=5\\ \\mu\\text{C}$.",
+    "Somando as três, cada carga aparece duas vezes: $2(g+m+p)=9+8+5=22$, logo $g+m+p=11\\ \\mu\\text{C}$.",
+    "Como $m+p=5\\ \\mu\\text{C}$, sobra $g=11-5=6\\ \\mu\\text{C}$: **alternativa A**",
+  ],
+  // PUC 2004 · 800004113
+  "800004113": [
+    "Pela figura, de A até B o deslocamento é de $400\\ \\text{m}$ na horizontal e $300\\ \\text{m}$ na vertical, formando um triângulo 3-4-5.",
+    "O módulo do deslocamento é $\\sqrt{400^2+300^2}=500\\ \\text{m}$ (III correta), bem menor que o caminho percorrido pelas ruas.",
+    "Em $30\\ \\text{min}=0{,}5\\ \\text{h}$, a velocidade vetorial média é $\\dfrac{0{,}5\\ \\text{km}}{0{,}5\\ \\text{h}}=1\\ \\text{km/h}$ (I correta); estão corretas I e III: **alternativa A**",
+  ],
+  // PUC 2004 · 800005250
+  "800005250": [
+    "A cada segundo caem $20$ litros de água, ou seja, $20\\ \\text{kg}$ descendo $8{,}0\\ \\text{m}$.",
+    "A energia liberada por segundo, com $g=10\\ \\text{m/s}^2$, é $P=\\dfrac{mgh}{\\Delta t}=20\\cdot 10\\cdot 8{,}0=1600\\ \\text{W}$.",
+    "Portanto a potência máxima é $1{,}6\\ \\text{kW}$: **alternativa C**",
+  ],
+  // PUC 2004 · 800005266
+  "800005266": [
+    "A potência da queda d'água é o peso da água que cai por segundo vezes a altura: $P=d\\cdot Z\\cdot g\\cdot h$, com $Z$ a vazão em volume; adotando $g=10\\ \\text{m/s}^2$.",
+    "A potência pedida é $4{,}4\\cdot 10^{6}\\ \\text{kW}=4{,}4\\cdot 10^{9}\\ \\text{W}$, com $d=1{,}0\\cdot 10^{3}\\ \\text{kg/m}^3$ e $h=1{,}1\\cdot 10^{2}\\ \\text{m}$.",
+    "Logo $Z=\\dfrac{4{,}4\\cdot 10^{9}}{1{,}0\\cdot 10^{3}\\cdot 10\\cdot 1{,}1\\cdot 10^{2}}=4{,}0\\cdot 10^{3}\\ \\text{m}^3/\\text{s}$: **alternativa C**",
+  ],
+  // PUC 2004 · 800005267
+  "800005267": [
+    "Capacidade térmica é calor por variação de temperatura, então sua unidade pode ser $\\text{cal/°C}$.",
+    "Vazão é volume por tempo, então sua unidade pode ser $\\text{cm}^3/\\text{s}$.",
+    "Portanto as unidades são, respectivamente, $\\text{cal/°C}$ e $\\text{cm}^3/\\text{s}$: **alternativa A**",
+  ],
+  // PUC 2003 · 800004117
+  "800004117": [
+    "O míssil parte a $260\\ \\text{m/s}$ em relação ao avião, que já voa a $240\\ \\text{m/s}$ em relação ao ar, no mesmo sentido: as velocidades se somam.",
+    "Em relação ao ar, o míssil vai a $240+260=500\\ \\text{m/s}$.",
+    "Já a onda sonora se propaga no ar com a velocidade do som naquele meio, $300\\ \\text{m/s}$, sem somar a velocidade do avião: **alternativa D**",
+  ],
+  // PUC 2002 · 800003563
+  "800003563": [
+    "O espeto metálico, bom condutor, leva calor rapidamente até o interior da carne, cozinhando-a mais depressa (I correta); e o ar aprisionado entre as fibras da lã é bom isolante, dificultando a perda de calor do corpo (II correta).",
+    "A barra de metal e a de madeira no mesmo ambiente ficam à mesma temperatura; o metal só parece mais frio porque conduz o calor da mão mais rapidamente (III errada).",
+    "Portanto apenas I e II estão corretas: **alternativa E**",
+  ],
+  // PUC 2002 · 800005022
+  "800005022": [
+    "Pelo esquema, o ponto Y está ligado à fonte de $12\\ \\text{V}$ e o ponto X, à fonte de $6\\ \\text{V}$, ambos em relação ao fio comum de baixo.",
+    "Assim, entre X e Y há uma diferença de $12-6=6\\ \\text{V}$, com Y em potencial maior, sobre o resistor $R_1=12\\ \\Omega$.",
+    "A corrente em $R_1$ é $i=\\dfrac{6}{12}=0{,}50\\ \\text{A}$, do potencial maior para o menor, de Y para X: **alternativa B**",
+  ],
+  // PUC 2000 · 800004996
+  "800004996": [
+    "Em qualquer posição da chave, a resistência total do circuito é $R+R_1+1{,}0=4{,}0+1{,}0+1{,}0=6{,}0\\ \\Omega$.",
+    "Na posição (1), a fonte $E_2=6{,}0\\ \\text{V}$ está em oposição a $E_1=12\\ \\text{V}$: a força eletromotriz resultante é $12-6=6\\ \\text{V}$ e $i=\\dfrac{6}{6{,}0}=1{,}0\\ \\text{A}$.",
+    "Na posição (2), $E_3=6{,}0\\ \\text{V}$ se soma a $E_1$: a resultante é $12+6=18\\ \\text{V}$ e $i=\\dfrac{18}{6{,}0}=3{,}0\\ \\text{A}$; as indicações são $1{,}0$ e $3{,}0$ ampéres: **alternativa B**",
+  ],
+  // PUC 2000 · 800005270
+  "800005270": [
+    "A cada segundo passa $1{,}0\\ \\text{m}^3$ de água, com massa $1{,}0\\cdot 10^{3}\\ \\text{kg}$, caindo $8{,}0\\ \\text{m}$.",
+    "A potência máxima é $P=\\dfrac{mgh}{\\Delta t}=1{,}0\\cdot 10^{3}\\cdot 10\\cdot 8{,}0$, com $g=10\\ \\text{m/s}^2$.",
+    "Resulta $P=8{,}0\\cdot 10^{4}\\ \\text{W}$: **alternativa A**",
+  ],
+  // PUC 1999 · 800003838
+  "800003838": [
+    "No atrito, a esfera B perde elétrons para a A: A fica negativa e B, positiva, com cargas de mesmo módulo.",
+    "A esfera C, positiva e no ponto médio, é atraída por A e repelida por B; as duas forças apontam no mesmo sentido, para o lado de A, e se somam.",
+    "Com resultante não nula, C se aproxima de A em movimento retilíneo acelerado: **alternativa A**",
+  ],
+  // PUC 1999 · 800003839
+  "800003839": [
+    "O eletroscópio carregado positivamente está com falta de elétrons; suas folhas se repelem e ficam abertas.",
+    "Ao tocar na esfera, o corpo da pessoa, ligado à Terra, fornece elétrons, que passam para o eletroscópio e neutralizam o excesso de carga positiva.",
+    "Portanto ele se descarrega porque os elétrons da pessoa passam para o eletroscópio: **alternativa A**",
+  ],
+  // PUC 1998 · 800004830
+  "800004830": [
+    "Pelo gráfico, antes do choque as quantidades de movimento são $4{,}0$ e $-2{,}0\\ \\text{kg}\\cdot\\text{m/s}$; depois, elas trocam: $-2{,}0$ e $4{,}0\\ \\text{kg}\\cdot\\text{m/s}$.",
+    "Como as massas são iguais, trocar as quantidades de movimento é trocar as velocidades, e a energia cinética total, proporcional a $4{,}0^2+2{,}0^2$, é a mesma antes e depois.",
+    "Conservando quantidade de movimento e energia cinética, o choque foi perfeitamente elástico: **alternativa E**",
+  ],
+  // PUC 1997 · 800003840
+  "800003840": [
+    "Ao tocar no corpo A, a esfera do eletroscópio fica com carga do mesmo sinal que A.",
+    "Se depois o corpo B atrai essa esfera já carregada, B tem sinal oposto ao da esfera e, portanto, oposto ao de A: A e B podem ter cargas de sinais opostos (I correta).",
+    "Não dá para afirmar que ambos são positivos, nem que a esfera já estava carregada no início, pois uma esfera neutra também é atraída por indução; apenas I é correta: **alternativa A**",
+  ],
+  // PUC 1997 · 800004123
+  "800004123": [
+    "Para atravessar pela menor distância, a resultante da velocidade do barco com a correnteza precisa apontar direto para a outra margem.",
+    "Essa resultante vale $\\dfrac{4{,}0\\ \\text{km}}{0{,}5\\ \\text{h}}=8{,}0\\ \\text{km/h}$, perpendicular à correnteza de $6{,}0\\ \\text{km/h}$.",
+    "A velocidade do barco em relação à água é a hipotenusa: $v=\\sqrt{8{,}0^2+6{,}0^2}=10\\ \\text{km/h}$: **alternativa D**",
+  ],
+  // PUC 1995 · 800041319
+  "800041319": [
+    "Com a fonte ideal de $12\\ \\text{V}$ e corrente de $0{,}50\\ \\text{A}$, o resistor vale $R=\\dfrac{12}{0{,}50}=24\\ \\Omega$.",
+    "Com a nova fonte, também de $12\\ \\text{V}$ mas com resistência interna $r$, a corrente cai para $0{,}40\\ \\text{A}$: $12=0{,}40\\,(24+r)$.",
+    "Daí $24+r=\\dfrac{12}{0{,}40}=30$ e $r=6\\ \\Omega$: **alternativa E**",
+  ],
+  // UERJ 2019 · 800032697
+  "800032697": [
+    "Velocidade média é o caminho dividido pelo tempo gasto: o mosquito percorre $3{,}0\\ \\text{km}$ em um dia inteiro, isto é, em $24\\ \\text{h}$.",
+    "$v_m=\\dfrac{\\Delta s}{\\Delta t}=\\dfrac{3{,}0}{24}=0{,}125\\ \\text{km/h}$.",
+    "Portanto, a velocidade média vale $0{,}125\\ \\text{km/h}$: **alternativa A**",
+  ],
+  // UERJ 2019 · 800035680
+  "800035680": [
+    "Primeiro, quantos mols de argônio há na embalagem: a massa molar do argônio é cerca de $40\\ \\text{g/mol}$, então $0{,}16\\ \\text{g}$ corresponde a $n=\\dfrac{0{,}16}{40}=0{,}004\\ \\text{mol}$.",
+    "Para um gás ideal, pressão e volume se ligam à temperatura por $pV=nRT$; isolando o volume, $V=\\dfrac{nRT}{p}$.",
+    "Substituindo, $V=\\dfrac{0{,}004\\cdot 0{,}082\\cdot 300}{1}\\approx 0{,}098\\ \\text{L}$, ou seja, cerca de $98\\ \\text{mL}$, valor mais próximo dos $96\\ \\text{mL}$ da primeira opção: **alternativa A**",
+  ],
+  // UERJ 2019 · 800054660
+  "800054660": [
+    "Período é o tempo de uma volta, o inverso da frequência; para comparar as engrenagens, coloque as duas frequências na mesma unidade.",
+    "A engrenagem A gira $100$ vezes por segundo; a B gira $6000$ vezes por minuto, e $\\dfrac{6000}{60}=100$ vezes por segundo: as frequências são iguais.",
+    "Frequências iguais significam períodos iguais, logo $\\dfrac{T_a}{T_b}=1$: **alternativa C**",
+  ],
+  // UERJ 2018 · 800025981
+  "800025981": [
+    "A variação de temperatura é a diferença entre os extremos: de $20^\\circ\\text{C}$ até $-40^\\circ\\text{C}$ são $20-(-40)=60$ graus de diferença.",
+    "As escalas Celsius e Kelvin têm o mesmo tamanho de grau (só muda o zero), então uma variação de $60^\\circ\\text{C}$ é também uma variação de $60\\ \\text{K}$.",
+    "Em módulo, a variação vale $60\\ \\text{K}$: **alternativa C**",
+  ],
+  // UERJ 2018 · 800029805
+  "800029805": [
+    "Num transformador ideal, a potência que entra é a que sai; quem tem mais espiras fica com mais tensão e menos corrente, numa proporção inversa entre corrente e número de espiras.",
+    "Assim, $i_p N_p=i_s N_s$, ou seja, $10\\cdot 1200=20\\cdot N_s$.",
+    "Resolvendo, $N_s=\\dfrac{12000}{20}=600$ espiras: **alternativa A**",
+  ],
+  // UERJ 2018 · 800035630
+  "800035630": [
+    "Convertendo a velocidade final: $60\\ \\text{km/h}$ dividido por $3{,}6$ dá aproximadamente $16{,}7\\ \\text{m/s}$, partindo do repouso.",
+    "Numa queda com aceleração constante, velocidade e altura se ligam por $v^2=2a\\Delta h$, sem precisar do tempo de queda.",
+    "Logo $a=\\dfrac{v^2}{2\\Delta h}=\\dfrac{(16{,}7)^2}{2\\cdot 20}\\approx\\dfrac{278}{40}\\approx 7\\ \\text{m/s}^2$: **alternativa B**",
+  ],
+  // UERJ 2018 · 800037431
+  "800037431": [
+    "Os dois fios são simétricos e dividem o peso da luminária: o que segura a luminária é a soma das componentes verticais das duas trações.",
+    "Em cada fio, a fração vertical da tração é a razão entre a altura $BD=1{,}2\\ \\text{m}$ e o comprimento do fio, $3\\ \\text{m}$: $\\dfrac{1{,}2}{3}=0{,}4$.",
+    "Então $2\\cdot T\\cdot 0{,}4=76$, donde $T=\\dfrac{76}{0{,}8}=95{,}0\\ \\text{N}$: **alternativa C**",
+  ],
+  // UERJ 2018 · 800054469
+  "800054469": [
+    "No gráfico, o carro parte de $v_0=5\\ \\text{m/s}$ e chega a $20\\ \\text{m/s}$ em $12\\ \\text{s}$: a velocidade cresce $15\\ \\text{m/s}$ em $12\\ \\text{s}$, uma aceleração de $a=\\dfrac{15}{12}=1{,}25\\ \\text{m/s}^2$.",
+    "No movimento uniformemente variado, o deslocamento é $\\Delta s=v_0 t+\\dfrac{a t^2}{2}$.",
+    "Substituindo, $\\Delta s=5t+\\dfrac{1{,}25}{2}t^2=5t+0{,}625t^2$: **alternativa B**",
+  ],
+  // UERJ 2018 · 800054489
+  "800054489": [
+    "No diagrama, os trechos inclinados são aquecimento (a temperatura sobe) e os trechos horizontais são mudança de estado (recebe calor sem esquentar).",
+    "A etapa B é o primeiro patamar, a fusão do sólido; depois o líquido aquece na etapa C.",
+    "A etapa D é o segundo patamar, em temperatura mais alta: o líquido vira vapor, ou seja, ocorre vaporização: **alternativa D**",
+  ],
+  // UERJ 2018 · 800059885
+  "800059885": [
+    "Na curva do gerador, com corrente nula a tensão é máxima, $24\\ \\text{V}$: essa é a força eletromotriz. Com tensão nula (curto-circuito), a corrente chega a $8\\ \\text{A}$.",
+    "A queda de tensão dentro do gerador é $r i$; no curto-circuito, toda a força eletromotriz cai na resistência interna: $24=r\\cdot 8$.",
+    "Logo $r=\\dfrac{24}{8}=3{,}0\\ \\Omega$: **alternativa B**",
+  ],
+  // UERJ 2017 · 800015900
+  "800015900": [
+    "O sistema tomba quando o centro de massa das moedas passa da extremidade da mesa; até lá, o equilíbrio se mantém enquanto o centro de massa estiver sobre a mesa.",
+    "Pela figura, são cinco moedas empilhadas no ponto $0$ e uma moeda no ponto $6$: o centro de massa fica em $x_{CM}=\\dfrac{5\\cdot 0+1\\cdot 6}{6}=1$.",
+    "Portanto o equilíbrio dura até o ponto $1$ atingir a extremidade da mesa: **alternativa D**",
+  ],
+  // UERJ 2017 · 800032385
+  "800032385": [
+    "Em cada segundo passam $500\\ \\text{m}^3$ de água; como $1\\ \\text{m}^3=1000\\ \\text{L}$, são $5\\cdot 10^{5}\\ \\text{L}$ por segundo.",
+    "Em $3\\ \\text{h}=3\\cdot 3600=10800\\ \\text{s}$, o volume é $5\\cdot 10^{5}\\cdot 1{,}08\\cdot 10^{4}=5{,}4\\cdot 10^{9}\\ \\text{L}$.",
+    "Como $5{,}4$ passa de $\\sqrt{10}\\approx 3{,}2$, a ordem de grandeza sobe para $10^{10}\\ \\text{L}$: **alternativa B**",
+  ],
+  // UERJ 2017 · 800068073
+  "800068073": [
+    "Corrente é carga por tempo; a carga total é o número de elétrons vezes a carga de cada um, $e=1{,}6\\cdot 10^{-19}\\ \\text{C}$.",
+    "Assim, $Q=4{,}0\\cdot 10^{18}\\cdot 1{,}6\\cdot 10^{-19}=0{,}64\\ \\text{C}$ atravessam o condutor em $20\\ \\text{s}$.",
+    "A corrente média vale $i=\\dfrac{Q}{\\Delta t}=\\dfrac{0{,}64}{20}=0{,}032\\ \\text{A}=3{,}2\\cdot 10^{-2}\\ \\text{A}$: **alternativa B**",
+  ],
+  // UERJ 2016 · 800005834
+  "800005834": [
+    "Cada aparelho, ligado a $5{,}0\\ \\text{V}$ e consumindo $0{,}1\\ \\text{A}$, gasta uma potência de $P=Ui=5{,}0\\cdot 0{,}1=0{,}5\\ \\text{W}$.",
+    "O transformador ideal entrega no máximo os $100\\ \\text{W}$ que absorve no primário, divididos entre os aparelhos em paralelo.",
+    "O número máximo é $\\dfrac{100}{0{,}5}=200$ aparelhos: **alternativa C**",
+  ],
+  // UERJ 2016 · 800015904
+  "800015904": [
+    "No novo equilíbrio, três forças se anulam: o peso para baixo, a força magnética horizontal e a tração ao longo do fio inclinado a $45^\\circ$.",
+    "Fechando o triângulo de forças, a força horizontal e o peso são os catetos de um triângulo com ângulo de $45^\\circ$, logo têm o mesmo módulo: $F=P=mg$.",
+    "Com $g=10\\ \\text{m/s}^2$, $F=0{,}01\\cdot 10=0{,}1\\ \\text{N}$: **alternativa A**",
+  ],
+  // UERJ 2016 · 800032738
+  "800032738": [
+    "A analogia é com o movimento uniformemente acelerado partindo do repouso: o número de bactérias faz o papel da posição, $N=\\dfrac{k t^2}{2}$, e a taxa de crescimento faz o papel da velocidade, $k t$.",
+    "Ao fim de $4\\ \\text{h}$, $N=8\\cdot 10^{5}$: então $\\dfrac{k\\cdot 4^2}{2}=8k=8\\cdot 10^{5}$, donde $k=1{,}0\\cdot 10^{5}$ bactérias por hora ao quadrado.",
+    "Após a primeira hora, a taxa é $k\\cdot 1=1{,}0\\cdot 10^{5}$ bactérias por hora: **alternativa A**",
+  ],
+  // UERJ 2015 · 800036520
+  "800036520": [
+    "Sem atrito nem resistência do ar, o pacote conserva a velocidade horizontal que tinha ao ser solto; se ele cai sempre exatamente embaixo do helicóptero, os dois têm a mesma velocidade horizontal o tempo todo.",
+    "Se a velocidade do helicóptero variasse, o pacote, que mantém a velocidade do instante do lançamento, ficaria para trás ou passaria à frente.",
+    "Logo a velocidade do helicóptero é constante e sua aceleração é nula: **alternativa C**",
+  ],
+  // UERJ 2014 · 800061468
+  "800061468": [
+    "No encontro, o que importa é a velocidade com que a distância entre os dois diminui: o automóvel ganha $80-60=20\\ \\text{km/h}$ sobre o caminhão.",
+    "Para fechar os $60\\ \\text{km}$ de vantagem do caminhão a $20\\ \\text{km/h}$, o tempo é $\\Delta t=\\dfrac{60}{20}$.",
+    "Resultam $3\\ \\text{h}$ até o alcance: **alternativa C**",
+  ],
+  // UERJ 2013 · 800036522
+  "800036522": [
+    "Desprezando a resistência do ar, num lançamento oblíquo só a gravidade atua, e a aceleração da gravidade é a mesma para qualquer massa.",
+    "Como os três blocos partem do mesmo ponto, com a mesma velocidade e na mesma direção, descrevem a mesma trajetória, seja qual for o material.",
+    "Portanto os alcances são iguais, $A_1=A_2=A_3$: **alternativa D**",
+  ],
+  // UERJ 2012 · 800015909
+  "800015909": [
+    "Na balança romana, o equilíbrio é de torques: o torque do corpo no prato, proporcional à sua massa, é compensado pelo torque do contrapeso $P$, proporcional à distância $d$ até a articulação.",
+    "Como o contrapeso é o mesmo, $d$ cresce na mesma proporção da massa do corpo: $\\dfrac{d}{15}=\\dfrac{8}{5}$.",
+    "Logo $d=15\\cdot\\dfrac{8}{5}=24\\ \\text{cm}$: **alternativa C**",
+  ],
+  // UERJ 2012 · 800036523
+  "800036523": [
+    "As três bolas caem da mesma altura, então gastam o mesmo tempo para chegar ao solo, independentemente da massa; o alcance é a velocidade horizontal multiplicada por esse tempo comum.",
+    "Comparando só as velocidades iniciais: X sai a $20\\ \\text{m/s}$, Y a $10\\ \\text{m/s}$ e Z a $8\\ \\text{m/s}$.",
+    "Portanto o alcance de Z é o menor e o de X, o maior: $A_z<A_y<A_x$: **alternativa C**",
+  ],
+  // UERJ 2010 · 800032710
+  "800032710": [
+    "Enquanto o foguete percorre $4{,}0\\ \\text{km}$, o avião percorre $1{,}0\\ \\text{km}$: a velocidade do foguete é quatro vezes a do avião, e a distância entre eles encolhe a uma taxa correspondente a $4-1=3$ partes.",
+    "Para fechar os $4{,}0\\ \\text{km}$ iniciais, o foguete percorre $\\dfrac{4}{3}$ dessa distância de fechamento.",
+    "Assim, ele percorre $\\dfrac{4}{3}\\cdot 4{,}0\\approx 5{,}3\\ \\text{km}$ até alcançar o avião: **alternativa B**",
+  ],
+  // UERJ 2010 · 800039634
+  "800039634": [
+    "Chame de $L$ o lado do hexágono da base, que é o comprimento $CD$; a aresta vertical $AB$ é a profundidade da piscina, e a razão dada diz que ela vale $\\dfrac{\\sqrt{3}}{10}L$.",
+    "O volume é a área do hexágono regular, $\\dfrac{3\\sqrt{3}}{2}L^2$, vezes a profundidade: $V=\\dfrac{3\\sqrt{3}}{2}L^2\\cdot\\dfrac{\\sqrt{3}}{10}L=0{,}45L^3=450\\ \\text{m}^3$, donde $L^3=1000$ e $L=10\\ \\text{m}$.",
+    "Colocando o hexágono num sistema de eixos com centro na origem, $A$ fica em $(-L,0)$ e o ponto médio de $CD$ em $\\left(\\dfrac{3L}{4},-\\dfrac{\\sqrt{3}L}{4}\\right)$; a distância entre eles é $\\dfrac{\\sqrt{13}}{2}L\\approx 1{,}80\\cdot 10=18{,}0\\ \\text{m}$.",
+    "Nadando a $1{,}0\\ \\text{m/s}$, o atleta gasta cerca de $18\\ \\text{s}$ nesse percurso: **alternativa D**",
+  ],
+  // UERJ 2008 · 800004142
+  "800004142": [
+    "Coloque $A$ na origem e $B$ em $(10,0)$, em quilômetros: X avança sobre o eixo, na posição $(0{,}2t,0)$, enquanto Y sai de $B$ na direção que faz $60^\\circ$ com $BA$, ou seja, $120^\\circ$ com o eixo, ficando em $(10-0{,}05t,\\ 0{,}087t)$, com $t$ em segundos.",
+    "A distância entre eles ao quadrado é $D^2=(10-0{,}25t)^2+(0{,}087t)^2$; ela é mínima quando sua taxa de variação se anula, isto é, quando $-0{,}5(10-0{,}25t)+0{,}015t=0$.",
+    "Resolvendo, $0{,}14t=5$, ou seja, $t\\approx 36\\ \\text{s}$: **alternativa B**",
+  ],
+  // UERJ 2006 · 800004110
+  "800004110": [
+    "Se a correnteza tem velocidade $c$, em relação à margem o barco desce a $2+c$ e sobe a $8-c$; para percorrer um trecho de comprimento $L$ nos dois sentidos, o tempo total é $\\dfrac{L}{2+c}+\\dfrac{L}{8-c}=600\\ \\text{s}$.",
+    "Isolando $L$, obtém-se $L=60(2+c)(8-c)$; esse produto é máximo quando os dois fatores se igualam, $2+c=8-c$, ou seja, $c=3\\ \\text{m/s}$, e o barco anda a $5\\ \\text{m/s}$ em relação à margem nos dois sentidos.",
+    "Nesse caso, cada trecho dura $300\\ \\text{s}$ e $L=5\\cdot 300=1500\\ \\text{m}$, a maior distância de afastamento possível: **alternativa B**",
+  ],
+  // UERJ 2004 · 800005542
+  "800005542": [
+    "Um fio enrolado em espiras com corrente elétrica cria um campo magnético como o de um ímã; a barra de ferro dentro das espiras se magnetiza e reforça esse campo.",
+    "É o princípio do eletroímã: com corrente nas espiras, o conjunto se comporta como um magneto; sem corrente, o efeito praticamente desaparece.",
+    "Portanto vale a afirmação IV: **alternativa D**",
+  ],
+  // UERJ 2003 · 800004116
+  "800004116": [
+    "Velocidade vetorial média é o deslocamento vetorial dividido pelo tempo: ela depende só dos pontos inicial e final, não do caminho percorrido.",
+    "Numa volta completa, o carro termina exatamente onde começou, então o deslocamento vetorial é nulo, por mais rápido que ele tenha andado nos trechos do circuito.",
+    "Logo o módulo da velocidade vetorial média é $0$: **alternativa A**",
+  ],
+  // UERJ 2003 · 800004118
+  "800004118": [
+    "O pardal só enxerga a componente da velocidade do carro ao longo da direção em que ele aponta; com o ângulo $\\theta$ entre essa direção e a velocidade, a componente registrada é $v\\cos\\theta$.",
+    "O registro acontece quando essa componente atinge o limite $V$ para o qual o aparelho foi calibrado: $v\\cos\\theta=V$.",
+    "Isolando a velocidade do veículo, $v=\\dfrac{V}{\\cos\\theta}$: **alternativa D**",
+  ],
+  // UERJ 2000 · 800003837
+  "800003837": [
+    "Somando as cargas dos quarks: o próton, com dois $u$ e um $d$, tem carga $1$, e o nêutron, com um $u$ e dois $d$, tem carga $0$.",
+    "Isso dá o sistema $2u+d=1$ e $u+2d=0$; da segunda equação, $u=-2d$, e substituindo na primeira, $-4d+d=1$, donde $d=-\\dfrac{1}{3}$.",
+    "Voltando, $u=-2\\left(-\\dfrac{1}{3}\\right)=\\dfrac{2}{3}$: as cargas de $u$ e $d$ valem $\\dfrac{2}{3}$ e $-\\dfrac{1}{3}$: **alternativa D**",
+  ],
+  // UERJ 1997 · 800004122
+  "800004122": [
+    "Ao disparar o sinalizador para trás, o conjunto barco e pessoa troca quantidade de movimento com o projétil: o que o sinalizador leva para trás, o barco ganha para a frente, como no recuo de uma arma.",
+    "Como não há forças horizontais externas relevantes no disparo, a quantidade de movimento total se conserva e a velocidade do barco no sentido do movimento aumenta.",
+    "Portanto, após o disparo, $v'>v$: **alternativa D**",
+  ],
+  // UECE 2020 · 800056602
+  "800056602": [
+    "Pense no sinal do trabalho: ele é positivo quando a força aponta no sentido do deslocamento e negativo quando aponta contra, $\\tau=F\\cdot d\\cdot\\cos\\theta$.",
+    "Na subida, a cabine se desloca para cima e o peso aponta para baixo: ângulo de $180^\\circ$, trabalho do peso negativo sobre a cabine.",
+    "A corda inextensível faz o contrapeso descer o mesmo tanto; nele, peso e deslocamento apontam para baixo, então o trabalho do peso é positivo: **alternativa A**",
+  ],
+  // UECE 2019 · 800054551
+  "800054551": [
+    "Primeiro troque minutos por segundos: $30$ rotações por minuto é meia rotação por segundo, $f=\\dfrac{30}{60}=0{,}5\\ \\text{Hz}$.",
+    "Cada volta completa varre $2\\pi$ radianos, então a velocidade angular é $\\omega=2\\pi f=2\\pi\\cdot 0{,}5$.",
+    "Logo $\\omega=\\pi\\ \\text{rad/s}$: **alternativa C**",
+  ],
+  // UECE 2019 · 800054654
+  "800054654": [
+    "Duas voltas completas correspondem ao ângulo de $2\\cdot 2\\pi=4\\pi$ radianos.",
+    "Velocidade angular é ângulo varrido dividido pelo tempo: $\\omega=\\dfrac{\\Delta\\theta}{\\Delta t}=\\dfrac{4\\pi}{4\\pi/3}$.",
+    "O $4\\pi$ cancela e sobra $\\omega=3\\ \\text{rad/s}$: **alternativa D**",
+  ],
+  // UECE 2019 · 800062056
+  "800062056": [
+    "A velocidade linear liga giro e raio por $v=R\\cdot\\omega$; para o mesmo $v$, quem aumenta de um lado obriga o outro a diminuir na mesma proporção.",
+    "Se o raio dobra, manter $v$ exige que $\\omega$ caia para $\\dfrac{\\omega}{2}$.",
+    "Portanto a velocidade angular deve ser reduzida à metade: **alternativa B**",
+  ],
+  // UECE 2019 · 800054529
+  "800054529": [
+    "No lançamento vertical, a energia cinética inicial vira potencial no topo: $\\dfrac{1}{2}mv^2=mgh$, ou seja, $v=\\sqrt{2gh}$.",
+    "Para a mesma altura $h$, a velocidade cresce só com a raiz da gravidade; como $g_{\\text{Terra}}\\approx 6\\,g_{\\text{Lua}}$, vale $\\dfrac{V_t}{V_l}=\\sqrt{\\dfrac{g_{\\text{Terra}}}{g_{\\text{Lua}}}}$.",
+    "Logo $\\dfrac{V_t}{V_l}\\approx\\sqrt{6}$: **alternativa D**",
+  ],
+  // UECE 2018 · 800032384
+  "800032384": [
+    "Velocidade linear no tempo significa aceleração constante: o gráfico $v\\times t$ é uma reta.",
+    "Nesse caso, o deslocamento é a área do trapézio sob a reta, $\\Delta s=\\dfrac{v_1+v_2}{2}\\cdot\\Delta t$, e a velocidade média é esse deslocamento dividido por $\\Delta t$.",
+    "Portanto $v_m=\\dfrac{v_1+v_2}{2}$, a média aritmética das velocidades nos dois instantes: **alternativa D**",
+  ],
+  // UECE 2018 · 800032726
+  "800032726": [
+    "Aceleração é, por definição, quanto a velocidade muda a cada segundo: $a=\\dfrac{\\Delta v}{\\Delta t}$.",
+    "Com $a=5\\ \\text{m/s}^2$, em $\\Delta t=1\\ \\text{s}$ a variação é $\\Delta v=5\\cdot 1=5\\ \\text{m/s}$ (o valor de $g$ não entra na conta).",
+    "A velocidade aumenta $5\\ \\text{m/s}$ a cada segundo: **alternativa A**",
+  ],
+  // UECE 2016 · 800004557
+  "800004557": [
+    "Cada espelho absorve metade da luz, ou seja, reflete só a outra metade: após o primeiro espelho restam $\\dfrac{I}{2}$.",
+    "O segundo espelho corta de novo pela metade: sai $\\dfrac{1}{2}\\cdot\\dfrac{I}{2}=\\dfrac{I}{4}$.",
+    "A razão entre a intensidade que entra e a que sai é $\\dfrac{I}{I/4}=4$: **alternativa B**",
+  ],
+  // UECE 2016 · 800015688
+  "800015688": [
+    "O que manda na força do amortecedor é a velocidade com que o comprimento muda, $v=\\dfrac{dL}{dt}$.",
+    "Como $L=2t$, o comprimento cresce sempre no mesmo ritmo: $v=2$, constante e diferente de zero.",
+    "Sendo a força proporcional a essa velocidade, ela também é constante e não nula: **alternativa B**",
+  ],
+  // UECE 2016 · 800040292
+  "800040292": [
+    "No pêndulo, a massa troca altura por velocidade: no ponto mais baixo a energia potencial gravitacional é mínima e a velocidade é máxima.",
+    "A força de resistência do ar é proporcional à velocidade, $F_{at}\\propto v$.",
+    "Logo o atrito é máximo justamente onde a velocidade é máxima, isto é, onde a energia potencial gravitacional é mínima: **alternativa D**",
+  ],
+  // UECE 2015 · 800004558
+  "800004558": [
+    "A sombra de $L_1$ é verde porque é a luz verde que atravessa a lâmina semitransparente e chega do outro lado: o verde é transmitido por $L_1$ (as outras cores são absorvidas).",
+    "Já $L_2$ é opaca, nada a atravessa; ela parece verde porque devolve o verde aos olhos do observador, ou seja, reflete o verde.",
+    "Portanto o verde é transmitido por $L_1$ e refletido por $L_2$: **alternativa B**",
+  ],
+  // UECE 2015 · 800004654
+  "800004654": [
+    "Os três pedaços estão ligados em série, um atrás do outro, formando um único caminho para as cargas.",
+    "Em série não há para onde a carga escapar nem se acumular nas emendas: a corrente que entra em um pedaço é a mesma que sai dele, qualquer que seja a resistência do material (o que muda é a queda de tensão em cada pedaço).",
+    "Logo a corrente é a mesma no cobre e no alumínio: **alternativa C**",
+  ],
+  // UECE 2015 · 800004794
+  "800004794": [
+    "Momento linear é massa vezes velocidade, $p=mv$.",
+    "No ponto mais alto do lançamento vertical, a bola para instantaneamente antes de cair: $v=0$.",
+    "Então $p=0{,}5\\cdot 0=0$: **alternativa C**",
+  ],
+  // UECE 2015 · 800004993
+  "800004993": [
+    "Em $1\\ \\text{h}$, o motor entrega $400\\ \\text{W}\\cdot 1\\ \\text{h}=0{,}4\\ \\text{kWh}$ de energia útil.",
+    "Ele consumiu $0{,}8\\ \\text{kWh}$, então o rendimento é a razão entre o que sai e o que entra: $\\eta=\\dfrac{0{,}4}{0{,}8}=0{,}5$.",
+    "A eficiência é de $50\\%$: **alternativa A**",
+  ],
+  // UECE 2015 · 800005089
+  "800005089": [
+    "Chame de $m$ a massa de cada um e de $v$ a velocidade inicial do projétil; antes do choque, o momento total é $mv$ (a madeira está parada).",
+    "Depois, os dois grudados têm massa $2m$ e velocidade comum $v'$, e o momento se conserva: $mv=2mv'$.",
+    "Logo $v'=\\dfrac{v}{2}$, a metade da velocidade inicial: **alternativa B**",
+  ],
+  // UECE 2015 · 800015819
+  "800015819": [
+    "Para a onda sonora, $\\lambda=\\dfrac{v}{f}=\\dfrac{340}{170}=2\\ \\text{m}$.",
+    "A onda eletromagnética tem $\\lambda=2\\cdot 10^{6}\\ \\mu\\text{m}=2\\cdot 10^{6}\\cdot 10^{-6}\\ \\text{m}=2\\ \\text{m}$: os comprimentos de onda são iguais.",
+    "Mas interferência exige ondas da mesma natureza; som é vibração mecânica do meio e a outra é campo eletromagnético, então elas não interferem entre si: **alternativa C**",
+  ],
+  // UECE 2013 · 800062078
+  "800062078": [
+    "Condução e convecção precisam de um meio material para transportar o calor, e fora da atmosfera há vácuo ao redor do satélite.",
+    "Sem meio condutor, o calor só consegue sair carregado pela própria radiação eletromagnética emitida pela superfície quente.",
+    "A principal forma de dissipação é, portanto, a irradiação: **alternativa B**",
+  ],
+  // UECE 2009 · 800005179
+  "800005179": [
+    "O astro está muito longe, então a objetiva forma sua imagem praticamente no plano focal: a $58{,}2\\ \\text{cm}$ dela, ou seja, a $60-58{,}2=1{,}8\\ \\text{cm}$ antes da ocular. Essa imagem faz o papel de objeto para a ocular, com $p=1{,}8\\ \\text{cm}$ e $f=1{,}9\\ \\text{cm}$.",
+    "Pela equação de Gauss, $\\dfrac{1}{p'}=\\dfrac{1}{f}-\\dfrac{1}{p}=\\dfrac{1}{1{,}9}-\\dfrac{1}{1{,}8}$, o que dá $p'=\\dfrac{1{,}8\\cdot 1{,}9}{1{,}8-1{,}9}=-34{,}2\\ \\text{cm}$.",
+    "O sinal negativo indica imagem virtual, do mesmo lado do objeto; em módulo, ela fica a aproximadamente $34{,}2\\ \\text{cm}$ da ocular: **alternativa C**",
+  ],
+  // UECE 2009 · 800015861
+  "800015861": [
+    "A velocidade do centro de massa é o momento total dividido pela massa total, componente a componente.",
+    "Em $x$: $v_{CM,x}=\\dfrac{2\\cdot 4+6\\cdot 0}{2+6}=1\\ \\text{m/s}$; em $y$: $v_{CM,y}=\\dfrac{2\\cdot 0+6\\cdot(-3)}{8}=-2{,}25\\ \\text{m/s}$.",
+    "O módulo é $\\sqrt{1^2+2{,}25^2}=\\sqrt{6{,}0625}\\approx 2{,}5\\ \\text{m/s}$: **alternativa A**",
+  ],
+  // UECE 2008 · 800004231
+  "800004231": [
+    "Entre referenciais inerciais, velocidades mudam (dependem de quem observa), e com elas mudam também energia cinética e trabalho.",
+    "Já massa é propriedade do corpo, e a aceleração é a mesma em qualquer referencial inercial, pois a diferença de velocidade entre os referenciais é constante; pela segunda lei, $\\vec{F}=m\\vec{a}$, a força também não muda.",
+    "Logo força, massa e aceleração independem do referencial inercial: **alternativa B**",
+  ],
+  // UECE 2008 · 800005350
+  "800005350": [
+    "Pelo teorema das cascas, uma casca esférica uniforme não exerce força gravitacional sobre uma partícula em seu interior, e age como massa pontual no centro para quem está fora dela.",
+    "A partícula, entre as cascas, está dentro da casca externa de massa $M_2$ (força nula dela) e fora da casca interna de massa $M_1$, à distância $d$ do centro.",
+    "Resta só a atração da casca interna: $F=G\\dfrac{M_1 m}{d^2}$: **alternativa D**",
+  ],
+  // UECE 2008 · 800015824
+  "800015824": [
+    "Na fenda dupla, franjas brilhantes vizinhas ficam separadas por $\\Delta y=\\dfrac{\\lambda L}{d}$ na tela.",
+    "Substituindo $\\lambda=512\\ \\text{nm}=512\\cdot 10^{-9}\\ \\text{m}$, $L=5{,}4\\ \\text{m}$ e $d=1{,}2\\ \\text{mm}=1{,}2\\cdot 10^{-3}\\ \\text{m}$: $\\Delta y=\\dfrac{512\\cdot 10^{-9}\\cdot 5{,}4}{1{,}2\\cdot 10^{-3}}=2{,}304\\cdot 10^{-3}\\ \\text{m}$.",
+    "Ou seja, aproximadamente $2{,}3\\ \\text{mm}$ entre franjas brilhantes consecutivas: **alternativa A**",
+  ],
+  // UECE 2008 · 800015827
+  "800015827": [
+    "Ao passar pela fenda $S_0$, a onda se espalha em todas as direções, contornando o obstáculo: isso é difração.",
+    "Depois, as fendas $S_1$ e $S_2$ funcionam como duas fontes coerentes, e as ondas que saem delas se sobrepõem formando máximos e mínimos na tela $C$: isso é interferência.",
+    "Os fenômenos esquematizados são difração e interferência: **alternativa B**",
+  ],
+  // UEL 2020 · 800050685
+  "800050685": [
+    "O jato sai empurrado pela pressão interna maior que a atmosférica e pela coluna de combustível acima do furo; Bernoulli entre a superfície e o furo, com $v_1\\approx 0$, dá $p_1+\\rho g y_1=p_{\\text{atm}}+\\dfrac{1}{2}\\rho v_2^2+\\rho g y_2$.",
+    "Substituindo, $\\dfrac{1}{2}\\cdot 800\\cdot v_2^2=(4{,}48-1{,}00)\\cdot 10^{5}+800\\cdot 10\\cdot(2-0{,}5)=3{,}60\\cdot 10^{5}$, logo $v_2=30\\ \\text{m/s}$.",
+    "Em $1\\ \\text{h}=3600\\ \\text{s}$, o volume vazado é área do furo vezes velocidade vezes tempo: $V=\\pi(0{,}5\\cdot 10^{-3})^2\\cdot 30\\cdot 3600\\approx 8{,}5\\cdot 10^{-2}\\ \\text{m}^3$, cerca de $85\\ \\text{L}$ (com $\\pi=3$, obtêm-se $81\\ \\text{L}$).",
+    "Cheio, o tanque tem $V_0=\\pi(0{,}5)^2\\cdot 2{,}5\\approx 1{,}88\\ \\text{m}^3=1880\\ \\text{L}$; ao aquecer $20^\\circ\\text{C}$, o combustível dilata mais que o metal e transborda $V_0(10^{-3}-7\\cdot 10^{-5})\\cdot 20\\approx 35\\ \\text{L}$.",
+    "Vazaram cerca de $85\\ \\text{L}$ e transbordariam cerca de $35\\ \\text{L}$: **alternativa A**",
+  ],
+  // UEL 2018 · 800036834
+  "800036834": [
+    "O atrito se opõe ao deslizamento ou à tendência de deslizamento, e não aponta no sentido dessa tendência; isso elimina a primeira afirmativa e também a do puxão, em que o atrito em quem puxa aponta para trás.",
+    "Na rampa, quem aperta a pessoa contra o chão é a componente do peso perpendicular ao plano, $N=mg\\cos\\theta$, de modo que $F_{at,\\text{máx}}=\\mu_e mg\\cos\\theta$, e não com $\\sin\\theta$; no equilíbrio, $mg\\sin\\theta=F_{at}$, o que daria $\\mu_e=\\tan\\theta$.",
+    "O modelo usual do atrito é $F_{at}=\\mu N$: proporcional à normal e, nessa aproximação, independente da área de contato: **alternativa D**",
+  ],
+  // UEL 2017 · 800033463
+  "800033463": [
+    "Na tirinha, Jon manda Garfield perder peso e o gato procura um planeta de gravidade menor, onde a força $P=mg$ realmente diminui.",
+    "Mas a massa do gato, a quantidade de matéria dele, continuaria a mesma em qualquer planeta; é a massa que uma balança comum de comércio compara e indica.",
+    "Portanto Jon queria, no fundo, que Garfield perdesse massa, e não apenas peso: **alternativa A**",
+  ],
+  // UEL 2016 · 800032366
+  "800032366": [
+    "A energia despendida é o trabalho para levantar a massa da ponta da haste; girando $\\dfrac{\\pi}{6}$ rad, a ponta sobe $\\Delta h=L\\sin\\dfrac{\\pi}{6}=0{,}20\\cdot\\dfrac{1}{2}=0{,}10\\ \\text{m}$.",
+    "Adotando $g=10\\ \\text{m/s}^2$, esse trabalho vira energia potencial: $E=mg\\Delta h=0{,}100\\cdot 10\\cdot 0{,}10$.",
+    "Resulta $E=0{,}10\\ \\text{J}$: **alternativa B**",
+  ],
+  // UEL 2015 · 800033466
+  "800033466": [
+    "No modelo aristotélico, cada elemento tem seu lugar natural e tudo está contido sob o manto das estrelas fixas, com a Terra no centro.",
+    "Um universo assim, fechado por essa esfera celeste e com centro definido, é finito e geocêntrico, não infinito nem heliocêntrico.",
+    "A concepção aristotélica apresenta, portanto, um universo finito: **alternativa B**",
+  ],
+  // UEL 2014 · 800031377
+  "800031377": [
+    "Tempo é distância dividida pela velocidade: no rush, o carro leva $\\dfrac{12}{12}=1\\ \\text{h}$ e o metrô, $\\dfrac{20}{60}=\\dfrac{1}{3}\\ \\text{h}$; a diferença é $\\dfrac{2}{3}\\ \\text{h}$, e não $1\\ \\text{h}$, mas o metrô leva mesmo $1/3$ do tempo do carro.",
+    "Fora do rush, o carro leva $\\dfrac{12}{42}=\\dfrac{2}{7}\\ \\text{h}\\approx 0{,}29\\ \\text{h}$, menos que os $\\dfrac{1}{3}\\ \\text{h}$ do metrô, logo o carro é mais rápido.",
+    "Com o metrô a $70\\ \\text{km/h}$, seu tempo cai para $\\dfrac{20}{70}=\\dfrac{2}{7}\\ \\text{h}$, igual ao do carro fora do rush; valem II, III e IV: **alternativa E**",
+  ],
+  // UEL 2014 · 800037341
+  "800037341": [
+    "Num líquido em repouso, a pressão cresce com a coluna de líquido acima do ponto: $p=p_0+\\rho g h$.",
+    "Área, diâmetro, formato e perímetro da base não entram nessa conta; só a altura da coluna, isto é, a profundidade, altera a pressão na base.",
+    "O aumento de pressão deve-se exclusivamente à mudança de profundidade: **alternativa D**",
+  ],
+  // UEL 2011 · 800005020
+  "800005020": [
+    "Tomando o potencial de $a$ como zero, o gerador $\\varepsilon_1$ deixa a extremidade esquerda do resistor central a $12\\ \\text{V}$; no ramo inferior, $V_b=-15i$, pois a corrente $i$ atravessa o $R_2$ de $a$ para $b$.",
+    "No nó $b$, a corrente do ramo esquerdo também é $i$; subindo por ele, perde-se $10i$ no $R_1$ e ganha-se $\\varepsilon_2=10\\ \\text{V}$, logo o fio superior fica a $V=10-25i$.",
+    "Desse fio saem a corrente do ramo central, $\\dfrac{V-12}{15}$, e a do ramo direito, $\\dfrac{V+10}{10}$ (há outro $\\varepsilon_2$ a favor), e a soma das duas é a corrente $i$ que chega pelo ramo esquerdo.",
+    "Assim, $i=\\dfrac{-2-25i}{15}+\\dfrac{20-25i}{10}$, donde $i\\approx 0{,}36\\ \\text{A}\\approx 0{,}4\\ \\text{A}$: **alternativa E**",
+  ],
+  // UEL 2011 · 800005134
+  "800005134": [
+    "O centro de massa da bola segue a trajetória parabólica usual do lançamento, e o top spin, pelo efeito Magnus, empurra a bola para baixo, encurtando o alcance em vez de aumentá-lo.",
+    "O torque da raquete é que produz a rotação da bola; já a força do contato obedece à terceira lei de Newton.",
+    "A força que a raquete aplica à bola é igual e oposta à que a bola aplica à raquete: **alternativa C**",
+  ],
+  // UEL 2011 · 800033470
+  "800033470": [
+    "Na órbita circular, a gravidade faz o papel de força centrípeta: $\\dfrac{GMm}{r^2}=\\dfrac{mv^2}{r}$, ou seja, $M=\\dfrac{v^2r}{G}$.",
+    "Com $v=2\\cdot 10^{5}\\ \\text{m/s}$ e $r=26\\cdot 10^{3}\\cdot 9{,}46\\cdot 10^{15}\\approx 2{,}46\\cdot 10^{20}\\ \\text{m}$, vem $M\\approx\\dfrac{(2\\cdot 10^{5})^2\\cdot 2{,}46\\cdot 10^{20}}{7\\cdot 10^{-11}}\\approx 1{,}4\\cdot 10^{41}\\ \\text{kg}$, da ordem dos $1{,}5\\cdot 10^{41}\\ \\text{kg}$ afirmados.",
+    "Dividindo pela massa do Sol, $\\dfrac{1{,}4\\cdot 10^{41}}{2\\cdot 10^{30}}\\approx 7\\cdot 10^{10}$, ou seja, da ordem de $10^{11}$ estrelas; já a velocidade de $720000\\ \\text{km/h}$ não torna a órbita instável, e o modelo não exige um buraco negro supermassivo.",
+    "Valem somente II e III: **alternativa B**",
+  ],
+  // UEL 2011 · 800035648
+  "800035648": [
+    "Num gráfico velocidade $\\times$ tempo, a área sob a curva é o deslocamento; até tocar a água em $t=1{,}0\\ \\text{s}$, a curva forma um triângulo de base $1{,}0\\ \\text{s}$ e altura $10\\ \\text{m/s}$.",
+    "A área vale $\\dfrac{1{,}0\\cdot 10}{2}=5\\ \\text{m}$, que é a distância percorrida na queda.",
+    "O objeto foi solto a $5\\ \\text{m}$ acima da superfície: **alternativa B**",
+  ],
+  // UEL 2011 · 800039638
+  "800039638": [
+    "Comparando as fotos, a postura do cavalo se repete dez imagens depois (da primeira para a décima primeira), ou seja, um ciclo completo do galope cobre dez intervalos entre câmeras.",
+    "Nesse ciclo ele avança $10\\cdot 1{,}5=15\\ \\text{m}$ e, com frequência $0{,}5\\ \\text{Hz}$, o período é $T=\\dfrac{1}{0{,}5}=2\\ \\text{s}$.",
+    "A velocidade média é $v=\\dfrac{15}{2}=7{,}5\\ \\text{m/s}$: **alternativa B**",
+  ],
+  // UEL 2011 · 800050724
+  "800050724": [
+    "Por Bernoulli, onde o ar passa mais rápido, por cima do toldo, a pressão é menor: $\\Delta p=\\dfrac{1}{2}\\rho(v_1^2-v_2^2)=\\dfrac{1}{2}\\cdot 10^{-2}\\cdot(22^2-14^2)=1{,}44\\ \\text{Pa}$.",
+    "Essa diferença de pressão sobre a área de $2{,}5\\ \\text{m}^2$ produz uma força para cima de $F=\\Delta p\\cdot A=1{,}44\\cdot 2{,}5=3{,}6\\ \\text{N}$.",
+    "Os parafusos em $B$ e $B'$ seguram só $1{,}0\\ \\text{N}$ cada um, $2{,}0\\ \\text{N}$ no total, menos que os $3{,}6\\ \\text{N}$ do vento; o toldo se solta e gira para cima em torno das rótulas $A$ e $A'$: **alternativa A**",
+  ],
+  // UEL 2005 · 800035658
+  "800035658": [
+    "Ao esfriar até $4^\\circ\\text{C}$, a água fica mais densa e afunda, acumulando-se no fundo do lago; esfriando abaixo disso, ela passa a ficar menos densa e permanece na superfície.",
+    "É essa camada superficial que chega a $0^\\circ\\text{C}$ e congela, e o gelo, menos denso, flutua e isola termicamente a água líquida abaixo dele.",
+    "Assim, só a superfície congela e o fundo se mantém líquido, perto de $4^\\circ\\text{C}$: **alternativa E**",
+  ],
+  // UEL 2005 · 800035659
+  "800035659": [
+    "No diagrama pressão $\\times$ temperatura, a região de baixas temperaturas e pressões altas (III) é a do sólido; aumentando a temperatura a pressão alta, passa-se ao líquido (II), e a pressões baixas e temperaturas altas (I), ao gás.",
+    "Cada ponto sobre uma curva é coexistência das duas fases que ela separa: o ponto 1 está na curva de sublimação (sólido e gás), o 2 na de vaporização (líquido e gás) e o 3 na de fusão (líquido e sólido).",
+    "Essa é exatamente a descrição da primeira afirmativa: **alternativa A**",
+  ],
+  // UEL 2003 · 800005642
+  "800005642": [
+    "A usina é uma máquina térmica: o núcleo é a fonte quente, a turbina converte parte do calor em trabalho e o sistema de refrigeração é a fonte fria.",
+    "Pela segunda lei da termodinâmica, nenhuma máquina térmica converte todo o calor recebido em trabalho; sempre sobra calor rejeitado para a fonte fria.",
+    "Parte do calor do núcleo realiza trabalho na turbina e outra parte é cedida ao sistema de refrigeração: **alternativa E**",
+  ],
+  // UEL 2000 · 800010831
+  "800010831": [
+    "Chame de $d$ o comprimento da ladeira; subindo, o tempo é $\\dfrac{d}{60}$, e descendo, $\\dfrac{d}{100}$, com $d$ em quilômetros e os tempos em horas.",
+    "A velocidade média no percurso inteiro é a distância total, $2d$, dividida pelo tempo total: $v_m=\\dfrac{2d}{\\dfrac{d}{60}+\\dfrac{d}{100}}=\\dfrac{2}{\\dfrac{5+3}{300}}$.",
+    "Resulta $v_m=75\\ \\text{km/h}$, e não a média aritmética de $80\\ \\text{km/h}$: **alternativa B**",
+  ],
+  // UEL 1999 · 800004121
+  "800004121": [
+    "A quantidade de movimento tem o mesmo módulo antes e depois da curva, pois a velocidade só muda de direção: $p=mv=500\\cdot\\dfrac{50}{3{,}6}\\approx 6{,}9\\cdot 10^{3}\\ \\text{kg}\\cdot\\text{m/s}$.",
+    "A variação é a diferença entre dois vetores de mesmo módulo com $60^\\circ$ entre si, um triângulo isósceles cujo lado vale $|\\Delta\\vec{p}|=2p\\sin 30^\\circ=p$.",
+    "Logo, $|\\Delta\\vec{p}|\\approx 7{,}0\\cdot 10^{3}$ em unidades do SI: **alternativa D**",
+  ],
+  // UEL 1998 · 800005106
+  "800005106": [
+    "No choque, a quantidade de movimento se conserva: um carrinho a $4{,}0\\ \\text{m/s}$ passa a empurrar o dobro de massa, $m\\cdot 4{,}0=2m\\cdot v$, logo o conjunto sai a $v=2{,}0\\ \\text{m/s}$.",
+    "Subindo a rampa sem perdas, a energia cinética vira potencial: $\\dfrac{1}{2}(2m)v^2=2mgh$, ou seja, $h=\\dfrac{v^2}{2g}=\\dfrac{4}{20}=0{,}20\\ \\text{m}$.",
+    "A altura atingida é $h=20\\ \\text{cm}$: **alternativa D**",
+  ],
+  // UEL 1998 · 800023226
+  "800023226": [
+    "Passando tudo para metros por segundo: o homem anda a $V_H=\\dfrac{3{,}6}{3{,}6}=1{,}0\\ \\text{m/s}$.",
+    "A ave faz $V_A=\\dfrac{30}{60}=0{,}50\\ \\text{m/s}$ e o inseto, $V_I=60\\ \\text{cm/s}=0{,}60\\ \\text{m/s}$.",
+    "Comparando, $V_H>V_I>V_A$: **alternativa E**",
+  ],
+  // UEL 1996 · 800015834
+  "800015834": [
+    "Duas ondas em fase se anulam onde uma chega meia oscilação atrasada em relação à outra, isto é, quando a diferença de caminho é um múltiplo ímpar de meio comprimento de onda.",
+    "Vale, portanto, $|AC-AD|=\\left(n+\\dfrac{1}{2}\\right)\\lambda$, com $n=0,1,2,\\ldots$",
+    "Para $n=1$, a diferença pode ser $\\dfrac{3\\lambda}{2}$: **alternativa B**",
+  ],
+  // UEL 1995 · 800005865
+  "800005865": [
+    "Do gráfico, $30^\\circ\\text{C}$ corresponde a $0^\\circ\\text{X}$ e $50^\\circ\\text{C}$ a $100^\\circ\\text{X}$: cada grau Celsius vale $\\dfrac{100}{50-30}=5$ graus X, ou seja, $X=5(C-30)$.",
+    "Na fusão do gelo, $C=0$ e $X=5\\cdot(-30)=-150$; na ebulição, $C=100$ e $X=5\\cdot 70=350$.",
+    "As temperaturas são $-150$ e $350$ na escala X: **alternativa C**",
+  ],
+  // UEL 1994 · 800005026
+  "800005026": [
+    "Chame de $V$ o potencial do nó onde se encontram os resistores de $6{,}0\\ \\Omega$, $4{,}0\\ \\Omega$ e o ramo do amperímetro; as duas fontes de $12\\ \\text{V}$ têm o positivo para cima e o negativo comum embaixo.",
+    "Nesse nó, a corrente que entra pelo resistor de $6{,}0\\ \\Omega$ sai pelos outros dois ramos: $\\dfrac{12-V}{6}=\\dfrac{V}{4}+\\dfrac{V-12}{12}$, donde $24-2V=4V-12$ e $V=6\\ \\text{V}$.",
+    "A corrente no ramo do amperímetro vale $\\dfrac{V-12}{12}=\\dfrac{6-12}{12}=-0{,}50\\ \\text{A}$, ou seja, $0{,}50\\ \\text{A}$ em módulo, da direita para a esquerda: **alternativa D**",
   ],
 };
