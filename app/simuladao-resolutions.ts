@@ -1,5 +1,5 @@
-// Resoluções textuais do Simuladão (FTD): objetivas Q1 a Q330
-// (235 de 677 objetivas; discursivas ficam para depois).
+// Resoluções textuais do Simuladão (FTD): objetivas Q1 a Q420
+// (304 de 677 objetivas; discursivas ficam para depois).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -1386,5 +1386,370 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "A peça I, com $2\\ \\text{cm}$ e $\\alpha_I=3\\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$, cresce $\\Delta L_I=2\\times 3\\times 10^{-5}\\,\\Delta t=6\\times 10^{-5}\\,\\Delta t$. A peça II, com $1\\ \\text{cm}$ e $\\alpha_{II}=4\\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$, cresce $\\Delta L_{II}=1\\times 4\\times 10^{-5}\\,\\Delta t=4\\times 10^{-5}\\,\\Delta t$.",
     "Somando: $(6+4)\\times 10^{-5}\\,\\Delta t=10^{-4}\\,\\Delta t=5\\times 10^{-3}$, donde $\\Delta t=\\dfrac{5\\times 10^{-3}}{10^{-4}}=50\\ ^\\circ\\text{C}$ de aquecimento.",
     "Partindo de $15\\ ^\\circ\\text{C}$, a temperatura de contato é $15+50=65\\ ^\\circ\\text{C}$: **alternativa D**.",
+  ],
+  "80000331": [
+    "O coeficiente linear diz quanto cada pedaço do material cresce, em fração do próprio comprimento, para cada grau de aquecimento: $\\alpha=2{,}0\\times10^{-6}\\ ^\\circ\\text{C}^{-1}$ é uma fração bem pequena por grau.",
+    "A ideia vira conta assim: variação = comprimento inicial $\\times$ fração por grau $\\times$ graus variados, ou seja, $\\Delta L=L_0\\,\\alpha\\,\\Delta t$.",
+    "Testando a haste de $2{,}0\\ \\text{m}$ aquecida de $10\\ ^\\circ\\text{C}$: $\\Delta L=2{,}0\\times2{,}0\\times10^{-6}\\times10=4{,}0\\times10^{-5}\\ \\text{m}=0{,}04\\ \\text{mm}$.",
+    "É exatamente o que afirma a última opção: **alternativa E**.",
+  ],
+  "80000332": [
+    "Desenho mental: a barra B começa $1{,}2\\ \\text{mm}$ mais curta, mas tem coeficiente maior, então cresce mais rápido e um dia alcança a A. Queremos a temperatura desse encontro.",
+    "Escrevendo o comprimento de cada uma à temperatura $t$ (partindo de $0\\ ^\\circ\\text{C}$, $\\Delta t=t$): $L_A=202\\,(1+2\\times10^{-5}t)$ e $L_B=200{,}8\\,(1+5\\times10^{-5}t)$, em milímetros.",
+    "Igualando: $202+0{,}00404\\,t=200{,}8+0{,}01004\\,t$, ou seja, a diferença inicial de $1{,}2\\ \\text{mm}$ é vencida a $0{,}006\\ \\text{mm}$ por grau: $t=\\dfrac{1{,}2}{0{,}006}=200\\ ^\\circ\\text{C}$.",
+    "As barras se igualam a $200\\ ^\\circ\\text{C}$: **alternativa D**.",
+  ],
+  "80000333": [
+    "Na figura, a substância A é a camada interna do anel e a B, a externa. Numa lâmina bimetálica aquecida, o conjunto se curva para o lado de quem dilata menos, porque o outro lado fica mais comprido e 'empurra' a curva.",
+    "Se $\\alpha_A<\\alpha_B$, ao aquecer a camada externa B cresce mais que a interna A, o anel se fecha ainda mais sobre si mesmo e as pontas se aproximam.",
+    "Logo, a abertura $x$ diminui com o aumento da temperatura nessa condição (no resfriamento aconteceria o contrário, o que elimina as demais opções).",
+    "**alternativa B**.",
+  ],
+  "80000334": [
+    "Mesmo sendo $10^{-5}$ por grau, o trilho é enorme: a dilatação é a fração $\\alpha\\,\\Delta t$ aplicada sobre os $600\\ \\text{km}$ inteiros.",
+    "A temperatura vai de $-10\\ ^\\circ\\text{C}$ a $30\\ ^\\circ\\text{C}$, ou seja, $\\Delta t=40\\ ^\\circ\\text{C}$; a fração de crescimento é $10^{-5}\\times40=4\\times10^{-4}$ do comprimento.",
+    "Traduzindo: $\\Delta L=L_0\\,\\alpha\\,\\Delta t=600\\times10^{3}\\times10^{-5}\\times40=240\\ \\text{m}$.",
+    "A extensão dos trilhos varia $240\\ \\text{m}$ entre inverno e verão: **alternativa E**.",
+  ],
+  "80000335": [
+    "Primeiro o tamanho da peça que sobrou: a chapa tinha $30\\times30=900\\ \\text{cm}^2$ e perdeu $500\\ \\text{cm}^2$, restando $A_0=400\\ \\text{cm}^2$ — é essa área que vai dilatar, buraco e tudo, como se fosse uma fotografia ampliada.",
+    "Para área, o coeficiente dobra: $\\beta=2\\alpha=2\\times2{,}5\\times10^{-5}=5{,}0\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "O acréscimo é $\\Delta A=A_0\\,\\beta\\,\\Delta t=400\\times5{,}0\\times10^{-5}\\times50=1{,}0\\ \\text{cm}^2$, levando a área a $400+1=401\\ \\text{cm}^2$.",
+    "Área final mais próxima de $401\\ \\text{cm}^2$: **alternativa B**.",
+  ],
+  "80000336": [
+    "Pense no orifício como um disco imaginário de aço encaixado na chapa: ao aquecer, ele dilata exatamente como dilataria esse disco — o buraco aumenta, não diminui nem fica parado.",
+    "A área inicial do orifício, de raio $0{,}2\\ \\text{m}$, é $A_0=\\pi\\,(0{,}2)^2\\approx0{,}126\\ \\text{m}^2$.",
+    "O aumento de área é $\\Delta A=A_0\\,\\beta\\,\\Delta t\\approx0{,}126\\times22\\times10^{-6}\\times100\\approx2{,}8\\times10^{-4}\\ \\text{m}^2=280\\ \\text{mm}^2$ (o diâmetro, por sua vez, cresceria só cerca de $0{,}44\\ \\text{mm}$, e não $4{,}4\\ \\text{mm}$).",
+    "**alternativa A**.",
+  ],
+  "80000337": [
+    "Aqui conhecemos o quanto a placa cresceu e queremos o tamanho de partida: basta inverter a ideia de que o crescimento é uma fração do tamanho inicial.",
+    "O coeficiente de área é o dobro do linear: $\\beta=2\\alpha=2\\times1{,}2\\times10^{-6}=2{,}4\\times10^{-6}\\ ^\\circ\\text{C}^{-1}$, e $\\Delta A=2{,}4\\ \\text{cm}^2=2{,}4\\times10^{-4}\\ \\text{m}^2$.",
+    "De $\\Delta A=A_0\\,\\beta\\,\\Delta t$, isolamos $A_0=\\dfrac{2{,}4\\times10^{-4}}{2{,}4\\times10^{-6}\\times100}=1{,}0\\ \\text{m}^2$.",
+    "A placa tinha $1{,}0\\ \\text{m}^2$ antes do aquecimento: **alternativa D**.",
+  ],
+  "80000338": [
+    "Aumentar $10\\%$ da área significa que a fração de crescimento $\\beta\\,\\Delta t$ precisa valer $0{,}10$.",
+    "Então $\\Delta t=\\dfrac{0{,}10}{\\beta}=\\dfrac{0{,}10}{1{,}6\\times10^{-4}}=625\\ ^\\circ\\text{C}$ — repare como o coeficiente pequeno exige um aquecimento enorme para um efeito de $10\\%$.",
+    "**alternativa D**.",
+  ],
+  "80000339": [
+    "O fio de comprimento $4L$ forma um quadrado de lado $L$, logo a área cercada por ele é $L^2$ — exatamente a mesma área da chapa. Os dois objetos partem empatados.",
+    "Como ambos são de cobre e sofrem a mesma variação de temperatura no forno, as duas áreas são multiplicadas pelo mesmo fator $(1+\\beta\\,\\Delta t)$: o lado do quadrado de fio e o lado da chapa crescem na mesma proporção.",
+    "Áreas iguais multiplicadas pelo mesmo fator continuam iguais, e a razão entre elas vale $1$.",
+    "**alternativa E**.",
+  ],
+  "80000340": [
+    "A restauração fica encaixada no dente: se um dilatar mais que o outro ao tomar algo quente ou frio, o encaixe força, trinca ou quebra.",
+    "Para os dois acompanharem um ao outro em qualquer temperatura, precisam crescer e encolher na mesma proporção, isto é, ter o mesmo coeficiente de dilatação volumétrica.",
+    "**alternativa A**.",
+  ],
+  "80000341": [
+    "Imagine a cavidade da esfera oca preenchida por uma esfera maciça de cobre bem ajustada: ao aquecer, essa esfera imaginária dilataria como qualquer esfera maciça daquele raio, e a casca oca precisa acompanhar esse crescimento para continuar encaixada nela.",
+    "Ou seja, a dilatação de um corpo oco é a mesma de um corpo maciço de mesmo material e mesmas dimensões externas — o vazio de dentro dilata como se fosse material.",
+    "Como as duas esferas têm raios iguais e sofrem a mesma elevação de temperatura, a dilatação é a mesma.",
+    "**alternativa D**.",
+  ],
+  "80000342": [
+    "O tanque não muda de tamanho (dilatação desprezível), então tudo o que a gasolina crescer além dos $60$ litros transborda.",
+    "A gasolina aquece de $10\\ ^\\circ\\text{C}$ para $30\\ ^\\circ\\text{C}$, $\\Delta t=20\\ ^\\circ\\text{C}$, e cresce a fração $\\gamma\\,\\Delta t=1{,}1\\times10^{-3}\\times20$ do volume inicial.",
+    "$\\Delta V=V_0\\,\\gamma\\,\\Delta t=60\\times1{,}1\\times10^{-3}\\times20=1{,}32$ litro derramado.",
+    "**alternativa A**.",
+  ],
+  "80000343": [
+    "A massa não muda; o volume aumenta um pouco com o aquecimento. Densidade é massa dividida pelo volume: denominador maior, densidade menor.",
+    "Mas atenção à armadilha: dobrar a temperatura em graus Celsius não dobra o volume. A dilatação é só a fração $\\gamma\\,\\Delta t$ do volume inicial, tipicamente bem menor que o próprio volume, então a densidade cai só um pouco — nada de cair à metade.",
+    "A densidade diminui, mas certamente não se reduz à metade: **alternativa D**.",
+  ],
+  "80000344": [
+    "Líquido e recipiente dilatam juntos, mas o líquido dilata mais: o que transborda é só a diferença entre os dois crescimentos, a chamada dilatação aparente.",
+    "O vidro, com $\\alpha=6\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$, tem coeficiente volumétrico $\\gamma_{\\text{vidro}}=3\\alpha=1{,}8\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$; o coeficiente aparente fica $\\gamma_{\\text{ap}}=4\\times10^{-4}-1{,}8\\times10^{-4}=2{,}2\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$.",
+    "Com $\\Delta t=70-10=60\\ ^\\circ\\text{C}$: $\\Delta V_{\\text{ap}}=V_0\\,\\gamma_{\\text{ap}}\\,\\Delta t=500\\times2{,}2\\times10^{-4}\\times60=6{,}6\\ \\text{cm}^3$ transbordados.",
+    "**alternativa A**.",
+  ],
+  "80000345": [
+    "Ao aquecer, o frasco também cresce e 'guarda' uma parte do crescimento do líquido dentro da sua nova capacidade.",
+    "Só escapa o que sobra: o volume transbordado mede a dilatação real (absoluta) do líquido menos a dilatação do frasco — é a dilatação aparente do líquido.",
+    "**alternativa A**.",
+  ],
+  "80000346": [
+    "Um termômetro de líquido funciona porque o líquido dilata mais que o vidro e a coluna sobe pelo tubo capilar, marcando a temperatura.",
+    "Se o vidro tivesse o mesmo coeficiente cúbico do mercúrio, os dois cresceriam na mesma proporção, a coluna não subiria nem desceria em relação ao tubo e não haveria leitura nenhuma.",
+    "O termômetro não funciona: **alternativa A**.",
+  ],
+  "80000347": [
+    "O que transborda revela a dilatação aparente: $4\\%$ do volume em $80\\ ^\\circ\\text{C}$ significa $\\gamma_{\\text{ap}}=\\dfrac{0{,}04}{80}=5{,}0\\times10^{-4}=500\\times10^{-6}\\ ^\\circ\\text{C}^{-1}$.",
+    "A dilatação real do líquido é a aparente mais a do recipiente, que também cresceu e escondeu uma parte do efeito: $\\gamma_{\\text{líq}}=\\gamma_{\\text{ap}}+\\gamma_{\\text{vidro}}=500\\times10^{-6}+27\\times10^{-6}=527\\times10^{-6}\\ ^\\circ\\text{C}^{-1}$.",
+    "**alternativa E**.",
+  ],
+  "80000348": [
+    "I é verdadeira: aquecer aumenta a agitação e a distância média entre os átomos, e é isso que faz o sólido dilatar. II também: ar aquecido fica menos denso, sobe, e esse movimento gera os ventos.",
+    "III é verdadeira: o orifício dilata como se fosse feito do material da placa, aumentando suas dimensões.",
+    "IV é falsa: entre $0\\ ^\\circ\\text{C}$ e $4\\ ^\\circ\\text{C}$ o volume da água diminui (a densidade é máxima a $4\\ ^\\circ\\text{C}$), não permanece constante; só acima de $4\\ ^\\circ\\text{C}$ ela dilata normalmente.",
+    "Somente I, II e III são corretas: **alternativa C**.",
+  ],
+  "80000349": [
+    "Os dois dilatam, então a pergunta é quem dilata mais: o nível sobe se a glicerina crescer mais que a capacidade do recipiente.",
+    "O vidro tem $\\gamma_{\\text{vidro}}=3\\alpha=3\\times27\\times10^{-6}=81\\times10^{-6}\\ ^\\circ\\text{C}^{-1}=0{,}81\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$, bem menor que os $5{,}0\\times10^{-4}\\ ^\\circ\\text{C}^{-1}$ da glicerina.",
+    "A glicerina cresce bem mais que o recipiente, e o nível se eleva, apesar de a capacidade do recipiente também aumentar.",
+    "**alternativa D**.",
+  ],
+  "80000350": [
+    "A parte vazia nunca muda de volume: isso quer dizer que, a cada grau, o recipiente ganha exatamente o mesmo volume que o mercúrio ganha — os dois crescimentos se compensam.",
+    "Escrevendo os dois crescimentos para o mesmo $\\Delta t$: recipiente, $500\\times3\\alpha\\,\\Delta t$ (o $3\\alpha$ é o coeficiente volumétrico do vidro); mercúrio, $200\\,\\beta\\,\\Delta t$.",
+    "Igualando e cancelando $\\Delta t$: $1500\\,\\alpha=200\\,\\beta$, ou seja, $\\alpha=\\dfrac{200}{1500}\\beta=\\dfrac{2\\beta}{15}$.",
+    "**alternativa B**.",
+  ],
+  "80000351": [
+    "No gráfico, a curva M do mercúrio é praticamente uma reta: altura proporcional à temperatura significa coeficiente de dilatação aproximadamente constante — afirmação I correta. A curva A da água é encurvada, pois seu coeficiente varia bastante (e até muda de sinal perto de $4\\ ^\\circ\\text{C}$).",
+    "Para a altura de $10\\ \\text{mm}$, lendo o gráfico, o mercúrio está a cerca de $5\\ ^\\circ\\text{C}$ e a água a cerca de $18\\ ^\\circ\\text{C}$: não é o dobro, é mais que o triplo — afirmação II incorreta.",
+    "Perto de $18\\ ^\\circ\\text{C}$, a tangente à curva A fica paralela à reta M: mesma inclinação significa mesmo ritmo de crescimento da coluna, ou seja, coeficientes praticamente iguais — afirmação III correta.",
+    "Só estão corretas I e III: **alternativa C**.",
+  ],
+  "80000352": [
+    "Contato diatérmico é contato que permite passagem de calor. Se, mesmo podendo trocar, não há fluxo de calor entre os corpos, é porque nenhum está mais quente que o outro.",
+    "Essa é justamente a definição de equilíbrio térmico: temperaturas iguais. Capacidade térmica, calor específico e energia cinética total podem ser bem diferentes sem impedir o equilíbrio.",
+    "**alternativa B**.",
+  ],
+  "80000354": [
+    "Os dois recebem o mesmo calor $Q$, mas A esquenta o dobro de B: quem esquenta menos com o mesmo calor é quem tem maior capacidade térmica, pois ela mede quanto calor é preciso para variar $1\\ ^\\circ\\text{C}$.",
+    "De $C=\\dfrac{Q}{\\Delta t}$, com o mesmo $Q$ e $\\Delta t_A=2\\,\\Delta t_B$, vem $C_B=2\\,C_A$: a capacidade térmica de B é o dobro da de A (como o material é o mesmo, o calor específico é igual; B apenas tem o dobro da massa).",
+    "**alternativa A**.",
+  ],
+  "80000355": [
+    "Primeiro descobrimos quanto o disco esquentou: o calor recebido se reparte pela massa conforme o calor específico, $Q=m\\,c\\,\\Delta t$.",
+    "$\\Delta t=\\dfrac{Q}{m\\,c}=\\dfrac{30}{100\\times3\\times10^{-2}}=10\\ ^\\circ\\text{C}$ de aquecimento.",
+    "A área cresce a fração $\\beta\\,\\Delta t=2\\alpha\\,\\Delta t=2\\times3\\times10^{-5}\\times10=6\\times10^{-4}$, que em porcentagem é $0{,}06\\%$.",
+    "A área aumenta de $0{,}06\\%$: **alternativa A**.",
+  ],
+  "80000356": [
+    "Converter unidades é trocar as peças uma a uma: cada caloria vira $4{,}186$ joules, e cada grama no denominador vira quilograma, o que multiplica o valor por $1000$ (são $1000$ gramas por quilograma); o intervalo de $1\\ ^\\circ\\text{C}$ é o mesmo de $1\\ \\text{K}$.",
+    "Assim, $c=0{,}031\\times4{,}186\\times1000\\approx129{,}8\\approx1{,}3\\times10^{2}\\ \\text{J/(kg}\\cdot\\text{K)}$.",
+    "**alternativa E**.",
+  ],
+  "80000357": [
+    "Não conhecemos nem o comprimento nem a massa nem o $\\Delta t$ da barra — mas eles se cancelam. A dilatação amarra comprimento e temperatura: $\\Delta L=L\\,\\alpha\\,\\Delta t$; e a massa vem da densidade linear: $m=\\mu L$.",
+    "O calor é $Q=m\\,c\\,\\Delta t=\\mu L\\,c\\,\\Delta t$; usando $L\\,\\Delta t=\\dfrac{\\Delta L}{\\alpha}$, sobra $Q=\\dfrac{\\mu\\,c\\,\\Delta L}{\\alpha}$, só com dados conhecidos (os milímetros se cancelam entre $\\mu$ e $\\Delta L$).",
+    "$Q=\\dfrac{2{,}8\\times10^{-3}\\times0{,}2\\times3}{2{,}4\\times10^{-5}}=70\\ \\text{cal}$ absorvidas.",
+    "**alternativa B**.",
+  ],
+  "80000359": [
+    "O motorista funciona como uma fonte que entrega $120$ joules a cada segundo; primeiro calculamos quantos joules o ar precisa receber para esquentar de $2{,}4\\ ^\\circ\\text{C}$ a $37\\ ^\\circ\\text{C}$, ou seja, $\\Delta t=34{,}6\\ ^\\circ\\text{C}$.",
+    "$Q=m\\,c\\,\\Delta t=2{,}6\\times720\\times34{,}6\\approx64\\,771\\ \\text{J}$.",
+    "O tempo é a energia total dividida pela taxa de entrega: $t=\\dfrac{Q}{120}\\approx\\dfrac{64\\,771}{120}\\approx540\\ \\text{s}$.",
+    "**alternativa A**.",
+  ],
+  "80000361": [
+    "Pense na manivela como uma torneirinha de energia: cada volta entrega um pouquinho de trabalho, e a água isolada guarda tudo como calor. Primeiro, quanto calor a água precisa para subir $1\\ \\text{°C}$? Como $100\\ \\text{g}$ de água pedem $1\\ \\text{cal}$ por grama e por grau, $Q=m\\,c\\,\\Delta t=100\\cdot1\\cdot1=100\\ \\text{cal}$.",
+    "Agora traduza para joules, a moeda do trabalho da manivela: $Q=100\\cdot4{,}2=420\\ \\text{J}$.",
+    "Cada volta deposita só $0{,}1\\ \\text{J}$, então o número de voltas é o total dividido pelo depósito de cada uma: $n=\\dfrac{420}{0{,}1}=4200$ voltas, **alternativa E**.",
+  ],
+  "80000365": [
+    "Leia o esquema como um mapa: cada seta sai de uma fase e chega em outra, e o nome da mudança é o nome dessa viagem.",
+    "A seta $x$ vai do sólido ao líquido: o sólido derrete, isso é fusão. A seta $y$ vai do líquido ao vapor: o líquido vaporiza, isso é vaporização.",
+    "A seta $z$ pula o líquido, do sólido direto ao vapor: essa viagem sem escala é a sublimação. Logo, fusão, vaporização e sublimação, **alternativa B**.",
+  ],
+  "80000366": [
+    "Imagine as bolhas de vapor tentando nascer dentro da água: para crescer, elas precisam empurrar a pressão do ar que aperta a superfície. Ferver é vencer essa pressão.",
+    "Ao subir a montanha, há menos ar acima, ou seja, a pressão atmosférica diminui e o empurrão necessário fica menor.",
+    "Com menos pressão para vencer, as bolhas se formam com a água menos quente: ela ferve abaixo de $100\\ \\text{°C}$, **alternativa C**.",
+  ],
+  "80000367": [
+    "Calor específico é um preço por unidade: $3\\ \\text{J/(g °C)}$ significa que cada grama cobra $3\\ \\text{J}$ para subir $1\\ \\text{°C}$, sem mudar de estado. É exatamente o que diz a afirmação I.",
+    "A II erra ao ignorar a massa: mais gramas, mais energia, pois $Q=m\\,c\\,\\Delta t$ cresce com $m$.",
+    "A III também erra na conta: $3\\ \\text{g}$ subiriam $1\\ \\text{°C}$ com $Q=3\\cdot3\\cdot1=9\\ \\text{J}$, e não com $1\\ \\text{J}$. Só a I está correta, **alternativa A**.",
+  ],
+  "80000368": [
+    "O gelo polar faz duas etapas: primeiro esquenta de $-10\\ \\text{°C}$ até $0\\ \\text{°C}$, depois derrete. Por grama, esquentar custa $0{,}5\\cdot10=5\\ \\text{cal}$ e derreter custa $80\\ \\text{cal}$, total de $85\\ \\text{cal/g}$.",
+    "Agora o tamanho da massa: $4{,}0\\times10^{8}$ toneladas, e cada tonelada tem $10^{6}\\ \\text{g}$, logo $m=4{,}0\\times10^{14}\\ \\text{g}$.",
+    "Multiplicando o custo por grama pela massa toda: $Q=85\\cdot4{,}0\\times10^{14}=340\\times10^{14}=34\\times10^{15}\\ \\text{cal}$, **alternativa E**.",
+  ],
+  "80000370": [
+    "Calor é energia em trânsito, e ele sempre viaja do corpo mais quente para o mais frio. Não existe uma substância chamada frio viajando ao contrário.",
+    "A água a $30\\ \\text{°C}$ está mais quente que o gelo, então é ela quem entrega calor ao gelo, que o usa para derreter.",
+    "Ao perder essa energia, a temperatura da água diminui: a água transfere calor para o gelo, **alternativa B**.",
+  ],
+  "80000371": [
+    "A jornada do bloco tem três trechos: esquentar o gelo de $-20\\ \\text{°C}$ a $0\\ \\text{°C}$, derreter, e esquentar a água resultante até $10\\ \\text{°C}$.",
+    "Trecho a trecho, com $Q=m\\,c\\,\\Delta t$ nos aquecimentos e $Q=m\\,L$ na fusão: $200\\cdot0{,}5\\cdot20=2000\\ \\text{cal}$; $200\\cdot80=16000\\ \\text{cal}$; $200\\cdot1\\cdot10=2000\\ \\text{cal}$.",
+    "Somando os três trechos: $Q=2000+16000+2000=20000\\ \\text{cal}=20\\ \\text{kcal}$, **alternativa B**.",
+  ],
+  "80000372": [
+    "Com 2 cubos, a água esfria de $25\\ \\text{°C}$ até quase $1\\ \\text{°C}$ e ainda sobra um pouquinho de temperatura: ou seja, os 2 cubos derreteram por completo e a água resultante ficou um pouco acima de zero.",
+    "Com 4 cubos, derreter tudo pediria o dobro de calor, mas a água só pode entregar, no máximo, o calor de esfriar até $0\\ \\text{°C}$, que é pouco mais do que entregou antes.",
+    "Como o calor disponível não basta para derreter os 4 cubos, parte do gelo sobra e a mistura trava na temperatura de fusão: gelo e água a $0\\ \\text{°C}$, **alternativa D**.",
+  ],
+  "80000374": [
+    "O micro-ondas precisa pagar duas contas: derreter os $200\\ \\text{g}$ de gelo e depois esquentar essa água de $0\\ \\text{°C}$ até ferver a $100\\ \\text{°C}$.",
+    "Derreter custa $Q_1=m\\,L=200\\cdot80=16000\\ \\text{cal}$ e esquentar custa $Q_2=m\\,c\\,\\Delta t=200\\cdot1\\cdot100=20000\\ \\text{cal}$, total de $36000\\ \\text{cal}$.",
+    "Em joules, $Q=36000\\cdot4=144000\\ \\text{J}$. Com potência de $800\\ \\text{W}$, o tempo é $\\Delta t=\\dfrac{Q}{P}=\\dfrac{144000}{800}=180\\ \\text{s}$, **alternativa C**.",
+  ],
+  "80000375": [
+    "Olhe o diagrama de fase: a curva que separa líquido e vapor sobe para a direita, ou seja, quanto maior a pressão, maior a temperatura em que a água ferve.",
+    "Na panela fechada, o vapor preso eleva a pressão interna, e com isso a água só ferve bem acima dos $100\\ \\text{°C}$ de uma panela comum.",
+    "É essa água mais quente, e não calor extra nem a espessura da parede, que cozinha o alimento mais rápido, **alternativa B**.",
+  ],
+  "80000376": [
+    "Pense em cada grama de água que entra: ela precisa esquentar de $20\\ \\text{°C}$ a $100\\ \\text{°C}$ e depois virar vapor. Por grama, isso custa $1\\cdot80+540=620\\ \\text{cal}$.",
+    "Em joules, cada grama custa $620\\cdot4{,}2=2604\\ \\text{J}$, e o vaporizador entrega $800\\ \\text{J}$ por segundo.",
+    "A vazão é o que a potência consegue pagar por segundo: $\\dfrac{800}{2604}\\approx0{,}31\\ \\text{g/s}$, e como $1\\ \\text{g}$ de água ocupa $1\\ \\text{cm}^3=1\\ \\text{mL}$, são $0{,}31\\ \\text{mL/s}$, **alternativa A**.",
+  ],
+  "80000378": [
+    "Mistura é uma conta de soma zero: o calor que o conjunto quente perde é exatamente o que a água fria ganha, até todos pararem a $30\\ \\text{°C}$.",
+    "Quem perde: os $5$ litros de água quente são $5000\\ \\text{g}$, mais o recipiente de capacidade $500\\ \\text{cal/°C}$, que se comporta como mais $500\\ \\text{g}$ de água. Juntos, esfriam de $60\\ \\text{°C}$ a $30\\ \\text{°C}$: $Q_{\\text{perdido}}=(5000+500)\\cdot30=165000\\ \\text{cal}$.",
+    "Quem ganha: a água da torneira sobe de $15\\ \\text{°C}$ a $30\\ \\text{°C}$, ganhando $15\\ \\text{cal}$ por grama, logo $m=\\dfrac{165000}{15}=11000\\ \\text{g}=11$ litros. Com vazão de $1$ litro por minuto, são $11$ minutos, **alternativa D**.",
+  ],
+  "80000382": [
+    "Primeiro descubra a força do forno: ele esquentou $3\\ \\text{kg}$ de água de $10\\ \\text{°C}$ a $50\\ \\text{°C}$, entregando $Q=3000\\cdot1\\cdot40=120000\\ \\text{cal}$ em $14$ minutos, ou $840\\ \\text{s}$.",
+    "Ao mergulhar o corpo frio, a água cede calor até o equilíbrio: $3000\\,(50-t)=1000\\cdot0{,}2\\,(t-0)$, o que dá $t\\approx46{,}9\\ \\text{°C}$. Para voltar a $50\\ \\text{°C}$, o conjunto inteiro, cuja capacidade somada é $3000+200=3200\\ \\text{cal/°C}$, precisa subir $3{,}125\\ \\text{°C}$: $Q=3200\\cdot3{,}125=10000\\ \\text{cal}$.",
+    "Na mesma potência, o tempo é proporcional ao calor: $\\Delta t=840\\cdot\\dfrac{10000}{120000}=70\\ \\text{s}$, **alternativa C**.",
+  ],
+  "80000383": [
+    "Todos os corpos partem de $15\\ \\text{°C}$ e chegam à mesma temperatura de equilíbrio, então todos têm o mesmo $\\Delta t$. Como $Q=m\\,c\\,\\Delta t$, quem recebe mais calor é quem tem maior $m\\,c$, a sua capacidade térmica.",
+    "Calculando $m\\,c$ de cada um: alumínio $20\\cdot0{,}21=4{,}2$; chumbo $200\\cdot0{,}031=6{,}2$; cobre $100\\cdot0{,}091=9{,}1$; ferro $30\\cdot0{,}11=3{,}3$; latão $150\\cdot0{,}092=13{,}8\\ \\text{cal/°C}$.",
+    "O latão tem a maior capacidade térmica, logo absorve a maior quantidade de calor, **alternativa E**.",
+  ],
+  "80000385": [
+    "Misturar café com café é tirar uma média ponderada: cada porção vota com o seu volume. O calor perdido pela parte quente é o ganho pela parte fria, $500\\,(90-t)=200\\,(t-20)$.",
+    "Resolvendo: $45000-500t=200t-4000$, ou seja, $700t=49000$.",
+    "Logo $t=70\\ \\text{°C}$, bem mais perto dos $90\\ \\text{°C}$ porque a porção quente é maior, **alternativa C**.",
+  ],
+  "80000386": [
+    "O litro gelado sobe de $0\\ \\text{°C}$ a $60\\ \\text{°C}$ ganhando calor, e a água quente desce de $80\\ \\text{°C}$ a $60\\ \\text{°C}$ perdendo a mesma quantidade. Trabalhando em litros, que valem como quilogramas de água, o ganho é proporcional a $1\\cdot60$.",
+    "A perda da água quente, de volume $V$, é proporcional a $V\\cdot(80-60)=20V$. Igualando ganho e perda: $20V=60$.",
+    "Portanto $V=3$ litros de água quente havia na panela, **alternativa B**.",
+  ],
+  "80000387": [
+    "Só o café, sem vapor: são $50\\ \\text{g}$ de água esquentando de $20\\ \\text{°C}$ a $100\\ \\text{°C}$, uma subida de $80\\ \\text{°C}$.",
+    "O calor necessário é $Q=m\\,c\\,\\Delta t=50\\cdot1\\cdot80=4000\\ \\text{cal}$.",
+    "A resistência entrega $10000\\ \\text{cal}$ por minuto, então o tempo é $\\dfrac{4000}{10000}=0{,}4$ minuto, ou seja, $24\\ \\text{s}$, **alternativa D**.",
+  ],
+  "80000388": [
+    "O vapor do leite nasce em duas etapas: primeiro os $40\\ \\text{g}$ de água esquentam de $20\\ \\text{°C}$ a $100\\ \\text{°C}$, depois vaporizam a $100\\ \\text{°C}$.",
+    "Esquentar custa $Q_1=40\\cdot1\\cdot80=3200\\ \\text{cal}$ e vaporizar custa $Q_2=m\\,L=40\\cdot540=21600\\ \\text{cal}$.",
+    "Somando as duas etapas: $Q=3200+21600=24800\\ \\text{cal}$, **alternativa B**.",
+  ],
+  "80000389": [
+    "Antes de concluir, compare as duas contas: quanto calor a água pode entregar esfriando até $0\\ \\text{°C}$, e quanto o gelo precisa para derreter por completo.",
+    "A água entrega $Q=200\\cdot1\\cdot20=4000\\ \\text{cal}$, e derreter todo o gelo custa $Q=m\\,L=50\\cdot80=4000\\ \\text{cal}$. As contas empatam exatamente.",
+    "O gelo derrete por inteiro, mas não sobra calor para esquentar a mistura: resta apenas água a $0\\ \\text{°C}$, **alternativa C**.",
+  ],
+  "80000390": [
+    "A esfera de cobre esfria de $100\\ \\text{°C}$ até $0\\ \\text{°C}$, entregando ao gelo $Q=m\\,c\\,\\Delta t=30\\cdot0{,}096\\cdot100=288\\ \\text{cal}$.",
+    "Esse calor derrete uma massa de gelo de $m=\\dfrac{Q}{L}=\\dfrac{288}{80}=3{,}6\\ \\text{g}$, que ocupava o volume $V=\\dfrac{3{,}6}{0{,}92}\\approx3{,}9\\ \\text{cm}^3$ no bloco.",
+    "A cavidade cresce exatamente esse volume derretido, somando-se aos $5\\ \\text{cm}^3$ iniciais: $V_{\\text{total}}=5+3{,}9=8{,}9\\ \\text{cm}^3$, **alternativa A**.",
+  ],
+  "80000393": [
+    "No diagrama $p\\times t$, cada região é uma fase: à esquerda da curva que sobe do ponto tríplice fica o sólido; entre essa curva e a curva líquido–vapor fica o líquido; abaixo da curva líquido–vapor fica o vapor. O ponto $B$ está na região do líquido, acima do ponto tríplice.",
+    "Expandir isotermicamente é descer no diagrama por uma vertical: a temperatura fica fixa e a pressão diminui. Descendo a partir de $B$, cruzamos a curva líquido–vapor.",
+    "Cruzar essa curva do líquido para o vapor é vaporizar. Não é fusão (sólido $\\to$ líquido) nem sublimação (sólido $\\to$ vapor), pois partimos do líquido: **alternativa E**.",
+  ],
+  "80000394": [
+    "Leia o diagrama por regiões: $A$ está à esquerda da curva sólido–líquido, ou seja, na região do sólido; $B$ está entre essa curva e a curva líquido–vapor, na região do líquido.",
+    "Passar de $A$ para $B$ é, portanto, passar do estado sólido para o estado líquido.",
+    "Essa mudança de estado é a fusão (o caminho inverso seria a solidificação): **alternativa B**.",
+  ],
+  "80000395": [
+    "Num diagrama de fases, ponto sobre uma curva é equilíbrio entre duas fases; ponto dentro de uma região é uma fase só; e o encontro das três curvas é o ponto triplo. O ponto $1$, abaixo da curva líquido–vapor, está na região do vapor.",
+    "O ponto $2$ está sobre a curva sólido–vapor (equilíbrio sólido–vapor) e o ponto $3$, onde as três curvas se encontram, é o ponto triplo.",
+    "O ponto $4$ está sobre a curva que separa sólido e líquido (equilíbrio sólido–líquido) e o ponto $5$, na extremidade da curva líquido–vapor, é o ponto crítico.",
+    "Juntando: 1 vapor, 2 equilíbrio sólido–vapor, 3 ponto triplo, 4 equilíbrio sólido–líquido, 5 ponto crítico: **alternativa E**.",
+  ],
+  "80000396": [
+    "O ponto triplo do gelo seco está a $5{,}1\\ \\text{atm}$ e $-56{,}6\\ ^\\circ\\text{C}$: abaixo dessa pressão não existe líquido, e a $1\\ \\text{atm}$ o sólido passa direto a vapor a $-78{,}5\\ ^\\circ\\text{C}$ (sublimação).",
+    "Acima de $31\\ ^\\circ\\text{C}$ (temperatura crítica) não há vapor liquefazível por compressão, e sim gás — logo a alternativa A troca os nomes, e aquecer de $-56{,}6$ a $31\\ ^\\circ\\text{C}$ não liquefaz nada (B falsa). A $20\\ ^\\circ\\text{C}$ a fase depende da pressão (D falsa), e a $5{,}1\\ \\text{atm}$ e $-10\\ ^\\circ\\text{C}$ o ponto não está sobre nenhuma curva de equilíbrio (E falsa).",
+    "Já o sólido existe em toda a região à esquerda da curva sólido–líquido, que se estende para pressões bem acima de $1\\ \\text{atm}$: basta estar frio o bastante. Logo, a substância pode ser sólida acima de uma atmosfera: **alternativa C**.",
+  ],
+  "80000397": [
+    "A curva sólido–líquido está inclinada para a esquerda (pressão maior funde a temperatura menor): apertar favorece o líquido, ou seja, o líquido ocupa menos volume que o sólido — a substância diminui de volume na fusão. A proposição I é verdadeira.",
+    "O ponto $A$ está na região do sólido. Aquecer isobaricamente é andar para a direita na horizontal: cruzamos primeiro a curva sólido–líquido (fusão) e depois a curva líquido–vapor (vaporização). A proposição II é verdadeira.",
+    "O ponto $B$ está na região do vapor, abaixo do ponto triplo. Comprimir isotermicamente é subir na vertical: cruzamos a curva sólido–vapor entrando no sólido e, apertando mais, cruzamos a curva sólido–líquido (inclinada para a esquerda) entrando no líquido. A proposição III é verdadeira.",
+    "As três proposições são verdadeiras: **alternativa E**.",
+  ],
+  "80000399": [
+    "O cobertor não produz calor nem o traz do ambiente: quem está quente é o corpo, e o calor tende a escapar para o ambiente frio. O papel da lã é dificultar essa fuga.",
+    "Na condução, o fluxo é $\\Phi=\\dfrac{kA\\,\\Delta\\theta}{e}$: quanto menor a condutividade $k$ do material, menor o fluxo para a mesma diferença de temperatura. A lã, cheia de ar preso entre as fibras, tem $k$ baixo.",
+    "Portanto a lã é isolante: baixo coeficiente de condutividade térmica, diminuindo o fluxo de calor do corpo para o ambiente: **alternativa B**.",
+  ],
+  "80000401": [
+    "Primeiro achamos a espessura do cobertor pela lei de Fourier: o fluxo por metro quadrado é $\\Phi=\\dfrac{kA\\,\\Delta\\theta}{e}$, com $A=1\\ \\text{m}^2=10^4\\ \\text{cm}^2$ para casar com as unidades de $k$.",
+    "Substituindo: $40=\\dfrac{0{,}00010\\times10^4\\times40}{e}=\\dfrac{40}{e}$, donde $e=1\\ \\text{cm}$. Um metro quadrado desse tecido ocupa então $V=10^4\\ \\text{cm}^2\\times1\\ \\text{cm}=10^4\\ \\text{cm}^3$.",
+    "A massa desse metro quadrado é $0{,}5\\ \\text{kg}=500\\ \\text{g}$, logo a densidade é $d=\\dfrac{m}{V}=\\dfrac{500}{10^4}=5{,}0\\times10^{-2}\\ \\text{g/cm}^3$: **alternativa E**.",
+  ],
+  "80000402": [
+    "Depois de vários dias na geladeira, garrafa e lata estão em equilíbrio térmico com o interior dela: as temperaturas são iguais, e a sensação diferente não vem daí.",
+    "O que a mão sente é a rapidez com que o calor sai dela. O metal da lata conduz calor muito melhor que o vidro da garrafa, então ele rouba calor da mão mais depressa e parece mais frio.",
+    "A explicação está, portanto, nas diferentes condutividades térmicas dos dois recipientes: **alternativa E**.",
+  ],
+  "80000404": [
+    "Sem tocar no ferro, não há condução direta entre ele e a mão: condução exige contato material contínuo.",
+    "A convecção também não ajuda aqui: o ar aquecido pelo ferro fica menos denso e sobe, afastando-se da mão que está embaixo.",
+    "O que chega à mão é a radiação infravermelha emitida pela superfície quente, que se propaga até sem meio material. A transmissão é principalmente por irradiação: **alternativa A**.",
+  ],
+  "80000407": [
+    "Olhe o desenho das partículas: em $C$ elas estão enfileiradas e juntinhas, cada uma presa ao seu lugar — é a organização do sólido. Em $B$ estão bem afastadas e espalhadas pelo recipiente — é o gás.",
+    "Em $A$ as partículas estão próximas, como no líquido, mas desordenadas, sem a grade regular do sólido.",
+    "Logo $A$, $B$ e $C$ representam, respectivamente, líquido, gás e sólido: **alternativa C**.",
+  ],
+  "80000409": [
+    "Quando a água fria cai sobre a panela fechada, ela resfria a tampa e o vapor de dentro se condensa nas paredes, virando líquido que ocupa um volume muito menor.",
+    "Com menos vapor ocupando o espaço livre, a pressão interna cai. E a temperatura de ebulição acompanha a pressão: quanto menor a pressão sobre a água, menor a temperatura em que ela ferve.",
+    "A água, que ainda está bem quente, fica acima do novo ponto de ebulição e volta a ferver — sem ter sido aquecida. O vapor condensou e a pressão interna abaixou: **alternativa E**.",
+  ],
+  "80000410": [
+    "O gráfico $V\\times T$ é uma reta que, prolongada, passa pela origem: é a assinatura de uma transformação isobárica, em que volume e temperatura absoluta crescem na mesma proporção, $\\dfrac{V}{T}=\\text{constante}$.",
+    "Do estado $A$ para o $B$: $\\dfrac{V_A}{360}=\\dfrac{60}{540}$. Como $540$ é $1{,}5$ vez $360$, o volume em $A$ é $60/1{,}5=40$.",
+    "Portanto $V_A=40\\ \\ell$: **alternativa C**.",
+  ],
+  "80000411": [
+    "Com o volume do pneu praticamente fixo, pressão e temperatura absoluta são proporcionais: $\\dfrac{p}{T}=\\text{constante}$. A pegadinha é usar kelvin, não graus Celsius.",
+    "A temperatura vai de $27\\ ^\\circ\\text{C}=300\\ \\text{K}$ para $54\\ ^\\circ\\text{C}=327\\ \\text{K}$: um aumento de $27\\ \\text{K}$ sobre $300\\ \\text{K}$.",
+    "A pressão aumenta na mesma fração: $\\dfrac{\\Delta p}{p}=\\dfrac{27}{300}=0{,}09$, ou seja, $9{,}0\\%$: **alternativa C**.",
+  ],
+  "80000412": [
+    "Transformação isocórica é volume constante: o gás só pode responder ao aquecimento aumentando a pressão, na proporção direta da temperatura absoluta, $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.",
+    "Convertendo: $T_1=27+273=300\\ \\text{K}$. Então $\\dfrac{3{,}0}{300}=\\dfrac{5{,}0}{T_2}$, donde $T_2=500\\ \\text{K}$.",
+    "Voltando para Celsius: $500-273=227\\ ^\\circ\\text{C}$: **alternativa B**.",
+  ],
+  "80000413": [
+    "Volume constante (isocórica): pressão e temperatura absoluta variam na mesma proporção, $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.",
+    "A pressão dobra, de $4{,}00$ para $8{,}00\\ \\text{atm}$, então a temperatura absoluta também dobra: de $T_1=27+273=300\\ \\text{K}$ para $T_2=600\\ \\text{K}$.",
+    "Em Celsius, $600-273=327\\ ^\\circ\\text{C}$: **alternativa E**.",
+  ],
+  "80000414": [
+    "Para a mesma amostra de gás, $pV=nRT$ diz que a pressão é proporcional a $\\dfrac{T}{V}$: quanto mais quente e mais apertado, maior a pressão. Basta comparar essa razão nos três pontos do gráfico.",
+    "Lendo a figura: $A$ tem $T=2T_0$ e $V=2V_0$, razão $1$; $B$ tem $T=3T_0$ e $V=3V_0$, razão $1$; $C$ tem $T=3T_0$ e $V=2V_0$, razão $1{,}5$.",
+    "Logo $p_A=p_B$, e ambos menores que $p_C$: $p_A=p_B<p_C$: **alternativa D**.",
+  ],
+  "80000415": [
+    "A bolha sobe sem trocar calor de forma apreciável e sem perder gás: temperatura e número de mols constantes, ou seja, vale Boyle, $pV=\\text{constante}$. Ela só cresce porque a pressão ao redor diminui.",
+    "No fundo, a pressão é a atmosférica mais a coluna de $10\\ \\text{cm}$ de cerveja: $\\Delta p=\\rho g h=1000\\times10\\times0{,}10=1{,}0\\times10^3\\ \\text{Pa}$. Assim, $p_{\\text{fundo}}=1{,}01\\times10^5+0{,}01\\times10^5=1{,}02\\times10^5\\ \\text{Pa}$.",
+    "Na superfície resta só a atmosférica, $1{,}01\\times10^5\\ \\text{Pa}$. Por Boyle, $\\dfrac{V_{\\text{final}}}{V_{\\text{inicial}}}=\\dfrac{p_{\\text{fundo}}}{p_{\\text{superfície}}}=\\dfrac{1{,}02}{1{,}01}\\approx1{,}01$: **alternativa E**.",
+  ],
+  "80000416": [
+    "Enquanto a válvula não abre, o ar fica preso na bomba e é comprimido à temperatura constante: vale Boyle, $pV=\\text{constante}$. Como a seção da bomba é uniforme, o volume é proporcional ao comprimento da coluna de ar.",
+    "O pistão avança $8{,}0\\ \\text{cm}$ sobre os $24\\ \\text{cm}$ iniciais, restando uma coluna de $24-8=16\\ \\text{cm}$. Então $1{,}0\\times24=p\\times16$.",
+    "Donde $p=\\dfrac{24}{16}=1{,}5\\ \\text{atm}$, que é a pressão que a câmara precisa ter para a válvula abrir: **alternativa A**.",
+  ],
+  "80000417": [
+    "Volume do pneu constante: pressão proporcional à temperatura absoluta, $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$. Primeiro, $T_1=17+273=290\\ \\text{K}$.",
+    "A pressão sobe de $25$ para $27{,}5$, um fator $\\dfrac{27{,}5}{25}=1{,}10$. A temperatura absoluta sobe pelo mesmo fator: $T_2=1{,}10\\times290=319\\ \\text{K}$.",
+    "Em Celsius, $319-273=46\\ ^\\circ\\text{C}$: **alternativa C**.",
+  ],
+  "80000418": [
+    "A bolha sobe à temperatura constante, então vale Boyle, $pV=\\text{constante}$: para o volume triplicar, a pressão sobre ela tem de cair a um terço da inicial. No fundo, a profundidade é $h$; subindo, a pressão hidrostática diminui na proporção da profundidade que resta.",
+    "Triplicar o volume pede profundidade $h/3$. Na figura, cada marca vale $h/6$: o ponto $D$ está a $2\\times\\dfrac{h}{6}=\\dfrac{h}{3}$ da superfície, exatamente a profundidade procurada (isto supõe a pressão no topo desprezível diante da hidrostática, que é a leitura que torna o problema determinado).",
+    "No ponto $B$ a profundidade ainda é $\\dfrac{2h}{3}$, e o volume no máximo cresceria $1{,}5$ vez — não triplica. O volume triplica próximo do ponto $D$: **alternativa A**.",
+  ],
+  "80000419": [
+    "Primeiro contamos quantos mols há: $6{,}4\\times10^{-2}\\ \\text{kg}=64\\ \\text{g}$ de $\\text{O}_2$, com massa molar $32\\ \\text{g/mol}$, dão $n=\\dfrac{64}{32}=2{,}0\\ \\text{mol}$.",
+    "Agora a equação de Clapeyron, $pV=nRT$, com $T=27+273=300\\ \\text{K}$: $p=\\dfrac{nRT}{V}=\\dfrac{2{,}0\\times0{,}08\\times300}{10}$.",
+    "Calculando: $p=\\dfrac{48}{10}=4{,}8\\ \\text{atm}$: **alternativa D**.",
+  ],
+  "80000420": [
+    "Contamos os mols do bujão: $13\\ \\text{kg}=13\\,000\\ \\text{g}$, e cada mol tem cerca de $52\\ \\text{g}$, logo $n=\\dfrac{13\\,000}{52}=250\\ \\text{mol}$.",
+    "Solto no balão a $1\\ \\text{atm}$ e $300\\ \\text{K}$, esse gás obedece a $pV=nRT$: $V=\\dfrac{nRT}{p}=\\dfrac{250\\times0{,}082\\times300}{1}=6\\,150\\ \\ell$.",
+    "Como $1\\ \\text{m}^3=1\\,000\\ \\ell$, o balão fica com aproximadamente $6{,}2\\ \\text{m}^3$: **alternativa B**.",
   ],
 };

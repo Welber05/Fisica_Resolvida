@@ -12446,8 +12446,9 @@ export const simuladaoQuestions: Question[] = [
       "B",
       "A"
     ],
-    "answer": 3,
-    "answerLabel": "D",
+    "answer": 0,
+    "answerLabel": "A",
+    "curationNotes": "Gabarito corrigido D→A em 16/12/2026 seguindo a derivação registrada (triplicar o volume exige profundidade h/3, ponto D; em B o volume cresceria no máximo 1,5 vez). Candidata a adaptação: explicitar no enunciado que a pressão no topo é desprezível diante da hidrostática.",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
