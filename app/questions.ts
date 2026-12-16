@@ -7,6 +7,7 @@ import { amaResolutions } from './ama-resolutions';
 import { itaResolutions } from './ita-resolutions';
 import { imeResolutions } from './ime-resolutions';
 import { simuladaoResolutions } from './simuladao-resolutions';
+import { kuadroResolutions } from './kuadro-resolutions';
 
 export type Institution = string;
 
@@ -20018,8 +20019,8 @@ const importedQuestionsBase: Question[] = [
 ];
 
 // Resoluções textuais passo a passo mescladas por id (ENEM já vem mesclado
-// em enem-questions.ts; AMA, ITA, IME e Simuladão entram aqui).
+// em enem-questions.ts; AMA, ITA, IME, Simuladão e Kuadro entram aqui).
 export const importedQuestions: Question[] = importedQuestionsBase.map((question) => ({
   ...question,
-  resolution: question.resolution ?? amaResolutions[question.id] ?? itaResolutions[question.id] ?? imeResolutions[question.id] ?? simuladaoResolutions[question.id],
+  resolution: question.resolution ?? amaResolutions[question.id] ?? itaResolutions[question.id] ?? imeResolutions[question.id] ?? simuladaoResolutions[question.id] ?? kuadroResolutions[question.id],
 }));
