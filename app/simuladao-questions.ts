@@ -7696,8 +7696,8 @@ export const simuladaoQuestions: Question[] = [
       "F < 25 N",
       "F → ∞"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 3,
+    "answerLabel": "D",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -7707,7 +7707,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-257.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido C→D em 16/12/2026 seguindo a figura exibida (centro da massa antes do meio da tábua, logo F<25 N); se a figura for redesenhada com a massa além do meio, o gabarito volta a C."
   },
   {
     "id": 80000258,
@@ -8378,15 +8379,16 @@ export const simuladaoQuestions: Question[] = [
       "somente II e III",
       "I, II e III"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 1,
+    "answerLabel": "B",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 48,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-048.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido C→B em 16/12/2026 seguindo a derivação registrada (descontando o atrito, a afirmativa I é verdadeira; I e II)."
   },
   {
     "id": 80000280,
@@ -8726,15 +8728,16 @@ export const simuladaoQuestions: Question[] = [
       "flutua, porém com uma porção menor submersa",
       "submerge completamente, mas sem atingir o fundo do recipiente"
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 2,
+    "answerLabel": "C",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 50,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-050.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido B→C em 16/12/2026 seguindo a derivação registrada (o g cancela na flutuação; mesma porção submersa na Lua)."
   },
   {
     "id": 80000292,
@@ -9015,15 +9018,16 @@ export const simuladaoQuestions: Question[] = [
       "apenas I e III são corretas",
       "todas são corretas"
     ],
-    "answer": 3,
-    "answerLabel": "D",
+    "answer": 1,
+    "answerLabel": "B",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 51,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-051.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido D→B em 16/12/2026 seguindo a derivação registrada (apenas a afirmativa III é verdadeira)."
   },
   {
     "id": 80000302,
@@ -9705,8 +9709,8 @@ export const simuladaoQuestions: Question[] = [
       "25 °C e 45 °F",
       "25 °C e 53 °F °C °F"
     ],
-    "answer": 3,
-    "answerLabel": "D",
+    "answer": 0,
+    "answerLabel": "A",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -9716,7 +9720,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-325.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido D→A em 16/12/2026 seguindo a derivação registrada (25 °C e 77 °F; o 45 do gabarito do livro esquece de somar o 32 do ponto de gelo)."
   },
   {
     "id": 80000326,
