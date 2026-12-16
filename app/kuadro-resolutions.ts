@@ -1,12 +1,13 @@
-// Resoluções textuais do Kuadro: 409 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 481 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
 // FUVEST 2015-2009 (69 questões), FUVEST 2008-2001 (83 questões; sem 2006
 // no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
-// AFA: 2023 completa, 2022 completa, 2021, 2020, 2019, 2018, 2017, 2016 e
-// 2015 (108 de 264). AFA 2022 Q21 anulada na prova original e AFA 2015 Q52
-// sem alternativa válida: candidatas a adaptação ao final.
+// AFA: 2023 completa, 2022 completa, 2021, 2020, 2019, 2018, 2017, 2016,
+// 2015, 2014, 2013, 2012, 2011 e 2010 (180 de 264). AFA 2022 Q21 anulada
+// na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
+// adaptação ao final.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -2850,5 +2851,491 @@ export const kuadroResolutions: Record<number, string[]> = {
     "O maior salto é $E_3-E_1$, que gera o menor comprimento, $\\lambda_A$; o menor salto é $E_3-E_2$ (níveis 3 e 2 bem próximos no diagrama), que gera o maior comprimento, $\\lambda_C$.",
     "Escrevendo $\\lambda_A=\\dfrac{hc}{E_3-E_1}$ e $\\lambda_C=\\dfrac{hc}{E_3-E_2}$, o fator $hc$ cancela na razão.",
     "Logo, $\\dfrac{\\lambda_A}{\\lambda_C}=\\dfrac{E_3-E_2}{E_3-E_1}$: **alternativa C**",
+  ],
+  // AFA 2014 · Q49
+  "800038678": [
+    "A ideia é usar o objeto como um relógio: ele é lançado para trás justamente para cancelar a velocidade horizontal que tinha junto com a moto. Em relação ao solo, ele só cai, na vertical, de A até B, ou seja, de uma altura igual ao diâmetro do looping, $2R$.",
+    "Numa queda livre dessa altura, o tempo de queda sai de $2R=\\dfrac{1}{2}gt^{2}$, isto é, $t=2\\sqrt{\\dfrac{R}{g}}$. Nesse mesmo tempo, a moto, com velocidade constante $v$, percorre meia circunferência, de A até B: $\\pi R=vt$.",
+    "Igualando os tempos, $\\dfrac{\\pi R}{v}=2\\sqrt{\\dfrac{R}{g}}$, o que dá $v^{2}=\\dfrac{\\pi^{2}Rg}{4}$. Com $\\pi^{2}=10$, fica $v^{2}=2{,}5\\,Rg$: a moto está bem mais rápida que o mínimo do looping.",
+    "No ponto mais alto, peso e normal apontam para o centro e juntos fazem o papel de resultante centrípeta: $N+P=\\dfrac{mv^{2}}{R}=2{,}5\\,mg=2{,}5\\,P$. Logo $N=1{,}5\\,P$ e $\\dfrac{N}{P}=1{,}5$, **alternativa C**.",
+  ],
+  // AFA 2014 · Q51
+  "800040007": [
+    "Desenhe o triângulo formado pelas duas articulações e pela junção barra–mola: a base mede $2L_{0}$, a barra mede $L_{0}$ e, na posição de equilíbrio da figura, a mola fica perpendicular à barra. Um triângulo retângulo de hipotenusa $2L_{0}$ e cateto $L_{0}$ tem o outro cateto, o comprimento da mola, igual a $\\sqrt{(2L_{0})^{2}-L_{0}^{2}}=\\sqrt{3}\\,L_{0}$.",
+    "Como o comprimento natural da mola é $L_{0}$, ela está esticada de $\\Delta x=\\sqrt{3}\\,L_{0}-L_{0}=(\\sqrt{3}-1)L_{0}$, e puxa a extremidade da barra com força $F=k(\\sqrt{3}-1)L_{0}$, perpendicular à barra.",
+    "Para a barra não girar, os torques em relação à sua articulação se cancelam. O torque da mola é $F\\cdot L_{0}$. O peso $mg$ atua no meio da barra; nesse triângulo a barra faz $60^{\\circ}$ com a horizontal, então o braço horizontal do peso é $\\dfrac{L_{0}}{2}\\cos 60^{\\circ}=\\dfrac{L_{0}}{4}$, e o torque do peso é $mg\\dfrac{L_{0}}{4}$.",
+    "Igualando: $k(\\sqrt{3}-1)L_{0}\\cdot L_{0}=mg\\dfrac{L_{0}}{4}$, ou seja, $k=\\dfrac{mg}{4L_{0}(\\sqrt{3}-1)}=\\dfrac{mgL_{0}^{-1}}{4(\\sqrt{3}-1)}$, **alternativa A**.",
+  ],
+  // AFA 2014 · Q52
+  "800037671": [
+    "O rendimento de Carnot só depende das temperaturas absolutas: quanto maior o salto entre fonte quente e fria, melhor. Convertendo a máquina 1: $227^{\\circ}\\text{C}=500\\ \\text{K}$ e $527^{\\circ}\\text{C}=800\\ \\text{K}$, logo $\\eta_{1}=1-\\dfrac{500}{800}=0{,}375$. A máquina 2 já está em kelvin: $\\eta_{2}=1-\\dfrac{227}{527}\\approx 0{,}57$. A máquina 2 rende mais: afirmativa I verdadeira.",
+    "Na II, trabalho é a fração aproveitada do calor retirado: $W=\\eta_{1}Q_{q}$, então $Q_{q}=\\dfrac{2000}{0{,}375}\\approx 5333\\ \\text{J}$, e não $6000\\ \\text{J}$. Afirmativa II falsa.",
+    "Na III, o calor rejeitado guarda a mesma proporção das temperaturas: $\\dfrac{Q_{f}}{Q_{q}}=\\dfrac{T_{f}}{T_{q}}=\\dfrac{227}{527}$. Com $Q_{q}=4000\\ \\text{J}$, vem $Q_{f}=4000\\cdot\\dfrac{227}{527}\\approx 1723\\ \\text{J}$, aproximadamente $1720\\ \\text{J}$. Afirmativa III verdadeira.",
+    "Na IV, para o mesmo calor retirado, quem rende mais rejeita menos, pois sobra menos desperdício. Como $\\eta_{2}>\\eta_{1}$, a máquina 2 rejeita menos calor que a 1: afirmativa IV falsa. São corretas apenas I e III, **alternativa B**.",
+  ],
+  // AFA 2014 · Q53
+  "800041681": [
+    "A balança compara o peso aparente do corpo com o peso da massa do outro prato. O que a balança 'desconta' é o empuxo, igual ao peso do líquido deslocado. A $0^{\\circ}\\text{C}$, portanto, $m_{1}=M-\\mu_{0}V_{0}$, ou seja, a massa de líquido deslocado é $M-m_{1}=\\mu_{0}V_{0}$.",
+    "Ao aquecer até $x$, duas coisas mudam ao mesmo tempo: o corpo incha, $V=V_{0}(1+\\gamma x)$, e o líquido fica menos denso, $\\mu=\\dfrac{\\mu_{0}}{1+\\gamma_{\\ell}x}$, onde $\\gamma_{\\ell}$ é a dilatação real do líquido que queremos achar.",
+    "A nova massa deslocada é $M-m_{2}=\\mu V=(M-m_{1})\\dfrac{1+\\gamma x}{1+\\gamma_{\\ell}x}$. Repare que numerador e denominador competem: se o líquido dilatasse igual ao corpo, $m_{2}$ seria igual a $m_{1}$.",
+    "Isolando $\\gamma_{\\ell}$: $(M-m_{2})(1+\\gamma_{\\ell}x)=(M-m_{1})(1+\\gamma x)$, donde $\\gamma_{\\ell}x=\\dfrac{m_{2}-m_{1}}{M-m_{2}}+\\dfrac{M-m_{1}}{M-m_{2}}\\gamma x$. Dividindo por $x$, $\\gamma_{\\ell}=\\left(\\dfrac{m_{2}-m_{1}}{M-m_{2}}\\right)\\dfrac{1}{x}+\\left(\\dfrac{M-m_{1}}{M-m_{2}}\\right)\\gamma$, **alternativa A**.",
+  ],
+  // AFA 2014 · Q54
+  "800039015": [
+    "A ideia de Joule é transformar energia mecânica em calor: cada queda entrega à água a energia potencial perdida pelos dois corpos. Adotando $g=10\\ \\text{m/s}^{2}$, numa queda a perda é $(M_{1}+M_{2})g h=(6{,}0+4{,}0)\\cdot 10\\cdot 2{,}0=200\\ \\text{J}$; como a queda é com velocidade constante, nada vira energia cinética, tudo vai para as pás.",
+    "Repetindo 40 vezes, a água recebe $Q=40\\cdot 200=8000\\ \\text{J}$.",
+    "Para aquecer $1{,}0\\ \\text{kg}=1000\\ \\text{g}$ de água com $c=4{,}0\\ \\text{J/g}^{\\circ}\\text{C}$, cada grau custa $1000\\cdot 4{,}0=4000\\ \\text{J}$. Logo $\\Delta\\theta=\\dfrac{8000}{4000}=2{,}0^{\\circ}\\text{C}$, **alternativa A**.",
+  ],
+  // AFA 2014 · Q55
+  "800037659": [
+    "Leia o diagrama: cada ciclo de Carnot tem duas isotermas e duas adiabáticas. No ciclo 1, AB é isoterma a $T_{1}=500\\ \\text{K}$, CD é isoterma a $T_{2}=400\\ \\text{K}$ e BC e DA são adiabáticas. No ciclo 2, EF está a $T_{3}=300\\ \\text{K}$, GH a $T_{4}=100\\ \\text{K}$ e FG e HE são adiabáticas.",
+    "Numa adiabática reversível não há troca de calor, então a variação de entropia é nula: BC, DA, FG e HE têm $\\Delta S=0$, o que derruba a alternativa a. Nas isotermas, expandir (AB e EF) aumenta a entropia e comprimir (CD e GH) diminui — o contrário do que diz a alternativa b.",
+    "Num ciclo completo o gás volta ao estado inicial, logo $\\Delta S=0$ nos dois ciclos. Para o ciclo 1 vale $\\dfrac{Q_{1}}{Q_{2}}=\\dfrac{T_{1}}{T_{2}}=\\dfrac{500}{400}=\\dfrac{5}{4}$, mas a alternativa c erra ao afirmar variação de entropia não nula no ciclo.",
+    "Para o ciclo 2, $\\Delta S=0$ e $\\dfrac{Q'_{1}}{Q'_{2}}=\\dfrac{T_{3}}{T_{4}}=\\dfrac{300}{100}=3$, isto é, $Q'_{1}=3Q'_{2}$, **alternativa D**.",
+  ],
+  // AFA 2014 · Q56
+  "800040301": [
+    "Os dois sistemas têm a mesma massa e a mesma amplitude, mas o gráfico mostra que B oscila mais rápido: o período de B (curva tracejada) é menor, logo $\\omega_{B}>\\omega_{A}$. Como a energia total do MHS é $\\dfrac{1}{2}m\\omega^{2}A^{2}$, o sistema B guarda mais energia no total.",
+    "Em $t_{1}$ os dois estão na mesma posição $x$, perto do extremo. A energia potencial, $\\dfrac{1}{2}m\\omega^{2}x^{2}$, já é maior para B; e a cinética, que é o que resta da total, $\\dfrac{1}{2}m\\omega^{2}(A^{2}-x^{2})$, também é maior para B. Portanto $E_{CA}<E_{CB}$, eliminando as alternativas a e c.",
+    "Em $t_{2}$ os dois voltam a estar na mesma posição, agora perto do extremo negativo, com o mesmo $|x|$. A energia potencial depende de $\\omega^{2}x^{2}$: com o mesmo $x$ e $\\omega_{B}$ maior, $E_{PB}>E_{PA}$, **alternativa D**.",
+  ],
+  // AFA 2014 · Q59
+  "800039073": [
+    "Desenhe o triângulo da figura: A e C são os vértices da base, B é o topo, e os ângulos da base valem $\\alpha$, maior que $45^{\\circ}$. Sobre $q_{C}$ atuam duas forças: a de $q_{A}$, ao longo da base AC, e a de $q_{B}$, ao longo do lado BC. A resultante deve ser perpendicular ao lado AB e apontar para dentro do triângulo.",
+    "Para a resultante ser perpendicular a AB, a componente dela ao longo de AB tem que se anular. Projetando as duas forças na direção de AB: a força de A contribui com $\\pm F_{A}\\cos\\alpha$ e a de B com $\\pm F_{B}\\cos 2\\alpha$. Como $\\alpha>45^{\\circ}$, $\\cos 2\\alpha$ é negativo, e o cancelamento só acontece se os sinais forem iguais: $q_{A}$ e $q_{B}$ têm o mesmo sinal em relação a $q_{C}$, ou seja, $\\dfrac{q_{A}}{q_{B}}>0$ (na verdade, o sentido para dentro mostra que ambos têm sinal oposto ao de $q_{C}$).",
+    "Do cancelamento, em módulo, $F_{A}\\cos\\alpha=F_{B}|\\cos 2\\alpha|$. Agora entra a geometria das distâncias: a base vale $AC=2\\cdot BC\\cos\\alpha$, então, pela lei de Coulomb, $\\dfrac{F_{A}}{F_{B}}=\\dfrac{|q_{A}|}{|q_{B}|}\\cdot\\dfrac{BC^{2}}{AC^{2}}=\\dfrac{|q_{A}|/|q_{B}|}{4\\cos^{2}\\alpha}$.",
+    "Juntando: $\\dfrac{q_{A}}{q_{B}}=4\\cos^{2}\\alpha\\cdot\\dfrac{F_{A}}{F_{B}}$. Como $\\cos^{2}\\alpha<1$, resulta $0<\\dfrac{q_{A}}{q_{B}}<4\\dfrac{F_{A}}{F_{B}}$, **alternativa C**.",
+  ],
+  // AFA 2014 · Q63
+  "800005652": [
+    "Quem está dentro da nave mede o tempo próprio do balanço, $T_{0}$, e o comprimento próprio da nave. Romeu, vendo a nave passar a $0{,}5c$, mede o relógio de bordo andando mais devagar e a nave encurtada na direção do movimento — os dois efeitos são governados pelo mesmo fator $\\gamma$.",
+    "Calculando o fator: $\\gamma=\\dfrac{1}{\\sqrt{1-(0{,}5)^{2}}}=\\dfrac{1}{\\sqrt{0{,}75}}=\\dfrac{2}{\\sqrt{3}}=\\dfrac{2\\sqrt{3}}{3}\\approx 1{,}15$.",
+    "O período medido por Romeu é dilatado: $T=\\gamma T_{0}=\\dfrac{2\\sqrt{3}}{3}T_{0}$. Já o comprimento que Romeu mede, $L$, é o comprimento próprio contraído, $L=\\dfrac{L_{\\text{Julieta}}}{\\gamma}$; logo o comprimento medido por Julieta é $L_{\\text{Julieta}}=\\gamma L=\\dfrac{2\\sqrt{3}}{3}L$.",
+    "Portanto, respectivamente, $T=\\dfrac{2\\sqrt{3}}{3}T_{0}$ e comprimento de Julieta $\\dfrac{2\\sqrt{3}}{3}L$, **alternativa A**.",
+  ],
+  // AFA 2014 · Q64
+  "800040819": [
+    "No efeito fotoelétrico, o fóton precisa pagar a função trabalho $\\omega$ para arrancar o elétron: só funciona se a energia do fóton, $E=hf$, for pelo menos $\\omega$. Para luz visível, a maior energia é a do violeta, com $f\\approx 7{,}5\\times 10^{14}\\ \\text{Hz}$ (o vermelho, de menor energia, tem $f\\approx 4{,}0\\times 10^{14}\\ \\text{Hz}$).",
+    "Com $h=4{,}1\\times 10^{-15}\\ \\text{eV}\\cdot\\text{s}$, o fóton violeta carrega $E=4{,}1\\times 10^{-15}\\cdot 7{,}5\\times 10^{14}\\approx 3{,}1\\ \\text{eV}$, e o vermelho, $E\\approx 1{,}6\\ \\text{eV}$. Ou seja, com luz visível só dá para vencer funções trabalho de até cerca de $3{,}1\\ \\text{eV}$.",
+    "Da tabela: platina $6{,}4\\ \\text{eV}$, prata $4{,}7\\ \\text{eV}$ e chumbo $4{,}1\\ \\text{eV}$ estão acima do limite — precisariam de ultravioleta. Só o sódio, com $\\omega=2{,}3\\ \\text{eV}$, é arrancado por luz visível (azul/violeta). **alternativa B**.",
+  ],
+  // AFA 2013
+  "800003759": [
+    "No gráfico, as duas retas são paralelas: para o mesmo aquecimento $\\Delta\\theta$, as duas barras alongam exatamente o mesmo tanto, $\\Delta L$. O que muda é o comprimento inicial: a barra A parte de $\\ell$ e a barra B, de $2\\ell$, como mostra o eixo vertical.",
+    "O alongamento é proporcional ao comprimento inicial: $\\Delta L=L_{0}\\alpha\\Delta\\theta$. Igualando os alongamentos, $\\ell\\,\\alpha_{A}\\Delta\\theta=2\\ell\\,\\alpha_{B}\\Delta\\theta$.",
+    "Cancelando $\\ell$ e $\\Delta\\theta$, sobra $\\alpha_{A}=2\\alpha_{B}$, ou seja, $\\dfrac{\\alpha_{A}}{\\alpha_{B}}=2{,}00$, **alternativa D**. A intuição: a barra mais curta precisa dilatar 'o dobro por unidade de comprimento' para acompanhar a outra.",
+  ],
+  // AFA 2013
+  "800003896": [
+    "No gráfico $S\\times t$, a inclinação da curva é a velocidade. A partícula b descreve uma parábola com vértice em $t=4\\ \\text{s}$: ali a velocidade dela é zero. Como ela partiu com $8\\ \\text{m/s}$ e parou em $4\\ \\text{s}$ com aceleração constante, $a_{b}=\\dfrac{0-8}{4}=-2\\ \\text{m/s}^{2}$.",
+    "Em $t=3\\ \\text{s}$, a velocidade de b vale $v_{b}=8-2\\cdot 3=2\\ \\text{m/s}$. É nesse instante que a reta de a tangencia a parábola de b: tangenciar significa ter a mesma inclinação, logo a partícula a, que anda com velocidade constante, tem $v_{a}=2\\ \\text{m/s}$.",
+    "De $t=0$ até $t=4\\ \\text{s}$, a partícula a percorre $\\Delta S=v_{a}\\Delta t=2\\cdot 4=8{,}0\\ \\text{m}$, **alternativa D**.",
+  ],
+  // AFA 2013
+  "800005448": [
+    "A fase de uma onda se repete a cada comprimento de onda: superfícies separadas por $\\lambda$ (ou múltiplo inteiro) vibram juntas, em fase; separadas por $\\lambda/2$ (ou múltiplo ímpar de $\\lambda/2$), vibram em oposição de fase. Na figura, $\\beta$ está a $\\lambda$ de $\\alpha$ e a $\\lambda/2$ de $\\gamma$.",
+    "Então $\\alpha$ e $\\beta$, separadas por $\\lambda$, estão em fase. Já $\\beta$ e $\\gamma$, separadas por $\\lambda/2$, estão em oposição; e $\\alpha$ e $\\gamma$, separadas por $\\lambda+\\lambda/2=\\dfrac{3\\lambda}{2}$, também estão em oposição.",
+    "Conferindo: I é falsa (nem todas estão em oposição, pois $\\alpha$ e $\\beta$ estão em fase); II é falsa ($\\alpha$ e $\\gamma$ estão em oposição); III é verdadeira (só $\\alpha$ e $\\beta$ estão em fase); IV é falsa (a oposição não é só entre $\\gamma$ e $\\beta$, também há entre $\\alpha$ e $\\gamma$). Verdadeira apenas a III, **alternativa C**.",
+  ],
+  // AFA 2013
+  "800005850": [
+    "Os termômetros são idênticos — mesmo tubo, mesmo álcool —, só muda a graduação pintada no vidro. Medindo o mesmo sistema, a coluna de álcool sobe exatamente até a mesma altura nos dois; o que muda é o número que se lê nessa altura. Isso elimina as alternativas c (na parte do 'sempre diferentes') e d.",
+    "Os valores numéricos podem até coincidir: a $-40^{\\circ}\\text{C}$ corresponde $-40^{\\circ}\\text{F}$, então a alternativa a, que diz 'nunca', é falsa.",
+    "Resta comparar o tamanho do grau: entre o gelo e o vapor são $100$ graus Celsius e $180$ graus Fahrenheit para a mesma subida da coluna. Cada grau Celsius corresponde a $\\dfrac{180}{100}=1{,}8$ grau Fahrenheit, ou seja, a unidade Celsius é $1{,}8$ vez maior, **alternativa B**.",
+  ],
+  // AFA 2013
+  "800040099": [
+    "Na figura 1, sem líquido, quem segura a esfera é só o fundo do recipiente: $N_{1}$ equilibra o peso, $N_{1}=\\mu_{1}Vg$.",
+    "Conforme o líquido entra, o empuxo vai aliviando o apoio. Na figura 2, com metade da esfera submersa, ela está em equilíbrio já sem precisar do fundo — o empuxo de meio volume equilibra o peso inteiro: $\\mu\\dfrac{V}{2}g=\\mu_{1}Vg$, o que revela que o líquido é o dobro mais denso que a esfera, $\\mu=2\\mu_{1}$.",
+    "Com o recipiente cheio (figura 3), o empuxo sobre o volume todo é $\\mu Vg=2\\mu_{1}Vg$, o dobro do peso. A esfera é empurrada contra a superfície superior, que precisa segurar o excesso: $N_{2}=2\\mu_{1}Vg-\\mu_{1}Vg=\\mu_{1}Vg=N_{1}$.",
+    "Portanto $\\dfrac{N_{2}}{N_{1}}=1$, **alternativa B**.",
+  ],
+  // AFA 2013 · Q41
+  "800003696": [
+    "Organize os dados: $|\\vec{A}|=6u$, $|\\vec{B}|=8u$, $\\vec{S}=\\vec{A}+\\vec{B}$ com $|\\vec{S}|=10u$, e $\\vec{D}=\\vec{A}+\\vec{C}$ com módulo nulo. Queremos $|\\vec{F}|$, onde $\\vec{R}=\\vec{B}+\\vec{C}$ e $\\vec{F}=\\vec{S}+\\vec{R}$.",
+    "Se $\\vec{A}+\\vec{C}$ é o vetor nulo, então $\\vec{C}$ é exatamente o oposto de $\\vec{A}$: $\\vec{C}=-\\vec{A}$. É essa a chave da questão — o resto é só substituir.",
+    "Substituindo: $\\vec{F}=\\vec{S}+\\vec{R}=(\\vec{A}+\\vec{B})+(\\vec{B}+\\vec{C})=\\vec{A}+2\\vec{B}+\\vec{C}=2\\vec{B}$, pois $\\vec{A}+\\vec{C}$ se cancela. Logo $|\\vec{F}|=2|\\vec{B}|=2\\cdot 8u=16u$, **alternativa A**. (O dado $|\\vec{S}|=10u$ só confirma que $\\vec{A}\\perp\\vec{B}$, pelo triângulo 6–8–10, mas nem é necessário.)",
+  ],
+  // AFA 2013 · Q42
+  "800041273": [
+    "Primeiro conte as voltas enquanto o fio desenrola: o fio tem $10\\pi\\ \\text{m}$ e cada volta da polia A (raio $1\\ \\text{m}$) desenrola $2\\pi\\cdot 1=2\\pi\\ \\text{m}$. São $\\dfrac{10\\pi}{2\\pi}=5$ voltas de A nessa fase.",
+    "Depois que o fio solta, a polia C ainda dá $n$ voltas até parar. A correia transmite o mesmo arco para B: C desenrola $n\\cdot 2\\pi\\cdot 10$ de correia, e B, de raio $2\\ \\text{m}$, gira $\\dfrac{n\\cdot 2\\pi\\cdot 10}{2\\pi\\cdot 2}=5n$ voltas. Como A e B são coaxiais, A também dá $5n$ voltas nessa fase. Total de A: $5+5n=5(n+1)$ voltas.",
+    "Para a aceleração, leia o gráfico da figura 3: no instante em que o fio solta, a polia D tem $\\omega_{D}=2\\pi\\ \\text{rad/s}$. D e C são coaxiais, logo $\\omega_{C}=2\\pi\\ \\text{rad/s}$ e a correia anda a $v=\\omega_{C}R_{C}=2\\pi\\cdot 10=20\\pi\\ \\text{m/s}$.",
+    "Essa é a velocidade da borda de B, então $\\omega_{B}=\\dfrac{20\\pi}{2}=10\\pi\\ \\text{rad/s}$, e A, coaxial com B, termina a fase de puxada com $\\omega_{A}=10\\pi\\ \\text{rad/s}$, ou seja, borda a $v_{A}=10\\pi\\cdot 1=10\\pi\\ \\text{m/s}$. Partindo do repouso e percorrendo o comprimento do fio, $10\\pi\\ \\text{m}$, com aceleração constante: $v_{A}^{2}=2a\\cdot 10\\pi$, isto é, $100\\pi^{2}=20\\pi a$, donde $a=5\\pi\\ \\text{m/s}^{2}$. Resposta: $5(n+1)$ voltas e $5\\pi\\ \\text{m/s}^{2}$, **alternativa A**.",
+  ],
+  // AFA 2013 · Q46
+  "800004212": [
+    "Na iminência de perder o contato, a normal da pista some: sobram só o peso e a tração do fio, que é paralelo à superfície inclinada. Da figura, o fio de comprimento $\\ell$ sobe $\\ell/2$ até a articulação, então $\\sin\\theta=\\dfrac{\\ell/2}{\\ell}=\\dfrac{1}{2}$, ou seja, $\\theta=30^{\\circ}$, e o raio da trajetória circular é a projeção horizontal do fio, $R=\\ell\\cos 30^{\\circ}=\\dfrac{\\sqrt{3}}{2}\\ell$.",
+    "Na vertical, nada acelera: a componente vertical da tração segura o peso, $T\\sin 30^{\\circ}=mg$, logo $T=2mg$.",
+    "Na horizontal, a componente da tração aponta para o centro C e faz o papel de resultante centrípeta: $T\\cos 30^{\\circ}=\\dfrac{mv^{2}}{R}$. Substituindo $T=2mg$ e $R=\\dfrac{\\sqrt{3}}{2}\\ell$: $2mg\\cdot\\dfrac{\\sqrt{3}}{2}=\\dfrac{mv^{2}}{\\sqrt{3}\\ell/2}$, o que dá $v^{2}=\\dfrac{3}{2}g\\ell$.",
+    "Portanto $v=\\sqrt{\\dfrac{3g\\ell}{2}}$, **alternativa A**.",
+  ],
+  // AFA 2013 · Q48
+  "800048136": [
+    "Leia o gráfico como um retângulo: em $A$, $p=1{,}0\\times10^{5}\\ \\text{N/m}^{2}$ e $V=0{,}2\\ \\text{m}^{3}$; em $B$ a pressão dobra sem mudar o volume; em $C$ o volume dobra para $0{,}4\\ \\text{m}^{3}$; em $D$ volta-se à pressão inicial. O trabalho do ciclo é a área interna desse retângulo: $\\tau=(2{,}0-1{,}0)\\times10^{5}\\times(0{,}4-0{,}2)=2{,}0\\times10^{4}\\ \\text{J}$.",
+    "A temperatura em $A$ é $T_A=227+273=500\\ \\text{K}$. De $A$ para $B$, o volume fica fixo e a pressão dobra, logo a temperatura também dobra: $T_B=1000\\ \\text{K}$. De $B$ para $C$, a pressão fica fixa e o volume dobra, então $T_C=2000\\ \\text{K}$.",
+    "O calor absorvido é o das etapas em que o gás esquenta, $AB$ e $BC$. Pense em cada mol recebendo $C_V\\Delta T$ a volume constante e $C_P\\Delta T$ a pressão constante: $Q_{AB}=5\\times\\dfrac{3}{2}\\times8\\times500=3{,}0\\times10^{4}\\ \\text{J}$ e $Q_{BC}=5\\times\\dfrac{5}{2}\\times8\\times1000=1{,}0\\times10^{5}\\ \\text{J}$. Assim, $Q_{\\text{absorvido}}=1{,}3\\times10^{5}\\ \\text{J}$.",
+    "Rendimento é a fração do calor absorvido que vira trabalho: $\\eta=\\dfrac{\\tau}{Q_{\\text{absorvido}}}=\\dfrac{2{,}0\\times10^{4}}{1{,}3\\times10^{5}}\\approx0{,}15$, ou seja, cerca de $15\\%$. **alternativa B**",
+  ],
+  // AFA 2013 · Q50
+  "800038670": [
+    "Na figura, o raio sai de $P$ a $45^{\\circ}$ da horizontal e atravessa a interface horizontal entre os meios sem mudar de direção. A normal à interface é vertical, portanto o ângulo de incidência e o de refração valem ambos $45^{\\circ}$. Pela lei de Snell, $n_1\\sin45^{\\circ}=n_2\\sin45^{\\circ}$, o que dá $n_1=n_2$.",
+    "Com o líquido novo, de índice $n_3$ na parte de baixo, o raio chega integralmente a $D$, o canto inferior direito. Pela geometria do quadrado, isso só acontece se ele refletir totalmente na interface do meio: sobe a $45^{\\circ}$, reflete e desce a $45^{\\circ}$ até $D$. Logo, houve reflexão total, e para isso é preciso $n_3>n_2$.",
+    "Na reflexão total, o ângulo de incidência deve superar o ângulo limite $L$, dado por $\\sin L=\\dfrac{n_2}{n_3}$. Como a incidência é de $45^{\\circ}$, precisamos de $L<45^{\\circ}$, isto é, $\\dfrac{n_2}{n_3}<\\sin45^{\\circ}=\\dfrac{\\sqrt{2}}{2}$.",
+    "Invertendo a desigualdade, $n_3>\\sqrt{2}\\,n_2\\approx1{,}41\\,n_2$. Como $n_2=n_1$, fica $n_3>1{,}41\\,n_1$. Entre as opções, só $1{,}5\\,n_1$ satisfaz essa condição. **alternativa A**",
+  ],
+  // AFA 2013 · Q52
+  "800005720": [
+    "Batimento é a diferença entre as frequências: ouve-se $x=|f_A-f_B|$ batimentos por segundo. Ao aumentar a tensão na corda $A$, sua frequência sobe até igualar a de $B$, quando o batimento some e ouve-se a frequência única $f$. Isso mostra que, no início, $A$ era a mais grave: $f_{A,\\text{inicial}}=f-x$ e $f_B=f$.",
+    "Numa corda fixa nas extremidades, o modo fundamental tem $\\lambda=2L$ e a velocidade da onda cresce com a raiz da tensão. Como comprimento e densidade linear não mudam, a frequência acompanha a raiz da tensão: $f\\propto\\sqrt{T}$.",
+    "Portanto, a razão entre as tensões é o quadrado da razão entre as frequências correspondentes. A maior tensão é a final, associada a $f$, e a menor é a inicial, associada a $f-x$: $\\dfrac{T_{\\text{maior}}}{T_{\\text{menor}}}=\\left[\\dfrac{f}{(f-x)}\\right]^{2}$. **alternativa C**",
+  ],
+  // AFA 2013 · Q53
+  "800040298": [
+    "No plano inclinado, a componente do peso ao longo do plano apenas desloca o ponto de equilíbrio da mola: a massa para um pouco mais esticada ou menos esticada, mas continua oscilando em torno desse novo equilíbrio.",
+    "Em torno do equilíbrio, quem manda na oscilação é só a força elástica adicional: afastando a massa de $x$ do equilíbrio, surge uma força restauradora $-kx$, igual à do sistema vertical. A gravidade, constante, não entra nessa força de retorno.",
+    "Assim, nos dois casos o período é o mesmo do oscilador massa-mola, $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, e $T'=T$. Logo, $\\dfrac{T'}{T}=1$. **alternativa A**",
+  ],
+  // AFA 2013 · Q55
+  "800004980": [
+    "Com as chaves abertas, a corrente do amperímetro percorre em série os resistores de $300\\ \\Omega$, $100\\ \\Omega$ e $50\\ \\Omega$: $i_A=\\dfrac{1{,}5}{300+100+50}=\\dfrac{1}{300}\\ \\text{A}$. Esse valor não muda quando as chaves fecham.",
+    "Ao fechar $C_2$, um fio ideal fica em paralelo com o resistor de $50\\ \\Omega$, curto-circuitando-o: ele sai do jogo. Ao fechar $C_1$, o resistor $R$ fica em paralelo com o ramo do amperímetro e do resistor de $100\\ \\Omega$.",
+    "A ddp sobre esse paralelo é a do ramo conhecido: $U=100\\times\\dfrac{1}{300}=\\dfrac{1}{3}\\ \\text{V}$. Sobram para o resistor de $300\\ \\Omega$ os outros $1{,}5-\\dfrac{1}{3}=\\dfrac{7}{6}\\ \\text{V}$, de modo que a corrente total que sai da fonte é $i_{\\text{total}}=\\dfrac{7/6}{300}=\\dfrac{7}{1800}\\ \\text{A}$.",
+    "Essa corrente se divide entre o amperímetro, com $\\dfrac{1}{300}=\\dfrac{6}{1800}\\ \\text{A}$, e o resistor $R$, que fica com $i_R=\\dfrac{7}{1800}-\\dfrac{6}{1800}=\\dfrac{1}{1800}\\ \\text{A}$. Como $R$ está sob $\\dfrac{1}{3}\\ \\text{V}$, $R=\\dfrac{1/3}{1/1800}=600\\ \\Omega$. **alternativa D**",
+  ],
+  // AFA 2013 · Q56
+  "800005191": [
+    "Os capacitores estão em série e, depois de carregados, a chave é aberta. Sem caminho fechado, a carga de cada capacitor fica presa nas placas: $Q$ não muda durante a inclinação da armadura.",
+    "Ao inclinar a armadura $A$ de $C_2$, um lado se aproxima de $B$ e o outro se afasta. O efeito não se cancela: a capacitância de cada faixa é inversamente proporcional à distância, e o ganho da parte que aproxima é maior que a perda da parte que afasta. Por exemplo, distâncias $0{,}9d$ e $1{,}1d$ dão fatores $\\dfrac{1}{0{,}9}\\approx1{,}11$ e $\\dfrac{1}{1{,}1}\\approx0{,}91$, cuja média passa de $1$. Logo, a capacitância $C_2$ aumenta.",
+    "Com carga fixa, a ddp de cada capacitor é $U=\\dfrac{Q}{C}$. Em $C_1$, nada mudou: nem $Q$, nem $C_1$, então sua ddp fica constante.",
+    "Em $C_2$, a capacitância aumentou com a mesma carga, portanto sua ddp diminui. Ou seja: constante em $C_1$ e diminui em $C_2$. **alternativa B**",
+  ],
+  // AFA 2013 · Q58
+  "800005587": [
+    "No átomo de hidrogênio, as energias dos níveis são $E_n=-\\dfrac{13{,}6}{n^{2}}\\ \\text{eV}$. Ao cair de $n=2$ para $n=1$, o elétron perde $\\Delta E=13{,}6\\left(1-\\dfrac{1}{4}\\right)=10{,}2\\ \\text{eV}$, e é essa energia que o fóton carrega.",
+    "Para transformar energia de fóton em comprimento de onda, usa-se $E=\\dfrac{hc}{\\lambda}$, com $hc\\approx1240\\ \\text{eV}\\cdot\\text{nm}$. Assim, $\\lambda\\approx\\dfrac{1240}{10{,}2}\\approx122\\ \\text{nm}=1{,}22\\times10^{-7}\\ \\text{m}$.",
+    "No diagrama do espectro, comprimentos da ordem de $10^{-7}\\ \\text{m}$, um pouco menores que os da luz visível, ficam na faixa do ultravioleta. **alternativa C**",
+  ],
+  // AFA 2013 · Q60
+  "800005608": [
+    "O elétron acelerado pela ddp de $4{,}0\\times10^{4}\\ \\text{V}$ ganha energia cinética $E_c=eU$, ou seja, $4{,}0\\times10^{4}\\ \\text{eV}$. Ao frear no alvo, no máximo toda essa energia pode virar um único fóton de raios X.",
+    "Fóton mais energético significa menor comprimento de onda possível: $\\lambda_{\\text{mín}}=\\dfrac{hc}{E_{\\text{máx}}}$, com $hc\\approx1240\\ \\text{eV}\\cdot\\text{nm}$. Logo, $\\lambda_{\\text{mín}}\\approx\\dfrac{1240}{4{,}0\\times10^{4}}\\approx0{,}031\\ \\text{nm}=0{,}31\\ \\text{angstrons}$.",
+    "Na prática, quase sempre o elétron perde a energia em várias etapas, gerando fótons menos energéticos e de comprimento de onda maior que esse mínimo. Portanto, só são possíveis valores acima de $0{,}31$ angstrons, e a única opção assim é $0{,}35$. **alternativa D**",
+  ],
+  // AFA 2012
+  "800004279": [
+    "O volume do pneu é praticamente fixo, mas duas coisas mudam: a temperatura sobe e $10\\%$ do ar escapa, restando $90\\%$ da massa inicial. Pressão maior com o aquecimento, menor com a perda de ar.",
+    "Primeiro, passe as temperaturas para kelvin: $27^{\\circ}\\text{C}=300\\ \\text{K}$ e $47^{\\circ}\\text{C}=320\\ \\text{K}$. A volume constante, a pressão acompanha o produto da quantidade de gás pela temperatura absoluta: $p\\propto nT$.",
+    "Aplicando os dois fatores sobre os $30$ libras/pol$^{2}$ iniciais: $p_2=30\\times0{,}90\\times\\dfrac{320}{300}=28{,}8$ libras/pol$^{2}$, aproximadamente $29$ libras/pol$^{2}$. **alternativa C**",
+  ],
+  // AFA 2012
+  "800004904": [
+    "Na figura 1, a letra E vista através da lente aparece direita e bem ampliada, como numa lupa. Imagem virtual, direita e maior que o objeto é a assinatura de uma lente convergente com o objeto entre o foco e a lente. A afirmativa I é correta.",
+    "Ao justapor a segunda lente, a imagem continua direita, mas fica duas vezes menor: a associação ficou menos convergente que a primeira lente sozinha. Para enfraquecer a convergência, a segunda lente deve ser divergente, e uma lente plano-côncava, no ar, é divergente. A afirmativa II é correta.",
+    "Vergências de lentes justapostas se somam: $V_{\\text{eq}}=V_1+V_2$. Como $V_2$ é negativa, $V_{\\text{eq}}<V_1$, ou seja, a associação converge menos e sua distância focal é maior que a da primeira lente, não menor. A afirmativa III é falsa.",
+    "São corretas apenas I e II. **alternativa A**",
+  ],
+  // AFA 2012
+  "800004981": [
+    "Aquecer no menor tempo é entregar a maior potência possível ao resistor de imersão. Com pilhas reais, isso acontece quando a resistência interna equivalente da associação iguala a resistência da carga, $2{,}5\\ \\Omega$: é o casamento de impedâncias da máxima transferência de potência.",
+    "Monte a associação com $m$ pilhas em série por ramo e $n$ ramos em paralelo, usando todas: $mn=40$. A fem equivalente é $1{,}5m$ e a resistência interna equivalente é $r_{\\text{eq}}=\\dfrac{0{,}25m}{n}=\\dfrac{0{,}25m^{2}}{40}$. Igualando a $2{,}5\\ \\Omega$: $m^{2}=400$, ou seja, $m=20$ pilhas em série e $n=2$ ramos em paralelo.",
+    "A associação equivale a uma fonte de $30\\ \\text{V}$ com $2{,}5\\ \\Omega$ internos ligada ao resistor de $2{,}5\\ \\Omega$. A corrente é $i=\\dfrac{30}{2{,}5+2{,}5}=6\\ \\text{A}$ e a potência entregue ao líquido é $P=i^{2}R=6^{2}\\times2{,}5=90\\ \\text{W}$.",
+    "O calor necessário é $Q=mc\\Delta\\theta=1000\\times4{,}5\\times10=45000\\ \\text{J}$. O tempo sai de $P=\\dfrac{Q}{\\Delta t}$: $\\Delta t=\\dfrac{45000}{90}=500\\ \\text{s}\\approx8{,}3\\ \\text{min}$, aproximadamente $8$ minutos. **alternativa B**",
+  ],
+  // AFA 2012
+  "800005334": [
+    "Da tabela, o que importa para a órbita é o raio médio: Io está a $4{,}20\\times10^{5}\\ \\text{km}$ do centro de Júpiter e Europa, a $6{,}72\\times10^{5}\\ \\text{km}$. Os diâmetros dos satélites são apenas distração.",
+    "Pela terceira lei de Kepler, satélites do mesmo planeta obedecem a $T^{2}\\propto R^{3}$: quem está mais longe demora mais, e a razão dos períodos é a razão dos raios elevada a $3/2$.",
+    "A razão dos raios é $\\dfrac{6{,}72}{4{,}20}=1{,}6$. Então $\\dfrac{T_{\\text{Europa}}}{T_{\\text{Io}}}=1{,}6^{3/2}\\approx2{,}02$ e $T_{\\text{Europa}}\\approx2{,}02\\times1{,}8\\approx3{,}6$ dias terrestres. **alternativa C**",
+  ],
+  // AFA 2012
+  "800005456": [
+    "Na interferência de duas fendas, as franjas claras vizinhas distam $\\Delta y=\\dfrac{\\lambda D}{d}$ uma da outra. A franja escura fica bem no meio do caminho entre duas claras, logo a distância $x$ entre o centro de uma clara e o da escura adjacente é metade desse espaçamento: $x=\\dfrac{\\lambda D}{2d}$.",
+    "Isolando o comprimento de onda, $\\lambda=\\dfrac{2xd}{D}$. A afirmativa I é correta.",
+    "Os máximos ficam em $y_m=m\\dfrac{\\lambda D}{d}=2mx$. O segundo máximo secundário, $m=2$, está a $4x$ do máximo central, e não a $3x$. A afirmativa II é falsa.",
+    "No primeiro mínimo, as ondas chegam em oposição de fase, com diferença de caminho de meio comprimento de onda: $\\dfrac{\\lambda}{2}=\\dfrac{xd}{D}$, e não $\\dfrac{xd}{2D}$. A afirmativa III é falsa. É correta apenas a I. **alternativa A**",
+  ],
+  // AFA 2012
+  "800005716": [
+    "Na figura 1, a corda vibra com dois ventres ao longo do comprimento $L$: cabem dois meios comprimentos de onda, $L=2\\times\\dfrac{\\lambda_1}{2}$, ou seja, $\\lambda_1=L$. Na figura 2, com o corpo submerso, são quatro ventres: $L=4\\times\\dfrac{\\lambda_2}{2}$, ou seja, $\\lambda_2=\\dfrac{L}{2}$.",
+    "A frequência da fonte não muda, e $v=\\lambda f$. Como o comprimento de onda caiu pela metade, a velocidade da onda na corda também caiu pela metade.",
+    "A velocidade na corda cresce com a raiz da tensão, $v=\\sqrt{\\dfrac{T}{\\mu}}$. Velocidade metade significa tensão um quarto da inicial: $\\dfrac{T_2}{T_1}=\\dfrac{1}{4}$.",
+    "Inicialmente a tensão é o peso do corpo, $T_1=\\rho Vg$. Submerso, o empuxo alivia a corda: $T_2=(\\rho-\\delta)Vg$. Logo, $\\dfrac{\\rho-\\delta}{\\rho}=\\dfrac{1}{4}$, donde $\\dfrac{\\delta}{\\rho}=\\dfrac{3}{4}$ e $\\dfrac{\\rho}{\\delta}=\\dfrac{4}{3}$. **alternativa B**",
+  ],
+  // AFA 2012
+  "800005823": [
+    "Quando o ímã se aproxima, o fluxo magnético através da espira muda de um valor inicial para um final. Pela lei de Faraday, a fem induzida é a taxa dessa mudança: aproximar mais rápido gera fem maior, mas por um tempo proporcionalmente menor.",
+    "A carga que atravessa o circuito é a corrente acumulada no tempo. Como $i=\\dfrac{\\varepsilon}{R}$ e $\\varepsilon=-\\dfrac{\\Delta\\Phi}{\\Delta t}$, os tempos se cancelam: $\\Delta Q=i\\,\\Delta t=\\dfrac{|\\Delta\\Phi|}{R}$.",
+    "Ou seja, a carga total em cada aproximação depende só da variação de fluxo e da resistência, e não de quão rápido o ímã oscila. O número de elétrons, $N=\\dfrac{\\Delta Q}{e}$, também não depende do período $T$. **alternativa D**",
+  ],
+  // AFA 2012
+  "800037654": [
+    "A afirmativa I inverte o papel da máquina térmica: ela converte energia térmica em energia mecânica, realizando trabalho, e não o contrário. É falsa.",
+    "A afirmativa II traz o enunciado de Clausius da Segunda Lei: o calor não passa espontaneamente do corpo frio para o quente; para isso, como na geladeira, é preciso um agente externo realizando trabalho. É correta.",
+    "A afirmativa III viola o enunciado de Kelvin-Planck: nenhuma máquina cíclica transforma integralmente em trabalho o calor de uma única fonte; sempre há calor rejeitado para uma fonte fria. É falsa.",
+    "A afirmativa IV é o teorema de Carnot: entre duas temperaturas fixas, nenhuma máquina supera o rendimento da máquina ideal de Carnot. É correta. São corretas apenas II e IV. **alternativa D**",
+  ],
+  // AFA 2012
+  "800039601": [
+    "Descendo a rampa sem atrito, a partícula $A$, de massa $m$, troca altura por velocidade: chega embaixo com $v=\\sqrt{2gH}$, pela conservação da energia mecânica.",
+    "Na colisão perfeitamente elástica com $B$, de massa $2m$ em repouso, conservam-se a quantidade de movimento e a energia cinética. Resolvendo as duas conservações, a velocidade de $A$ depois do choque é $v_A'=\\dfrac{m-2m}{m+2m}v=-\\dfrac{v}{3}$: ela volta com um terço da velocidade com que chegou.",
+    "Subindo a rampa de volta, a altura alcançada é proporcional ao quadrado da velocidade. Com velocidade $3$ vezes menor, a altura é $9$ vezes menor: $H'=\\dfrac{H}{9}$. **alternativa D**",
+  ],
+  // AFA 2012
+  "800040385": [
+    "Um passarinho só recebe corrente se houver diferença de potencial entre seus dois pés, isto é, se os pés estiverem em pontos do circuito com potenciais diferentes. Pés sobre um mesmo fio ideal, sem nada entre eles, estão no mesmo potencial.",
+    "O passarinho I tem os pés um de cada lado de uma lâmpada do fio superior: há ddp entre os pés e corrente pode passar por ele. Já II e IV apoiam os dois pés sobre trechos de fio ideal sem lâmpada entre eles, logo estão em pontos equipotenciais e não recebem corrente.",
+    "O passarinho III está sobre a lâmpada do fio diagonal, mas esse fio liga os pontos médios de dois caminhos simétricos formados por lâmpadas idênticas: é uma ponte de Wheatstone equilibrada. Os extremos do fio diagonal estão no mesmo potencial, não circula corrente por ele nem pelo passarinho III.",
+    "Portanto, certamente não passa corrente pelos passarinhos II, III e IV. **alternativa C**",
+  ],
+  // AFA 2012 · Q46
+  "800047757": [
+    "Rendimento é a fração da energia do combustível que vira trabalho útil: primeiro achamos quanta energia química entra por hora e depois comparamos com a energia mecânica entregue.",
+    "A massa queimada em uma hora vem do volume: $8{,}0\\ \\text{L}=8000\\ \\text{cm}^3$ e $m=0{,}675\\times 8000=5400\\ \\text{g}$.",
+    "Cada grama libera $10000\\ \\text{cal}$, logo a energia de entrada é $5400\\times 10000=5{,}4\\times 10^7\\ \\text{cal}=2{,}16\\times 10^8\\ \\text{J}$ em $3600\\ \\text{s}$, ou seja, potência térmica de $\\dfrac{2{,}16\\times 10^8}{3600}=60000\\ \\text{W}=60\\ \\text{kW}$.",
+    "O motor entrega $24\\ \\text{kW}$ dos $60\\ \\text{kW}$ recebidos: $\\eta=\\dfrac{24}{60}=0{,}40=40\\%$ — **alternativa C**.",
+  ],
+  // AFA 2011
+  "800004509": [
+    "As duas saem do mesmo ponto P com a mesma energia cinética e caem a mesma altura até o solo; a diferença está em como a massa entra em cada parcela de energia.",
+    "Pela conservação da energia, a energia cinética final é a inicial mais a potencial perdida: para A, $E_{cA}=E_{c0}+2mgh$; para B, $E_{cB}=E_{c0}+mgh$.",
+    "Mas velocidade se obtém dividindo a energia pela massa: $v_A^2=\\dfrac{2(E_{c0}+2mgh)}{2m}=\\dfrac{E_{c0}}{m}+2gh$ e $v_B^2=\\dfrac{2(E_{c0}+mgh)}{m}=\\dfrac{2E_{c0}}{m}+2gh$.",
+    "Comparando, $v_B^2$ tem um termo $\\dfrac{E_{c0}}{m}$ a mais, portanto $v_B>v_A$ e a razão $\\dfrac{v_A}{v_B}$ é menor que 1 — **alternativa D**.",
+  ],
+  // AFA 2011 · Q41
+  "800021883": [
+    "Velocidade média do percurso todo não é média das velocidades: é distância total dividida pelo tempo total, então precisamos do comprimento de cada trecho.",
+    "Na figura o triângulo é retângulo e os catetos B e C têm o mesmo comprimento, digamos $L$; a hipotenusa A mede, por Pitágoras, $L\\sqrt{2}$. A distância total é $(2+\\sqrt{2})L$.",
+    "Os tempos são distância sobre velocidade em cada trecho: $t_A=\\dfrac{L\\sqrt{2}}{v}$, $t_B=\\dfrac{L}{2v}$ e $t_C=\\dfrac{L}{v}$, somando $t=\\left(\\sqrt{2}+\\dfrac{3}{2}\\right)\\dfrac{L}{v}$.",
+    "Dividindo distância por tempo, $v_m=\\dfrac{2+\\sqrt{2}}{\\sqrt{2}+3/2}\\,v=(4-2\\sqrt{2})\\,v\\approx 1{,}17\\,v$ — **alternativa D**.",
+  ],
+  // AFA 2011 · Q42
+  "800003651": [
+    "Pense em fotografar a estrada 2 h depois que A saiu: onde cada um está nessa foto revela quanto tempo B realmente viajou.",
+    "A andou o tempo todo a $80\\ \\text{km/h}$: $\\Delta s_A=80\\times 2=160\\ \\text{km}$.",
+    "B está $10\\ \\text{km}$ atrás, ou seja, percorreu $150\\ \\text{km}$ a $100\\ \\text{km/h}$, o que leva $\\dfrac{150}{100}=1{,}5\\ \\text{h}$ de viagem.",
+    "Se nas 2 h B só viajou $1{,}5\\ \\text{h}$, ele ficou parado $\\Delta t=2-1{,}5=0{,}50\\ \\text{h}$ — **alternativa B**.",
+  ],
+  // AFA 2011 · Q43
+  "800003894": [
+    "No gráfico, A começa a $+50\\ \\text{m/s}$ freando e B começa a $-50\\ \\text{m/s}$ acelerando no sentido positivo, ambos com aceleração de módulo $0{,}2\\ \\text{m/s}^2$: eles se movem em sentidos opostos no início e depois invertem.",
+    "Escrevendo as posições a partir do mesmo ponto: $s_A=50t-0{,}1t^2$ e $s_B=-50t+0{,}1t^2$, pois a aceleração de A é $-0{,}2\\ \\text{m/s}^2$ e a de B é $+0{,}2\\ \\text{m/s}^2$.",
+    "O reencontro é $s_A=s_B$: $100t=0{,}2t^2$, ou seja, $t(100-0{,}2t)=0$.",
+    "Descartando o encontro inicial $t=0$, resta $t=\\dfrac{100}{0{,}2}=500\\ \\text{s}$, quando o gráfico mostra A a $-50\\ \\text{m/s}$ e B a $+50\\ \\text{m/s}$ — **alternativa D**.",
+  ],
+  // AFA 2011 · Q44
+  "800004214": [
+    "A figura mostra o rompimento no topo do círculo, com lançamento horizontal: a queda até o solo e o alcance horizontal contam qual era a velocidade nesse ponto.",
+    "O topo está a $2R$ do solo (o círculo tangencia o chão), então o tempo de queda sai de $2R=\\dfrac{1}{2}gt^2$, isto é, $t=2\\sqrt{\\dfrac{R}{g}}$.",
+    "Nesse tempo a pedra avança $x=4R$ com velocidade horizontal constante: $v=\\dfrac{4R}{t}=2\\sqrt{gR}$, logo $v^2=4gR$.",
+    "No topo, tração e peso apontam para o centro e fazem o papel de resultante centrípeta: $T+mg=\\dfrac{mv^2}{R}=4mg$, donde $T=3mg$ — **alternativa C**.",
+  ],
+  // AFA 2011 · Q46
+  "800004789": [
+    "I é verdadeira: quantidade de movimento é massa vezes velocidade, $p=mv$; com o mesmo $p$ e massa dobrada, a velocidade cai à metade.",
+    "II é verdadeira: se a força de atrito atua durante um intervalo de tempo, ela entrega impulso $I=F_{at}\\,\\Delta t$ ao corpo, alterando sua quantidade de movimento.",
+    "III é verdadeira: quantidade de movimento depende do referencial — para o passageiro a luminária está parada ($p=0$), mas para quem está na plataforma ela se move com o trem ($p\\neq 0$).",
+    "IV é falsa: puxar os próprios cabelos é força interna do sistema jovem, que não desloca seu centro de massa nem o salva. Corretas: I, II e III — **alternativa B**.",
+  ],
+  // AFA 2011 · Q48
+  "800037701": [
+    "I é verdadeira: o termômetro só marca a temperatura do corpo quando os dois entram em equilíbrio térmico, e essa troca de calor leva algum tempo.",
+    "II é verdadeira: o vidro do bulbo recebe o calor primeiro e se dilata antes de o mercúrio aquecer; o volume interno aumenta e o nível da coluna desce um pouco no início.",
+    "III é verdadeira: em seguida o mercúrio aquece e se dilata mais que o vidro, a coluna sobe e estabiliza quando o equilíbrio térmico é atingido.",
+    "As três proposições descrevem corretamente o processo — **alternativa D**.",
+  ],
+  // AFA 2011 · Q49
+  "800004728": [
+    "Na figura, com o neutro íntegro, $R_1$, $R_2$, $R_3$ e $R_4$ estão cada um sob $110\\ \\text{V}$ (fase-neutro) e $R_5$ está entre as duas fases, sob $220\\ \\text{V}$.",
+    "Ao romper o neutro em A, o lado direito ($R_1$ e $R_2$) continua ligado ao neutro e nada muda para eles; $R_5$ também continua entre as fases, sem alteração.",
+    "Já $R_3=220\\ \\Omega$ e $R_4=110\\ \\Omega$ ficam em série entre a fase 1 ($+110\\ \\text{V}$) e a fase 2 ($-110\\ \\text{V}$), dividindo $220\\ \\text{V}$ na proporção das resistências: $R_3$ fica com $220\\times\\dfrac{220}{330}\\approx 147\\ \\text{V}$ e $R_4$ com cerca de $73\\ \\text{V}$.",
+    "Como a potência vai com o quadrado da tensão, só $R_3$ passa a dissipar mais que antes — **alternativa C**.",
+  ],
+  // AFA 2011 · Q50
+  "800037702": [
+    "I é verdadeira: entre as partículas da serragem há ar aprisionado, isolante melhor que a madeira maciça, por isso a serragem isola mais.",
+    "II é falsa: a água tem densidade máxima a $4\\ ^\\circ\\text{C}$; sob o gelo da superfície, a água do fundo pode chegar a $4\\ ^\\circ\\text{C}$, e não no máximo a $2\\ ^\\circ\\text{C}$.",
+    "III é falsa porque troca os papéis: a radiação solar que atravessa o vidro é sobretudo visível (e ultravioleta), e os corpos aquecidos emitem infravermelho, que o vidro não deixa sair — é isso que aquece a estufa.",
+    "IV é verdadeira: a lã é isolante térmico e, sob a túnica clara que reflete o sol, reduz a entrada de calor do ambiente quente para o corpo. Verdadeiras: I e IV — **alternativa B**.",
+  ],
+  // AFA 2011 · Q51
+  "800037652": [
+    "Num diagrama $p\\times V$, o trabalho do ciclo é a área cercada pela curva; o sentido horário indica trabalho positivo, realizado pelo gás.",
+    "O retângulo da figura tem altura $\\Delta p=(2{,}0-1{,}0)\\times 10^5=1{,}0\\times 10^5\\ \\text{N/m}^2$ e largura $\\Delta V=0{,}6-0{,}2=0{,}4\\ \\text{L}=0{,}4\\times 10^{-3}\\ \\text{m}^3$.",
+    "A área vale $\\tau=1{,}0\\times 10^5\\times 0{,}4\\times 10^{-3}=40\\ \\text{J}$ por ciclo, positivo — o que já elimina as opções do trabalho $-40\\ \\text{J}$ e do calor nulo, pois num ciclo $\\Delta U=0$ e $Q=\\tau$.",
+    "Com 40 ciclos por segundo, a potência é $P=40\\times 40=1600\\ \\text{W}$ — **alternativa A**.",
+  ],
+  // AFA 2011 · Q52
+  "800037943": [
+    "Com a chave em A e o capacitor totalmente carregado, não circula corrente: não há queda nos resistores de $2\\ \\Omega$ e $3\\ \\Omega$ e o capacitor fica com os $100\\ \\text{V}$ da fonte.",
+    "A energia guardada nele é $E=\\dfrac{1}{2}CV^2=\\dfrac{1}{2}\\times 13\\times 10^{-6}\\times 100^2=65\\times 10^{-3}\\ \\text{J}=65\\ \\text{mJ}$.",
+    "Ao passar a chave para B, essa energia se dissipa nos resistores de $10\\ \\Omega$, $5\\ \\Omega$ e $1\\ \\Omega$ em paralelo; como todos veem a mesma tensão, cada um dissipa em proporção à sua condutância $\\dfrac{1}{R}$.",
+    "As condutâncias são $0{,}1$, $0{,}2$ e $1{,}0\\ \\text{S}$, somando $1{,}3\\ \\text{S}$; o resistor de $1\\ \\Omega$ fica com a fração $\\dfrac{1{,}0}{1{,}3}$ da energia: $\\dfrac{65}{1{,}3}=50\\ \\text{mJ}$ — **alternativa D**.",
+  ],
+  // AFA 2011 · Q53
+  "800038674": [
+    "Os três raios chegam com o mesmo ângulo em relação à superfície, ou seja, com o mesmo ângulo de incidência em relação à normal; o que muda de cor para cor é o índice de refração da água.",
+    "Na água, o índice cresce do vermelho para o violeta (dispersão): $n_{Vi}>n_{Am}>n_{Vm}$. Pela lei de Snell, $\\sin r=\\dfrac{\\sin i}{n}$, índice maior significa desvio maior e ângulo de refração menor.",
+    "Logo o violeta refrata mais perto da normal e o vermelho, mais longe: $\\alpha>\\beta>\\gamma$, com $\\alpha$ do vermelho, $\\beta$ do amarelo e $\\gamma$ do violeta — **alternativa A**.",
+  ],
+  // AFA 2011 · Q57
+  "800005824": [
+    "Ao se aproximar da bobina, o ímã faz crescer o fluxo magnético através dela, qualquer que seja o polo que vem na frente.",
+    "Pela lei de Lenz, a corrente induzida na bobina cria um campo que se opõe a esse aumento de fluxo, ou seja, a bobina se comporta como um ímã com polo de mesmo nome voltado para o polo que se aproxima.",
+    "Polos de mesmo nome se repelem, e isso vale tanto se A for Norte quanto se for Sul: durante a aproximação, a bobina sempre repele o ímã — **alternativa B**.",
+  ],
+  // AFA 2011 · Q58
+  "800040564": [
+    "Sobre a partícula atuam duas forças verticais e constantes na região R: o peso, para baixo, e a força elétrica $qE$, para cima, pois a carga é positiva e o campo aponta para cima na figura.",
+    "A resultante é vertical e constante, então a aceleração vetorial é $\\vec{a}=\\vec{g}+\\dfrac{q}{m}\\vec{E}$, a mesma em todos os pontos da região — o que elimina a ideia de variar de ponto para ponto.",
+    "Ela pode até ser nula, se $qE=mg$, e o ângulo com a velocidade muda ao longo da trajetória, pois a velocidade muda de direção.",
+    "O que ela certamente não depende é do ângulo de lançamento $\\theta_0$, que só fixa a velocidade inicial — **alternativa C**.",
+  ],
+  // AFA 2011 · Q60
+  "800040565": [
+    "Primeiro o campo elétrico acelera o elétron: a energia que ele ganha da ddp vira energia cinética, $qU=\\dfrac{1}{2}mv^2$, donde $v=\\sqrt{\\dfrac{2qU}{m}}$.",
+    "Depois, no campo magnético, a força magnética é sempre perpendicular à velocidade e faz o papel de resultante centrípeta: $qvB=\\dfrac{mv^2}{R}$, ou seja, $R=\\dfrac{mv}{qB}$.",
+    "Substituindo a velocidade da primeira etapa, $R=\\dfrac{m}{qB}\\sqrt{\\dfrac{2qU}{m}}=\\dfrac{1}{B}\\sqrt{\\dfrac{2mU}{q}}$ — **alternativa C**.",
+  ],
+  // AFA 2010 · Q1
+  "800061916": [
+    "Num gráfico $S\\times t$, a velocidade é a inclinação da curva em cada instante: curva descendo significa velocidade negativa, curva subindo, positiva.",
+    "No primeiro segundo a posição diminui, logo o movimento é retrógrado, e não progressivo; entre $1\\ \\text{s}$ e $3\\ \\text{s}$ a concavidade é para cima, o que indica aceleração positiva.",
+    "Em $t=2\\ \\text{s}$ a curva atinge seu ponto mais baixo, com tangente horizontal: a inclinação é zero e a velocidade do móvel é nula nesse instante.",
+    "Em $1\\ \\text{s}$ e $3\\ \\text{s}$ as inclinações têm sinais opostos, portanto as velocidades não são iguais. Correta é a afirmação do instante $2\\ \\text{s}$ — **alternativa C**.",
+  ],
+  // AFA 2010 · Q2
+  "800070256": [
+    "Aceleração média é a variação do vetor velocidade dividida pelo tempo — e aqui a velocidade muda de direção, mesmo com módulo constante.",
+    "Na figura o carro entra na curva com velocidade horizontal de $15\\ \\text{m/s}$ e sai com velocidade vertical, também de $15\\ \\text{m/s}$: os dois vetores são perpendiculares.",
+    "A variação $\\Delta\\vec{v}=\\vec{v}_{final}-\\vec{v}_{inicial}$ é a hipotenusa de um triângulo de catetos $15$ e $15$: $|\\Delta\\vec{v}|=15\\sqrt{2}\\ \\text{m/s}$.",
+    "Dividindo pelo tempo do trecho, $|\\vec{a}_m|=\\dfrac{15\\sqrt{2}}{5\\sqrt{2}}=3{,}0\\ \\text{m/s}^2$ — **alternativa C**.",
+  ],
+  // AFA 2010 · Q3 (adaptada_AFA_2010)
+  "800070259": [
+    "Desenhe mentalmente duas subidas: A avança na horizontal sempre do mesmo jeito, enquanto B só sobe e desce na vertical do ponto de encontro. Primeiro ache quando A chega à vertical de B: sua velocidade horizontal é $v_{Ax}=80\\cos 30^\\circ=40\\sqrt{3}\\ \\text{m/s}$.",
+    "O tempo para A percorrer $200\\sqrt{3}\\ \\text{m}$ nessa direção é $t=\\dfrac{200\\sqrt{3}}{40\\sqrt{3}}=5\\ \\text{s}$. Nesse instante, a componente vertical de A, que começou com $80\\sin 30^\\circ=40\\ \\text{m/s}$ e perde $10\\ \\text{m/s}$ a cada segundo, vale $v_{Ay}=40-10\\cdot5=-10\\ \\text{m/s}$: o sinal negativo diz que A já está descendo.",
+    "B só foi lançado em $t=2\\ \\text{s}$, logo voou por $5-2=3\\ \\text{s}$ até o encontro. Sua velocidade vertical é $v_B=40-10\\cdot3=+10\\ \\text{m/s}$: sinal positivo, B ainda está subindo. Conferindo as alturas, $y_A=40\\cdot5-5\\cdot5^2=75\\ \\text{m}$ e $y_B=40\\cdot3-5\\cdot3^2=75\\ \\text{m}$, como deve ser numa colisão.",
+    "Portanto, no encontro B está subindo e A descendo: **alternativa C**.",
+  ],
+  // AFA 2010 · Q4
+  "800070263": [
+    "Pense no satélite como preso só pela gravidade: é ela que faz o papel de força centrípeta, puxando o satélite para o centro da órbita circular.",
+    "Traduzindo essa ideia, $\\dfrac{GMm}{R^2}=m\\omega^2R$, ou seja, $\\omega^2=\\dfrac{GM}{R^3}$. Logo, quanto maior o raio, menor a velocidade angular, na proporção $\\omega\\propto R^{-3/2}$.",
+    "Ao dobrar o raio, a nova velocidade angular fica $\\omega'=\\omega\\cdot2^{-3/2}=\\dfrac{\\omega}{2\\sqrt{2}}$. Invertendo para a razão pedida, $\\dfrac{\\omega}{\\omega'}=2\\sqrt{2}$.",
+    "A razão vale $2\\sqrt{2}$: **alternativa A**.",
+  ],
+  // AFA 2010 · Q5
+  "800070271": [
+    "Primeiro leia o movimento do vagão: comparando $S=20t-5t^2$ com a forma geral, a velocidade é $v=20-10t$ e a aceleração é constante, $a=-10\\ \\text{m/s}^2$, sempre apontando para a esquerda no desenho.",
+    "Nos instantes pedidos: em $t=1\\ \\text{s}$, $v=20-10=+10\\ \\text{m/s}$ (para a direita); em $t=2\\ \\text{s}$, $v=0$; em $t=3\\ \\text{s}$, $v=20-30=-10\\ \\text{m/s}$ (para a esquerda). A aceleração, porém, é a mesma nos três instantes.",
+    "É a aceleração que inclina o pêndulo: como o vagão acelera para a esquerda, a esfera fica 'para trás', deslocada para a direita do ponto de suspensão, com o fio inclinado — e isso vale nos três instantes, mesmo quando a velocidade se anula ou troca de sentido.",
+    "A sequência é: $\\vec{v}$ para a direita, $\\vec{v}=\\vec{0}$ e $\\vec{v}$ para a esquerda, sempre com $\\vec{a}$ para a esquerda e a esfera deslocada para a direita: **alternativa A**.",
+  ],
+  // AFA 2010 · Q6
+  "800070281": [
+    "Sem atrito, toda a energia cinética que o bloco ganha vem do trabalho da força aplicada ao longo da mesma distância $d$. O que importa é quanto da força aponta de fato na direção do deslocamento horizontal.",
+    "Na situação (1), a força é toda horizontal, então o trabalho é o maior possível: $\\tau_1=F\\,d$. Nas situações (2) e (3), a força é inclinada de $\\theta$, e só a componente horizontal empurra o bloco: $F\\cos\\theta$, dando $\\tau_2=\\tau_3=F\\cos\\theta\\,d$. A componente vertical não realiza trabalho, pois não há deslocamento vertical.",
+    "Como $\\cos\\theta<1$, os trabalhos inclinados são menores e iguais entre si. Pelo teorema da energia cinética, partindo do repouso, $E_1>E_2=E_3$.",
+    "Logo, $E_1>E_2=E_3$: **alternativa B**.",
+  ],
+  // AFA 2010 · Q7
+  "800070286": [
+    "A velocidade final do bloco depende do empurrão acumulado no tempo, isto é, do impulso da força resultante. No gráfico $F\\times t$, esse impulso é simplesmente a área sob a curva até $t=2\\ \\text{s}$.",
+    "Na situação (1), a área é um triângulo mais um retângulo: $I_1=\\dfrac{1\\cdot4}{2}+1\\cdot4=2+4=6\\ \\text{N}\\cdot\\text{s}$. Na (2), é um retângulo cheio: $I_2=2\\cdot4=8\\ \\text{N}\\cdot\\text{s}$. Na (3), é só um triângulo: $I_3=\\dfrac{2\\cdot4}{2}=4\\ \\text{N}\\cdot\\text{s}$.",
+    "Como o bloco parte do repouso e a massa é a mesma, a velocidade final é proporcional ao impulso: $v=\\dfrac{I}{m}$. Assim, $I_3<I_1<I_2$ implica $v_3<v_1<v_2$.",
+    "Portanto, $v_3<v_1<v_2$: **alternativa C**.",
+  ],
+  // AFA 2010 · Q8
+  "800070295": [
+    "Imagine a esfera pendurada: o peso puxa para baixo, o empuxo do líquido empurra para cima e o dinamômetro segura o que sobra. No equilíbrio, a leitura é o peso menos o empuxo.",
+    "Escrevendo isso nos dois líquidos, com o mesmo volume $V$ submerso: $F_1=mg-\\mu_A Vg$ e $F_2=mg-\\mu_B Vg$, onde $\\mu_A$ e $\\mu_B$ são as massas específicas procuradas.",
+    "Isolando o termo de cada líquido, $mg-F_1=\\mu_A Vg$ e $mg-F_2=\\mu_B Vg$. Dividindo uma equação pela outra, $V$ e $g$ cancelam: $\\dfrac{\\mu_A}{\\mu_B}=\\dfrac{mg-F_1}{mg-F_2}$.",
+    "A razão pedida é $\\dfrac{mg-F_1}{mg-F_2}$: **alternativa D**.",
+  ],
+  // AFA 2010 · Q9
+  "800070298": [
+    "A curva conta uma história: a água esfria abaixo de $0\\ ^\\circ\\text{C}$ sem congelar (super-resfriamento) até $-5\\ ^\\circ\\text{C}$ no ponto $M$; aí a solidificação começa de repente e a temperatura salta de volta a $0\\ ^\\circ\\text{C}$ no ponto $N$.",
+    "Nesse salto $MN$ praticamente não há troca de calor com o exterior: quem aquece os $160\\ \\text{g}$ de água de $-5\\ ^\\circ\\text{C}$ até $0\\ ^\\circ\\text{C}$ é o calor liberado pela parte que se solidifica. Chamando essa massa de $m$, o balanço é: calor liberado ao solidificar = calor absorvido ao aquecer.",
+    "Traduzindo, $m\\cdot80=160\\cdot1{,}0\\cdot5$, ou seja, $80m=800$ e $m=10\\ \\text{g}$.",
+    "Solidificam-se $10\\ \\text{g}$ no trecho $MN$: **alternativa B**.",
+  ],
+  // AFA 2010 · Q10
+  "800070300": [
+    "O que transborda é o excesso de dilatação do líquido em relação ao recipiente: é exatamente a dilatação aparente, medida pelo volume derramado de $27\\ \\text{cm}^3$.",
+    "A ideia é repartir esse excesso pelo volume inicial e pelo aquecimento: o conjunto aqueceu de $20\\ ^\\circ\\text{C}$ a $120\\ ^\\circ\\text{C}$, ou seja, $\\Delta\\theta=100\\ ^\\circ\\text{C}$, partindo de $V_0=3000\\ \\text{cm}^3$.",
+    "Logo, $\\gamma_{\\text{ap}}=\\dfrac{\\Delta V_{\\text{ap}}}{V_0\\,\\Delta\\theta}=\\dfrac{27}{3000\\cdot100}=\\dfrac{27}{300000}=9{,}0\\cdot10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "O coeficiente aparente é $9{,}0\\cdot10^{-5}\\ ^\\circ\\text{C}^{-1}$: **alternativa B**.",
+  ],
+  // AFA 2010 · Q11
+  "800070301": [
+    "Conte os quadradinhos da figura, cada um de $1\\ \\text{cm}$: o objeto $AB$ tem $2\\ \\text{cm}$, a imagem $A'B'$ tem $1\\ \\text{cm}$ e é invertida, e as bases $B$ e $B'$ distam $3\\ \\text{cm}$. Imagem real, invertida e menor: espelho côncavo, com o objeto mais longe do espelho que a imagem.",
+    "O aumento inicial é $A=-\\dfrac{1}{2}$ (negativo pela inversão), e como $A=-\\dfrac{p'}{p}$, temos $p'=\\dfrac{p}{2}$. A distância entre objeto e imagem é $p-p'=3\\ \\text{cm}$, logo $\\dfrac{p}{2}=3$, isto é, $p=6\\ \\text{cm}$ e $p'=3\\ \\text{cm}$.",
+    "Com esses valores, ache a distância focal do espelho: $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}=\\dfrac{1}{6}+\\dfrac{1}{3}=\\dfrac{1}{2}$, portanto $f=2\\ \\text{cm}$.",
+    "Agora o objeto vai para uma posição com aumento igual a $+2$ (positivo: imagem direita e virtual, objeto entre o foco e o espelho). De $A=-\\dfrac{p'}{p}=2$ vem $p'=-2p$; substituindo na equação do espelho, $\\dfrac{1}{2}=\\dfrac{1}{p}-\\dfrac{1}{2p}=\\dfrac{1}{2p}$, donde $p=1\\ \\text{cm}$.",
+    "A nova posição do objeto é $p=1\\ \\text{cm}$: **alternativa A**.",
+  ],
+  // AFA 2010 · Q12
+  "800070302": [
+    "Leia o diagrama $V\\times T$ trecho a trecho. Em $AB$, a temperatura fica constante e o volume aumenta: é uma expansão isotérmica. Em $BC$, o volume fica constante e a temperatura diminui: é um resfriamento isocórico.",
+    "No diagrama $P\\times V$, a expansão isotérmica aparece como uma hipérbole descendo para a direita: o volume cresce e, para manter $PV$ constante, a pressão cai. É o trecho $AB$ partindo do volume menor e da pressão maior.",
+    "Já o trecho $BC$, com volume fixo e temperatura caindo, vira um segmento vertical para baixo no diagrama $P\\times V$: mesmo volume, pressão menor no fim, pois a pressão acompanha a temperatura absoluta.",
+    "Assim, $AB$ é uma hipérbole de expansão e $BC$ é um segmento vertical descendente: **alternativa A**.",
+  ],
+  // AFA 2010 · Q13
+  "800070303": [
+    "Olhe a figura: através da lente, as letras MIA aparecem direitas e ampliadas em relação às letras fora dela. Imagem direita e maior, vista através da lente, é o comportamento de uma lente convergente funcionando como lupa, com o objeto entre a lente e seu foco.",
+    "Lente convergente no ar é a de bordos finos. Entre as opções, plano-côncava e bicôncava são divergentes, e a convexo-côncava é o menisco divergente, de bordos grossos.",
+    "Resta o menisco convergente, de bordos finos: a lente côncavo-convexa.",
+    "A lente é côncavo-convexa: **alternativa B**.",
+  ],
+  // AFA 2010 · Q14
+  "800070304": [
+    "No padrão de Young, máximos e mínimos se alternam com espaçamento regular. Chame de $\\Delta$ a distância entre dois mínimos consecutivos: é o 'passo' do desenho das franjas.",
+    "Na figura, $A$ é o primeiro mínimo à direita do máximo central e $B$ é o segundo mínimo à direita; entre eles há exatamente um passo, $\\overline{AB}=\\Delta$. Já $C$ é o segundo mínimo à esquerda, simétrico de $B$ em relação ao centro.",
+    "A distância de $B$ até $C$ atravessa o centro e soma três passos: $\\overline{BC}=3\\Delta$. Portanto, $\\dfrac{\\overline{AB}}{\\overline{BC}}=\\dfrac{\\Delta}{3\\Delta}=\\dfrac{1}{3}$.",
+    "A razão vale $\\dfrac{1}{3}$: **alternativa B**.",
+  ],
+  // AFA 2010 · Q15
+  "800070306": [
+    "Compare os potenciais dos dois pontos. O ponto $A$ está no plano médio entre os anéis: fica à mesma distância do anel positivo e do anel negativo, de cargas de mesmo módulo. As contribuições se cancelam e $V_A=0$, onde quer que $A$ esteja nesse plano.",
+    "O ponto $B$ está no eixo, além do anel positivo $O'$: está mais perto das cargas positivas do que das negativas, então o potencial ali é positivo, $V_B>0$.",
+    "Um agente externo move a carga de prova negativa com velocidade constante, sem variar a energia cinética; seu trabalho é a variação da energia potencial elétrica: $\\tau_{\\text{ext}}=q\\,(V_B-V_A)$. Como $q<0$ e $V_B-V_A>0$, o produto é negativo — a força elétrica é quem faz o trabalho positivo no deslocamento.",
+    "O trabalho do agente externo será negativo: **alternativa D**.",
+  ],
+  // AFA 2010 · Q16
+  "800070309": [
+    "Desenhe os pontos $A$ e $B$: são simétricos em relação à vertical, logo estão à mesma altura. Ao ir de $A$ até $B$, o peso não realiza trabalho líquido, pois a esfera desce e volta a subir até a mesma cota.",
+    "Quem realiza trabalho é a força elétrica: a carga é positiva e o campo $\\vec{E}$ aponta para a esquerda, então a força $q\\vec{E}$ empurra a esfera justamente no sentido do deslocamento, de $A$ para $B$.",
+    "O deslocamento horizontal entre os dois pontos é a soma dos afastamentos de cada lado: $2\\,l\\sin\\theta$. O trabalho elétrico é força vezes esse deslocamento, $\\tau=qE\\cdot2\\,l\\sin\\theta$, e, partindo do repouso, ele vira energia cinética em $B$: $E_c=2qEl\\sin\\theta$.",
+    "A energia cinética em $B$ vale $2qEl\\sin\\theta$: **alternativa A**.",
+  ],
+  // AFA 2010 · Q17
+  "800070311": [
+    "Desenhe o circuito pelos nós: as três pilhas somam $3\\cdot1{,}5=4{,}5\\ \\text{V}$. A corrente sai do polo positivo, atravessa $R_1$ e depois se divide entre dois ramos em paralelo: um com $R_3$ e outro com $R_2$ em série com o amperímetro. O voltímetro $V_1$ está sobre $R_1$ e $V_2$ sobre $R_2$, indicando $2{,}0\\ \\text{V}$.",
+    "Como o amperímetro ideal não tem resistência, a tensão do ramo de $R_2$ é a própria tensão do paralelo, $2{,}0\\ \\text{V}$, que também é a tensão sobre $R_3$. Sobra para $R_1$ o restante da fonte: $V_1=4{,}5-2{,}0=2{,}5\\ \\text{V}=\\dfrac{5}{2}\\ \\text{V}$.",
+    "A corrente total, que atravessa $R_1$, é $i=\\dfrac{V_1}{R_1}=\\dfrac{2{,}5}{2{,}5}=1{,}0\\ \\text{A}$. A corrente em $R_3$ é $i_3=\\dfrac{2{,}0}{3{,}0}=\\dfrac{2}{3}\\ \\text{A}$; o que sobra vai pelo ramo do amperímetro: $i_2=1-\\dfrac{2}{3}=\\dfrac{1}{3}\\ \\text{A}$.",
+    "Por fim, $R_2$ tem $2{,}0\\ \\text{V}$ com corrente de $\\dfrac{1}{3}\\ \\text{A}$, logo $R_2=\\dfrac{2{,}0}{1/3}=6\\ \\Omega$. As indicações são $\\dfrac{5}{2}$, $\\dfrac{1}{3}$ e $6$: **alternativa C**.",
+  ],
+  // AFA 2010 · Q18
+  "800070313": [
+    "Olhe o fio de baixo da figura: ele liga diretamente os dois polos da fonte de $12\\ \\text{V}$, formando um curto-circuito. Um fio ideal em paralelo com todo o restante do circuito impõe diferença de potencial nula entre seus extremos.",
+    "Com os dois lados do circuito no mesmo potencial, não há tensão disponível para carregar o capacitor: a ddp entre suas placas é $U=0$, independentemente dos resistores desenhados.",
+    "A carga de um capacitor é $Q=CU$; com $U=0$, vem $Q=1\\ \\mu\\text{F}\\cdot0=0\\ \\mu\\text{C}$.",
+    "A carga do capacitor é $0\\ \\mu\\text{C}$: **alternativa D**.",
+  ],
+  // AFA 2010 · Q19
+  "800070314": [
+    "A partícula cai sob duas forças: o peso, que a acelera para baixo, e a força magnética, que surge quando ela ganha velocidade e desvia sua trajetória. A pergunta é só sobre energia, e aí há um atalho importante.",
+    "A força magnética é sempre perpendicular à velocidade, então ela muda a direção do movimento, mas nunca realiza trabalho nem altera o módulo da velocidade. Quem entrega energia cinética é apenas a gravidade, na queda de altura $h$.",
+    "Partindo do repouso, pelo teorema da energia cinética, $E_c=\\tau_{\\text{peso}}=mgh$, qualquer que seja o desvio causado pelo campo $\\vec{B}$.",
+    "A energia cinética ao atingir o plano $xy$ vale $mgh$: **alternativa A**.",
+  ],
+  // AFA 2010 · Q20
+  "800070316": [
+    "Imagine os elétrons livres do condutor sendo arrastados junto com a barra que se move para a direita num campo $\\vec{B}$ saindo da página. A força magnética sobre cada carga empurra os portadores ao longo da barra, separando cargas nas extremidades — é a afirmação I.",
+    "Essa separação cria um campo elétrico $\\vec{E}$ dentro do condutor, cuja força sobre os portadores aponta contra a força magnética. A separação cresce até as duas forças se equilibrarem, $qE=qvB$: é a afirmação II.",
+    "Com o equilíbrio, resta uma diferença de potencial permanente entre as extremidades, a força eletromotriz de movimento $\\varepsilon=BLv$, sendo $L$ o comprimento da barra: é a afirmação III.",
+    "As três afirmações estão corretas, I, II e III: **alternativa D**.",
   ],
 };
