@@ -3,6 +3,8 @@ import { simuladaoQuestions } from './simuladao-questions';
 import { kuadroPhysicsQuestions } from './kuadro-physics-questions';
 import { kuadroDiscursiveQuestions } from './kuadro-discursive-questions';
 import { amaQuestions } from './ama-questions';
+import { amaResolutions } from './ama-resolutions';
+import { itaResolutions } from './ita-resolutions';
 
 export type Institution = string;
 
@@ -42,7 +44,7 @@ export type Question = {
   curatedAt?: number;
 };
 
-export const importedQuestions: Question[] = [
+const importedQuestionsBase: Question[] = [
   ...simuladaoQuestions,
   ...enemQuestions,
   ...kuadroPhysicsQuestions,
@@ -2952,7 +2954,7 @@ export const importedQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Energia cinética em campos gravitacional e magnético",
-    "text": "Considere um sistema de coordenadas x, y, z com respectivos vetores de base {î, ĵ, k̂}, sendo z a coordenada vertical. Uma partícula de massa m e carga elétrica de módulo q é colocada em movimento no vácuo, com velocidade v⃗ = v senθ î − v cosθ k̂, em um espaço tridimensional. Nesse espaço, existem um campo magnético uniforme, B⃗ = Bî, e um campo gravitacional constante, g⃗ = −gk̂. O ângulo $\\theta$ é escolhido de tal forma que a energia cinética da partícula seja conservada. Dadas essas informações, é possível inferir que a energia cinética da partícula é igual a",
+    "text": "Considere um sistema de coordenadas x, y, z com respectivos vetores de base {î, ĵ, k̂}, sendo z a coordenada vertical. Uma partícula de massa m e carga elétrica de módulo q é colocada em movimento no vácuo, com velocidade v⃗ = v senθ ĵ − v cosθ k̂, em um espaço tridimensional. Nesse espaço, existem um campo magnético uniforme, B⃗ = Bî, e um campo gravitacional constante, g⃗ = −gk̂. O ângulo $\\theta$ é escolhido de tal forma que a energia cinética da partícula seja conservada. Dadas essas informações, é possível inferir que a energia cinética da partícula é igual a",
     "options": [
       "$m^{3}\\frac{g^{2}}{q^{2}B^{2}}$",
       "$(\\frac{2}{3})m^{3}\\frac{g^{2}}{q^{2}B^{2}}$",
@@ -20000,3 +20002,10 @@ export const importedQuestions: Question[] = [
     "essentialFigure": false
   }
 ];
+
+// Resoluções textuais passo a passo mescladas por id (ENEM já vem mesclado
+// em enem-questions.ts; AMA e ITA entram aqui).
+export const importedQuestions: Question[] = importedQuestionsBase.map((question) => ({
+  ...question,
+  resolution: question.resolution ?? amaResolutions[question.id] ?? itaResolutions[question.id],
+}));

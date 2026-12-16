@@ -6823,13 +6823,13 @@ const enemQuestionsBase: Question[] = [
     "topic": "Mecânica",
     "level": "Médio",
     "title": "Transformações de energia no salto com vara",
-    "text": "Uma das modalidades presentes nas olimpíadas é o salto com vara. As etapas de um dos saltos de um atleta estão representadas na figura:",
+    "text": "Uma das modalidades presentes nas olimpíadas é o salto com vara. As etapas de um dos saltos de um atleta estão representadas na figura: Desprezando-se as forças dissipativas (resistência do ar e atrito), para que o salto atinja a maior altura possível, ou seja, o máximo de energia seja conservada, é necessário que",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "a energia cinética, representada na etapa I, seja totalmente convertida em energia potencial elástica representada na etapa IV.",
+      "a energia cinética, representada na etapa II, seja totalmente convertida em energia potencial gravitacional, representada na etapa IV.",
+      "a energia cinética, representada na etapa I, seja totalmente convertida em energia potencial gravitacional, representada na etapa III.",
+      "a energia potencial gravitacional, representada na etapa II, seja totalmente convertida em energia potencial elástica, representada na etapa IV.",
+      "a energia potencial gravitacional, representada na etapa I, seja totalmente convertida em energia potencial elástica, representada na etapa III."
     ],
     "answer": 2,
     "answerLabel": "C",
