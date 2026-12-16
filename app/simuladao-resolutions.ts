@@ -1,0 +1,288 @@
+// Resoluções textuais do Simuladão (FTD): objetivas Q1 a Q60 nesta leva
+// (47 de 677 objetivas; discursivas ficam para depois).
+// Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
+// (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
+// intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
+// Chave: id da questão. Cada passo é um item da lista exibida após
+// verificar a resposta; fórmulas inline em $...$.
+export const simuladaoResolutions: Record<number, string[]> = {
+  "80000001": [
+    "Pense em filmar a cena com câmeras diferentes: quem está sentado na carteira vê os colegas parados, mas uma câmera presa no professor que anda veria a turma se afastando e se aproximando. Movimento e repouso dependem de quem observa, do referencial escolhido.",
+    "Por isso não existe repouso absoluto: sempre dá para escolher um referencial 'colado' no corpo. No referencial do próprio professor, ele está parado e é a sala que se move em relação a ele.",
+    "As outras afirmações prendem a velocidade a um único observador ou negam essa liberdade de escolha do referencial.",
+    "Logo, mesmo andando pela sala, há um referencial em que o professor está em repouso: **alternativa E**.",
+  ],
+  "80000002": [
+    "Desenhe a estrada como uma régua: o móvel sai do km $50$, avança até o km $60$ e depois volta até o km $32$. São dois trechos: $10\\ \\text{km}$ para frente e $28\\ \\text{km}$ para trás.",
+    "O deslocamento escalar só olha o começo e o fim da régua, como uma seta do ponto inicial ao final: $\\Delta s=32-50=-18\\ \\text{km}$. O sinal negativo diz que, no saldo, ele terminou atrás de onde partiu.",
+    "Já a distância efetivamente percorrida soma tudo o que o odômetro contou, sem cancelar ida com volta: $10+28=38\\ \\text{km}$.",
+    "Portanto, $-18\\ \\text{km}$ e $38\\ \\text{km}$: **alternativa C**.",
+  ],
+  "80000003": [
+    "Imagine a pista como o contorno de um retângulo de $160\\ \\text{m}$ por $60\\ \\text{m}$, com o atleta partindo do canto inferior esquerdo e subindo pelo lado maior, como mostra a figura.",
+    "Em $60\\ \\text{s}$ a $5\\ \\text{m/s}$, ele percorre $5\\times 60=300\\ \\text{m}$ ao longo do contorno: sobe os $160\\ \\text{m}$ do lado maior, atravessa os $60\\ \\text{m}$ do lado menor e desce $300-160-60=80\\ \\text{m}$ pelo outro lado maior.",
+    "O deslocamento, porém, é a seta reta do ponto de partida ao ponto de chegada: ele está $60\\ \\text{m}$ para o lado e $160-80=80\\ \\text{m}$ para cima em relação à largada. É um triângulo de catetos $60$ e $80$.",
+    "Pitágoras fecha a conta: $|\\Delta\\vec r|=\\sqrt{60^2+80^2}=\\sqrt{10\\,000}=100\\ \\text{m}$: **alternativa A**.",
+  ],
+  "80000004": [
+    "Para comparar velocidades, coloque todas na mesma 'régua', em metros por segundo, como quem converte moedas antes de comparar preços.",
+    "O homem: $v_H=3{,}6\\ \\text{km/h}=\\dfrac{3{,}6}{3{,}6}=1{,}0\\ \\text{m/s}$. A ave: $v_A=30\\ \\text{m/min}=\\dfrac{30}{60}=0{,}50\\ \\text{m/s}$. O inseto: $v_I=60\\ \\text{cm/s}=0{,}60\\ \\text{m/s}$.",
+    "Ordenando do maior para o menor: $1{,}0>0{,}60>0{,}50$, ou seja, $v_H>v_I>v_A$.",
+    "Portanto: **alternativa E**.",
+  ],
+  "80000005": [
+    "Maria sai do km $60$ e chega ao km $0$: na régua da estrada ela andou $60\\ \\text{km}$, só que no sentido contrário ao da numeração dos marcos.",
+    "O relógio marca das $6\\text{h}30$ às $7\\text{h}15$, ou seja, $45\\ \\text{min}=\\dfrac{3}{4}\\ \\text{h}$ de viagem.",
+    "Velocidade média é distância dividida pelo tempo, como repartir os quilômetros igualmente pelas horas: $v_m=\\dfrac{60}{3/4}=80\\ \\text{km/h}$ em módulo.",
+    "Logo, $80\\ \\text{km/h}$: **alternativa D**.",
+  ],
+  "80000006": [
+    "A rota desenhada no mapa é uma curva comprida; a ideia é medi-la com o segmento $AB$, que serve de régua: $AB$ corresponde a $5\\,000\\ \\text{km}$. Esticando um barbante sobre a rota, ela vale cerca de quatro vezes esse segmento.",
+    "Então a distância total da migração é aproximadamente $4\\times 5\\,000=20\\,000\\ \\text{km}$.",
+    "Espalhando essa distância pelos $10\\,000$ anos estimados: $v_m=\\dfrac{20\\,000\\ \\text{km}}{10\\,000\\ \\text{anos}}=2{,}0\\ \\text{km/ano}$.",
+    "É uma ocupação lentíssima, poucos quilômetros por ano: **alternativa D**.",
+  ],
+  "80000007": [
+    "Velocidade constante quer dizer: a cada hora, o carro 'engole' $72{,}0\\ \\text{km}$ de estrada, sempre no mesmo ritmo.",
+    "O tempo é $1\\ \\text{h}\\ 10\\ \\text{min}=1+\\dfrac{10}{60}=\\dfrac{7}{6}\\ \\text{h}$.",
+    "Multiplicando ritmo por tempo: $\\Delta s=v\\,\\Delta t=72{,}0\\times\\dfrac{7}{6}=84{,}0\\ \\text{km}$.",
+    "Portanto: **alternativa D**.",
+  ],
+  "80000008": [
+    "Ano-luz não é tempo, é distância: é o quanto a luz anda em um ano, como dizer 'uma hora de caminhada' para medir um caminho.",
+    "Em um ano há cerca de $3{,}0\\times 10^{7}\\ \\text{s}$, então $1\\ \\text{ano-luz}\\approx 3{,}0\\times 10^{5}\\ \\text{km/s}\\times 3{,}0\\times 10^{7}\\ \\text{s}=9{,}0\\times 10^{12}\\ \\text{km}$.",
+    "Andrômeda está a $2{,}3\\times 10^{6}$ dessas réguas: $d\\approx 2{,}3\\times 10^{6}\\times 9{,}0\\times 10^{12}\\approx 2\\times 10^{19}\\ \\text{km}$.",
+    "Logo, aproximadamente $2\\times 10^{19}\\ \\text{km}$: **alternativa C**.",
+  ],
+  "80000009": [
+    "A regra prática eleva ao quadrado: distanciamento $=\\left(\\dfrac{v}{10}\\right)^2$ metros, com $v$ em km/h. Como é quadrado, a distância cresce bem mais rápido que a velocidade.",
+    "A $70\\ \\text{km/h}$: $\\left(\\dfrac{70}{10}\\right)^2=7^2=49\\ \\text{m}$. A $100\\ \\text{km/h}$: $\\left(\\dfrac{100}{10}\\right)^2=10^2=100\\ \\text{m}$.",
+    "De $49\\ \\text{m}$ para $100\\ \\text{m}$, o aumento é de $51\\ \\text{m}$, praticamente o mesmo valor inicial: $\\dfrac{51}{49}\\approx 1{,}0$, ou seja, cerca de $100\\%$.",
+    "Portanto, aumenta aproximadamente $100\\%$: **alternativa E**.",
+  ],
+  "80000010": [
+    "Tempo de viagem é distância dividida pelo ritmo: quantas 'porções' de $800\\ \\text{km}$ cabem nos $1\\,480\\ \\text{km}$ do percurso.",
+    "$\\Delta t=\\dfrac{1\\,480}{800}=1{,}85\\ \\text{h}$. A parte inteira é $1\\ \\text{h}$; o restante, $0{,}85\\ \\text{h}$, vira minutos multiplicando por $60$: $0{,}85\\times 60=51\\ \\text{min}$.",
+    "Total: $1$ hora e $51$ minutos.",
+    "Portanto: **alternativa A**.",
+  ],
+  "80000011": [
+    "Primeiro descubra quanto tempo o pai leva até o supermercado: $1{,}5\\ \\text{km}$ a $3{,}6\\ \\text{km/h}$ dá $\\Delta t=\\dfrac{1{,}5}{3{,}6}\\ \\text{h}=25\\ \\text{min}$.",
+    "Fernão sai $5$ minutos depois e chega junto com o pai, então ele tem só $25-5=20\\ \\text{min}=\\dfrac{1}{3}\\ \\text{h}$ para cobrir os mesmos $1{,}5\\ \\text{km}$.",
+    "Velocidade média dele: $v_m=\\dfrac{1{,}5}{1/3}=4{,}5\\ \\text{km/h}$.",
+    "Logo: **alternativa C**.",
+  ],
+  "80000012": [
+    "Some a viagem inteira como quem soma os pedaços de um barbante: distância total $60+90+42=192\\ \\text{km}$.",
+    "O tempo em movimento é $80$ min do primeiro trecho, mais $\\dfrac{90\\ \\text{km}}{60\\ \\text{km/h}}=1{,}5\\ \\text{h}=90$ min do segundo, mais $30$ min do terceiro: $200$ min. Com as paradas de $10$ e $13$ min, o total sobe para $223$ min.",
+    "Sem paradas, a velocidade média seria $\\dfrac{192\\ \\text{km}}{200/60\\ \\text{h}}=\\dfrac{192}{10/3}=57{,}6\\ \\text{km/h}$. Com paradas, ela cai para cerca de $51{,}6\\ \\text{km/h}$, o que derruba as demais afirmações.",
+    "A afirmativa verdadeira é a dos $57{,}6\\ \\text{km/h}$ sem paradas: **alternativa E**.",
+  ],
+  "80000013": [
+    "Leia o gráfico como a história da partícula: ela fica parada em $x=2{,}0\\times 10^{2}\\ \\text{m}$ até $t=3{,}0$ min e depois sobe em linha reta até $x=8{,}0\\times 10^{2}\\ \\text{m}$ em $t=6{,}0$ min.",
+    "Entre $t=2{,}0$ min e $t=6{,}0$ min, a posição vai de $200\\ \\text{m}$ a $800\\ \\text{m}$: deslocamento de $600\\ \\text{m}$ em $4{,}0$ min $=240\\ \\text{s}$.",
+    "Velocidade média é esse deslocamento repartido pelo tempo: $v_m=\\dfrac{600}{240}=2{,}5\\ \\text{m/s}$.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000014": [
+    "Cada trem tem sua 'receita' de posição: $s_1=k_1+40t$ e $s_2=k_2+60t$. Estar lado a lado em $t=2{,}0\\ \\text{h}$ significa que as duas receitas dão o mesmo $s$ nesse instante.",
+    "Substituindo: $k_1+40\\times 2=k_2+60\\times 2$, isto é, $k_1+80=k_2+120$.",
+    "Passando os termos: $k_1-k_2=120-80=40\\ \\text{km}$. Faz sentido: o trem 2 é mais rápido, então precisou partir $40\\ \\text{km}$ atrás para emparelhar em $2$ h.",
+    "Logo, $k_1-k_2=40\\ \\text{km}$: **alternativa B**.",
+  ],
+  "80000015": [
+    "Imagine uma perseguição: $B$ parte na frente, em $150\\ \\text{m}$, mas anda a $30\\ \\text{m/s}$; $A$ parte de $50\\ \\text{m}$ a $50\\ \\text{m/s}$, ganhando $20\\ \\text{m}$ a cada segundo sobre $B$.",
+    "A vantagem inicial de $B$ é $100\\ \\text{m}$; com ganho de $20\\ \\text{m/s}$, $A$ apaga essa vantagem em $\\dfrac{100}{20}=5\\ \\text{s}$. É o encontro: $50+50t=150+30t$ dá $t=5\\ \\text{s}$.",
+    "Nesse instante, a posição é $s_A=50+50\\times 5=300\\ \\text{m}$ (confere com $s_B=150+30\\times 5=300\\ \\text{m}$).",
+    "Encontro no ponto $300\\ \\text{m}$: **alternativa D**.",
+  ],
+  "80000016": [
+    "Na mesma perseguição, a distância entre eles começa em $100\\ \\text{m}$ e encolhe $20\\ \\text{m}$ por segundo, pois $A$ ganha $50-30=20\\ \\text{m/s}$ sobre $B$.",
+    "Para a distância cair de $100\\ \\text{m}$ para $50\\ \\text{m}$, precisam sumir $50\\ \\text{m}$ de vantagem: $\\Delta t=\\dfrac{50}{20}=2{,}5\\ \\text{s}$.",
+    "Conferindo pelas posições: $s_B-s_A=(150+30t)-(50+50t)=100-20t=50$ dá $t=2{,}5\\ \\text{s}$ (o primeiro instante; depois do encontro a distância voltaria a $50\\ \\text{m}$, fora das opções).",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000017": [
+    "A pegadinha é que não precisamos saber nada do carro $B$: quem anda sem parar, sempre a $80\\ \\text{km/h}$, é o carro $A$. Basta contar o tempo entre as duas ultrapassagens.",
+    "Da primeira ultrapassagem até $A$ passar pelo posto são $12$ min; dali até $B$ ultrapassar de novo, mais $6$ min. Total: $18$ min $=0{,}30\\ \\text{h}$.",
+    "Nesse tempo, $A$ percorre $\\Delta s=80\\times 0{,}30=24\\ \\text{km}$.",
+    "Logo, $24\\ \\text{km}$: **alternativa D**.",
+  ],
+  "80000018": [
+    "Pense do ponto de vista do homem: o caminhão, que anda $5$ vezes mais rápido, aproxima-se dele com velocidade relativa $5v-v=4v$, como se o homem estivesse parado e o caminhão viesse a $4v$.",
+    "Para ultrapassar por completo, o caminhão precisa 'passar' os seus $20\\ \\text{m}$ de comprimento em relação ao homem: o tempo disso é $\\Delta t=\\dfrac{20}{4v}=\\dfrac{5}{v}$.",
+    "Nesse tempo, em relação à estrada, o caminhão anda $\\Delta s=5v\\times\\dfrac{5}{v}=25\\ \\text{m}$ — um pouco mais que o próprio comprimento, porque o homem também avançou.",
+    "Portanto, $25\\ \\text{m}$: **alternativa B**.",
+  ],
+  "80000019": [
+    "Atravessar a ponte por completo é uma viagem maior que a ponte: a frente do trem entra, mas ele só terminou de atravessar quando a traseira sai. O percurso da frente é ponte mais comprimento do trem.",
+    "A velocidade é $60\\ \\text{km/h}=\\dfrac{60}{3{,}6}\\approx 16{,}7\\ \\text{m/s}$; em $36\\ \\text{s}$, a frente anda $16{,}7\\times 36=600\\ \\text{m}$.",
+    "Descontando os $200\\ \\text{m}$ do trem: ponte $=600-200=400\\ \\text{m}$.",
+    "Logo: **alternativa B**.",
+  ],
+  "80000020": [
+    "Os dois trens andam a $36\\ \\text{km/h}=10\\ \\text{m/s}$. O cruzamento fica 'ocupado' pelo trem $A$ desde que a frente dele chega até a traseira sair: a frente está a $2\\,000\\ \\text{m}$ e o trem tem $150\\ \\text{m}$, então a traseira só libera o cruzamento após percorrer $2\\,150\\ \\text{m}$, em $215\\ \\text{s}$.",
+    "Como $B$ passa depois e não há colisão, a frente de $B$ só pode chegar ao cruzamento após esses $215\\ \\text{s}$. Andando também a $10\\ \\text{m/s}$, isso exige distância inicial maior que $10\\times 215=2\\,150\\ \\text{m}$.",
+    "O comprimento de $B$ não entra nessa conta: quem não pode chegar antes é a frente dele. Por isso o limiar correto é $2\\,150\\ \\text{m}$, e não $2\\,050\\ \\text{m}$ do gabarito, que desconta indevidamente os $100\\ \\text{m}$ de $B$ — divergência registrada para a curadoria.",
+    "Portanto, necessariamente maior que $2\\,150\\ \\text{m}$: **alternativa D**.",
+  ],
+  "80000021": [
+    "No gráfico, a posição cai em linha reta de $20\\ \\text{m}$ para $10\\ \\text{m}$ em $5\\ \\text{s}$: o móvel anda para trás, perdendo $10\\ \\text{m}$ a cada $5\\ \\text{s}$, ou seja, $v=\\dfrac{10-20}{5}=-2\\ \\text{m/s}$.",
+    "A receita da posição é $x=20-2t$: começa em $20\\ \\text{m}$ e diminui $2\\ \\text{m}$ por segundo.",
+    "Queremos $x=-30\\ \\text{m}$: $-30=20-2t$ dá $2t=50$, $t=25\\ \\text{s}$.",
+    "Logo, em $25\\ \\text{s}$: **alternativa D**.",
+  ],
+  "80000023": [
+    "Num gráfico $v\\times t$, o deslocamento é a área embaixo da curva: cada fatiazinha de velocidade vezes tempo é um pedacinho de caminho, como somar os passos.",
+    "Aqui a velocidade é constante, $10\\ \\text{m/s}$, e o intervalo de $2{,}0$ a $3{,}0\\ \\text{s}$ dura $1{,}0\\ \\text{s}$: a área é um retângulo de $10\\times 1{,}0=10\\ \\text{m}$.",
+    "Portanto, deslocamento de $10\\ \\text{m}$: **alternativa B**.",
+  ],
+  "80000024": [
+    "A velocidade é a inclinação do gráfico $S\\times t$: trecho subindo é velocidade positiva, trecho deitado é repouso, trecho descendo é velocidade negativa.",
+    "De $0$ a $2\\ \\text{s}$, $S$ vai de $-10$ a $10\\ \\text{m}$: $v=\\dfrac{20}{2}=+10\\ \\text{m/s}$. De $2$ a $4\\ \\text{s}$, $S$ fica em $10\\ \\text{m}$: $v=0$. De $4$ a $8\\ \\text{s}$, $S$ cai de $10$ a $-10\\ \\text{m}$: $v=\\dfrac{-20}{4}=-5\\ \\text{m/s}$. Depois, repouso outra vez.",
+    "O gráfico $v\\times t$ correto é o de degraus $+10$, $0$, $-5$, $0$ nesses intervalos.",
+    "Esse é o gráfico da **alternativa B**.",
+  ],
+  "80000025": [
+    "Velocidade média só olha a foto inicial e a foto final: posição de partida, posição de chegada e tempo total. O caminho do meio não importa.",
+    "Nos três gráficos, o corpo parte de $x=0$, termina em $x=a/2$ e o tempo total é o mesmo, $b$. Logo $v_m=\\dfrac{a/2}{b}$ nas três situações.",
+    "As velocidades instantâneas mudam, porque as inclinações dos trechos são diferentes, mas a média é a mesma.",
+    "Portanto, são iguais as velocidades médias: **alternativa A**.",
+  ],
+  "80000026": [
+    "Partindo do repouso com aceleração constante, a velocidade cresce proporcionalmente ao tempo: no dobro do tempo, o dobro da velocidade média no percurso.",
+    "Distância é velocidade média vezes tempo; se os dois fatores dobram juntos, a distância quadruplica. É o que diz $\\Delta s=\\dfrac{1}{2}at^2$: o tempo entra ao quadrado.",
+    "Logo, a distância é diretamente proporcional ao quadrado do tempo de percurso.",
+    "Portanto: **alternativa C**.",
+  ],
+  "80000027": [
+    "Olhe o velocímetro como uma escada: a cada minuto, a velocidade sobe um degrau igual, de $12$ para $18$, $24$, $30\\ \\text{km/h}$ — sempre $+6\\ \\text{km/h}$ por minuto.",
+    "Aceleração média é justamente esse ganho de velocidade por tempo: $a_m=\\dfrac{\\Delta v}{\\Delta t}=6\\ \\text{km/h}$ por minuto. O movimento é acelerado, não uniforme nem retardado.",
+    "Observação para a curadoria: a alternativa E diz a mesma coisa em outra unidade ($6\\ \\text{km/h}$ por minuto $=0{,}1\\ \\text{km/h}$ por segundo); o gabarito esperado é o da B.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000028": [
+    "Partindo do repouso e acelerando sempre igual, a velocidade cresce em linha reta e a distância é a área do triângulo no gráfico $v\\times t$ — ou, na fórmula, $\\Delta s=\\dfrac{1}{2}at^2$.",
+    "Substituindo: $100=\\dfrac{1}{2}a\\times 5^2=\\dfrac{25}{2}a$.",
+    "Logo $a=\\dfrac{200}{25}=8\\ \\text{m/s}^2$.",
+    "Portanto: **alternativa A**.",
+  ],
+  "80000029": [
+    "A velocidade $v=-4+t$ começa negativa, zera em $t=4\\ \\text{s}$ e depois fica positiva: a partícula anda para trás, para, e volta pelo mesmo caminho, como um pêndulo que retorna ao ponto de partida.",
+    "Em $t=8\\ \\text{s}$, a velocidade é $+4\\ \\text{m/s}$, simétrica à inicial: o trecho de ida e o de volta se cancelam exatamente.",
+    "Conferindo pela área no gráfico $v\\times t$ (ou por $\\Delta s=-4t+\\dfrac{t^2}{2}$): $\\Delta s=-4\\times 8+\\dfrac{64}{2}=-32+32=0$.",
+    "Deslocamento nulo: **alternativa B**.",
+  ],
+  "80000030": [
+    "Quando o problema dá velocidades e distância, mas não dá o tempo, o atalho é Torricelli: $v^2=v_0^2+2a\\Delta s$, que liga o 'antes' e o 'depois' sem passar pelo relógio.",
+    "Substituindo: $6^2=2^2+2a\\times 8$, ou seja, $36=4+16a$.",
+    "Logo $16a=32$ e $a=2\\ \\text{m/s}^2$.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000031": [
+    "Leia a tabela como marcos de estrada passando no relógio: a cada $5$ min, o automóvel avança exatamente $10\\ \\text{km}$ — de $0$ a $10$, $20$, $30$, $40\\ \\text{km}$, sempre no mesmo ritmo.",
+    "Ritmo que não muda é velocidade constante: $v=\\dfrac{10\\ \\text{km}}{5\\ \\text{min}}=2\\ \\text{km/min}$, sem aceleração.",
+    "Portanto, velocidade constante de $2\\ \\text{km/min}$: **alternativa E**.",
+  ],
+  "80000034": [
+    "Desenhe a cena: o carro parte do repouso numa extremidade do trecho de $2\\,000\\ \\text{m}$ e o trem, de $480\\ \\text{m}$, vem ao encontro a $79{,}2\\ \\text{km/h}=22\\ \\text{m/s}$. O cruzamento termina quando o carro encontra a traseira do trem, que parte a $2\\,000+480=2\\,480\\ \\text{m}$ dele.",
+    "O carro, acelerando a $2\\ \\text{m/s}^2$ do repouso, está em $s_{\\text{carro}}=\\dfrac{1}{2}\\times 2\\,t^2=t^2$. A traseira do trem avança ao encontro: $s_{\\text{traseira}}=2\\,480-22t$.",
+    "Igualando: $t^2=2\\,480-22t$, ou $t^2+22t-2\\,480=0$. Resolvendo, $t=\\dfrac{-22+\\sqrt{484+9\\,920}}{2}=\\dfrac{-22+102}{2}=40\\ \\text{s}$ (a raiz negativa não serve).",
+    "Logo, cerca de $40\\ \\text{s}$: **alternativa E**.",
+  ],
+  "80000035": [
+    "Num gráfico $v\\times t$, a aceleração é a inclinação da reta: quanto a velocidade muda dividida pelo tempo que leva para mudar.",
+    "A reta parte de $v=-4\\ \\text{m/s}$ em $t=0$ e cruza o zero em $t=8\\ \\text{s}$: a velocidade mudou $0-(-4)=4\\ \\text{m/s}$ em $8\\ \\text{s}$.",
+    "$a=\\dfrac{4}{8}=0{,}50\\ \\text{m/s}^2$ em módulo.",
+    "Portanto: **alternativa A**.",
+  ],
+  "80000036": [
+    "A distância até parar é a área embaixo do gráfico $v\\times t$: primeiro um retângulo de reação, depois um triângulo de frenagem.",
+    "Nos $0{,}5\\ \\text{s}$ iniciais, ele segue a $20\\ \\text{m/s}$: $20\\times 0{,}5=10\\ \\text{m}$. Freando de $20\\ \\text{m/s}$ a zero entre $0{,}5$ e $5{,}0\\ \\text{s}$, anda a área do triângulo: $\\dfrac{4{,}5\\times 20}{2}=45\\ \\text{m}$.",
+    "Total até parar: $10+45=55\\ \\text{m}$. Como o semáforo estava a $50\\ \\text{m}$, ele para $5\\ \\text{m}$ depois dele.",
+    "Portanto: **alternativa A**.",
+  ],
+  "80000037": [
+    "Altura de planta é crescimento acumulado: cada semana, a planta soma a velocidade de crescimento daquela semana. No gráfico $v\\times t$, esse acúmulo é a área embaixo da curva.",
+    "A planta $A$ cresce devagar o tempo todo, com curva baixa. A planta $B$ começa depois, mas dispara e mantém velocidade de crescimento bem maior por várias semanas: a área embaixo da curva de $B$ é claramente maior que a de $A$.",
+    "Área maior significa mais centímetros acumulados, ou seja, altura final maior para $B$.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000042": [
+    "O gráfico $x\\times t$ é uma parábola com a 'boca' para baixo, como o voo de uma bola: sobe, atinge o topo e desce. A velocidade é a inclinação da curva em cada instante.",
+    "No topo da parábola, em $t=2\\ \\text{s}$ e $x=2{,}5\\ \\text{m}$, a tangente fica horizontal: é o instante da virada, em que o ponto para de avançar e começa a voltar.",
+    "Inclinação horizontal significa velocidade nula nesse instante. Antes disso ela é positiva e depois, negativa, com aceleração negativa o tempo todo.",
+    "Logo, em $2$ segundos a velocidade é nula: **alternativa D**.",
+  ],
+  "80000045": [
+    "Na queda livre, a gravidade vai 'empurrando' o corpo e a velocidade cresce com a altura caída. Sem o tempo, Torricelli resolve: $v^2=v_0^2+2g\\Delta s$.",
+    "Partindo do repouso: $v^2=0+2\\times 10\\times 20=400$.",
+    "Logo $v=20\\ \\text{m/s}$ ao tocar o solo.",
+    "Portanto: **alternativa A**.",
+  ],
+  "80000046": [
+    "Depois que a bola sai da mão, quem manda nela é só a gravidade — o empurrão inicial muda a velocidade de partida, não a aceleração durante o voo.",
+    "É como soltar ou arremessar uma pedra para baixo: nos dois casos, a cada segundo a velocidade aumenta de $g$, nem mais, nem menos (desprezando o ar).",
+    "Portanto, a aceleração para baixo é exatamente igual a $g$.",
+    "Logo: **alternativa A**.",
+  ],
+  "80000047": [
+    "Lançado para cima, o corpo perde velocidade no ritmo da gravidade: a cada segundo, $10\\ \\text{m/s}$ a menos, como um carro freando sempre igual.",
+    "Em $2{,}0\\ \\text{s}$, ele perdeu $10\\times 2{,}0=20\\ \\text{m/s}$ dos $30\\ \\text{m/s}$ iniciais: $v=30-10\\times 2{,}0=10\\ \\text{m/s}$, ainda subindo.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000048": [
+    "Na subida, o corpo troca velocidade por altura até parar no topo. Torricelli liga os dois: $v^2=v_0^2-2gH$, com $v=0$ na altura máxima.",
+    "$0=30^2-2\\times 10\\times H$, ou seja, $20H=900$.",
+    "Logo $H=45\\ \\text{m}$.",
+    "Portanto: **alternativa E**.",
+  ],
+  "80000049": [
+    "A foto de múltipla exposição congela o corpo em instantes igualmente espaçados: $1\\,200$ fotos por minuto são $20$ por segundo, ou seja, $\\Delta t=1/20\\ \\text{s}=0{,}05\\ \\text{s}$ entre posições vizinhas. Na figura, as posições lidas na régua são $0$, $5$, $20$, $45$ e $80\\ \\text{cm}$ — os espaços crescem, como manda a queda acelerada.",
+    "Da primeira à última posição são $4$ intervalos: $t=4\\times 0{,}05=0{,}20\\ \\text{s}$, caindo $80\\ \\text{cm}=0{,}80\\ \\text{m}$ a partir do repouso.",
+    "Na queda, $\\Delta s=\\dfrac{1}{2}gt^2$: $0{,}80=\\dfrac{1}{2}g(0{,}20)^2=0{,}02g$, donde $g=40\\ \\text{m/s}^2$.",
+    "Portanto, $g=40\\ \\text{m/s}^2$ no planeta X: **alternativa D**.",
+  ],
+  "80000050": [
+    "Entre $A$ e $B$, o corpo ganha velocidade caindo; sem o tempo, Torricelli relaciona as velocidades com a distância: $v_B^2=v_A^2+2g\\Delta s$.",
+    "Substituindo: $50^2=10^2+2\\times 10\\times\\Delta s$, ou $2\\,500=100+20\\Delta s$.",
+    "Logo $20\\Delta s=2\\,400$ e $\\Delta s=120\\ \\text{m}$.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000053": [
+    "O comercial supõe que o rapaz, mais pesado, cai mais rápido e alcança o biscoito que caiu antes. É a ideia antiga de que corpos pesados caem mais depressa.",
+    "Para Galileu, em queda livre todos os corpos têm a mesma aceleração $g$, independentemente da massa: partindo do repouso do mesmo lugar, biscoito e rapaz caem lado a lado, mantendo a distância inicial — ele nunca alcança o biscoito.",
+    "Portanto, a cena é impossível porque a aceleração da gravidade não depende da massa dos corpos.",
+    "Logo: **alternativa D**.",
+  ],
+  "80000054": [
+    "A bola sobe perdendo velocidade, para no topo e desce ganhando velocidade. Ao passar de volta pela altura da sacada, $10\\ \\text{m}$, o módulo da velocidade é o mesmo da subida naquela altura — só muda o sentido.",
+    "Torricelli entre o lançamento e a sacada, com $g=10\\ \\text{m/s}^2$: $v^2=v_0^2-2g\\Delta s=15^2-2\\times 10\\times 10=225-200=25$.",
+    "Logo $|v|=5\\ \\text{m/s}$, para baixo, quando a pessoa a apanha.",
+    "Portanto: **alternativa C**.",
+  ],
+  "80000055": [
+    "No primeiro segundo, em queda livre, o paraquedista cai $\\Delta s=\\dfrac{1}{2}gt^2=\\dfrac{1}{2}\\times 10\\times 1{,}0^2=5\\ \\text{m}$ e atinge $v=gt=10\\times 1{,}0=10\\ \\text{m/s}$.",
+    "Ao abrir o paraquedas, ele mantém essa velocidade constante de $10\\ \\text{m/s}$. Restam $305-5=300\\ \\text{m}$ até o solo.",
+    "Descendo a $10\\ \\text{m/s}$, são $\\Delta t=\\dfrac{300}{10}=30\\ \\text{s}$ a partir da abertura do paraquedas.",
+    "Portanto: **alternativa D**.",
+  ],
+  "80000057": [
+    "Ao se desprender, o objeto não parte do repouso: ele herda a velocidade do balão, $10\\ \\text{m/s}$ para cima, como uma pedra solta de um elevador subindo — primeiro ela ainda sobe um pouco, depois a gravidade vence.",
+    "Com o sentido para cima positivo e o solo em $y=0$: $y=75+10t-5t^2$. Chegar ao solo é $y=0$: $5t^2-10t-75=0$, ou $t^2-2t-15=0$.",
+    "Resolvendo: $t=\\dfrac{2+\\sqrt{4+60}}{2}=\\dfrac{2+8}{2}=5\\ \\text{s}$ (a raiz negativa não serve).",
+    "Logo, $5\\ \\text{s}$: **alternativa E**.",
+  ],
+  "80000059": [
+    "O caminho em escadinha engana: o deslocamento vetorial é a seta reta de $P$ até $Q$, sem seguir as ruas.",
+    "Contando os quarteirões na figura, $Q$ está $4$ quarteirões para o lado e $3$ para baixo em relação a $P$: $400\\ \\text{m}$ na horizontal e $300\\ \\text{m}$ na vertical.",
+    "É o triângulo $3$-$4$-$5$ em centenas de metros: $|\\Delta\\vec r|=\\sqrt{400^2+300^2}=500\\ \\text{m}$.",
+    "Portanto: **alternativa B**.",
+  ],
+  "80000060": [
+    "Na figura, os quatro vetores formam um quadrado: $\\vec A$ para a direita, $\\vec B$ para baixo, $\\vec C$ para a esquerda e $\\vec D$ para cima, todos de módulo $1$.",
+    "$\\vec A+\\vec B$ junta um passo para a direita com um para baixo: é a diagonal de um quadrado de lado $1$, de módulo $\\sqrt{1^2+1^2}=\\sqrt{2}$.",
+    "Somando $\\vec C$, que cancela $\\vec A$, sobra só $\\vec B$: $|\\vec A+\\vec B+\\vec C|=1$. Somando também $\\vec D$, que cancela $\\vec B$, o polígono fecha e a soma é nula: módulo $0$.",
+    "Os módulos são $\\sqrt{2}$; $1$; $0$: **alternativa C**.",
+  ],
+};

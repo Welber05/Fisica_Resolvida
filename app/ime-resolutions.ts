@@ -1,4 +1,4 @@
-// Resoluções textuais do IME: 2025/2026 a 2008/2009 (270 de 300 questões;
+// Resoluções textuais do IME: 2025/2026 a 2006/2007 (300 de 300 questões;
 // levas por ano, dos mais recentes para trás).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
@@ -1718,5 +1718,180 @@ export const imeResolutions: Record<number, string[]> = {
     "$\\\\dfrac{1}{p'}=\\\\dfrac{1}{f}-\\\\dfrac{1}{p}=-\\\\dfrac{1}{10}-\\\\dfrac{1}{40}=-\\\\dfrac{5}{40}$, logo $p'=-8\\\\ \\\\text{cm}$: o sinal negativo indica imagem virtual, do mesmo lado do objeto, a $8\\\\ \\\\text{cm}$ da lente.",
     "O aumento é $M=-\\\\dfrac{p'}{p}=\\\\dfrac{8}{40}=0{,}2$: imagem direita e reduzida a um quinto do tamanho.",
     "Imagem virtual e reduzida: **alternativa C**.",
+  ],
+  "12008030": [
+    "Os três eixos descarregam $3\\times 150=450\\ \\text{kN}$ sobre a viga, repartidos entre os apoios: $R_A+R_B=450\\ \\text{kN}$. Como $R_A$ deve ser o dobro de $R_B$, fica $R_B=150\\ \\text{kN}$ e $R_A=300\\ \\text{kN}$.",
+    "Agora o equilíbrio de momentos em relação ao apoio $A$: a reação em $B$, a $4{,}5\\ \\text{m}$, equilibra os três eixos, situados a $D$, $D+1{,}5$ e $D+3{,}0$ metros de $A$.",
+    "Então $150\\times 4{,}5=150\\,\\big[D+(D+1{,}5)+(D+3{,}0)\\big]$, ou seja, $4{,}5=3D+4{,}5$, donde $D=0$.",
+    "O eixo dianteiro fica exatamente sobre o apoio $A$: **alternativa A**.",
+  ],
+  "12008029": [
+    "Escreva a dimensão de cada grandeza em massa, comprimento, tempo e carga elétrica: campo magnético $[B]=M\\,T^{-1}Q_e^{-1}$; calor é energia, $[Q]=M L^2 T^{-2}$; impulso $[I]=M L T^{-1}$; comprimento $[L]=L$; e tensão é energia por carga, $[V]=M L^2 T^{-2}Q_e^{-1}$.",
+    "Comece pela carga: só a tensão a carrega, e $B$ tem $Q_e^{-1}$, logo $-w=-1$ e $w=+1$.",
+    "Na massa: $x+y+w=1$ vira $x+y=0$. No tempo: $-2x-y-2w=-1$ vira $-2x-y=1$. Resolvendo o par, $x=-1$ e $y=+1$.",
+    "Por fim, no comprimento: $2x+y+z+2w=0$ vira $-2+1+z+2=0$, donde $z=-1$. Assim, $x,y,z,w=-1,+1,-1,+1$: **alternativa C**.",
+  ],
+  "12008028": [
+    "Faça o balanço de energia da subida: o bloco parte com energia cinética $\\dfrac{1}{2}mv^2=\\dfrac{1}{2}\\times 4\\times 6^2=72\\ \\text{J}$ e para a $1\\ \\text{m}$ de altura, onde sua energia potencial é $mgh=4\\times 10\\times 1=40\\ \\text{J}$.",
+    "A diferença foi consumida pelo atrito na subida: $72-40=32\\ \\text{J}$ perdidos.",
+    "Na descida, o atrito consome outros $32\\ \\text{J}$. No total, dos $72\\ \\text{J}$ iniciais restam $72-32-32=8\\ \\text{J}$ de energia cinética ao passar pela posição inicial.",
+    "De $\\dfrac{1}{2}\\times 4\\times v^2=8$, vem $v^2=4$ e $v=2\\ \\text{m/s}$: **alternativa B**.",
+  ],
+  "12008027": [
+    "A largura da fenda é a deformação das molas: a placa inferior, de massa $m=\\rho C L E$, pendura-se nas duas molas em paralelo, que dividem o peso entre si. No equilíbrio, $2Kx=mg=\\rho C L E g$, donde a abertura da fenda é $x=\\dfrac{\\rho C L E g}{2K}$.",
+    "Na difração por fenda simples, o primeiro mínimo aparece na direção $\\theta$ tal que $x\\operatorname{sen}\\theta=\\lambda$: nas bordas da fenda, a diferença de caminho vale um comprimento de onda inteiro.",
+    "Esse mínimo está a uma distância $B$ do máximo central numa parede a distância $D$, então $\\tan\\theta=\\dfrac{B}{D}$ e $\\operatorname{sen}\\theta=\\dfrac{B}{\\sqrt{D^2+B^2}}$. Logo, $x=\\dfrac{\\lambda}{\\operatorname{sen}\\theta}=\\dfrac{\\lambda\\sqrt{D^2+B^2}}{B}$.",
+    "Igualando as duas expressões da abertura: $\\dfrac{\\rho C L E g}{2K}=\\dfrac{\\lambda\\sqrt{D^2+B^2}}{B}$, ou seja, $\\rho=\\dfrac{2K\\lambda\\sqrt{D^2+B^2}}{C L E g B}$: **alternativa D**.",
+  ],
+  "12008026": [
+    "Com o vagão acelerando, a massa fica em equilíbrio inclinada para trás, como um pêndulo sob gravidade efetiva: o fio faz um ângulo $\\theta$ com a vertical tal que $\\tan\\theta=\\dfrac{a}{g}$, isto é, $\\theta=\\operatorname{arctg}\\dfrac{a}{g}$.",
+    "No instante em que o vagão passa a velocidade constante, some a aceleração do vagão e resta só a gravidade agindo sobre a massa, ainda deslocada desse ângulo $\\theta$ da vertical.",
+    "A componente tangencial do peso é $mg\\operatorname{sen}\\theta$, que produz aceleração tangencial $g\\operatorname{sen}\\theta$; dividindo pelo comprimento $L$ do fio, a aceleração angular é $\\alpha=\\dfrac{g}{L}\\operatorname{sen}\\theta$.",
+    "Substituindo $\\theta$: $\\alpha=\\dfrac{g}{L}\\operatorname{sen}\\left[\\operatorname{arctg}\\dfrac{a}{g}\\right]$: **alternativa A**.",
+  ],
+  "12008025": [
+    "A corrente do circuito é $i=\\dfrac{V}{R+r}$ e a tensão sobre o resistor é $U_R=iR=\\dfrac{VR}{R+r}$. Aumentando $R$, a fração $\\dfrac{R}{R+r}$ cresce e $U_R$ aumenta, aproximando-se de $V$; já a corrente diminui, eliminando C.",
+    "A potência dissipada, porém, é $P_R=\\dfrac{V^2 R}{(R+r)^2}$: ela cresce enquanto $R<r$, atinge o máximo em $R=r$ e passa a diminuir para $R>r$. Ou seja, mexer em $R$ para um lado ou para o outro não garante aumento de potência, eliminando A, D e E.",
+    "Sobra a afirmação de que aumentar $R$ eleva a tensão sobre ele, mas não necessariamente a potência: **alternativa B**.",
+  ],
+  "12008024": [
+    "O objeto vem de longe, à esquerda do foco $f$, aproximando-se da lente. Sua imagem real nasce do outro lado, colada no foco imagem $f'$ (ponto 3), e vai se afastando da lente à medida que o objeto se aproxima de $f$.",
+    "A velocidade da imagem é a do objeto multiplicada pelo quadrado do aumento transversal: $|v'|=\\left(\\dfrac{p'}{p}\\right)^2 v$. Conforme o objeto avança, $p$ diminui e $p'$ aumenta, então esse fator só cresce — a imagem acelera.",
+    "Dos pontos marcados, os alcançáveis pela imagem são o 3, o 4 e o 5, nessa ordem; nos pontos 1 e 2, dentro da distância focal, imagem real de objeto real não se forma.",
+    "A velocidade é maior no ponto mais afastado do percurso: **alternativa E**.",
+  ],
+  "12008023": [
+    "Um tubo de ensaio é um tubo fechado numa extremidade e aberto na outra: no harmônico fundamental, cabe nele um quarto de comprimento de onda, $L=\\dfrac{\\lambda}{4}$.",
+    "O comprimento de onda do som é $\\lambda=\\dfrac{v}{f}=\\dfrac{340}{680}=0{,}50\\ \\text{m}$, logo o tubo tem $L=0{,}125\\ \\text{m}=12{,}5\\ \\text{cm}$ de comprimento.",
+    "O volume do tubo cilíndrico é $V=\\pi R^2 L$; com $V=100\\ \\text{mL}=100\\ \\text{cm}^3$: $R=\\sqrt{\\dfrac{100}{\\pi\\times 12{,}5}}\\approx\\sqrt{2{,}55}\\approx 1{,}60\\ \\text{cm}$.",
+    "Esse valor está entre $1{,}5\\ \\text{cm}$ e $1{,}7\\ \\text{cm}$: **alternativa B**.",
+  ],
+  "12008022": [
+    "Desenhe as forças: peso e normal são verticais e a tração do fio é inclinada. A componente vertical da tração, somada à normal, equilibra o peso; já a componente horizontal da tração aponta para o centro da trajetória e faz o papel de força centrípeta.",
+    "Logo, a resultante não é nula: é horizontal, centrípeta, e mantém a partícula em movimento circular uniforme sobre a mesa. Isso elimina A e D.",
+    "Como a velocidade gira junto com a partícula, o vetor quantidade de movimento $\\vec p=m\\vec v$ muda de direção o tempo todo, embora seu módulo (e a energia cinética) permaneça constante — o que elimina C.",
+    "E como a linha de ação da resultante passa pelo centro da trajetória, seu momento em relação a esse centro é nulo: **alternativa B**.",
+  ],
+  "12008021": [
+    "Imagem invertida e maior que o objeto, formada acima dele, significa imagem real mais distante do espelho que a barra: se a barra está a uma distância $p$ do espelho, a imagem está a $p'=p+0{,}30\\ \\text{m}$.",
+    "O aumento transversal em módulo é a razão entre essas distâncias: $\\dfrac{p'}{p}=4$, ou seja, $p'=4p$. Juntando com $p'=p+0{,}30$: $3p=0{,}30$ e $p=0{,}10\\ \\text{m}$ — a barra está a apenas $10\\ \\text{cm}$ do espelho.",
+    "Ela caiu, portanto, $32-0{,}10=31{,}9\\ \\text{m}$ em queda livre a partir do repouso: $31{,}9=\\dfrac{1}{2}gt^2=5t^2$, donde $t=\\sqrt{\\dfrac{31{,}9}{5}}\\approx 2{,}53\\ \\text{s}$.",
+    "Aproximadamente $2{,}5\\ \\text{s}$: **alternativa E**.",
+  ],
+  "12008020": [
+    "Chame de $C$ o nó inferior comum às duas fontes e tome seu potencial como zero. Então o nó superior esquerdo está a $12\\ \\text{V}$ e o superior direito a $7\\ \\text{V}$, fixados pelas fontes — os resistores de $10\\ \\Omega$, $6\\ \\Omega$ e $8\\ \\Omega$, ligados entre nós de potencial conhecido, não interferem no nó central.",
+    "Seja $V_M$ o potencial do nó central, onde se encontram os resistores de $4\\ \\Omega$, $5\\ \\Omega$ e $2\\ \\Omega$. As correntes que chegam a ele pelos resistores de $4\\ \\Omega$ e $5\\ \\Omega$ saem pelo de $2\\ \\Omega$: $\\dfrac{12-V_M}{4}+\\dfrac{7-V_M}{5}=\\dfrac{V_M}{2}$.",
+    "Resolvendo: $3+1{,}4=V_M\\left(\\dfrac{1}{4}+\\dfrac{1}{5}+\\dfrac{1}{2}\\right)=0{,}95\\,V_M$, donde $V_M=\\dfrac{4{,}4}{0{,}95}\\approx 4{,}63\\ \\text{V}$.",
+    "A corrente pedida é a do resistor de $2\\ \\Omega$: $I=\\dfrac{V_M}{2}\\approx\\dfrac{4{,}63}{2}\\approx 2{,}32\\ \\text{A}$: **alternativa C**.",
+  ],
+  "12008019": [
+    "Num gás ideal, a energia interna só depende da temperatura. Na expansão isotérmica, a temperatura não muda: $\\Delta U_1=0$.",
+    "Na compressão adiabática, não há troca de calor e o trabalho recebido pelo gás vira energia interna: a temperatura sobe e $\\Delta U_2>0$.",
+    "Para o total se anular, a terceira transformação precisa resfriar o gás ($\\Delta U_3<0$). Compressão isotérmica mantém a temperatura, expansão isobárica aquece, e expandir ou comprimir a volume constante não é transformação realizável.",
+    "Na compressão isobárica, o volume diminui a pressão constante e, por $\\dfrac{V}{T}=\\text{constante}$, a temperatura cai na proporção certa para compensar o aquecimento anterior: **alternativa C**.",
+  ],
+  "12008018": [
+    "Numa órbita circular, quem faz o papel de força centrípeta é a gravidade: $\\dfrac{GMm}{r^2}=\\dfrac{mv^2}{r}$, donde $v=\\sqrt{\\dfrac{GM}{r}}$. Quanto menor o raio $r$, maior a velocidade tangencial — a nave mais baixa anda mais rápido.",
+    "Com isso, a aceleração centrípeta $a_c=\\dfrac{GM}{r^2}$ e a energia cinética $E_c=\\dfrac{GMm}{2r}$ também aumentam na órbita mais baixa, eliminando A e B.",
+    "A energia potencial $E_p=-\\dfrac{GMm}{r}$ fica mais negativa (menor), e a energia total $E=E_c+E_p=-\\dfrac{GMm}{2r}$ também diminui, eliminando C e D.",
+    "Resta a velocidade tangencial maior: **alternativa E**.",
+  ],
+  "12008017": [
+    "Sem água, o peso inteiro do cubo comprime a mola em $20\\ \\text{cm}$. Com água, o empuxo passa a carregar parte desse peso, e a mola relaxa na mesma proporção.",
+    "O cubo tem volume $L^3=(0{,}40)^3=0{,}064\\ \\text{m}^3$; metade submersa desloca $0{,}032\\ \\text{m}^3$ de água, ou seja, empuxo equivalente ao peso de $1000\\times 0{,}032=32\\ \\text{kg}$.",
+    "Sobram $40-32=8\\ \\text{kg}$ de peso efetivo sobre a mola, que é $\\dfrac{8}{40}=\\dfrac{1}{5}$ do peso original.",
+    "A deformação cai na mesma proporção: $\\dfrac{1}{5}\\times 20\\ \\text{cm}=4\\ \\text{cm}$: **alternativa C**.",
+  ],
+  "12008016": [
+    "Aceleração média só enxerga o começo e o fim do intervalo, não o caminho do gráfico: é a variação total da velocidade dividida pelo tempo total.",
+    "Pelo gráfico, em $t=0$ a velocidade é nula e em $t=4t$ ela vale $-v$ (o sinal negativo indica o sentido contrário ao inicial). Logo, $\\Delta v=-v-0=-v$.",
+    "Dividindo pelo intervalo $\\Delta t=4t$: $a_{\\text{m}}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{-v}{4t}=-\\dfrac{v}{4t}$: **alternativa D**.",
+  ],
+  "12007030": [
+    "No movimento circular uniforme, a velocidade muda de direção o tempo todo: há aceleração centrípeta e, portanto, força resultante não nula, apontando para o centro.",
+    "Como o vetor velocidade gira, o vetor momento linear $\\vec p=m\\vec v$ também muda de direção — só o seu módulo é constante.",
+    "A força centrípeta é sempre perpendicular ao deslocamento, logo não realiza trabalho; e como o módulo da velocidade não muda, a energia cinética é constante.",
+    "Força não nula, vetor momento muda, trabalho nulo e energia cinética constante: **alternativa B**.",
+  ],
+  "12007029": [
+    "Com um líquido mais denso, o empuxo sustenta o cubo com uma parte menor submersa: o cubo flutua mais alto e a placa $P_1$, na sua face superior, sobe em direção à placa fixa $P_2$. A distância entre as placas diminui.",
+    "Capacitância de placas paralelas é $C=\\dfrac{\\varepsilon A}{d}$: com $d$ menor, a capacitância (I) aumenta.",
+    "As placas estão carregadas e isoladas, então a carga $Q$ não muda. Como $V=\\dfrac{Q}{C}$, a tensão (II) diminui.",
+    "A energia armazenada, $E=\\dfrac{Q^2}{2C}$, também diminui com o aumento de $C$: (III) diminui. Sequência: aumenta, diminui, diminui: **alternativa C**.",
+  ],
+  "12007028": [
+    "O astronauta sai do chão com a mesma velocidade de impulso nos dois planetas; a altura do salto é $h=\\dfrac{v_0^2}{2g}$, inversamente proporcional à gravidade local. Saltar seis vezes mais alto significa $g_2=\\dfrac{g_1}{6}$.",
+    "A gravidade na superfície de um planeta de densidade uniforme $\\mu$ e raio $R$ é $g=\\dfrac{GM}{R^2}=\\dfrac{4}{3}\\pi G\\mu R$: proporcional ao produto densidade vezes raio.",
+    "Na prova original, as densidades são $\\mu$ e $\\dfrac{2\\mu}{3}$. Então $\\dfrac{g_2}{g_1}=\\dfrac{(2\\mu/3)R_2}{\\mu R_1}=\\dfrac{2}{3}\\cdot\\dfrac{R_2}{R_1}=\\dfrac{1}{6}$.",
+    "Logo $\\dfrac{R_2}{R_1}=\\dfrac{6}{2}\\cdot\\dfrac{1}{6}=\\dfrac{1}{4}$: **alternativa C**.",
+  ],
+  "12007027": [
+    "Primeiro a Primeira Lei (conservação da energia): entram $300\\ \\text{J}$, saem $150\\ \\text{J}$ de trabalho mais $150\\ \\text{J}$ rejeitados — a conta fecha, a Primeira Lei é atendida. E como produz trabalho a partir de calor, é um motor térmico, não uma máquina frigorífica.",
+    "Agora a Segunda Lei: o rendimento proposto é $\\eta=\\dfrac{150}{300}=50\\%$. Mas nenhum motor entre $400\\ \\text{K}$ e $300\\ \\text{K}$ pode passar do rendimento de Carnot, $\\eta_{Carnot}=1-\\dfrac{300}{400}=25\\%$.",
+    "O ciclo promete o dobro do máximo permitido: atende à Primeira Lei, mas viola a Segunda: **alternativa E**.",
+  ],
+  "12007026": [
+    "Imagem direita, nos dois instrumentos, só pode ser virtual: no espelho, ela se forma atrás dele; na lente, do mesmo lado do objeto. Como a vela está entre o espelho e a lente, a imagem do espelho fica atrás do espelho e a da lente fica do lado da vela, em direção ao espelho.",
+    "Para as duas coincidirem, o ponto comum tem de estar atrás do espelho. Isso significa que a imagem do espelho está mais longe dele do que a vela — imagem ampliada — e que a imagem da lente está mais longe dela do que a vela — também ampliada.",
+    "Espelho convexo e lente divergente só produzem imagens virtuais diminuídas, nunca ampliadas. Quem amplia imagem virtual direta é o espelho côncavo (objeto entre o foco e o espelho) e a lente convergente (objeto dentro da distância focal).",
+    "Portanto, espelho côncavo e lente convergente: **alternativa C**.",
+  ],
+  "12007025": [
+    "Leia os ângulos da figura: o cabo 1 sobe $1{,}000\\ \\text{m}$ em $1{,}732\\ \\text{m}$ de horizontal, logo $\\tan\\theta_1=\\dfrac{1}{1{,}732}=\\dfrac{1}{\\sqrt{3}}$ e $\\theta_1=30^\\circ$. O cabo 2 sobe $1{,}000\\ \\text{m}$ em $1{,}000\\ \\text{m}$, logo $\\theta_2=45^\\circ$.",
+    "No nó onde os três cabos se encontram, o equilíbrio horizontal diz que as componentes horizontais se cancelam: $T_1\\cos 30^\\circ=T_2\\cos 45^\\circ$, ou seja, $T_1\\dfrac{\\sqrt{3}}{2}=T_2\\dfrac{\\sqrt{2}}{2}$.",
+    "O equilíbrio vertical diz que as componentes verticais sustentam o peso $Mg=20\\times 10=200\\ \\text{N}$: $T_1\\operatorname{sen}30^\\circ+T_2\\operatorname{sen}45^\\circ=200$.",
+    "Da primeira, $T_2=T_1\\dfrac{\\sqrt{3}}{\\sqrt{2}}$; substituindo na segunda, $\\dfrac{T_1}{2}+\\dfrac{\\sqrt{3}\\,T_1}{2}=200$, donde $T_1=\\dfrac{400}{1+1{,}732}\\approx 146\\ \\text{N}$.",
+    "E $T_2\\approx 146\\times\\dfrac{1{,}732}{1{,}414}\\approx 179\\ \\text{N}$. Trações de $146\\ \\text{N}$ e $179\\ \\text{N}$: **alternativa A**.",
+  ],
+  "12007024": [
+    "No efeito Doppler, o que importa é a componente da velocidade da fonte na direção do observador: quanto maior a aproximação radial, mais agudo (maior frequência) o som ouvido em $P$.",
+    "Olhe a figura: no ponto 1 a fonte ainda se move ao longo da diagonal que aponta diretamente para $P$ — toda a sua velocidade é de aproximação, componente radial máxima.",
+    "Nos demais pontos a componente é menor ou negativa: em 2 a fonte desce se afastando de $P$; em 3 ela se move na horizontal, perpendicular à direção de $P$ (componente nula); em 4 sobe, mas só parte da velocidade aponta para $P$; em 5 já se afasta ao longo da diagonal.",
+    "Logo o som é mais agudo quando a fonte passa pelo ponto 1: **alternativa A**.",
+  ],
+  "12007023": [
+    "A energia guardada na mola comprimida vira energia cinética do projétil: $\\dfrac{1}{2}kx^2=\\dfrac{1}{2}mv^2$.",
+    "Cuidado com as unidades: $k=1\\ \\text{N/cm}=100\\ \\text{N/m}$ e $m=0{,}5\\ \\text{g}=5\\times 10^{-4}\\ \\text{kg}$. A energia cinética é $\\dfrac{1}{2}\\times 5\\times 10^{-4}\\times 50^2=0{,}625\\ \\text{J}$.",
+    "Então $\\dfrac{1}{2}\\times 100\\times x^2=0{,}625$, donde $x^2=0{,}0125$ e $x\\approx 0{,}112\\ \\text{m}$.",
+    "Ou seja, compressão de aproximadamente $11{,}20\\ \\text{cm}$: **alternativa D**.",
+  ],
+  "12007022": [
+    "A pressão hidrostática num líquido em repouso depende só da profundidade: $p=p_{atm}+\\mu g h$. Não importa o que está acima ou abaixo do ponto — navio, pedra ou água livre.",
+    "O segmento $X$–$Y$ é horizontal, paralelo à superfície: todos os seus pontos estão à mesma profundidade $h$, portanto todos têm a mesma pressão.",
+    "O gráfico é uma reta horizontal constante de $X$ até $Y$ — o gráfico E: **alternativa E**.",
+  ],
+  "12007021": [
+    "Monte a expressão: a grandeza é proporcional a $\\dfrac{F\\cdot v}{P^2\\cdot a^3}$, onde $F$ é força, $v$ velocidade, $P$ peso (também força) e $a$ aceleração. Como a constante é adimensional, basta trocar cada grandeza pela sua dimensão.",
+    "Numerador: força é $[M][L][T]^{-2}$ e velocidade é $[L][T]^{-1}$; o produto dá $[M][L]^2[T]^{-3}$.",
+    "Denominador: o quadrado do peso dá $[M]^2[L]^2[T]^{-4}$ e o cubo da aceleração, $([L][T]^{-2})^3=[L]^3[T]^{-6}$; juntos, $[M]^2[L]^5[T]^{-10}$.",
+    "Dividindo e subtraindo os expoentes: $[M]^{1-2}[L]^{2-5}[T]^{-3-(-10)}=[L]^{-3}[M]^{-1}[T]^{7}$: **alternativa E**.",
+  ],
+  "12007020": [
+    "No campo magnético uniforme, a força é sempre perpendicular à velocidade: a partícula descreve um arco de circunferência com velocidade escalar constante $v$.",
+    "Ela entra em $(0,0)$ e sai em $(0,2R)$: esses dois pontos são as extremidades de um diâmetro, logo o raio da trajetória é exatamente $R$.",
+    "A velocidade angular do giro é $\\omega=\\dfrac{v}{R}$, e em um tempo $t$ a direção da velocidade gira de $\\theta=\\omega t=\\dfrac{vt}{R}$ em relação à direção inicial (o eixo $x$).",
+    "Projetando no eixo $x$: $v_x=v\\cos\\theta=v\\cos\\left(\\dfrac{vt}{R}\\right)$: **alternativa C**.",
+  ],
+  "12007019": [
+    "A frequência é decidida pela fonte e não muda ao trocar de meio: as frentes de onda que chegam à superfície por segundo são as mesmas que saem do outro lado. Logo (II) permanece constante.",
+    "Na água, a luz anda mais devagar ($v=c/n$, com $n>1$): a velocidade (I) diminui.",
+    "Como $v=\\lambda f$ e $f$ é a mesma, se $v$ diminui o comprimento de onda $\\lambda$ diminui na mesma proporção: (III) diminui. Sequência: diminui, permanece constante, diminui: **alternativa C**.",
+  ],
+  "12007018": [
+    "Numa colisão, o que sempre se conserva (sem impulsos externos) é o momento linear — e também o momento angular. Isso vale tanto para colisões elásticas quanto inelásticas.",
+    "A diferença entre os dois tipos está na energia: na colisão elástica, os corpos se deformam e voltam, devolvendo toda a energia cinética; na inelástica, parte da energia cinética vira calor, som e deformação permanente.",
+    "A energia total, contando todas as formas, conserva-se sempre. Logo, a única grandeza conservada nas elásticas, mas não nas inelásticas, é a energia cinética: **alternativa A**.",
+  ],
+  "12007017": [
+    "Desenhe as forças no peso: a tração $T$ para cima e o peso $mg$ para baixo. A resultante é o que acelera o peso junto com o elevador: $T-mg=ma$, com $a$ positivo para cima.",
+    "Se o elevador está parado ou com velocidade constante (subindo ou descendo), $a=0$ e $T=mg$: o movimento uniforme não muda nada, só a aceleração importa.",
+    "Descendo com aceleração, $a$ é para baixo e $T=m(g-a)<mg$. Subindo com aceleração de $1\\ \\text{m/s}^2$, $T=m(g+1)>mg$ — é a maior tração de todas: **alternativa C**.",
+  ],
+  "12007016": [
+    "Leia o circuito da figura: à esquerda, a fonte de $12\\ \\text{V}$ alimenta, através do resistor de $2\\ \\Omega$, dois resistores de $8\\ \\Omega$ em paralelo — que equivalem a $4\\ \\Omega$. A chave $S$ liga o topo do resistor $R$ ou a esse nó (posição 1) ou, através de $4\\ \\Omega$, à fonte de $10\\ \\text{V}$ (posição 2).",
+    "Na posição 1, $R$ entra em paralelo com os $4\\ \\Omega$ equivalentes: $R_p=\\dfrac{4R}{4+R}$. A resistência total vista pela fonte é $2+R_p$ e a potência total dissipada é $P_1=\\dfrac{12^2}{2+\\frac{4R}{4+R}}=\\dfrac{72(4+R)}{4+3R}$.",
+    "Na posição 2, atenção: o ramo da esquerda continua ligado e dissipando sozinho $\\dfrac{12^2}{2+4}=24\\ \\text{W}$, e o ramo da direita dissipa $\\dfrac{10^2}{4+R}$. Logo $P_2=24+\\dfrac{100}{4+R}$.",
+    "Igualando as potências: $\\dfrac{72(4+R)}{4+3R}-24=\\dfrac{100}{4+R}$, e o lado esquerdo simplifica bonito para $\\dfrac{192}{4+3R}$. Então $192(4+R)=100(4+3R)$, ou seja, $368=108R$.",
+    "Portanto $R=\\dfrac{368}{108}\\approx 3{,}4\\ \\Omega$: **alternativa B**.",
   ],
 };
