@@ -1,4 +1,4 @@
-// Resoluções textuais do ENEM: 2024-2019 (91 questões; levas 2024-2022 e 2021-2019).
+// Resoluções textuais do ENEM: 2024-2016 (136 questões; levas 2024-2022, 2021-2019 e 2018-2016).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -646,5 +646,320 @@ export const enemResolutions: Record<number, string[]> = {
     "A tensão que sobra para a TV é a fração que cabe ao conjunto no divisor formado com o cabo: $V_{TV}=120\\cdot\\dfrac{R_p}{10+R_p}$. Como o divisor nunca entrega mais que os $120\\ \\text{V}$ da rede, o limite de $130\\ \\text{V}$ não é o problema; o perigo é cair abaixo de $90\\ \\text{V}$.",
     "Impondo $V_{TV}\\geq 90\\ \\text{V}$: $\\dfrac{R_p}{10+R_p}\\geq\\dfrac{90}{120}=\\dfrac34$, o que dá $4R_p\\geq 30+3R_p$, isto é, $R_p\\geq 30\\ \\Omega$.",
     "Logo, $\\dfrac{200}{4+n}\\geq 30$, donde $4+n\\leq 6{,}7$ e $n\\leq 2{,}7$: cabem no máximo 2 lâmpadas acesas sem a TV apagar: **alternativa B**."
+  ],
+  "92018133": [
+    "Imagine trocar as rodas por rodas maiores como calçar sapatos de plataforma: o carro inteiro sobe, e o centro de massa fica mais alto em relação ao chão.",
+    "Centro de massa mais alto torna o veículo mais instável nas curvas, como uma caixa alta e estreita tomba mais fácil que uma baixa e larga.",
+    "Agora pense no velocímetro: ele não mede a velocidade na rua, ele conta quantas voltas a roda dá e multiplica pela circunferência original. Com a roda maior, cada volta percorre uma distância maior, $\\Delta s=2\\pi R$ por volta.",
+    "Como o velocímetro continua 'achando' que a roda é a antiga, ele indica menos do que o carro realmente anda: a velocidade real fica maior que a indicada.",
+    "Logo, centro de massa mais alto e mais instável, e velocidade real maior que a do velocímetro: **alternativa A**."
+  ],
+  "92018131": [
+    "Pense em duas empurradas competindo no carro A: a ventoinha joga ar contra a vela e, por reação, empurra o carro para trás; mas o ar que bate na vela empurra a vela, e o carro, para a frente.",
+    "Se a vela fosse plana e o ar parasse nela, as duas empurradas se cancelariam. Mas a cartolina é parabólica, como um espelho curvo: ela devolve o ar para trás, e essa devolução dá um empurrão extra na vela, para a frente.",
+    "Esse extra é pequeno, porque parte do ar escapa pelas bordas e perde energia no caminho. Resultado: o carro A anda para a direita, no sentido do empurrão da vela, mas devagar.",
+    "No carro B, a ventoinha invertida joga o ar para fora, sem vela no caminho para devolver parte do empurrão: a reação atua inteira e o carro acelera mais. Por isso $0<V_A<V_B$.",
+    "Portanto: **alternativa B**."
+  ],
+  "92018128": [
+    "Imagine o prisma como uma rampa que desvia a luz para a base: quanto maior o índice de refração, mais forte o desvio. E o enunciado avisa que o índice cresce com a frequência da luz.",
+    "Pela escala da figura, a luz azul tem o menor comprimento de onda, logo a maior frequência; a vermelha, o maior comprimento de onda e a menor frequência; a verde fica no meio. Assim, o azul desvia mais, o verde desvia um pouco menos e o vermelho, menos ainda.",
+    "Ao emergir da face B, os três raios descem inclinados em direção ao espelho horizontal, com o azul mais inclinado e o vermelho mais 'deitado'.",
+    "No espelho, quem chega mais inclinado reflete também mais inclinado para cima, como uma bola quicando: o azul sobe mais íngreme e atinge o filme no ponto mais alto; o vermelho, mais deitado, acerta o ponto mais baixo; o verde fica entre os dois.",
+    "Lendo o filme de baixo para cima: vermelha, verde, azul — **alternativa A**."
+  ],
+  "92018127": [
+    "Pense no densímetro como uma boia com régua: quanto mais denso o líquido, mais ele 'segura' a boia para cima, e menos ela afunda. Na água pura, a superfície marca a referência da figura.",
+    "Ao dissolver o sal, os íons ocupam os espaços entre as moléculas, então o volume continua sendo $2$ litros, mas a massa aumenta. No recipiente A: $d_A=\\frac{2000+100}{2000}=1{,}05\\ \\text{g/cm}^3$; no B: $d_B=\\frac{2000+200}{2000}=1{,}10\\ \\text{g/cm}^3$.",
+    "Como cada divisão da escala vale $5{,}0\\times10^{-2}\\ \\text{g/cm}^3=0{,}05\\ \\text{g/cm}^3$, a solução A está uma divisão acima da água pura e a B, duas divisões acima.",
+    "Líquido mais denso, boia mais para fora: em A o densímetro emerge uma marcação em relação à água pura, e em B emerge duas, ficando menos submerso nos dois casos, e ainda menos em B.",
+    "Logo, a posição de equilíbrio é a representada em: **alternativa D**."
+  ],
+  "92018124": [
+    "Imagine duas pessoas empurrando um balanço no mesmo ritmo: se empurram juntas, o balanço sobe mais; se uma empurra enquanto a outra puxa, os efeitos se cancelam. Com ondas sonoras acontece o mesmo.",
+    "Invertendo a polaridade de uma caixa, o cone dela passa a se mover ao contrário do outro: quando um empurra o ar, o outro puxa. As ondas saem com a mesma frequência, mas em oposição de fase, defasadas de meia oscilação.",
+    "Num ponto equidistante dos dois alto-falantes, as ondas chegam ao mesmo tempo e se encontram crista com vale: uma anula a outra. Esse cancelamento é a interferência destrutiva.",
+    "Não há curto-circuito, batimento nem reverberação: as frequências continuam iguais, só a fase de uma delas inverteu.",
+    "Portanto: **alternativa E**."
+  ],
+  "92018122": [
+    "Imagine dois átomos vizinhos ligados por uma mola torta: existe uma distância 'confortável', $R_0$, em que a energia é mínima; apertar ou esticar além disso custa energia, mas esticar custa cada vez menos, porque a ligação vai afrouxando.",
+    "É essa assimetria que a curva da figura mostra: do lado esquerdo ela sobe como uma parede, do lado direito sobe devagar. Ao aquecer, o átomo oscila com mais amplitude, mas 'bate' na parede da esquerda e avança folgado para a direita.",
+    "Resultado: a posição média da oscilação, marcada pelos círculos cheios, desloca-se para distâncias maiores conforme a temperatura sobe de $T_1$ a $T_4$.",
+    "Se a distância média entre átomos vizinhos aumenta, o sólido inteiro ocupa mais espaço: esse é exatamente o fenômeno da dilatação térmica.",
+    "Logo: **alternativa B**."
+  ],
+  "92018118": [
+    "Pense numa alavanca como uma gangorra: quem está mais longe do apoio faz menos força para equilibrar o outro lado. Se a sua mão fica mais perto do apoio que a carga, você precisa empurrar mais forte que o peso da carga.",
+    "Na pinça, o apoio fica numa extremidade, os dedos apertam no meio e a ponta que segura o objeto fica na outra extremidade: a força potente atua mais perto do apoio que a força resistente.",
+    "Pelo equilíbrio dos torques, $F_{potente}\\cdot d_{potente}=F_{resistente}\\cdot d_{resistente}$; com $d_{potente}<d_{resistente}$, só fecha a conta se $F_{potente}>F_{resistente}$. A pinça troca força por precisão e abertura da ponta.",
+    "Nos outros objetos — alicate, quebra-nozes, carrinho de mão e abridor de garrafa — a mão fica mais longe do apoio que a carga, e a força potente sai menor que a resistente.",
+    "Portanto, o objeto em que a força potente é maior que a resistente é a pinça: **alternativa A**."
+  ],
+  "92018117": [
+    "Imagine as faixas do sonorizador como as teclas de um piano no chão: cada faixa que a roda atinge produz um 'toque', e a frequência é simplesmente quantos toques acontecem por segundo.",
+    "Primeiro, a velocidade em unidades do dia a dia da conta: $108\\ \\text{km/h}=\\frac{108}{3{,}6}=30\\ \\text{m/s}$, ou seja, o carro avança $30$ metros a cada segundo.",
+    "Como as faixas estão separadas por $8\\ \\text{cm}=0{,}08\\ \\text{m}$, o número de faixas atingidas por segundo é a distância percorrida dividida pelo espaçamento: $f=\\frac{v}{\\lambda}=\\frac{30}{0{,}08}=375$ toques por segundo.",
+    "Toques por segundo é exatamente a definição de hertz, então a vibração percebida é de $375\\ \\text{Hz}$.",
+    "Logo: **alternativa C (375 hertz)**."
+  ],
+  "92018110": [
+    "Imagine a resistência como o 'preço' que o resistor cobra por ampère: se a tensão é o total pago e a corrente é a quantidade comprada, o preço unitário é a divisão dos dois.",
+    "Traduzindo, $R=\\frac{V}{i}$. Substituindo a equação dada, $R=\\frac{10i+i^2}{i}=10+i$: o $i$ cancela um termo e simplifica o outro.",
+    "Repare no que isso significa: a resistência não é fixa, ela cresce junto com a corrente. Quando $i=0$, $R=10\\ \\Omega$; quando $i=7\\ \\text{A}$, $R=10+7=17\\ \\Omega$.",
+    "Como $R=10+i$ é uma função do primeiro grau, o gráfico é uma reta crescente que parte de $10\\ \\Omega$ e chega a cerca de $17\\ \\Omega$ em $i=7\\ \\text{A}$ — não é horizontal, como seria num resistor ôhmico comum.",
+    "Portanto: **alternativa D**."
+  ],
+  "92018109": [
+    "Pense na potência como o 'ritmo' com que o peixe entrega energia elétrica: voltagem diz o empurrão dado a cada carga, e corrente diz quanta carga passa por segundo. Multiplicando empurrão por fluxo, obtemos a energia entregue por segundo.",
+    "Essa ideia vira a fórmula $P=U\\cdot i$. Com os dados do poraquê, $P=600\\ \\text{V}\\cdot 2\\ \\text{A}=1200\\ \\text{W}$.",
+    "Comparando com o quadro, $1200\\ \\text{W}$ é exatamente a potência da churrasqueira elétrica; o aspirador, com $600\\ \\text{W}$, entrega só metade disso.",
+    "Logo, o equipamento de potência similar à do peixe é a churrasqueira elétrica: **alternativa D (1 200 W)**."
+  ],
+  "92018106": [
+    "Olhe o circuito da figura como um mapa de caminhos: são quatro resistores de $4\\ \\text{k}\\Omega$, dois na coluna da esquerda e dois na da direita, e o toque em A fecha a chave do meio, ligando o ponto A ao meio da coluna esquerda. A chave de B continua aberta.",
+    "Com isso, o resistor de baixo da direita fica fora do caminho, como uma rua sem saída: nenhuma corrente passa por ele.",
+    "A corrente que sai do polo positivo tem dois caminhos até o meio do circuito: pelo resistor de cima da esquerda ou pelo de cima da direita, chegando a A. Dois resistores iguais lado a lado dividem a dificuldade pela metade: $R=\\frac{4\\cdot 4}{4+4}=2\\ \\text{k}\\Omega$.",
+    "Depois desse trecho, todos os caminhos se juntam e a corrente é obrigada a passar pelo resistor de baixo da esquerda, de $4\\ \\text{k}\\Omega$, em série com o conjunto anterior. Em série, as dificuldades se somam: $R_{eq}=2+4=6\\ \\text{k}\\Omega$.",
+    "A resistência equivalente com o toque em A é $6{,}0\\ \\text{k}\\Omega$: **alternativa C (6,0 kΩ)**."
+  ],
+  "92018103": [
+    "Imagine beber no canudo como uma queda de braço de pressões: quem empurra o suco para cima não é a sua boca 'puxando', e sim a pressão atmosférica apertando a superfície do suco no copo.",
+    "Ao sugar, você diminui a pressão dentro da boca; com a pressão de fora maior que a de dentro, o suco é empurrado canudo acima. É a diferença de pressão que faz o trabalho.",
+    "Com um segundo canudo aberto para o ar, o ar entra livremente por ele e repõe a pressão dentro da boca, como um vazamento num pneu que você tenta esvaziar.",
+    "Assim, a pressão na boca fica praticamente igual à pressão atmosférica que atua sobre o suco, a diferença some e não há empurrão para fazer o líquido subir.",
+    "Portanto: **alternativa E**."
+  ],
+  "92018098": [
+    "Pense na mola comprimida como um cofrinho de energia: quanto mais você aperta, mais energia fica guardada; ao soltar, esse cofrinho paga tudo em movimento do cubo, já que não há atrito no trilho.",
+    "O detalhe é que o cofrinho não cresce proporcionalmente ao aperto: a energia elástica é $E_{el}=\\frac{kx^2}{2}$, ou seja, dobrar a deformação $x$ quadruplica a energia guardada.",
+    "Do outro lado, a energia do movimento também depende do quadrado: $E_c=\\frac{mv^2}{2}$. Igualando as duas, $\\frac{kx^2}{2}=\\frac{mv^2}{2}$, os quadrados se cancelam e sobra uma relação simples: $v$ é proporcional a $x$.",
+    "Se a velocidade precisa ficar quatro vezes maior, a deformação também precisa ficar quatro vezes maior, mantendo a mesma mola. Trocar a mola por outra quatro vezes mais rígida só dobraria a velocidade, porque $v$ cresce com $\\sqrt{k}$.",
+    "Logo, manter a mesma mola e aumentar quatro vezes a sua deformação: **alternativa B**."
+  ],
+  "92018092": [
+    "Imagine a bobina da etiqueta como uma anteninha enrolada: ela não tem pilha, então precisa 'roubar' energia da onda de rádio que o leitor emite, como um catavento que só gira quando o vento passa.",
+    "A onda de rádio carrega um campo magnético que varia o tempo todo, alternando de sentido milhões de vezes por segundo. É essa variação que importa: campo magnético parado não gera nada numa bobina.",
+    "Quando o fluxo magnético através das espiras varia, aparece uma força eletromotriz induzida na bobina, $\\varepsilon=-\\frac{\\Delta\\Phi_B}{\\Delta t}$, e essa tensão faz circular uma corrente que alimenta o microprocessador.",
+    "É o mesmo princípio do gerador e do transformador, só que sem fios: a energia vem do campo magnético variável da onda, não de aquecimento nem de ressonância diminuindo.",
+    "Portanto, o campo magnético da onda de rádio induz corrente na bobina: **alternativa C**."
+  ],
+  "92017134": [
+    "Pense na ducha como uma chaleira com água passando: a potência é o 'fogo', e para uma mesma vazão, quanto maior o fogo, maior o salto de temperatura $\\Delta T$ da água. Com a mesma vazão, potência e $\\Delta T$ crescem na mesma proporção.",
+    "Em símbolos, aquecer a água que passa pede $P=\\dfrac{m}{\\Delta t}c\\Delta T$; fixando a vazão (e portanto a massa por tempo), sobra $P\\propto\\Delta T$. Assim, basta comparar as curvas 1 (morno) e 3 (superquente) numa mesma vazão qualquer.",
+    "Escolhendo a vazão de $3\\ \\text{L/min}$, lemos no gráfico $\\Delta T\\approx32\\ ^\\circ\\text{C}$ no superquente e $\\Delta T\\approx12\\ ^\\circ\\text{C}$ no morno.",
+    "A razão entre as potências é a razão entre esses saltos: $\\dfrac{P_{\\text{morno}}}{P_{\\text{superquente}}}=\\dfrac{12}{32}=\\dfrac{3}{8}$.",
+    "Logo, a potência no morno é $\\dfrac{3}{8}$ da potência no superquente: **alternativa D (3/8)**."
+  ],
+  "92017130": [
+    "Pense na cerca como uma fonte 'fraca de propósito': ela tem tensão altíssima para assustar, mas uma resistência interna enorme funciona como uma torneira quase fechada, limitando a corrente que consegue passar pelo corpo de quem toca.",
+    "A corrente máxima segura é $0{,}01\\ \\text{A}$ com $10\\,000\\ \\text{V}$ disponíveis. Pela lei de Ohm, a resistência total do circuito — interna do gerador mais a do corpo — precisa ser $R_{\\text{total}}=\\dfrac{U}{i}=\\dfrac{10\\,000}{0{,}01}=1\\,000\\,000\\ \\Omega$.",
+    "O corpo contribui com apenas cerca de $1\\,000\\ \\Omega$ desse total; sobra para a resistência interna do gerador algo como $1\\,000\\,000-1\\,000\\approx999\\,000\\ \\Omega$.",
+    "Comparando com os $1\\,000\\ \\Omega$ do corpo, a resistência interna é cerca de mil vezes maior — ou seja, milhares de vezes maior.",
+    "Portanto: **alternativa C**."
+  ],
+  "92017127": [
+    "Pense no gerador como uma 'bomba' de tensão: girar a bobina no campo magnético induz uma tensão que cresce com o número de espiras, com a área de cada espira, com o campo e com a rapidez do giro — em símbolos, $V\\propto N\\cdot B\\cdot A\\cdot f$.",
+    "Mas há um segundo personagem: a resistência do fio. A corrente de curto-circuito é $i=\\dfrac{V}{R}$, e $R$ cresce com o comprimento do fio enrolado, ou seja, cresce junto com o número de espiras $N$.",
+    "Se dobrarmos $f$, $B$ ou $A$, a tensão dobra, mas $R$ continua o mesmo, então a corrente de curto também dobra — não serve.",
+    "Se dobrarmos o número de espiras, $V$ dobra e, ao mesmo tempo, o fio fica duas vezes mais longo, dobrando $R$; na razão $i=\\dfrac{V}{R}$, os dois efeitos se cancelam e a corrente fica igual. Dobrar o diâmetro do fio, por sua vez, nem altera $V$.",
+    "Portanto, deve-se dobrar o número de espiras: **alternativa A**."
+  ],
+  "92017125": [
+    "Vamos acompanhar os dois carros como num filme em duas cenas: primeiro o segundo de desatenção, depois a frenagem. O motorista atento freia a partir de $14{,}0\\ \\text{m/s}$; o desatento passa $1{,}00\\ \\text{s}$ a mais acelerando antes de frear.",
+    "Nesse segundo extra, o carro desatento ainda acelera a $1{,}00\\ \\text{m/s}^2$: ele avança $\\Delta s=14{,}0\\cdot1{,}00+\\dfrac{1{,}00\\cdot1{,}00^2}{2}=14{,}5\\ \\text{m}$ e sua velocidade sobe para $v=14{,}0+1{,}00\\cdot1{,}00=15{,}0\\ \\text{m/s}$.",
+    "Agora a frenagem, com desaceleração de $5{,}00\\ \\text{m/s}^2$. Usando $v^2=2a\\Delta s$, o atento para em $\\Delta s=\\dfrac{14{,}0^2}{2\\cdot5{,}00}=\\dfrac{196}{10}=19{,}6\\ \\text{m}$, enquanto o desatento, mais rápido, precisa de $\\Delta s=\\dfrac{15{,}0^2}{10}=22{,}5\\ \\text{m}$ só para frear.",
+    "Somando as cenas do desatento: $14{,}5+22{,}5=37{,}0\\ \\text{m}$ até parar, contra $19{,}6\\ \\text{m}$ do atento.",
+    "A diferença é $37{,}0-19{,}6=17{,}4\\ \\text{m}$: **alternativa E (17,4 m)**."
+  ],
+  "92017124": [
+    "Pense na criança como um pêndulo vertical: nos pontos mais alto ($h_{\\text{máx}}$) e mais baixo ($h_{\\text{mín}}$) ela para por um instante antes de inverter o movimento, então a energia cinética é zero nos dois extremos do gráfico.",
+    "Entre os extremos, ela ganha velocidade ao passar pela região de equilíbrio e perde velocidade ao se afastar dela, de modo que $E_c$ cresce até um máximo e depois diminui — uma curva arredondada, como a de um oscilador, e não retas triangulares.",
+    "Detalhe importante: $h=0$ é o equilíbrio da lona vazia. Com o peso da criança, o equilíbrio do conjunto fica um pouco abaixo de zero, e é ali, levemente deslocado para $h<0$, que a velocidade — e portanto $E_c$ — é máxima.",
+    "Além disso, o salto para cima é bem maior que o afundamento na lona, ou seja, $|h_{\\text{máx}}|$ é maior que $|h_{\\text{mín}}|$, e a curva se estende mais para a direita.",
+    "O esboço com $E_c$ nula nos extremos, máximo arredondado um pouco abaixo de $h=0$ e maior alcance para cima é o da **alternativa C**."
+  ],
+  "92017123": [
+    "Pense no laser como uma luz que precisa 'acertar' só o pelo: ela deve ser bem absorvida pela melanina, que esquenta e lesiona o folículo, mas quase ignorada pelo sangue (oxi-hemoglobina) e pela água dos tecidos vizinhos.",
+    "Então procuramos no gráfico um comprimento de onda em que a curva da melanina esteja alta e as outras duas estejam lá embaixo, perto de zero.",
+    "Em $400$ e $500\\ \\text{nm}$, a oxi-hemoglobina absorve muito, quase tanto quanto a melanina — o sangue seria atingido junto. Em $900$ e $1\\,100\\ \\text{nm}$, quem cresce é a absorção da água, e a da melanina já caiu bastante.",
+    "Em torno de $700\\ \\text{nm}$, a melanina ainda absorve cerca de $37{,}5\\%$, enquanto a oxi-hemoglobina toca o mínimo, praticamente zero, e a água também não absorve nada.",
+    "Esse é o comprimento de onda ideal, $700\\ \\text{nm}$: **alternativa B (700)**."
+  ],
+  "92017113": [
+    "Imagine duas ondinhas saindo juntas da entrada, uma por cada caminho do tubo, e se reencontrando na saída: se chegarem 'em passo', somam-se e o som é intenso; se uma chegar meio passo atrasada, o pico de uma encontra o vale da outra e elas se cancelam.",
+    "Com os trajetos iguais, elas chegam em passo e o som é máximo, como diz o enunciado. Ao deslizar a parte móvel, o trajeto $ADC$ fica mais longo que o $AEC$: pela figura, um lado mede $40\\ \\text{cm}$ e o outro $30\\ \\text{cm}$, e como o tubo vai e volta, a diferença de caminho é o dobro: $\\Delta=2\\cdot(40-30)=20\\ \\text{cm}$.",
+    "O som praticamente some na saída, ou seja, houve cancelamento: a diferença de caminho corresponde a meio comprimento de onda, $\\Delta=\\dfrac{\\lambda}{2}$, logo $\\lambda=2\\cdot20=40\\ \\text{cm}=0{,}40\\ \\text{m}$.",
+    "Com a velocidade do som no tubo, $v=\\lambda f$, a frequência é $f=\\dfrac{v}{\\lambda}=\\dfrac{320}{0{,}40}=800\\ \\text{Hz}$.",
+    "Portanto, a fonte emite $800\\ \\text{Hz}$: **alternativa C (800)**."
+  ],
+  "92017111": [
+    "O desenho assusta, mas o truque é redesenhar: chame de $L$ o nó da esquerda e de $R$ o da direita, onde a fonte $U$ está ligada, de $T$ o vértice de cima e de $B$ o de baixo. O fusível ideal é só um fio, então o nó de cima dele é o próprio $B$.",
+    "Com isso, o resistor de $120\\ \\Omega$ fica ligado entre $L$ e $B$, em paralelo com o de $60\\ \\Omega$ da esquerda embaixo: juntos valem $\\dfrac{60\\cdot120}{60+120}=40\\ \\Omega$. Os resistores de cima ($60$, $60$ e $30\\ \\Omega$) formam outro ramo entre $L$ e $R$ e não interferem na corrente do fusível.",
+    "Do nó $B$ até $R$ há o resistor de $40\\ \\Omega$. Então, entre $L$ e $R$, temos $40\\ \\Omega$ (o paralelo) em série com $40\\ \\Omega$: a tensão se divide meio a meio, e $B$ fica com metade de $U$ em relação a $R$.",
+    "A corrente do fusível é exatamente a que atravessa o resistor de $120\\ \\Omega$, pois é o único caminho que chega ao topo dele: $i=\\dfrac{U-U/2}{120}=\\dfrac{U}{240}$.",
+    "No limite do fusível, $i=500\\ \\text{mA}=0{,}5\\ \\text{A}$, logo $U=240\\cdot0{,}5=120\\ \\text{V}$: **alternativa D (120 V)**."
+  ],
+  "92017108": [
+    "Pense na resistência como a 'dificuldade' que o material impõe à passagem da corrente: quanto maior a tensão necessária para empurrar uma certa corrente, maior é essa dificuldade.",
+    "Sem amônia, a polianilina é um resistor ôhmico e o gráfico é uma reta. Escolhendo um ponto fácil de ler, com $3{,}0\\ \\text{V}$ a corrente é $6{,}0\\cdot10^{-6}\\ \\text{A}$.",
+    "Traduzindo a ideia de dificuldade: $R=\\dfrac{U}{i}=\\dfrac{3{,}0}{6{,}0\\cdot10^{-6}}=5{,}0\\cdot10^{5}\\ \\Omega$ na ausência de amônia.",
+    "Com altas concentrações de amônia, o enunciado diz que essa resistência quadruplica: $R'=4\\cdot5{,}0\\cdot10^{5}=2{,}0\\cdot10^{6}\\ \\Omega$.",
+    "Logo, a resistência na presença de amônia vale $2{,}0\\cdot10^{6}\\ \\Omega$: **alternativa E**."
+  ],
+  "92017103": [
+    "Pense na estação como uma casa com caixa-d'água: quando sobra água (vento forte), ela enche a caixa; quando a torneira da rua falha (o vento para), a casa continua abastecida pela reserva guardada.",
+    "No esquema, a 'caixa-d'água' é o armazenamento de hidrogênio: a eletricidade excedente das turbinas eólicas é usada na produção de hidrogênio, que fica guardado em tanques.",
+    "Sem vento, esse hidrogênio armazenado segue pela válvula de mistura, junta-se ao biogás e alimenta a planta mista de geração de energia.",
+    "Na planta mista, a combustão da mistura gera calor e eletricidade, que volta para a rede de distribuição — é a reserva trabalhando no lugar do vento.",
+    "Portanto, a cidade continua abastecida porque o hidrogênio produzido e armazenado é utilizado na combustão com o biogás para gerar calor e eletricidade: **alternativa B**."
+  ],
+  "92017102": [
+    "Pense no carbono-14 como um relógio que vai 'apagando' depois da morte: a cada $5\\,730$ anos, metade do que restava desaparece, e as emissões beta caem junto, pela metade.",
+    "Primeiro, quanto esse fragmento emitiria se estivesse vivo? São $15$ emissões por minuto para cada grama; com $30\\ \\text{g}$, seriam $15\\cdot30=450$ emissões por minuto, ou $450\\cdot60=27\\,000$ emissões por hora.",
+    "A medição encontrou $6\\,750$ emissões por hora. Comparando: $\\dfrac{6\\,750}{27\\,000}=\\dfrac{1}{4}$, ou seja, restou um quarto da emissão original.",
+    "Um quarto é metade da metade: o relógio apagou duas vezes. Logo, passaram-se duas meias-vidas: $2\\cdot5\\,730=11\\,460$ anos.",
+    "A idade do fóssil é de $11\\,460$ anos: **alternativa C (11 460)**."
+  ],
+  "92017101": [
+    "Imagine o sinal como uma voz que vai enfraquecendo ao longo de um corredor: ele parte com uma intensidade máxima permitida e, quando fica fraco demais, precisa ser 'repetido' por um retransmissor.",
+    "O enunciado dá os limites dessa voz: ela pode partir de até $100\\ \\text{dB}$ e precisa ser retransmitida ao cair abaixo de $10\\ \\text{dB}$. Ou seja, ao longo do caminho ela pode perder no máximo $100-10=90\\ \\text{dB}$.",
+    "Para ir o mais longe possível, escolhemos o comprimento de onda em que a fibra 'rouba' menos sinal por quilômetro: no gráfico, o vale mais fundo da curva fica perto de $1{,}5\\ \\mu\\text{m}$, com perda de apenas $1\\ \\text{dB/km}$.",
+    "Se cada quilômetro consome $1\\ \\text{dB}$ do orçamento de $90\\ \\text{dB}$, a distância máxima é $d=\\dfrac{90\\ \\text{dB}}{1\\ \\text{dB/km}}=90\\ \\text{km}$.",
+    "Portanto, o sinal pode viajar até $90\\ \\text{km}$ sem retransmissão: **alternativa D (90)**."
+  ],
+  "92017099": [
+    "Pense em cada lâmpada como um orçamento de energia: o que sai em luz visível ilumina a sala; o que sai em infravermelho (IV) não ilumina nada, só vira calor no ambiente; e o ultravioleta (UV) também não serve para enxergar.",
+    "O arquiteto quer, então, a lâmpada cuja área cinza esteja quase toda dentro da faixa do visível, acompanhando a curva pontilhada da sensibilidade do olho, e com o mínimo possível na região do IV.",
+    "Olhando os painéis: o tungstênio emite cada vez mais rumo ao IV, o xênon e o mercúrio têm picos fortes no UV e no IV, e o haleto metálico também desperdiça parte no UV.",
+    "O LED, ao contrário, concentra a emissão entre cerca de $400$ e $700\\ \\text{nm}$, bem na faixa visível, com praticamente nada no infravermelho.",
+    "Boa iluminação sem aquecer o ambiente é o LED: **alternativa E**."
+  ],
+  "92017097": [
+    "Imagine girar um balde com água e areia: ao girar rápido, o material mais pesado é 'jogado' para fora com mais força e se acumula no fundo, enquanto o mais leve fica mais para dentro.",
+    "Na centrífuga acontece o mesmo: todos os componentes giram juntos, com a mesma velocidade angular, mas a tendência de se afastar do eixo depende de quanta massa há em cada volume, isto é, da densidade de cada substância.",
+    "Traduzindo: a aceleração centrípeta é a mesma para quem está à mesma distância do eixo, $a_c=\\omega^2 r$; o que separa as fases é a diferença de densidade, com a mais densa indo para a periferia e a menos densa ficando mais perto do centro.",
+    "Portanto, a separação ocorre em função das diferentes densidades: **alternativa A**."
+  ],
+  "92017093": [
+    "Pense no cinto como uma mão segurando o corpo numa freada brusca: se ela segura de uma vez só, com um tranco forte, machuca; se segura espalhando o esforço ao longo do tempo, o tranco é bem mais suave.",
+    "Nos cinco testes, o boneco perde a mesma velocidade no mesmo intervalo total, então o que muda de um cinto para outro é só como essa perda se distribui no tempo — a área sob cada curva de aceleração por tempo, que representa a variação de velocidade $\\Delta v$, é a mesma para todos.",
+    "O que lesiona é a força máxima do tranco, e força e aceleração andam juntas: $F=ma$. Com a mesma massa, o cinto mais seguro é o de menor pico de desaceleração.",
+    "Lendo o gráfico, os cintos 1, 3 e 5 têm picos altos e estreitos, acima de $140\\ \\text{m/s}^2$, e o cinto 4 chega a cerca de $85\\ \\text{m/s}^2$; já a curva pontilhada do cinto 2 é larga e baixa, com pico de apenas cerca de $65\\ \\text{m/s}^2$.",
+    "É ele que espalha a frenagem por mais tempo, com a menor força máxima sobre o tórax: **alternativa B (cinto 2)**."
+  ],
+  "92016089": [
+    "A taxa média de aquecimento é a inclinação da curva no gráfico temperatura por tempo: curva subindo depressa significa aquecimento rápido; curva deitada significa temperatura quase sem mudar.",
+    "Entre $0\\ \\text{s}$ e $40\\ \\text{s}$, as curvas da água, do metanol, do etanol e do propanol sobem bastante, de cerca de $30\\ ^\\circ\\text{C}$ para valores entre $50\\ ^\\circ\\text{C}$ e $90\\ ^\\circ\\text{C}$.",
+    "Já a curva do n-hexano fica praticamente horizontal, colada em torno de $30\\ ^\\circ\\text{C}$ durante todo o intervalo: a variação de temperatura é quase zero.",
+    "Com $\\Delta T\\approx0$, a taxa média $\\frac{\\Delta T}{\\Delta t}$ também fica mais próxima de zero que a de qualquer outro solvente — o n-hexano, por ser apolar, quase não interage com as micro-ondas.",
+    "O solvente é o n-hexano, $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{CH}_3$: **alternativa E**."
+  ],
+  "92016088": [
+    "Imagine as nanopartículas magnéticas como ímãzinhos dentro das células do tumor: um campo magnético externo tenta alinhá-las, como uma bússola apontando para o norte.",
+    "Como o campo é alternado, ele muda de sentido sem parar, e as nanopartículas são obrigadas a girar e oscilar o tempo todo para acompanhar essa mudança, como uma agulha de bússola balançando.",
+    "Esse giro constante dentro da célula gera atrito com o meio ao redor, e atrito transforma energia de movimento em calor — é o mesmo princípio de esfregar as mãos para esquentá-las.",
+    "É esse calor do atrito que eleva a temperatura da célula tumoral; o campo não 'fornece calor' pronto nem acelera as partículas num único sentido.",
+    "Portanto: **alternativa B**."
+  ],
+  "92016086": [
+    "Dentro do micro-ondas forma-se uma onda estacionária, como uma corda de violão vibrando: há pontos que quase não vibram, os nós, e pontos de vibração máxima, os ventres.",
+    "A manteiga derrete onde a vibração do campo é máxima, ou seja, nos ventres da onda; nos nós, praticamente não há aquecimento e a manteiga fica intacta.",
+    "Na figura, as posições I, III e V estão no meio de cada 'barriga' da onda, os ventres, enquanto II e IV estão nos cruzamentos, os nós.",
+    "Dois pontos consecutivos de manteiga derretida são dois ventres vizinhos, como I e III (o próximo seria V, o terceiro ponto observado).",
+    "Portanto: **alternativa A (I e III)**."
+  ],
+  "92016084": [
+    "As duas bandejas ficaram horas sobre a mesa, então estão na mesma temperatura do ambiente; a sensação de 'mais fria' do alumínio é uma ilusão do tato.",
+    "Ao tocar o alumínio, o calor da sua mão escapa rapidamente para dentro dele, porque o metal conduz calor muito bem; é essa fuga rápida de calor que a pele interpreta como frio. No plástico, o calor escapa devagar e ele parece mais quente.",
+    "Com o cubo de gelo acontece o mesmo transporte: a bandeja de alumínio entrega calor ao gelo muito mais rápido, por sua maior condutividade térmica, repondo o calor que o derretimento consome.",
+    "Na bandeja de plástico, o calor chega devagar ao gelo, e o derretimento demora mais, mesmo com as duas bandejas na mesma temperatura inicial.",
+    "Logo, o gelo derrete mais rapidamente na bandeja de alumínio, pela maior condutividade térmica: **alternativa A**."
+  ],
+  "92016082": [
+    "Imagine cada polia móvel como um ajudante que dobra a força: com uma polia móvel, a força que puxa o navio é o dobro da força aplicada; com duas, o quádruplo; cada polia a mais multiplica a força por dois outra vez.",
+    "Para começar a mover o navio, é preciso vencer o atrito estático máximo com a areia: $F_{at}=\\mu mg=0{,}8\\cdot3000\\cdot10=24\\,000\\ \\text{N}$.",
+    "Arquimedes puxa com apenas $400\\ \\text{N}$, então as polias precisam multiplicar essa força por pelo menos $\\frac{24\\,000}{400}=60$ vezes.",
+    "Com $n$ polias móveis, a multiplicação é $2^n$: $2^5=32$ ainda não basta, mas $2^6=64$ já passa dos 60 necessários.",
+    "O número mínimo é 6 polias móveis: **alternativa B (6)**."
+  ],
+  "92016077": [
+    "Primeiro, descubra as velocidades pela tabela, como quem lê um velocímetro em dois momentos: antes da batida, o carrinho 1 vai de $15{,}0\\ \\text{cm}$ a $30{,}0\\ \\text{cm}$ em $1{,}0\\ \\text{s}$, ou seja, $v_1=\\frac{30{,}0-15{,}0}{1{,}0}=15{,}0\\ \\text{cm/s}$.",
+    "Depois da batida, os dois carrinhos juntos vão de $75{,}0\\ \\text{cm}$ a $90{,}0\\ \\text{cm}$ entre $8{,}0\\ \\text{s}$ e $11{,}0\\ \\text{s}$: $v=\\frac{90{,}0-75{,}0}{11{,}0-8{,}0}=5{,}0\\ \\text{cm/s}$. O conjunto ficou três vezes mais devagar.",
+    "Num trilho sem atrito, a quantidade de movimento se conserva, como um 'empurrão total' que não se perde: antes, só o carrinho 1 se move; depois, os dois se movem juntos.",
+    "Traduzindo: $m_1v_1=(m_1+m_2)v$, isto é, $150{,}0\\cdot15{,}0=(150{,}0+m_2)\\cdot5{,}0$, donde $150{,}0+m_2=\\frac{2250}{5{,}0}=450{,}0\\ \\text{g}$.",
+    "Portanto, $m_2=450{,}0-150{,}0=300{,}0\\ \\text{g}$: **alternativa C (300,0 g)**."
+  ],
+  "92016074": [
+    "Redesenhe o circuito na cabeça seguindo os fios: cada lâmpada tem um lado ligado ao mesmo fio da esquerda e o outro lado ligado ao mesmo fio da direita, ou seja, as três lâmpadas idênticas estão em paralelo, cada uma recebendo a mesma tensão da bateria.",
+    "Sendo idênticas e com a mesma tensão, cada lâmpada é atravessada pela mesma corrente, digamos $i$.",
+    "Os pontos C e D estão nos fios de saída das lâmpadas $L_1$ e $L_2$, então carregam só a corrente de uma lâmpada cada: $I_C=I_D=i$.",
+    "Já os pontos A e E ficam junto à bateria, no caminho por onde passa a corrente total, que é a soma das três lâmpadas: $I_A=I_E=3i$. O ponto B, no meio do fio da esquerda, carrega a soma de duas lâmpadas, $2i$, diferente dos demais.",
+    "Logo, as correntes iguais são $I_A=I_E$ e $I_C=I_D$: **alternativa A**."
+  ],
+  "92016070": [
+    "Imagine o carbono-14 como uma ampulheta dentro de cada ser vivo: enquanto ele vive, troca carbono com a atmosfera e mantém a mesma proporção entre carbono-14 e carbono-12 que existe no ar.",
+    "Quando o organismo morre, a troca para: o carbono-12 fica, mas o carbono-14 vai se desintegrando aos poucos, e a proporção entre eles diminui com o tempo.",
+    "Para transformar essa proporção medida hoje em idade, é preciso saber qual era a proporção inicial, ou seja, a proporção conhecida entre carbono-14 e carbono-12 na atmosfera ao longo dos anos.",
+    "Não é o carbono-12 que se decompõe nem se transforma em carbono-14; quem diminui é o carbono-14 após a morte.",
+    "Portanto: **alternativa A**."
+  ],
+  "92016066": [
+    "Pense nas engrenagens como rodas dentadas que se empurram: se uma engrenagem grande é empurrada por uma pequena, ela gira mais devagar, na proporção inversa do número de dentes.",
+    "O motor, a $18\\ \\text{RPM}$, gira a engrenagem A, de 24 dentes, que empurra a B, de 72 dentes: como B tem o triplo de dentes, gira com um terço da frequência, $f_B=18\\cdot\\frac{24}{72}=6\\ \\text{RPM}$.",
+    "A engrenagem C, de 36 dentes, está no mesmo eixo de B, então gira junto com ela, também a $6\\ \\text{RPM}$, e empurra a D, de 108 dentes, onde está o ponteiro.",
+    "Como D tem o triplo de dentes de C, gira com um terço da frequência: $f_D=6\\cdot\\frac{36}{108}=2\\ \\text{RPM}$.",
+    "A frequência do ponteiro é $2\\ \\text{RPM}$: **alternativa B (2)**."
+  ],
+  "92016063": [
+    "Divida a parada em dois atos: primeiro o motorista ainda não pisou no freio, então o carro segue com a mesma velocidade, só gastando distância; depois o freio age e a velocidade cai até zero.",
+    "No gráfico de velocidade por distância, o primeiro ato é um trecho horizontal: a distância aumenta e a velocidade não muda. Isso já elimina os gráficos que começam caindo ou subindo.",
+    "No segundo ato, com desaceleração constante, vale a relação $v^2=v_0^2-2a\\Delta x$: a velocidade não cai em linha reta com a distância, e sim seguindo uma curva que vai ficando mais inclinada perto do fim, quando o carro já está devagar.",
+    "Repare que a reta inclinada seria o gráfico de velocidade por tempo, não por distância — é a pegadinha da questão.",
+    "O esboço com trecho horizontal seguido de curva decrescente é o da **alternativa D**."
+  ],
+  "92016059": [
+    "Olhe o desenho do sorvete como três caminhos de grafite entre A e B: o arco de cima vale $5\\ \\text{k}\\Omega$, o traço do meio vale $20\\ \\text{k}\\Omega$ e o caminho por baixo, passando por C, soma $10+10=20\\ \\text{k}\\Omega$.",
+    "Entre A e B, os três caminhos estão em paralelo, como três ruas ligando os mesmos dois pontos: $\\frac{1}{R_{AB}}=\\frac{1}{5}+\\frac{1}{20}+\\frac{1}{20}=\\frac{6}{20}$, logo $R_{AB}=\\frac{20}{6}=\\frac{10}{3}\\ \\text{k}\\Omega$.",
+    "Entre B e C há dois caminhos: o direto, de $10\\ \\text{k}\\Omega$, e o que dá a volta por A. Nesse desvio, o arco e o traço do meio estão em paralelo, $\\frac{5\\cdot20}{5+20}=4\\ \\text{k}\\Omega$, e depois vêm os $10\\ \\text{k}\\Omega$ de A até C, totalizando $14\\ \\text{k}\\Omega$.",
+    "Esses dois caminhos entre B e C também estão em paralelo: $R_{BC}=\\frac{10\\cdot14}{10+14}=\\frac{140}{24}=\\frac{35}{6}\\ \\text{k}\\Omega$.",
+    "A razão pedida é $\\frac{R_{AB}}{R_{BC}}=\\frac{10/3}{35/6}=\\frac{10}{3}\\cdot\\frac{6}{35}=\\frac{4}{7}$.",
+    "Portanto: **alternativa B (4/7)**."
+  ],
+  "92016057": [
+    "Imagine o morcego gritando e ouvindo o eco, como quem bate palmas num vale: quanto mais longe está o obstáculo, mais o eco demora para voltar e mais fraco ele chega.",
+    "A mariposa está se afastando, então a distância aumenta: o pulso tem um caminho cada vez maior para ir e voltar, e o tempo de retorno aumenta.",
+    "Com a distância maior, a energia do eco se espalha mais pelo caminho, então a intensidade percebida diminui.",
+    "E há o efeito Doppler: uma fonte (o eco refletido) se afastando devolve ondinhas mais espaçadas, ou seja, frequência percebida menor que a emitida.",
+    "Juntando tudo: intensidade diminuída, tempo de retorno aumentado e frequência diminuída — **alternativa A**."
+  ],
+  "92016055": [
+    "Leia a Figura 1 como uma foto de quatro curvas, uma para cada distância do microfone: onde as curvas estão separadas, a distância muda a intensidade; onde estão coladas, não muda.",
+    "As curvas se separam na parte esquerda do gráfico, nas frequências baixas, até algumas centenas de hertz: ali, quanto maior a distância (de $3\\ \\text{mm}$ para $60\\ \\text{mm}$), menor o nível em decibéis.",
+    "Pela Figura 2, essa região de frequências baixas corresponde às faixas subgrave e grave (o grave vai de $63\\ \\text{Hz}$ a $250\\ \\text{Hz}$).",
+    "Nas frequências médias e agudas, as quatro curvas praticamente coincidem, então a intensidade quase não muda com a distância nessas faixas.",
+    "Logo, ao afastar o microfone, a intensidade diminui na faixa das frequências graves: **alternativa C**."
+  ],
+  "92016054": [
+    "Pense na água do rio como um caminhão que carrega calor para longe: para levar o mesmo calor sem esquentar demais, ou passam mais caminhões por segundo, ou cada um sai mais quente. Aqui o aquecimento permitido é pequeno, só $3\\ ^\\circ\\text{C}$, então precisa passar bastante água.",
+    "O calor a carregar é o dobro da potência elétrica: $2\\cdot1{,}0=2{,}0\\ \\text{MW}=2\\,000\\,000\\ \\text{J}$ a cada segundo.",
+    "Cada quilograma de água, esquentando $3\\ ^\\circ\\text{C}$, carrega $Q=mc\\Delta T=1\\cdot4\\cdot3=12\\ \\text{kJ}=12\\,000\\ \\text{J}$.",
+    "Dividindo o calor total pelo que cada quilograma carrega, achamos quantos quilogramas precisam passar por segundo: $\\frac{2\\,000\\,000}{12\\,000}\\approx167\\ \\text{kg/s}$.",
+    "Esse é o fluxo mínimo, pois com menos água ela esquentaria mais que o permitido: **alternativa C (167 kg/s)**."
+  ],
+  "92016049": [
+    "Imagine as frentes de onda da sirene como ondinhas saindo de um barco em movimento: na frente da ambulância elas ficam mais juntinhas, e atrás ficam mais espaçadas, como mostra o desenho.",
+    "Ondinhas chegando mais juntas no tempo são percebidas como som mais agudo: enquanto a ambulância se aproxima, a frequência detectada é maior que a emitida, $f_O>f_A$, e fica praticamente constante nesse patamar.",
+    "Depois que ela passa e se afasta, acontece o contrário: as frentes chegam mais espaçadas, o som fica mais grave e $f_O<f_A$, também num patamar praticamente constante.",
+    "Na passagem, a frequência cai de um patamar para o outro, cruzando o valor $f_A$; não oscila, não sobe e não fica igual à emitida o tempo todo.",
+    "O esboço com patamar alto, queda na passagem e patamar baixo é o da **alternativa D**."
+  ],
+  "92016047": [
+    "Imagine a água represada como um peso enorme esperando para cair: quanto mais massa desce por segundo e de quanto mais alto ela cai, mais energia a usina tem para aproveitar.",
+    "Em cada unidade, a vazão é $690\\ \\text{m}^3/\\text{s}$; como cada metro cúbico de água tem $1000\\ \\text{kg}$, são $690\\cdot1000=690\\,000\\ \\text{kg}$ caindo a cada segundo, de uma altura de $118{,}4\\ \\text{m}$.",
+    "Essa ideia vira a potência teórica, que é a energia potencial entregue por segundo: $P=\\rho Qgh=1000\\cdot690\\cdot10\\cdot118{,}4=816\\,960\\,000\\ \\text{W}=816{,}96\\ \\text{MW}$ por unidade.",
+    "Mas a potência instalada total é $14\\,000\\ \\text{MW}$ para 20 unidades, ou seja, $\\frac{14\\,000}{20}=700\\ \\text{MW}$ aproveitados em cada uma.",
+    "A parte que se perde é a diferença: $816{,}96-700=116{,}96\\ \\text{MW}$ por unidade geradora.",
+    "Portanto: **alternativa C (116,96 MW)**."
   ]
 };
