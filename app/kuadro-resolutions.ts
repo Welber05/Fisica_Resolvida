@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.309 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.415 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -10,7 +10,8 @@
 // UNICAMP: 2024 a 1994 completas no acervo (sem 2020) — UNICAMP fechada: 120 de 120.
 // UFPR: 2023 a 2006 completas no acervo — UFPR fechada: 91 de 91.
 // UFRGS: 2020 a 1996 completas no acervo — UFRGS fechada: 75 de 75.
-// UFU: 2022 a 2019 (39 de 74).
+// UFU: 2022 a 2007 completas no acervo — UFU fechada: 74 de 74.
+// MACKENZIE: 2019 a 1996 completas no acervo — MACKENZIE fechada: 71 de 71.
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -8911,5 +8912,723 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Na situação I, as três caixas têm a mesma massa sobre a prateleira horizontal, logo empurram a prateleira para baixo com a mesma força, o peso $mg$, estejam onde estiverem os centros de massa a, b e c. I é verdadeira.",
     "Ao inclinar a prateleira, o que decide o tombamento é a posição do centro de massa de cada caixa em relação à sua própria base, e não a altura em que a caixa está na prateleira: estar mais alto, como a caixa 3, não a faz tombar. II é falsa.",
     "E como os centros de massa estão em lugares diferentes, as caixas não se comportam todas igual só por terem a mesma massa e a mesma inclinação de $30^\\circ$. III é falsa, e o padrão é V, F, F: **alternativa A**",
+  ],
+  // UFU 2018 · Q11
+  "800052814": [
+    "Pense na fumaça como ar com partículas: quente, ela fica menos densa que o ar ao redor e sobe; fria, as partículas pesam e ela tende a descer.",
+    "Fora da garrafa, a fumaça está junto à chama, bem quente e leve: por isso sobe, como mostra a figura.",
+    "Dentro da garrafa, a fumaça já esfriou ao atravessar o canudo; sendo uma suspensão de partículas à temperatura ambiente, sua densidade é maior que a do ar, e ela desce — não é o ar entrando pela boca que a arrasta.",
+    "Assim, I é falsa (dentro, a fumaça é mais densa), II é falsa e III é verdadeira: **alternativa D**",
+  ],
+  // UFU 2018 · Q12
+  "800052815": [
+    "A ideia é comparar pacotes de energia: quanto o relâmpago entrega e quanto cada lâmpada consome nos 10 minutos.",
+    "Energia do relâmpago: $E=U\\cdot i\\cdot \\Delta t=3{,}0\\times10^{8}\\cdot 3{,}6\\times10^{4}\\cdot 1=1{,}08\\times10^{13}\\ \\text{J}$.",
+    "Cada lâmpada consome $E_{\\text{lâmpada}}=60\\ \\text{W}\\cdot 600\\ \\text{s}=3{,}6\\times10^{4}\\ \\text{J}$ em 10 minutos.",
+    "Dividindo os pacotes: $N=\\dfrac{1{,}08\\times10^{13}}{3{,}6\\times10^{4}}=3{,}0\\times10^{8}$ lâmpadas: **alternativa A**",
+  ],
+  // UFU 2018 · Q13
+  "800052816": [
+    "Cada fóton carrega um pacotinho de energia $E=hf$; e como $f=\\dfrac{c}{\\lambda}$, vale $E=\\dfrac{hc}{\\lambda}$.",
+    "Logo, quanto menor o comprimento de onda $\\lambda$, maior a energia do fóton: I é verdadeira.",
+    "A velocidade da radiação no vácuo é sempre $c$, não importa a energia do fóton: II é falsa.",
+    "Um feixe de frequência fixa só pode ter $E=nhf$, com $n$ inteiro: energia discreta, múltipla do mínimo $hf$. III é verdadeira: **alternativa B**",
+  ],
+  // UFU 2018 · Q14
+  "800052817": [
+    "Leia a figura: as partículas entram para a direita numa região com campo magnético entrando na página ($\\otimes$) e curvam para baixo.",
+    "Para uma carga positiva, a força $\\vec{F}=q\\,\\vec{v}\\times\\vec{B}$ apontaria para cima (velocidade para a direita, campo para dentro); como a curva é para baixo, as cargas são negativas.",
+    "O raio sai de $r=\\dfrac{mv}{|q|B}$ com $\\dfrac{1}{2}mv^{2}=|q|V$, ou seja, $r=\\dfrac{1}{B}\\sqrt{\\dfrac{2mV}{|q|}}$: maior carga, menor raio; maior relação $m/|q|$, maior raio — C e D estão invertidas.",
+    "E o período $T=\\dfrac{2\\pi m}{|q|B}$ depende de $m/|q|$, diferente para cada trajetória. Resta a carga negativa das duas: **alternativa B**",
+  ],
+  // UFU 2018 · Q15
+  "800052818": [
+    "Na figura, o gás recebe calor, o êmbolo sobe e a resistência externa muda de $R_0$ para $R_F$: a pressão não fica constante durante a expansão.",
+    "Por isso o trabalho não é simplesmente $P_0(V_F-V_0)$ (isso valeria a pressão constante) — é a área sob a curva no diagrama $P\\times V$: A é falsa.",
+    "Como o gás aquece, $T_F>T_0$ e $PV=nRT$ cresce: o produto $PV$ não é constante (B falsa); e pela primeira lei, $Q=\\Delta U+W$, com $\\Delta U>0$, logo $W<Q$ (D falsa).",
+    "Temperatura maior significa moléculas mais rápidas em média: a soma das energias cinéticas no final é maior que a inicial: **alternativa C**",
+  ],
+  // UFU 2018 · Q16
+  "800052819": [
+    "No pêndulo simples, quem manda é o comprimento e a gravidade: $T=2\\pi\\sqrt{\\dfrac{L}{g}}$, sem a massa aparecer.",
+    "Como os comprimentos são iguais, os períodos de A e B são iguais, mesmo com densidades diferentes: I é verdadeira.",
+    "Descendo da mesma altura, a energia dá $mgh=\\dfrac{1}{2}mv^{2}$, ou seja, $v=\\sqrt{2gh}$ para os dois — a massa cancela e B não passa três vezes mais rápido: II é falsa.",
+    "No ponto mais baixo, a aceleração centrípeta é $a=\\dfrac{v^{2}}{L}$, igual para A e B: III é falsa. Fica V–F–F: **alternativa D**",
+  ],
+  // UFU 2018 · Q17
+  "800052820": [
+    "Primeiro monte a massa de Laniakea: $10^{17}$ estrelas de $2\\times10^{30}\\ \\text{kg}$ dão $M=2\\times10^{47}\\ \\text{kg}$.",
+    "A massa do neutrino precisa estar na mesma unidade: $4\\times10^{-33}\\ \\text{g}=4\\times10^{-36}\\ \\text{kg}$.",
+    "A razão é $\\dfrac{2\\times10^{47}}{4\\times10^{-36}}=5\\times10^{82}$, ou seja, ordem de grandeza $10^{82}$ vezes maior.",
+    "Portanto, a ordem de grandeza da massa de Laniakea é $10^{82}$ vezes a do neutrino: **alternativa A**",
+  ],
+  // UFU 2018 · Q18
+  "800052821": [
+    "Seu peso na superfície é a força gravitacional da estrela sobre você: $P=\\dfrac{GMm}{R^{2}}$, com $M$ a massa da estrela e $R$ a distância ao centro.",
+    "No colapso, a massa da estrela se conserva, mas o raio diminui: você fica mais perto do centro.",
+    "Como $R$ aparece ao quadrado no denominador, diminuir $R$ aumenta o peso com o quadrado do inverso da distância ao centro.",
+    "Logo, o peso aumentaria conforme o quadrado do inverso da distância ao centro da estrela: **alternativa D**",
+  ],
+  // UFU 2018 · Q19
+  "800037346": [
+    "No eclipse total da Lua, o alinhamento é Sol–Terra–Lua: a Terra fica entre o Sol e a Lua e projeta sua sombra sobre ela.",
+    "Quem está na face da Lua voltada para a Terra olha justamente para a Terra, que está na direção do Sol.",
+    "Para esse observador, é a Terra que bloqueia totalmente o disco do Sol — o mesmo fenômeno, visto do outro lado.",
+    "Ele presenciaria um eclipse total do Sol: **alternativa A**",
+  ],
+  // UFU 2018 · Q20
+  "800052822": [
+    "Na borda interna do cilindro, é a aceleração centrípeta que faz o papel da gravidade: $a_{c}=\\omega^{2}R$.",
+    "Pedindo $a_{c}=10\\ \\text{m/s}^{2}$ com $R=1\\ \\text{km}=1000\\ \\text{m}$: $\\omega=\\sqrt{\\dfrac{10}{1000}}=0{,}10\\ \\text{rad/s}$.",
+    "Convertendo para rotações por minuto: $f=\\dfrac{\\omega}{2\\pi}\\approx 0{,}016\\ \\text{Hz}\\approx 1\\ \\text{rpm}$.",
+    "Portanto, o hábitat deve girar a aproximadamente $1\\ \\text{rpm}$: **alternativa B**",
+  ],
+  // UFU 2017 · Q15
+  "800026338": [
+    "As duas pessoas giram junto com a Terra, completando uma volta no mesmo tempo: a velocidade angular é a mesma, $\\omega_A=\\omega_B$.",
+    "Mas a velocidade escalar é $v=\\omega r$, onde $r$ é o raio do círculo descrito em torno do eixo da Terra.",
+    "Ottawa, a $45^{\\circ}$ de latitude, descreve um círculo menor que Caracas, a $10^{\\circ}$, mais perto do equador: $r_A<r_B$ e, portanto, $v_A<v_B$.",
+    "Logo, $\\omega_A=\\omega_B$ e $v_A<v_B$: **alternativa C**",
+  ],
+  // UFU 2017 · Q16
+  "800026339": [
+    "Sem deslizamento, quem freia o carro é o atrito estático máximo: $f_{at}=\\mu_e mg$, o que dá desaceleração $a=\\mu_e g$ — repare que a massa cancela.",
+    "Com Torricelli, $0=v_0^{2}-2a\\,d$, a distância de frenagem fica $d=\\dfrac{v_0^{2}}{2\\mu_e g}$.",
+    "Lendo a fórmula: $d$ não depende da massa (I falsa), é inversamente proporcional a $\\mu_e$ (II verdadeira), depende sim de $g$ (III falsa) e cresce com o quadrado da velocidade inicial (IV verdadeira).",
+    "Apenas II e IV estão corretas: **alternativa B**",
+  ],
+  // UFU 2017 · Q18
+  "800026347": [
+    "Espalhamento numa fenda (difração) e interferência são fenômenos típicos de onda: pedem a descrição ondulatória.",
+    "A refração também é descrita pelo modelo ondulatório, com a mudança de velocidade da luz entre meios.",
+    "Já arrancar elétrons de uma placa metálica com luz é o efeito fotoelétrico: a energia chega em pacotes, os fótons, e cada fóton entrega sua energia a um elétron.",
+    "Portanto, o fenômeno mais bem explicado pela natureza corpuscular é a absorção de luz com emissão de elétrons: **alternativa D**",
+  ],
+  // UFU 2017 · Q19
+  "800026352": [
+    "A altura $h$ da coluna de mercúrio cresce de forma linear com a temperatura, então a equação é do tipo $\\theta=ah+b$, com $h$ em centímetros.",
+    "No gelo em fusão: $\\theta=0\\ ^\\circ\\text{C}$ quando $h=2\\ \\text{cm}$, ou seja, $0=2a+b$.",
+    "Na água em ebulição: $\\theta=100\\ ^\\circ\\text{C}$ quando $h=27\\ \\text{cm}$, ou seja, $100=27a+b$. Subtraindo as duas: $100=25a$, donde $a=4$ e $b=-8$.",
+    "A equação do estudante é $\\theta=4h-8$: **alternativa C**",
+  ],
+  // UFU 2017 · Q20
+  "800026362": [
+    "A bobina ligada à corrente alternada produz no núcleo um campo magnético que varia o tempo todo, acompanhando a corrente.",
+    "Esse fluxo magnético variável atravessa o anel de alumínio e, pela lei de Faraday, induz nele uma corrente elétrica.",
+    "A corrente induzida cria seu próprio campo, que pela lei de Lenz se opõe à variação que a gerou — daí a repulsão que levanta e sustenta o anel. Com corrente contínua, o campo seria constante e nada seria induzido.",
+    "Logo, a levitação vem do campo magnético variável que induz corrente no anel: **alternativa D**",
+  ],
+  // UFU 2017 · Q21
+  "800026363": [
+    "Micro-ondas ficam entre cerca de $0{,}3\\ \\text{GHz}$ e $300\\ \\text{GHz}$: é a faixa de frequências altíssimas, acima das ondas de rádio comuns.",
+    "O controle remoto usa infravermelho, o tomógrafo usa raios X e o rádio de ondas curtas trabalha em dezenas de megahertz, abaixo da faixa dada.",
+    "O telefone celular se comunica justamente em frequências da ordem de gigahertz, na faixa das micro-ondas.",
+    "Portanto, o aparelho que funciona com micro-ondas é o telefone celular: **alternativa B**",
+  ],
+  // UFU 2016
+  "800026247": [
+    "Enxergamos a fronteira entre dois meios porque a luz muda de velocidade nela: parte reflete e parte refrata, desviando.",
+    "Se o índice de refração do acrílico fosse bem diferente do da água, veríamos reflexos e desvios denunciando o suporte.",
+    "Como os índices são muito próximos, a luz atravessa a interface água–acrílico quase sem refletir nem desviar, e o suporte some de vista.",
+    "Logo, o acrílico é quase transparente porque seu índice de refração é muito próximo ao da água: **alternativa A**",
+  ],
+  // UFU 2016
+  "800026248": [
+    "Na levitação eletrodinâmica, o ímã do veículo se move em relação ao trilho condutor, e o fluxo magnético através do condutor varia.",
+    "Essa variação induz correntes elétricas no material condutor, pela lei de Faraday.",
+    "As correntes induzidas criam um campo magnético que, pela lei de Lenz, se opõe à variação do campo do ímã — gerando a repulsão que sustenta o veículo sobre os trilhos.",
+    "Portanto, a explicação correta é a do movimento relativo que gera correntes e repulsão pela lei de Lenz: **alternativa C**",
+  ],
+  // UFU 2016 · Q11
+  "800026245": [
+    "As duas ondas saem juntas do epicentro, mas a primária é mais rápida: a diferença de chegada, $100\\ \\text{s}$ (de 18h42min20s a 18h44min00s), mede o atraso da secundária.",
+    "Para uma distância $d$, os tempos são $t_p=\\dfrac{d}{8{,}0}$ e $t_s=\\dfrac{d}{4{,}5}$, com $d$ em quilômetros e tempos em segundos.",
+    "Igualando a diferença: $\\dfrac{d}{4{,}5}-\\dfrac{d}{8{,}0}=100$, o que dá $d\\approx 1029\\ \\text{km}$.",
+    "A distância até o epicentro é de aproximadamente $1030\\ \\text{km}$: **alternativa D**",
+  ],
+  // UFU 2016 · Q12
+  "800026246": [
+    "Iceberg flutuando já desloca um volume de água com peso igual ao seu: ao derreter, ele vira exatamente esse volume de água, sem mudar o nível do oceano.",
+    "Chuvas e evaporação apenas reciclam a água que já está no ciclo, sem acrescentar massa nova aos oceanos.",
+    "O que eleva o nível é água nova entrando no mar: o gelo apoiado sobre os continentes, nas calotas polares, que ao fundir escoa para os oceanos.",
+    "Portanto, é preciso que o gelo das calotas polares sobre os continentes se funda: **alternativa C**",
+  ],
+  // UFU 2016 · Q15
+  "800026249": [
+    "A gravidade na superfície liga massa e raio da Terra: $g=\\dfrac{GM}{R^{2}}$, e a massa se escreve pela densidade, $M=\\dfrac{4}{3}\\pi R^{3}\\rho$.",
+    "Juntando as duas, $g=\\dfrac{4}{3}\\pi GR\\rho$, e isolando a densidade: $\\rho=\\dfrac{3g}{4\\pi GR}$.",
+    "Com os dados: $\\rho=\\dfrac{3\\cdot 10}{4\\cdot 3\\cdot 6{,}6\\times10^{-11}\\cdot 6{,}3\\times10^{6}}\\approx 6{,}0\\times10^{3}\\ \\text{kg/m}^{3}$, valor próximo dos $5{,}9\\times10^{3}\\ \\text{kg/m}^{3}$ da alternativa.",
+    "A densidade média da Terra é de aproximadamente $5{,}9\\times10^{3}\\ \\text{kg/m}^{3}$: **alternativa B**",
+  ],
+  // UFU 2016 · Q16
+  "800026250": [
+    "Leia a figura chamando de $U$ a tensão de cada pilha e de $R$ a resistência de cada lâmpada: circuito 1 tem uma pilha e uma lâmpada, $i_1=\\dfrac{U}{R}$.",
+    "No circuito 2, duas lâmpadas em série dobram a resistência: $i_2=\\dfrac{U}{2R}$. No circuito 3, duas pilhas em série dobram a tensão: $i_3=\\dfrac{2U}{R}$.",
+    "No circuito 4, as pilhas estão em paralelo: a tensão continua $U$ e $i_4=\\dfrac{U}{R}=i_1$. Comparando: $i_2<i_4$ (I verdadeira), $i_1<i_3$ (II verdadeira) e $i_1=i_4$ (III falsa).",
+    "E no circuito 2, em série, a corrente é a mesma em A e em B (IV falsa). Apenas I e II: **alternativa A**",
+  ],
+  // UFU 2016 · Q17
+  "800026251": [
+    "Leia o ciclo na figura no sentido das setas: $1\\to 2$ sobe pelo lado do trabalho, $2\\to 3$ passa pelo ambiente quente, $3\\to 4$ desce pelo lado do trabalho e $4\\to 1$ passa pelo ambiente frio.",
+    "Os trechos que trocam calor são $2\\to 3$ (rejeita calor no ambiente quente) e $4\\to 1$ (retira calor do ambiente frio).",
+    "Sobram os trechos de trabalho, adiabáticos: em $1\\to 2$ o fluido é comprimido (compressão adiabática) e em $3\\to 4$ ele se expande empurrando o meio (expansão adiabática).",
+    "Logo, expansão adiabática entre 3 e 4 e compressão adiabática entre 1 e 2: **alternativa C**",
+  ],
+  // UFU 2016 · Q18
+  "800026252": [
+    "Primeiro transforme a energia anual em joules: $170000\\ \\text{GWh}=1{,}7\\times10^{14}\\ \\text{Wh}$, e cada watt-hora vale $3600\\ \\text{J}$.",
+    "Assim, $E=1{,}7\\times10^{14}\\cdot 3600\\approx 6{,}1\\times10^{17}\\ \\text{J}$.",
+    "Pela relação de Einstein, $E=mc^{2}$, a massa equivalente é $m=\\dfrac{E}{c^{2}}=\\dfrac{6{,}1\\times10^{17}}{(3\\times10^{8})^{2}}\\approx 6{,}8\\ \\text{kg}$.",
+    "Bastariam aproximadamente $7\\ \\text{kg}$ de matéria convertida em energia: **alternativa B**",
+  ],
+  // UFU 2016 · Q19
+  "800026253": [
+    "No esquema, o ar frio vindo do oceano fica embaixo e o ar quente do deserto passa por cima, formando a camada de inversão.",
+    "Ar frio é mais denso que ar quente: a camada fria, com o smog, fica presa embaixo porque é mais pesada e não consegue subir através da camada quente, menos densa.",
+    "Sem subir, os poluentes não se dispersam e se acumulam sobre a cidade — é a diferença de densidade que segura o smog.",
+    "Portanto, a principal propriedade física envolvida é a densidade: **alternativa C**",
+  ],
+  // UFU 2016 · Q20
+  "800026254": [
+    "Voltagem mede energia por unidade de carga: a energia envolvida é $E=q\\cdot U$.",
+    "Se a quantidade de carga $q$ for bem pequena, mesmo uma voltagem altíssima corresponde a pouca energia total — como numa faísca de eletricidade estática.",
+    "Potencial constante, campo uniforme ou força baixa, sozinhos, não garantem pouca energia.",
+    "Logo, alta voltagem pode significar pouca energia se a quantidade de carga envolvida for baixa: **alternativa B**",
+  ],
+  // UFU 2015 · Q12
+  "800025578": [
+    "Na colisão perfeitamente inelástica os corpos grudam; como o conjunto para, a quantidade de movimento total inicial é zero.",
+    "Isso quer dizer que os módulos das quantidades de movimento se igualam: $m_1v_1=m_2v_2$.",
+    "Como $m_2=\\dfrac{m_1}{4}$, fica $m_1v_1=\\dfrac{m_1}{4}v_2$, e cancelando $m_1$: $v_1=\\dfrac{v_2}{4}$ — o corpo mais leve precisa vir quatro vezes mais rápido para equilibrar o mais pesado.",
+    "Portanto, a relação entre as velocidades é $v_1=\\dfrac{v_2}{4}$: **alternativa B**",
+  ],
+  // UFU 2015 · Q13
+  "800025579": [
+    "A ideia é o efeito Doppler: estrela se aproximando do observador comprime a luz (frequência maior, comprimento de onda menor); se afastando, estica a luz (frequência menor, comprimento de onda maior).",
+    "Pelas setas da figura, E1 em A se move para a esquerda e em A' para a direita. Para O1 (à esquerda), em A ela se aproxima e em A' se afasta: a frequência em A é maior, não menor — I é falsa. Para O2 (à direita) é o contrário: em A ela se afasta e em A' se aproxima, logo a frequência em A é menor — II é falsa.",
+    "Ainda para O2, em A' E1 se aproxima, então o comprimento de onda visto é menor do que em A, quando ela se afasta — III é verdadeira.",
+    "E2 em B se move para a esquerda, afastando-se de O2, e em B' se move para a direita, aproximando-se: o comprimento de onda em B é maior do que em B' — IV é verdadeira. Corretas: III e IV: **alternativa A**",
+  ],
+  // UFU 2015 · Q14
+  "800025580": [
+    "O raio de luz muda de meio ao entrar na atmosfera terrestre, passando do vácuo para o ar, cada vez mais denso perto do solo.",
+    "Ao mudar de meio, a luz muda de velocidade e sua trajetória se curva aos poucos: é a refração, como o canudo que parece quebrado no copo d'água.",
+    "Por essa curvatura, o raio chega aos nossos olhos vindo de uma direção mais alta, e enxergamos o Sol acima do horizonte antes de ele realmente nascer: **alternativa C**",
+  ],
+  // UFU 2015 · Q15
+  "800025581": [
+    "O frasco é tampado quente, com o ar e o vapor lá dentro a $80\\ ^\\circ\\text{C}$, e o anel de vedação impede troca de ar com o exterior.",
+    "Ao esfriar até $25\\ ^\\circ\\text{C}$, o volume interno praticamente não muda (frasco e tampa rígidos), mas a pressão do ar aprisionado cai, pois pressão e temperatura absoluta variam juntas a volume constante.",
+    "Com a pressão de dentro menor que a atmosférica, o ar de fora 'empurra' a tampa contra o frasco, dificultando a retirada: **alternativa B**",
+  ],
+  // UFU 2015 · Q16
+  "800025582": [
+    "Para os carrinhos não se encostarem, os polos que ficam frente a frente entre carrinhos vizinhos precisam ser iguais, pois polos iguais se repelem; polos diferentes se atrairiam e os carrinhos colariam.",
+    "Cada carrinho tem um polo em cada extremidade, então basta conferir, em cada sequência, os dois pares de polos que se encaram no meio do trilho.",
+    "Na ordem 2 – 1 – 6 – 5 – 3 – 4, os polos que se encaram são 1 com 6 e 5 com 3, pares de mesma polaridade segundo o esquema: há repulsão dos dois lados e nenhum carrinho encosta no outro: **alternativa D**",
+  ],
+  // UFU 2015 · Q17
+  "800025583": [
+    "Potência é energia dividida pelo tempo: basta repartir a energia dos alimentos por um dia inteiro.",
+    "A energia diária é $2000\\ \\text{kcal}=2{,}0\\times10^{6}\\ \\text{cal}$, que em joules vale $2{,}0\\times10^{6}\\times4{,}18\\approx8{,}4\\times10^{6}\\ \\text{J}$.",
+    "Um dia tem $24\\times3600=86400\\ \\text{s}$, logo $P=\\dfrac{8{,}4\\times10^{6}}{86400}\\approx97\\ \\text{W}$.",
+    "É a potência de uma lâmpada comum de $100\\ \\text{W}$: **alternativa C**",
+  ],
+  // UFU 2015 · Q19
+  "800025585": [
+    "No equilíbrio, o calor que a amostra perde ao esfriar de $25\\ ^\\circ\\text{C}$ para $20\\ ^\\circ\\text{C}$ é o calor que a água ganha ao aquecer de $10\\ ^\\circ\\text{C}$ para $20\\ ^\\circ\\text{C}$.",
+    "A água ganha $Q=200\\times1\\times(20-10)=2000\\ \\text{cal}$; como a amostra esfria $5\\ ^\\circ\\text{C}$, sua capacidade térmica é $C=\\dfrac{2000}{5}=400\\ \\text{cal/}^\\circ\\text{C}$.",
+    "Nos gráficos, a inclinação $\\dfrac{Q}{\\Delta T}$ é a capacidade térmica de cada amostra: I dá $\\dfrac{2000}{5}=400$, II dá $200$, III dá $300$ e IV dá $100\\ \\text{cal/}^\\circ\\text{C}$.",
+    "Quem tem capacidade de $400\\ \\text{cal/}^\\circ\\text{C}$ é a amostra I: **alternativa C**",
+  ],
+  // UFU 2015 · Q20
+  "800025586": [
+    "A gaiola funciona porque as cargas se rearranjam na superfície externa do condutor e cancelam o campo elétrico no interior — o campo dentro é nulo, inclusive no centro, mesmo se a gaiola for esférica. II é falsa, e IV também: as cargas ficam na superfície externa, não na interna.",
+    "Para ondas, a malha só blinda se os buracos forem bem menores que o comprimento de onda; se o comprimento de onda for muito menor que as aberturas, a radiação atravessa a malha — I é verdadeira.",
+    "O papel alumínio envolvendo todo o celular forma uma gaiola fechada e bloqueia as ondas do sinal, então ele não recebe chamadas — III é verdadeira. Corretas: I e III: **alternativa B**",
+  ],
+  // UFU 2007
+  "800005094": [
+    "Descendo sem atrito de $1{,}8\\ \\text{m}$, a esfera maior troca altura por velocidade: $v=\\sqrt{2gh}=\\sqrt{2\\times10\\times1{,}8}=6{,}0\\ \\text{m/s}$ ao chegar embaixo.",
+    "No choque inelástico as esferas grudam e a quantidade de movimento se conserva: como $M_1=2M_2$, a massa total é $3M_2$ e $2M_2\\times6{,}0=3M_2\\,v'$, ou seja, $v'=4{,}0\\ \\text{m/s}$.",
+    "Subindo juntas sem atrito, elas convertem essa velocidade de volta em altura: $h'=\\dfrac{v'^2}{2g}=\\dfrac{16}{20}=0{,}8\\ \\text{m}$.",
+    "Portanto, as esferas atingem $0{,}8\\ \\text{m}$ em relação à base: **alternativa C**",
+  ],
+  // MACKENZIE 2019
+  "800054407": [
+    "A amplitude térmica é a diferença entre os extremos: $\\Delta T=50-(-10)=60\\ ^\\circ\\text{C}$.",
+    "Na dilatação superficial, o coeficiente da área é o dobro do linear: $\\beta=2\\alpha=2\\times1{,}2\\times10^{-5}=2{,}4\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "O aumento de área é $\\Delta A=A_0\\,\\beta\\,\\Delta T=5\\times2{,}4\\times10^{-5}\\times60=7{,}2\\times10^{-3}\\ \\text{m}^2$: **alternativa D**",
+  ],
+  // MACKENZIE 2019
+  "800060236": [
+    "Pense no movimento da moto em relação ao caminhão: ela parte do repouso, mas o caminhão já anda a $20\\ \\text{m/s}$, então a moto precisa vencer a distância até a dianteira e ainda compensar o avanço do caminhão.",
+    "A distância inicial até a dianteira é $42+22{,}5=64{,}5\\ \\text{m}$. Igualando as posições, $\\dfrac{1{,}0\\,t^2}{2}=64{,}5+20\\,t$, ou seja, $t^2-40t-129=0$, cuja raiz positiva é $t=43\\ \\text{s}$.",
+    "Nesse instante, a velocidade da moto é $v=at=1{,}0\\times43=43\\ \\text{m/s}$, que em km/h vale $43\\times3{,}6\\approx155\\ \\text{km/h}$: **alternativa E**",
+  ],
+  // MACKENZIE 2018
+  "800037094": [
+    "Os raios do Sol chegam praticamente paralelos e o espelho côncavo os concentra no seu foco: o ponto de queima é o foco do espelho.",
+    "O foco fica a uma distância $f=\\dfrac{R}{2}$ do vértice, medida ao longo do eixo. Como o ponto de queima está a uma distância $d$ do vértice e a uma altura $h$ do eixo, por Pitágoras a distância ao longo do eixo é $\\sqrt{d^2-h^2}$.",
+    "Igualando, $\\dfrac{R}{2}=\\sqrt{d^2-h^2}$, logo $R=2\\sqrt{d^2-h^2}$: **alternativa C**",
+  ],
+  // MACKENZIE 2018
+  "800037424": [
+    "Parede e chão lisos só empurram perpendicularmente: a parede empurra a escada na horizontal em B e o chão sustenta os pesos na vertical. O cabo AC, horizontal, segura a base A.",
+    "Use o torque em relação ao ponto A, onde atuam o cabo e a reação do chão: só sobram a reação horizontal da parede, aplicada a $2{,}00\\ \\text{m}$ de altura, e os pesos da escada ($200\\ \\text{N}$, no centro) e da pessoa ($800\\ \\text{N}$, em D), ambos a $0{,}500\\ \\text{m}$ na horizontal de A.",
+    "Equilibrando os torques: $N_B\\times2{,}00=(200+800)\\times0{,}500$, donde $N_B=250\\ \\text{N}$.",
+    "Na horizontal, a tração do cabo equilibra esse empurrão da parede: $T=N_B=250\\ \\text{N}$: **alternativa D**",
+  ],
+  // MACKENZIE 2018
+  "800037432": [
+    "A carga negativa entre as duas positivas é atraída para os dois lados; o equilíbrio ocorre onde as duas atrações têm o mesmo módulo, mais perto da carga menor.",
+    "Chamando de $x$ a distância até a carga de $+1{,}0\\ \\mu\\text{C}$, a distância até a de $+6{,}0\\ \\mu\\text{C}$ é $1{,}0-x$, e igualar as forças dá $\\dfrac{6}{(1-x)^2}=\\dfrac{1}{x^2}$.",
+    "Tirando a raiz, $\\sqrt{6}\\,x=1-x$, com $\\sqrt{6}=\\sqrt{2}\\cdot\\sqrt{3}\\approx1{,}4\\times1{,}7\\approx2{,}4$: $x=\\dfrac{1}{3{,}4}\\approx0{,}3\\ \\text{m}$: **alternativa A**",
+  ],
+  // MACKENZIE 2017
+  "800061641": [
+    "Entre gelo fundente e água fervente, a escala A varia $70-20=50$ graus, enquanto a B varia $90-10=80$ graus: cada grau de A vale $\\dfrac{80}{50}=1{,}6$ grau de B.",
+    "Contando a partir do gelo fundente, onde A marca $20$ e B marca $10$: $\\theta_B-10=1{,}6\\,(\\theta_A-20)$.",
+    "Desenvolvendo, $\\theta_B=1{,}6\\,\\theta_A-32+10=1{,}6\\,\\theta_A-22$: **alternativa C**",
+  ],
+  // MACKENZIE 2016
+  "800032745": [
+    "A esteira é a hipotenusa de um triângulo em que o desnível de $5{,}00\\ \\text{m}$ é o cateto oposto ao ângulo de $30^\\circ$.",
+    "O comprimento percorrido é $L=\\dfrac{5{,}00}{\\sin 30^\\circ}=\\dfrac{5{,}00}{0{,}5}=10{,}0\\ \\text{m}$, em $10{,}0\\ \\text{s}$.",
+    "A velocidade média é $v=\\dfrac{10{,}0}{10{,}0}=1{,}0\\ \\text{m/s}=3{,}6\\ \\text{km/h}$: **alternativa D**",
+  ],
+  // MACKENZIE 2016
+  "800036831": [
+    "Para o corpo não cair, o atrito com a parede vertical do carro precisa segurar o peso dele: $f_{at}=mg$.",
+    "Quem aperta o corpo contra a parede é a aceleração do carro: a normal vale $N=ma$, e o atrito máximo disponível é $\\mu N=\\mu ma$.",
+    "Exigindo $\\mu ma\\geq mg$, a massa cancela e sobra $a\\geq\\dfrac{g}{\\mu}$: **alternativa C**",
+  ],
+  // MACKENZIE 2016
+  "800036832": [
+    "O corpo B está pendurado numa polia móvel, então a tração no fio que puxa A plano acima é metade do peso de B: $T=\\dfrac{200}{2}=100\\ \\text{N}$.",
+    "No peso máximo de A, ele está na iminência de escorregar plano abaixo, e o atrito ajuda a tração segurando plano acima: $P_A\\sin\\theta=T+\\mu P_A\\cos\\theta$.",
+    "Substituindo: $0{,}600\\,P_A=100+0{,}500\\times0{,}800\\,P_A$, ou seja, $0{,}200\\,P_A=100$ e $P_A=500\\ \\text{N}$: **alternativa D**",
+  ],
+  // MACKENZIE 2015
+  "800003811": [
+    "Esferas idênticas em contato dividem a carga total igualmente entre si.",
+    "A ($-20{,}0\\ \\mu\\text{C}$) com B neutra: cada uma fica com $\\dfrac{-20{,}0+0}{2}=-10{,}0\\ \\mu\\text{C}$.",
+    "Depois B ($-10{,}0\\ \\mu\\text{C}$) encosta em C ($50{,}0\\ \\mu\\text{C}$): cada uma fica com $\\dfrac{-10{,}0+50{,}0}{2}=20{,}0\\ \\mu\\text{C}$.",
+    "Logo, a carga final de B é $20{,}0\\ \\mu\\text{C}$: **alternativa A**",
+  ],
+  // MACKENZIE 2014
+  "800004836": [
+    "Olhando de cima, os raios que saem do fundo refratam ao passar da água para o ar e chegam aos olhos como se viessem de um ponto mais raso: é a profundidade aparente.",
+    "Na visada perpendicular, $\\dfrac{\\text{profundidade aparente}}{\\text{profundidade real}}=\\dfrac{n_{ar}}{n_{água}}=\\dfrac{1}{4/3}=\\dfrac{3}{4}$.",
+    "A profundidade aparente é $3{,}00\\times\\dfrac{3}{4}=2{,}25\\ \\text{m}$, ou seja, o fundo parece $3{,}00-2{,}25=0{,}75\\ \\text{m}$ mais próximo: **alternativa C**",
+  ],
+  // MACKENZIE 2014
+  "800061690": [
+    "A energia da queda por unidade de massa é $gh=10\\times2{,}10=21\\ \\text{J/kg}$, e $80\\%$ dela vira calor na panela: $0{,}80\\times21=16{,}8\\ \\text{J/kg}$.",
+    "O calor específico, passando para quilograma, é $100\\ \\text{cal/kg}$ por grau, ou $100\\times4{,}2=420\\ \\text{J/kg}$ por grau Celsius.",
+    "A elevação de temperatura é $\\Delta T=\\dfrac{16{,}8}{420}=0{,}04\\ ^\\circ\\text{C}$: **alternativa A**",
+  ],
+  // MACKENZIE 2012
+  "800015611": [
+    "Nordeste e sudeste são direções perpendiculares, então os dois deslocamentos formam os catetos de um triângulo retângulo.",
+    "O deslocamento resultante é a hipotenusa: $\\sqrt{120^2+160^2}=\\sqrt{40000}=200\\ \\text{km}$.",
+    "Em um quarto de hora ($0{,}25\\ \\text{h}$), a velocidade vetorial média é $\\dfrac{200}{0{,}25}=800\\ \\text{km/h}$: **alternativa E**",
+  ],
+  // MACKENZIE 2012
+  "800061691": [
+    "Primeiro converta a variação de temperatura: de $212\\ ^\\circ\\text{F}$ a $392\\ ^\\circ\\text{F}$ são $180\\ ^\\circ\\text{F}$ de variação, que correspondem a $180\\times\\dfrac{5}{9}=100\\ ^\\circ\\text{C}$.",
+    "O calor recebido é $Q=mc\\Delta T=1000\\times0{,}215\\times100=21500\\ \\text{cal}$.",
+    "Em joules, $Q=21500\\times4{,}2\\approx90300\\ \\text{J}\\approx90\\ \\text{kJ}$: **alternativa B**",
+  ],
+  // MACKENZIE 2010
+  "800003752": [
+    "A chapa de $1\\ \\text{m}^2=10^6\\ \\text{mm}^2$ dilatou $0{,}36\\ \\text{mm}^2$: a dilatação relativa da área é $\\dfrac{0{,}36}{10^6}=3{,}6\\times10^{-7}$, que corresponde a $2\\alpha\\Delta T$.",
+    "Para o volume, a dilatação relativa é $3\\alpha\\Delta T$, ou seja, $\\dfrac{3}{2}$ da relativa da área: $1{,}5\\times3{,}6\\times10^{-7}=5{,}4\\times10^{-7}$.",
+    "O cubo tem $1\\ \\text{dm}^3=10^6\\ \\text{mm}^3$, logo dilata $5{,}4\\times10^{-7}\\times10^6=0{,}54\\ \\text{mm}^3$: **alternativa B**",
+  ],
+  // MACKENZIE 2010
+  "800003792": [
+    "Converta a temperatura final: $176\\ ^\\circ\\text{F}$ corresponde a $\\dfrac{(176-32)\\times5}{9}=80\\ ^\\circ\\text{C}$, então a placa aqueceu $\\Delta T=80-(-20)=100\\ ^\\circ\\text{C}$.",
+    "Na dilatação superficial, $\\beta=2\\alpha=4\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$ e $\\Delta A=A_0\\,\\beta\\,\\Delta T=2{,}4\\times4\\times10^{-5}\\times100=9{,}6\\times10^{-3}\\ \\text{m}^2$.",
+    "Convertendo, $9{,}6\\times10^{-3}\\ \\text{m}^2=96\\ \\text{cm}^2$: **alternativa C**",
+  ],
+  // MACKENZIE 2010
+  "800003965": [
+    "Afastando o corpo da parede, a mola estica e puxa de volta; o equilíbrio se mantém enquanto o atrito estático consegue segurar essa puxada.",
+    "O atrito máximo é $f_{at}=\\mu N=0{,}4\\times30=12\\ \\text{N}$, e a força da mola é $F=kx=20\\,x$: no limite, $20\\,x=12$, ou seja, $x=0{,}60\\ \\text{m}$ de deformação.",
+    "Somando o comprimento natural de $20\\ \\text{cm}$, a maior distância da parede é $20+60=80\\ \\text{cm}$: **alternativa C**",
+  ],
+  // MACKENZIE 2010
+  "800003966": [
+    "O bloco só começa a deslizar quando a tração do fio, igual ao peso do balde com água, vencer o atrito estático máximo com o solo.",
+    "O atrito máximo é $f_{at}=\\mu_E\\,m_{bloco}\\,g=0{,}4\\times12\\times10=48\\ \\text{N}$, o que exige massa total suspensa de $\\dfrac{48}{10}=4{,}8\\ \\text{kg}$.",
+    "Descontando os $0{,}4\\ \\text{kg}$ do balde, são $4{,}4\\ \\text{kg}$ de água, ou $4{,}4\\ \\text{L}$; com vazão de $0{,}2\\ \\text{L/s}$, o tempo é $\\dfrac{4{,}4}{0{,}2}=22\\ \\text{s}$: **alternativa A**",
+  ],
+  // MACKENZIE 2010
+  "800004837": [
+    "Ao mudar de meio, a luz mantém a frequência — quem manda nela é a fonte, não o meio.",
+    "Passando da água ($n=1{,}3$) para o ar ($n=1{,}0$), a velocidade aumenta, pois $v=\\dfrac{c}{n}$.",
+    "Como $v=\\lambda f$ e $f$ não muda, o comprimento de onda aumenta junto com a velocidade: **alternativa E**",
+  ],
+  // MACKENZIE 2010
+  "800005853": [
+    "Leia os pontos fixos nas figuras: no gelo ($0\\ ^\\circ\\text{C}$), A marca $10\\ ^\\circ\\text{A}$ e B marca $-10\\ ^\\circ\\text{B}$; na ebulição ($100\\ ^\\circ\\text{C}$), A marca $80\\ ^\\circ\\text{A}$ e B marca $90\\ ^\\circ\\text{B}$.",
+    "A ideia é a fração do caminho entre gelo e ebulição: A sobe $70$ graus nesse intervalo e, marcando $17\\ ^\\circ\\text{A}$, está $7$ graus acima do gelo, ou seja, $\\dfrac{7}{70}=\\dfrac{1}{10}$ do caminho.",
+    "Um décimo do intervalo em Celsius é $\\dfrac{1}{10}\\cdot100=10\\ ^\\circ\\text{C}$; em B, que sobe $100$ graus no intervalo, um décimo são $10$ graus a partir de $-10$, chegando a $0\\ ^\\circ\\text{B}$.",
+    "Portanto, B indica $0\\ ^\\circ\\text{B}$ e Celsius indica $10\\ ^\\circ\\text{C}$: **alternativa B**",
+  ],
+  // MACKENZIE 2010
+  "800037450": [
+    "Energia potencial é escalar: some a contribuição de cada carga, sem se preocupar com direção. A carga $q_3$, no vértice do ângulo reto, está a $3{,}00\\ \\text{mm}$ de $q_1$ e também de $q_2$ (os catetos).",
+    "Então $E_p=\\dfrac{kq_3}{d}(q_1+q_2)$, com $d=3{,}00\\times10^{-3}\\ \\text{m}$.",
+    "Substituindo: $E_p=\\dfrac{9\\times10^9\\cdot1{,}00\\times10^{-6}}{3{,}00\\times10^{-3}}(3{,}00+4{,}00)\\times10^{-6}=21{,}0\\ \\text{J}$.",
+    "A energia potencial adquirida é $21{,}0\\ \\text{J}$: **alternativa C**",
+  ],
+  // MACKENZIE 2010
+  "800037451": [
+    "A carga positiva 'desce' do potencial maior para o menor, e a energia potencial elétrica perdida vira energia cinética.",
+    "A perda é $q(V_A-V_B)=40\\times10^{-6}\\cdot(300-100)=8\\times10^{-3}\\ \\text{J}$.",
+    "Igualando à energia cinética, com $m=1\\ \\text{g}=10^{-3}\\ \\text{kg}$: $\\dfrac{1}{2}\\cdot10^{-3}v^2=8\\times10^{-3}$, logo $v^2=16$.",
+    "Portanto, $v=4\\ \\text{m/s}$ ao chocar-se com o anteparo: **alternativa A**",
+  ],
+  // MACKENZIE 2009
+  "800003585": [
+    "Na figura, a placa de cima é positiva e a de baixo, negativa: o campo aponta para baixo ($-y$) e o próton, positivo, acelera para baixo, mantendo a velocidade horizontal.",
+    "O campo entre as placas vale $E=\\dfrac{U}{d}=\\dfrac{1{,}67\\times10^3}{1{,}00\\times10^{-3}}=1{,}67\\times10^6\\ \\text{V/m}$, e a aceleração vertical é $a=\\dfrac{qE}{m}=\\dfrac{1{,}60\\times10^{-19}\\cdot1{,}67\\times10^6}{1{,}67\\times10^{-27}}=1{,}60\\times10^{14}\\ \\text{m/s}^2$.",
+    "Da energia inicial, $\\dfrac{1}{2}mv_x^2=0{,}334\\ \\text{MeV}=0{,}334\\times1{,}6\\times10^{-13}\\ \\text{J}$, sai $v_x=8{,}0\\times10^6\\ \\text{m/s}$; para avançar $x=4{,}00\\ \\text{mm}$, o tempo é $t=\\dfrac{4{,}00\\times10^{-3}}{8{,}0\\times10^6}=5{,}0\\times10^{-10}\\ \\text{s}$.",
+    "Nesse tempo, a queda é $y=-\\dfrac{1}{2}at^2=-\\dfrac{1}{2}\\cdot1{,}60\\times10^{14}\\cdot(5{,}0\\times10^{-10})^2=-2{,}0\\times10^{-5}\\ \\text{m}=-20{,}0\\ \\mu\\text{m}$: **alternativa E**",
+  ],
+  // MACKENZIE 2009
+  "800003785": [
+    "Os dois fios partem do mesmo comprimento; a diferença final vem só de um dilatar mais que o outro: $\\Delta L_2-\\Delta L_1=L_0(\\alpha_2-\\alpha_1)\\Delta T$.",
+    "A diferença de coeficientes é $(2{,}6-1{,}0)\\times10^{-5}=1{,}6\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "Logo $8{,}0\\times10^{-3}=10{,}000\\cdot1{,}6\\times10^{-5}\\cdot\\Delta T$, ou seja, $\\Delta T=\\dfrac{8{,}0\\times10^{-3}}{1{,}6\\times10^{-4}}=50\\ ^\\circ\\text{C}$.",
+    "A variação de temperatura necessária é $50\\ ^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // MACKENZIE 2009
+  "800037455": [
+    "Na malha da figura, cada quadradinho tem $1\\ \\text{cm}$: o ponto A está a $2\\ \\text{cm}$ da carga Q e o ponto B, a $3\\ \\text{cm}$.",
+    "O trabalho (em módulo) para levar a carga de $2\\ \\mu\\text{C}$ de A até B é $q|V_B-V_A|=qkQ\\left|\\dfrac{1}{r_B}-\\dfrac{1}{r_A}\\right|$.",
+    "Substituindo: $9=2\\times10^{-6}\\cdot9\\times10^9\\cdot Q\\left(\\dfrac{1}{0{,}02}-\\dfrac{1}{0{,}03}\\right)=3\\times10^5\\,Q$, donde $Q=3\\times10^{-5}\\ \\text{C}$.",
+    "Portanto, $Q=30\\ \\mu\\text{C}$: **alternativa C**",
+  ],
+  // MACKENZIE 2008
+  "800004193": [
+    "Enquanto o corpo 1 descreve o arco BC, ele está em movimento circular de raio $R$ com velocidade $v_1$: a resultante das forças aponta para o centro da circunferência.",
+    "A intensidade dessa resultante centrípeta é sempre $F_C=\\dfrac{mv_1^2}{R}$, com $m$ a massa do corpo 1 — os dados de ângulo não entram nessa intensidade.",
+    "Logo, $F_C=\\dfrac{m\\cdot v_1^2}{R}$: **alternativa E**",
+  ],
+  // MACKENZIE 2008
+  "800004352": [
+    "Para uma carga puntiforme, $V=\\dfrac{kQ}{r}$ e $E=\\dfrac{kQ}{r^2}$: dividindo um pelo outro, $\\dfrac{V}{E}=r$, a distância até a carga aparece sozinha.",
+    "Assim, $r=\\dfrac{18\\times10^3}{9{,}0\\times10^3}=2{,}0\\ \\text{m}$.",
+    "Voltando ao potencial: $Q=\\dfrac{Vr}{k}=\\dfrac{18\\times10^3\\cdot2{,}0}{9\\times10^9}=4{,}0\\times10^{-6}\\ \\text{C}$.",
+    "Portanto, a carga vale $4{,}0\\ \\mu\\text{C}$: **alternativa A**",
+  ],
+  // MACKENZIE 2008
+  "800015515": [
+    "Primeiro converta a leitura inicial: $122\\ ^\\circ\\text{F}$ corresponde a $\\dfrac{122-32}{1{,}8}=50\\ ^\\circ\\text{C}$, e a ebulição ao nível do mar é $100\\ ^\\circ\\text{C}$ — faltam $50\\ ^\\circ\\text{C}$.",
+    "São $2{,}0$ litros, ou seja, $2000\\ \\text{g}$ de água: o calor necessário é $Q=mc\\Delta T=2000\\cdot1{,}0\\cdot50=1{,}0\\times10^5\\ \\text{cal}=4{,}2\\times10^5\\ \\text{J}$.",
+    "Com potência útil de $1{,}0\\ \\text{kW}=1000\\ \\text{J/s}$, o tempo é $\\Delta t=\\dfrac{4{,}2\\times10^5}{1000}=420\\ \\text{s}$.",
+    "Ou seja, $420\\ \\text{s}=7\\ \\text{min}$: **alternativa D**",
+  ],
+  // MACKENZIE 2008
+  "800037330": [
+    "No baricentro, a partícula está a $\\dfrac{2}{3}$ da altura de cada vértice: $d=\\dfrac{2}{3}\\cdot45\\ \\text{cm}=30\\ \\text{cm}$. A resultante que a acelera vale $F=ma=10^{-3}\\cdot5{,}0\\times10^2=0{,}50\\ \\text{N}$, no sentido de A para M.",
+    "As cargas negativas $Q_B$ e $Q_C$ atraem a partícula positiva: cada força vale $\\dfrac{k\\cdot2{,}0\\times10^{-6}\\cdot1{,}0\\times10^{-6}}{(0{,}30)^2}=0{,}20\\ \\text{N}$, e sua componente ao longo da altura é $0{,}20\\cos60^\\circ=0{,}10\\ \\text{N}$; juntas, contribuem com $0{,}20\\ \\text{N}$ no sentido de A para M.",
+    "Faltam $0{,}50-0{,}20=0{,}30\\ \\text{N}$ vindos da carga em A, empurrando a partícula para longe de A — logo $Q_A$ é positiva, com $\\dfrac{kQ_A\\cdot1{,}0\\times10^{-6}}{(0{,}30)^2}=0{,}30$.",
+    "Resolvendo, $Q_A=\\dfrac{0{,}30\\cdot0{,}09}{9\\times10^9\\cdot10^{-6}}=3{,}0\\times10^{-6}\\ \\text{C}$, isto é, $Q_A=+3{,}0\\ \\mu\\text{C}$: **alternativa A**",
+  ],
+  // MACKENZIE 2003
+  "800003786": [
+    "As barras partem iguais; ao aquecer, a diferença de comprimento é só a diferença das dilatações: $\\Delta L=L_0(\\alpha_1-\\alpha_2)\\Delta T$.",
+    "A diferença de coeficientes é $(2{,}2-1{,}7)\\times10^{-5}=0{,}5\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$ e $\\Delta T=100\\ ^\\circ\\text{C}$.",
+    "Logo $1\\times10^{-3}=L_0\\cdot0{,}5\\times10^{-5}\\cdot100=L_0\\cdot5\\times10^{-4}$, donde $L_0=2{,}0\\ \\text{m}$.",
+    "O comprimento inicial das barras era $2{,}0\\ \\text{m}$: **alternativa E**",
+  ],
+  // MACKENZIE 2003
+  "800003796": [
+    "Esferas idênticas em contato dividem a carga igualmente: a carga total $4{,}8\\times10^{-9}\\ \\text{C}$ se reparte, e cada esfera fica com $2{,}4\\times10^{-9}\\ \\text{C}$.",
+    "A esfera E2 perdeu $4{,}8\\times10^{-9}-2{,}4\\times10^{-9}=2{,}4\\times10^{-9}\\ \\text{C}$ de carga positiva — na prática, quem se move são elétrons: E2 recebeu elétrons de E1 (prótons não se transferem).",
+    "O número de elétrons é $n=\\dfrac{2{,}4\\times10^{-9}}{1{,}6\\times10^{-19}}=1{,}5\\times10^{10}$.",
+    "Portanto, E2 recebeu $1{,}5\\times10^{10}$ elétrons de E1: **alternativa C**",
+  ],
+  // MACKENZIE 2003
+  "800003971": [
+    "Velocidade constante significa resultante nula: ao longo da prancha, a tração equilibra a componente do peso mais o atrito, que aponta rampa abaixo porque o bloco sobe.",
+    "Assim, $T=P\\sin30^\\circ+\\mu_c P\\cos30^\\circ$, com $T=0{,}57P$ e $\\sin30^\\circ=0{,}50$.",
+    "Cancelando $P$: $0{,}57=0{,}50+\\mu_c\\cdot0{,}87$, logo $\\mu_c=\\dfrac{0{,}07}{0{,}87}\\approx0{,}08$ (o ritmo de $1{,}00\\ \\text{m}$ a cada $4{,}0\\ \\text{s}$ só confirma o movimento uniforme).",
+    "O coeficiente de atrito dinâmico é aproximadamente $0{,}08$: **alternativa E**",
+  ],
+  // MACKENZIE 2003
+  "800004336": [
+    "A energia potencial do par de cargas é $E_p=\\dfrac{kQq}{d}$, com $d=40\\ \\text{cm}=0{,}40\\ \\text{m}$ e $q=2{,}0\\ \\mu\\text{C}$.",
+    "Substituindo: $0{,}54=\\dfrac{9\\times10^9\\cdot Q\\cdot2{,}0\\times10^{-6}}{0{,}40}=4{,}5\\times10^4\\,Q$.",
+    "Logo $Q=\\dfrac{0{,}54}{4{,}5\\times10^4}=1{,}2\\times10^{-5}\\ \\text{C}=12\\ \\mu\\text{C}$.",
+    "A carga do corpúsculo é $12\\ \\mu\\text{C}$: **alternativa B**",
+  ],
+  // MACKENZIE 2003
+  "800004838": [
+    "Cuidado: na figura, $\\alpha$ e $\\beta$ são medidos em relação à superfície de separação, e não à normal. Os ângulos com a normal são $90^\\circ-\\alpha$ (incidência) e $90^\\circ-\\beta$ (refração).",
+    "Como $\\alpha<\\beta$, o ângulo de incidência é maior que o de refração: o raio se aproxima da normal ao entrar no meio B, sinal de meio mais refringente.",
+    "Pela lei de Snell, $n_A\\sin(90^\\circ-\\alpha)=n_B\\sin(90^\\circ-\\beta)$ dá $n_B>n_A$; como $n=\\dfrac{c}{v}$, a velocidade é menor em B.",
+    "Portanto, no meio A a velocidade de propagação da luz é maior que no meio B: **alternativa C**",
+  ],
+  // MACKENZIE 2003
+  "800005855": [
+    "A coluna sobe proporcionalmente à variação de temperatura: $2{,}7\\ \\text{cm}$ para $3{,}6\\ ^\\circ\\text{C}$ são $\\dfrac{2{,}7}{3{,}6}=0{,}75\\ \\text{cm}$ por grau Celsius.",
+    "Um aquecimento de $3{,}6\\ ^\\circ\\text{F}$ é um intervalo menor: como $\\Delta T_F=1{,}8\\,\\Delta T_C$, ele equivale a $\\dfrac{3{,}6}{1{,}8}=2{,}0\\ ^\\circ\\text{C}$.",
+    "A subida é então $2{,}0\\cdot0{,}75=1{,}5\\ \\text{cm}$.",
+    "A coluna subiria $1{,}5\\ \\text{cm}$: **alternativa E**",
+  ],
+  // MACKENZIE 2003
+  "800015497": [
+    "Os dois carros chegam ao cruzamento C ao mesmo tempo: o tempo de A é o tempo de B.",
+    "Pela figura, A percorre $50\\ \\text{m}$ a $20\\ \\text{m/s}$: $\\Delta t=\\dfrac{50}{20}=2{,}5\\ \\text{s}$.",
+    "Nesse tempo, B percorre os $30\\ \\text{m}$ da figura: $v_B=\\dfrac{30}{2{,}5}=12\\ \\text{m/s}$.",
+    "A velocidade escalar de B é $12\\ \\text{m/s}$: **alternativa A**",
+  ],
+  // MACKENZIE 2001
+  "800003749": [
+    "O furo dilata como se fosse feito do próprio material da placa: é a área do furo que cresce, enquanto o disco, mantido a $10\\ ^\\circ\\text{C}$, não muda.",
+    "A área inicial do furo é $A=\\pi(10\\ \\text{cm})^2=100\\pi\\ \\text{cm}^2$, o coeficiente superficial é $\\beta=2\\alpha=2{,}0\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$ e $\\Delta T=510-10=500\\ ^\\circ\\text{C}$.",
+    "O aumento de área é $\\Delta A=A\\beta\\Delta T=100\\pi\\cdot2{,}0\\times10^{-5}\\cdot500=\\pi\\approx3{,}14\\ \\text{cm}^2$, que é justamente a área da coroa de folga.",
+    "A folga tem área de $3{,}14\\ \\text{cm}^2$: **alternativa E**",
+  ],
+  // MACKENZIE 2001
+  "800003787": [
+    "Aquecida, a régua dilata e suas divisões ficam mais espaçadas: o erro relativo da medida é a própria dilatação relativa da régua, $\\dfrac{\\Delta L}{L}=\\alpha\\Delta T$.",
+    "O erro de $0{,}05$% corresponde a $\\dfrac{\\Delta L}{L}=5\\times10^{-4}$.",
+    "Logo $5\\times10^{-4}=2{,}0\\times10^{-5}\\cdot\\Delta T$, ou seja, $\\Delta T=25\\ ^\\circ\\text{C}$ acima da aferição.",
+    "A medida foi feita a $20+25=45\\ ^\\circ\\text{C}$: **alternativa B**",
+  ],
+  // MACKENZIE 2001
+  "800003847": [
+    "Na figura, $C_3$ está a $30\\ \\text{cm}$ de $C_1$ e de $C_2$, com ângulo de $120^\\circ$ em $C_3$. Cada carga fixa repele $C_3$ com força $F=\\dfrac{kq^2}{d^2}=\\dfrac{9{,}0\\times10^9\\cdot(1{,}0\\times10^{-6})^2}{(0{,}30)^2}=0{,}10\\ \\text{N}$.",
+    "As duas forças iguais formam $120^\\circ$ entre si; pela regra do paralelogramo, a resultante tem o mesmo módulo de cada uma, $0{,}10\\ \\text{N}$, apontando para cima, na bissetriz.",
+    "No equilíbrio, essa resultante sustenta o peso: $mg=0{,}10$, com $g=10\\ \\text{m/s}^2$.",
+    "Logo $m=\\dfrac{0{,}10}{10}=0{,}010\\ \\text{kg}=10\\ \\text{g}$: **alternativa A**",
+  ],
+  // MACKENZIE 2001
+  "800003972": [
+    "Pela figura, $AB=2{,}0\\ \\text{m}$ e o choque é no ponto médio C: cada caixa percorre $1{,}0\\ \\text{m}$ até colidir, partindo a $7{,}2\\ \\text{km/h}=2{,}0\\ \\text{m/s}$.",
+    "No choque, a velocidade de uma em relação à outra é $7{,}2\\ \\text{km/h}=2{,}0\\ \\text{m/s}$; por simetria, cada uma está a $1{,}0\\ \\text{m/s}$ (a velocidade relativa é a soma dos módulos).",
+    "O atrito desacelera cada caixa de $2{,}0$ para $1{,}0\\ \\text{m/s}$ em $1{,}0\\ \\text{m}$: $v^2=v_0^2-2a\\Delta s$ dá $1=4-2a$, ou seja, $a=1{,}5\\ \\text{m/s}^2$.",
+    "Como $a=\\mu_C g$, vem $\\mu_C=\\dfrac{1{,}5}{10}=0{,}15$: **alternativa C**",
+  ],
+  // MACKENZIE 2001
+  "800004102": [
+    "Contra a correnteza, a velocidade em relação às margens é $v-c$; a favor, é $v+c$. A mesma distância nos dois sentidos dá as duas velocidades.",
+    "Na subida: $1\\ \\text{h}\\ 18\\ \\text{min}=1{,}3\\ \\text{h}$, logo $v-c=\\dfrac{2{,}34}{1{,}3}=1{,}8\\ \\text{km/h}$. Na descida: $26\\ \\text{min}=\\dfrac{26}{60}\\ \\text{h}$, logo $v+c=\\dfrac{2{,}34}{26/60}=5{,}4\\ \\text{km/h}$.",
+    "Subtraindo as duas: $2c=5{,}4-1{,}8=3{,}6\\ \\text{km/h}$.",
+    "Portanto, a correnteza tem $c=1{,}8\\ \\text{km/h}$: **alternativa E**",
+  ],
+  // MACKENZIE 2001
+  "800004337": [
+    "Pela figura, A está a $3\\ \\text{cm}$ da carga Q e B está $6\\ \\text{cm}$ além de A, ou seja, a $9\\ \\text{cm}$ de Q.",
+    "O trabalho da força elétrica de A até B é $\\tau=q(V_A-V_B)=qkQ\\left(\\dfrac{1}{0{,}03}-\\dfrac{1}{0{,}09}\\right)=1{,}0\\times10^{-6}\\cdot9\\times10^9\\cdot Q\\cdot\\dfrac{200}{9}=2{,}0\\times10^5\\,Q$.",
+    "Esse trabalho iguala o do peso na queda de $40\\ \\text{m}$: $mgh=1{,}0\\times10^{-3}\\cdot10\\cdot40=0{,}40\\ \\text{J}$.",
+    "Logo $Q=\\dfrac{0{,}40}{2{,}0\\times10^5}=2{,}0\\times10^{-6}\\ \\text{C}=2{,}0\\ \\mu\\text{C}$: **alternativa B**",
+  ],
+  // MACKENZIE 2001
+  "800005023": [
+    "Com a chave k aberta, o ramo da direita está desligado e só existe a malha da esquerda: os geradores de $12\\ \\text{V}$ e $6\\ \\text{V}$ estão em oposição, restando $12-6=6\\ \\text{V}$ sobre $1+2+R$ ohms.",
+    "Como o amperímetro marca $i=1\\ \\text{A}$, vem $1=\\dfrac{6}{3+R}$, donde $R=3\\ \\Omega$.",
+    "Com k fechada, chame de $U$ a tensão do nó superior central em relação ao fio inferior comum. As correntes que saem desse nó pelos três ramos são $\\dfrac{U-12}{3}$ (esquerda, pelo amperímetro), $\\dfrac{U-6}{3}$ (centro, por R) e $\\dfrac{U+26}{6}$ (direita, $2+4\\ \\Omega$ com o gerador de $26\\ \\text{V}$), e a soma delas é zero.",
+    "Resolvendo $\\dfrac{U-12}{3}+\\dfrac{U-6}{3}+\\dfrac{U+26}{6}=0$, obtém-se $U=2\\ \\text{V}$; a corrente no ramo do amperímetro tem módulo $\\dfrac{12-2}{3}=\\dfrac{10}{3}\\ \\text{A}$.",
+    "Portanto, o amperímetro assinalará $\\dfrac{10}{3}i$: **alternativa E**",
+  ],
+  // MACKENZIE 1999
+  "800003754": [
+    "Dente e restauração sofrem juntos as variações de temperatura dos alimentos: se um dilatar mais que o outro, surgem tensões na interface, que podem trincar ou quebrar o dente.",
+    "Para não haver tensão, os dois devem variar de volume na mesma proporção, qualquer que seja a temperatura.",
+    "Isso exige coeficientes de dilatação volumétrica iguais para o material de restauração e para o dente: **alternativa A**",
+  ],
+  // MACKENZIE 1999
+  "800003788": [
+    "Leia o gráfico: a $0\\ ^\\circ\\text{C}$ a haste mede $20{,}00\\ \\text{cm}$ e a $100\\ ^\\circ\\text{C}$ mede $20{,}04\\ \\text{cm}$, ou seja, dilatou $\\Delta L=0{,}04\\ \\text{cm}$.",
+    "Da dilatação linear, $\\Delta L=L_0\\alpha\\Delta T$: $0{,}04=20{,}00\\cdot\\alpha\\cdot100$.",
+    "Logo $\\alpha=\\dfrac{0{,}04}{2000}=2{,}0\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "O coeficiente de dilatação linear da prata é $2{,}0\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$: **alternativa C**",
+  ],
+  // MACKENZIE 1999
+  "800004065": [
+    "Leia um ponto do gráfico: a $d=1{,}0\\times10^{-2}\\ \\text{m}$, o campo vale $E=28{,}8\\times10^{4}\\ \\text{V/m}$ (confere com o outro ponto: triplicando $d$, $E$ cai para um nono, $3{,}2\\times10^{4}\\ \\text{V/m}$).",
+    "Para uma carga puntiforme, $E=\\dfrac{k_0 Q}{d^2}$, logo $Q=\\dfrac{Ed^2}{k_0}=\\dfrac{28{,}8\\times10^{4}\\cdot(1{,}0\\times10^{-2})^2}{9\\times10^{9}}=3{,}2\\times10^{-9}\\ \\text{C}$.",
+    "Como a esfera está eletrizada positivamente, faltam elétrons: o excesso é de prótons, em número $n=\\dfrac{Q}{e}=\\dfrac{3{,}2\\times10^{-9}}{1{,}6\\times10^{-19}}=2\\times10^{10}$.",
+    "Portanto, há um excesso de $2\\times10^{10}$ prótons em relação ao número de elétrons: **alternativa D**",
+  ],
+  // MACKENZIE 1999
+  "800004144": [
+    "Velocidade em relação à rua é soma vetorial: velocidade do ônibus em relação à rua mais velocidade do passageiro em relação ao ônibus.",
+    "Pela figura, o passageiro caminha em sentido oposto ao do deslocamento do ônibus, então os módulos se subtraem em vez de se somarem.",
+    "Como $v_1>v_2$, o passageiro ainda avança no sentido do ônibus, com módulo $v_1-v_2$ em relação a qualquer ponto fixo da rua, como o ponto B.",
+    "Logo, o módulo pedido é $v_1-v_2$: **alternativa B**",
+  ],
+  // MACKENZIE 1998
+  "800003669": [
+    "Decomponha os vetores: os dois horizontais apontam para a direita com módulo $8\\ \\text{u}$ cada um, somando $16\\ \\text{u}$ nessa direção.",
+    "Os quatro vetores inclinados fazem $60^\\circ$ com a horizontal; a componente horizontal de cada um é $8\\cos60^\\circ=4\\ \\text{u}$, e todos apontam para a direita, somando $4\\cdot4=16\\ \\text{u}$.",
+    "As componentes verticais se cancelam aos pares (dois para cima e dois para baixo, com o mesmo módulo).",
+    "A resultante é horizontal, de módulo $16+16=32\\ \\text{u}$: **alternativa B**",
+  ],
+  // MACKENZIE 1998
+  "800003789": [
+    "Mesmo material e mesma variação de temperatura: a dilatação $\\Delta\\ell=\\ell_0\\alpha\\Delta\\theta$ é proporcional ao comprimento inicial de cada barra.",
+    "Como $\\dfrac{\\ell_A}{\\ell_B}=0{,}75$, a barra B é mais comprida e dilata mais, na razão inversa: $\\Delta\\ell_B=\\dfrac{\\Delta\\ell_A}{0{,}75}$.",
+    "Substituindo, $\\Delta\\ell_B=\\dfrac{0{,}3\\ \\text{cm}}{0{,}75}=0{,}40\\ \\text{cm}$.",
+    "O aumento do comprimento da barra B foi de $0{,}40\\ \\text{cm}$: **alternativa A**",
+  ],
+  // MACKENZIE 1998
+  "800004194": [
+    "É um pêndulo cônico: a tração do fio se decompõe em componente vertical, que equilibra o peso, e componente horizontal, que faz o papel de resultante centrípeta.",
+    "Dividindo as duas componentes, $\\tan60^\\circ=\\dfrac{m\\omega^2 r}{mg}$, com o ângulo de $60^\\circ$ da figura e o raio da trajetória $r=0{,}1\\sqrt{3}\\ \\text{m}$.",
+    "Logo $\\omega^2=\\dfrac{g\\tan60^\\circ}{r}=\\dfrac{10\\cdot\\sqrt{3}}{0{,}1\\sqrt{3}}=100$, ou seja, $\\omega=10\\ \\text{rad/s}$.",
+    "A velocidade angular do disco é $10\\ \\text{rad/s}$: **alternativa E**",
+  ],
+  // MACKENZIE 1998
+  "800004295": [
+    "Os estados A e B estão sobre a mesma isoterma, a de $300\\ \\text{K}$ indicada no diagrama: em A, $P=2\\ \\text{atm}$ e $V=1\\ \\text{litro}$; em B, $P=1\\ \\text{atm}$.",
+    "De B para C o volume não muda (transformação isocórica) e a pressão dobra, de $1$ para $2\\ \\text{atm}$; a temperatura absoluta dobra junto.",
+    "Assim, $T_C=2\\cdot300=600\\ \\text{K}$, que em Celsius é $600-273=327\\ ^\\circ\\text{C}$.",
+    "A temperatura do gás no estado C é $327\\ ^\\circ\\text{C}$: **alternativa A**",
+  ],
+  // MACKENZIE 1998
+  "800004354": [
+    "Para uma carga puntiforme, $E=\\dfrac{k|Q|}{d^2}$ e $V=\\dfrac{kQ}{d}$; comparando as duas, $V=E\\cdot d$ em cada ponto.",
+    "Em A: $V_A=9{,}0\\times10^{5}\\cdot0{,}10=9{,}0\\times10^{4}\\ \\text{V}$. Em B: $V_B=1{,}0\\times10^{5}\\cdot0{,}30=3{,}0\\times10^{4}\\ \\text{V}$.",
+    "A d.d.p. entre A e B é a diferença: $V_A-V_B=9{,}0\\times10^{4}-3{,}0\\times10^{4}=6{,}0\\times10^{4}\\ \\text{V}$.",
+    "Portanto, a d.d.p. vale $6{,}0\\times10^{4}\\ \\text{V}$: **alternativa C**",
+  ],
+  // MACKENZIE 1998
+  "800005025": [
+    "Olhe o circuito como três ramos em paralelo entre A e B, e repare que os três são idênticos: um gerador ideal de $12\\ \\text{V}$ em série com um resistor de $3\\ \\Omega$, todos com o polo positivo voltado para o lado de A.",
+    "Como os três ramos têm a mesma f.e.m., nenhum deles empurra corrente pelos outros: a corrente em cada resistor é nula e não há queda de tensão nos resistores.",
+    "Sem queda nos resistores, a d.d.p. entre A e B é a própria f.e.m. de cada gerador: $U_{AB}=12\\ \\text{V}$.",
+    "Logo, a d.d.p. entre A e B é $12\\ \\text{V}$: **alternativa C**",
+  ],
+  // MACKENZIE 1998
+  "800005194": [
+    "Com a chave em X, o gerador alimenta o resistor de $6{,}5\\ \\Omega$ em série com sua resistência interna de $1\\ \\Omega$: $\\varepsilon=i(6{,}5+1)=0{,}4\\cdot7{,}5=3{,}0\\ \\text{V}$.",
+    "Com a chave em Y, o capacitor carrega até a corrente parar; sem corrente, não há queda na resistência interna e o capacitor fica com a f.e.m. inteira, $U=3{,}0\\ \\text{V}$.",
+    "A energia armazenada é $E=\\dfrac{1}{2}CU^2=\\dfrac{1}{2}\\cdot1\\times10^{-9}\\cdot3{,}0^2=4{,}5\\times10^{-9}\\ \\text{J}$.",
+    "Portanto, a energia no capacitor é $4{,}5\\times10^{-9}\\ \\text{J}$: **alternativa B**",
+  ],
+  // MACKENZIE 1998
+  "800015522": [
+    "Mesmo material e mesma variação de temperatura: a dilatação $\\Delta\\ell=\\ell_0\\alpha\\Delta\\theta$ é proporcional ao comprimento inicial de cada barra.",
+    "Como $\\dfrac{\\ell_A}{\\ell_B}=0{,}75$, a barra B é mais comprida e dilata mais, na razão inversa: $\\Delta\\ell_B=\\dfrac{\\Delta\\ell_A}{0{,}75}$.",
+    "Substituindo, $\\Delta\\ell_B=\\dfrac{0{,}3\\ \\text{cm}}{0{,}75}=0{,}40\\ \\text{cm}$.",
+    "O aumento do comprimento da barra B foi de $0{,}40\\ \\text{cm}$: **alternativa A**",
+  ],
+  // MACKENZIE 1997
+  "800003588": [
+    "Separe os movimentos: na horizontal não há força, então o elétron atravessa as placas de comprimento $\\ell$ em $t=\\dfrac{\\ell}{v}$; na vertical, a força elétrica $eE$ produz aceleração $a=\\dfrac{eE}{m}$.",
+    "Ele entra no meio da distância entre as placas e tangencia a placa superior ao sair, ou seja, desvia verticalmente $\\dfrac{d}{2}$ nesse tempo.",
+    "Logo $\\dfrac{d}{2}=\\dfrac{1}{2}at^2=\\dfrac{1}{2}\\cdot\\dfrac{eE}{m}\\cdot\\dfrac{\\ell^2}{v^2}$, e isolando o campo, $E=\\dfrac{mdv^2}{e\\ell^2}$.",
+    "A intensidade do campo elétrico é $E=\\dfrac{mdv^2}{e\\ell^2}$: **alternativa D**",
+  ],
+  // MACKENZIE 1997
+  "800004195": [
+    "O ponto B é o topo do looping de raio $r=0{,}2\\ \\text{m}$, ou seja, está a $0{,}4\\ \\text{m}$ de altura; o corpo partiu do repouso a $1{,}0\\ \\text{m}$.",
+    "Conservando a energia, a descida líquida de $1{,}0-0{,}4=0{,}6\\ \\text{m}$ vira velocidade: $v_B^2=2g\\cdot0{,}6=12\\ \\text{m}^2/\\text{s}^2$.",
+    "No topo, peso e normal apontam para o centro e somam a resultante centrípeta: $mg+N=\\dfrac{mv_B^2}{r}=\\dfrac{0{,}1\\cdot12}{0{,}2}=6{,}0\\ \\text{N}$; como $mg=1{,}0\\ \\text{N}$, vem $N=5{,}0\\ \\text{N}$.",
+    "Pela ação e reação, é essa a força que o corpo exerce no trilho em B: **alternativa B**",
+  ],
+  // MACKENZIE 1997
+  "800004196": [
+    "Sem atrito, a energia mecânica se conserva: o corpo partiu do repouso a $1{,}0\\ \\text{m}$ de altura, e essa é a altura máxima que ele pode voltar a atingir.",
+    "O ponto C está a $1{,}45\\ \\text{m}$, acima do ponto de partida; chegar lá exigiria ganhar energia do nada.",
+    "Portanto, o corpo sobe a rampa até $1{,}0\\ \\text{m}$, para e volta, sem alcançar C.",
+    "Logo, o corpo não chegará ao ponto C, devido à conservação da energia: **alternativa A**",
+  ],
+  // MACKENZIE 1997
+  "800005107": [
+    "No choque elástico entre A ($2\\ \\text{kg}$, $10\\ \\text{m/s}$) e B ($1\\ \\text{kg}$, parado), as velocidades depois são $v_A'=\\dfrac{2-1}{2+1}\\cdot10=\\dfrac{10}{3}\\ \\text{m/s}$ e $v_B'=\\dfrac{2\\cdot2}{2+1}\\cdot10=\\dfrac{40}{3}\\ \\text{m/s}$.",
+    "B percorre os $4\\ \\text{m}$ até a parede em $t=\\dfrac{4}{40/3}=0{,}3\\ \\text{s}$; nesse tempo, A avança $\\dfrac{10}{3}\\cdot0{,}3=1{,}0\\ \\text{m}$.",
+    "B bate na parede e volta com $\\dfrac{40}{3}\\ \\text{m/s}$ ao encontro de A: a distância entre eles é $4-1=3\\ \\text{m}$ e a velocidade de aproximação é $\\dfrac{40}{3}+\\dfrac{10}{3}=\\dfrac{50}{3}\\ \\text{m/s}$, levando $0{,}18\\ \\text{s}$, em que A anda mais $\\dfrac{10}{3}\\cdot0{,}18=0{,}6\\ \\text{m}$.",
+    "Somando os dois trechos, A percorre $1{,}0+0{,}6=1{,}6\\ \\text{m}$ entre os dois choques com B: **alternativa D**",
+  ],
+  // MACKENZIE 1997
+  "800005108": [
+    "O choque da bala com o bloco é rápido, então a quantidade de movimento se conserva: $mv=(M+m)V$, ou seja, $0{,}5\\cdot200=10V$ e o conjunto sai com $V=10\\ \\text{m/s}$.",
+    "Depois, essa energia cinética vira energia potencial elástica na compressão máxima da mola, que é a amplitude $A$ do MHS.",
+    "Igualando, $\\dfrac{1}{2}\\cdot10\\cdot10^2=\\dfrac{1}{2}\\cdot1000\\cdot A^2$, isto é, $500=500A^2$ e $A=1{,}00\\ \\text{m}$.",
+    "A amplitude do movimento harmônico simples é $1{,}00\\ \\text{m}$: **alternativa C**",
+  ],
+  // MACKENZIE 1997
+  "800005195": [
+    "Na superfície da esfera, $V=\\dfrac{k_0 Q}{R}$, logo a carga é $Q=\\dfrac{VR}{k_0}=\\dfrac{100\\cdot9{,}0\\times10^{-2}}{9\\times10^{9}}=1{,}0\\times10^{-9}\\ \\text{C}$.",
+    "Essa mesma carga num capacitor de $1{,}0\\ \\text{nF}$ produz d.d.p. $U=\\dfrac{Q}{C}=\\dfrac{1{,}0\\times10^{-9}}{1{,}0\\times10^{-9}}=1{,}0\\ \\text{V}$ entre as placas.",
+    "Com placas a $1{,}0\\ \\text{mm}$, o campo uniforme é $E=\\dfrac{U}{d}=\\dfrac{1{,}0}{1{,}0\\times10^{-3}}=1\\times10^{3}\\ \\text{V/m}$.",
+    "Portanto, a intensidade do campo é $1\\times10^{3}\\ \\text{V/m}$: **alternativa D**",
+  ],
+  // MACKENZIE 1997
+  "800015511": [
+    "As duas cargas $Q_1$ e $Q_2$ repelem $q$ ao longo dos lados do triângulo, a $3{,}0\\ \\text{cm}$ de distância; as componentes horizontais se cancelam e as verticais, cada uma $F\\sin30^\\circ$, somam para cima.",
+    "No equilíbrio, essa soma equilibra o peso: $2F\\sin30^\\circ=mg$, ou seja, $F=mg=0{,}010\\cdot10=0{,}10\\ \\text{N}$.",
+    "Como $F=\\dfrac{k_0 Qq}{r^2}$, vem $q=\\dfrac{Fr^2}{k_0 Q}=\\dfrac{0{,}10\\cdot(3{,}0\\times10^{-2})^2}{9{,}0\\times10^{9}\\cdot1{,}0\\times10^{-7}}=1{,}0\\times10^{-7}\\ \\text{C}$.",
+    "O valor da terceira carga é $1{,}0\\times10^{-7}\\ \\text{C}$: **alternativa A**",
+  ],
+  // MACKENZIE 1996
+  "800003755": [
+    "A dilatação linear relativa mede $\\alpha\\Delta\\theta$: se o comprimento cresce $0{,}1\\%$, então $\\alpha\\Delta\\theta=0{,}1\\%$ para essa variação de temperatura.",
+    "Para o volume, o coeficiente é o triplo do linear, $\\gamma=3\\alpha$, pois o bloco dilata nas três dimensões.",
+    "Com a mesma variação de temperatura, a dilatação volumétrica relativa é $\\gamma\\Delta\\theta=3\\cdot0{,}1\\%=0{,}3\\%$.",
+    "Portanto, o volume aumenta $0{,}3\\%$: **alternativa B**",
+  ],
+  // MACKENZIE 1996
+  "800003756": [
+    "A barra aumentou $0{,}16\\%$ do comprimento ao variar $80\\ ^\\circ\\text{C}$: $\\alpha\\Delta\\theta=0{,}0016$, logo $\\alpha=\\dfrac{0{,}0016}{80}=2\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "O coeficiente de dilatação volumétrica é o triplo do linear: $\\gamma=3\\alpha$.",
+    "Assim, $\\gamma=3\\cdot2\\times10^{-5}=6\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "O coeficiente volumétrico do material é $6\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$: **alternativa A**",
+  ],
+  // MACKENZIE 1996
+  "800003790": [
+    "A haste sai do gelo fundente ($0\\ ^\\circ\\text{C}$) para a água em ebulição ($100\\ ^\\circ\\text{C}$): a variação de temperatura é $\\Delta\\theta=100\\ ^\\circ\\text{C}$.",
+    "A dilatação linear é $\\Delta\\ell=\\ell_0\\alpha\\Delta\\theta=50\\ \\text{cm}\\cdot1{,}2\\times10^{-5}\\cdot100=0{,}060\\ \\text{cm}$.",
+    "Convertendo, $0{,}060\\ \\text{cm}=0{,}60\\ \\text{mm}$.",
+    "A variação de comprimento da haste foi de $0{,}60\\ \\text{mm}$: **alternativa D**",
+  ],
+  // MACKENZIE 1996
+  "800003791": [
+    "Da primeira haste tiramos o coeficiente do metal: $2\\times10^{-2}\\ \\text{mm}$ de aumento em $1\\ \\text{m}$ para $1\\ ^\\circ\\text{C}$ significa $\\alpha=2\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "Para a segunda haste, $\\Delta\\ell=\\ell_0\\alpha\\Delta\\theta=0{,}80\\cdot2\\times10^{-5}\\cdot20=3{,}2\\times10^{-4}\\ \\text{m}$.",
+    "Convertendo, $3{,}2\\times10^{-4}\\ \\text{m}=0{,}32\\ \\text{mm}$.",
+    "O aumento de comprimento é $0{,}32\\ \\text{mm}$: **alternativa B**",
+  ],
+  // MACKENZIE 1996
+  "800003973": [
+    "O bloco A parte do repouso e percorre $45\\ \\text{cm}$ em $1{,}5\\ \\text{s}$: de $\\Delta s=\\dfrac{1}{2}at^2$, vem $0{,}45=\\dfrac{1}{2}a\\cdot1{,}5^2$, ou seja, $a=0{,}40\\ \\text{m/s}^2$.",
+    "No sistema, quem puxa é o peso de B e quem freia é o atrito em A: $P_B-f_{at}=(m_A+m_B)a$.",
+    "Substituindo, $20-\\mu\\cdot8\\cdot10=10\\cdot0{,}40$, logo $80\\mu=16$ e $\\mu=0{,}2$.",
+    "O coeficiente de atrito cinético é $0{,}2$: **alternativa B**",
+  ],
+  // MACKENZIE 1996
+  "800004064": [
+    "O campo elétrico é a força por unidade de carga colocada no ponto: $E=\\dfrac{F}{q}$.",
+    "Substituindo, $E=\\dfrac{1{,}2\\ \\text{N}}{4{,}0\\times10^{-6}\\ \\text{C}}=3{,}0\\times10^{5}\\ \\text{N/C}$.",
+    "A intensidade do campo no ponto P é $3{,}0\\times10^{5}\\ \\text{N/C}$: **alternativa A**",
+  ],
+  // MACKENZIE 1996
+  "800005862": [
+    "Para variação de temperatura, não entra o $32$ da conversão: cada grau Celsius corresponde a $1{,}8$ grau Fahrenheit.",
+    "A queda foi de $5{,}4$ graus Fahrenheit, ou seja, $\\Delta\\theta_C=\\dfrac{5{,}4}{1{,}8}=3{,}0\\ ^\\circ\\text{C}$.",
+    "Na escala Celsius, a queda de temperatura foi de $3{,}0\\ ^\\circ\\text{C}$: **alternativa B**",
+  ],
+  // MACKENZIE 1996
+  "800005863": [
+    "A relação entre as leituras é linear: quando A varia de $22$ para $74$ (variação de $52$), B varia de $20$ para $70$ (variação de $50$), então $B-20=\\dfrac{50}{52}(A-22)$.",
+    "Na temperatura em que os dois marcam o mesmo valor $x$, vale $x-20=\\dfrac{25}{26}(x-22)$, o que dá $26x-520=25x-550$ e $x=-30\\ ^\\circ\\text{C}$.",
+    "Convertendo para kelvin, $T=-30+273=243\\ \\text{K}$.",
+    "O valor comum corresponde a $243\\ \\text{K}$: **alternativa D**",
+  ],
+  // MACKENZIE 1996
+  "800020384": [
+    "Para a área, o coeficiente é o dobro do linear: $\\beta=2\\alpha=2\\cdot2{,}2\\times10^{-5}=4{,}4\\times10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+    "A chapa vai de $20\\ ^\\circ\\text{C}$ a $270\\ ^\\circ\\text{C}$, uma variação de $\\Delta\\theta=250\\ ^\\circ\\text{C}$.",
+    "A dilatação superficial relativa é $\\beta\\Delta\\theta=4{,}4\\times10^{-5}\\cdot250=0{,}011$, ou seja, $1{,}1\\%$.",
+    "Portanto, a área aumenta $1{,}1\\%$ em relação à inicial: **alternativa B**",
   ],
 };
