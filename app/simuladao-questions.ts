@@ -22547,12 +22547,12 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Unama-PA - problema 753",
-    "text": "Gastão, estudante de Economia,\ncomenta com Jacy que pretende substituir o seu\nfogão a gás por um forno microondas. Ele argumenta que apesar de o funcionamento do microondas ser muito mais caro do que o fogão a gás, a\nrelação custo-benefício é compensadora. Atento\ncomo sempre, Jacy sabe que, ferver um litro de água\nem um fogão a gás custa, atualmente, R$ 0,027.\nCom os dados indicados ele calcula que o custo\npara o microondas efetuar a mesma tarefa é, aproximadamente:",
+    "text": "Gastão, estudante de Economia,\ncomenta com Jacy que pretende substituir o seu\nfogão a gás por um forno microondas. Ele argumenta que apesar de o funcionamento do microondas ser muito mais caro do que o fogão a gás, a\nrelação custo-benefício é compensadora. Atento\ncomo sempre, Jacy sabe que, ferver um litro de água\nem um fogão a gás custa, atualmente, R$ 0,027.\nCom os dados indicados ele calcula que o custo\npara o microondas efetuar a mesma tarefa é, aproximadamente:\nDados: potência total do microondas = 1,5 kW; tempo para ferver 1 litro de água no microondas, a partir da mesma temperatura inicial que no fogão a gás = 0,12 h; custo de 1 kWh = R$ 0,18.",
     "options": [
       "R$ 0,032",
       "R$ 0,036",
       "R$ 0,043",
-      "R$ 0,054 • Potência total do microondas = 1,5 kW • Tempo para ferver 1 litro de água no microondas, a partir da mesma temperatura inicial que no fogão a gás = 0,12 h. • Custo de 1 kWh = R$ 0,18"
+      "R$ 0,054"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -22783,7 +22783,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "Unitau-SP - problema 761",
-    "text": "Um motor fornece uma potência\nmecânica de 8,50 x 102 W com eficiência de 85%\nquando atravessado por uma corrente elétrica de\n10 A. A tensão que o alimenta é igual a:",
+    "text": "Um motor fornece uma potência\nmecânica de 8,50 x 10² W com eficiência de 85%\nquando atravessado por uma corrente elétrica de\n10 A. A tensão que o alimenta é igual a:",
     "options": [
       "100 V",
       "0,5 V",
@@ -23433,7 +23433,7 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "2 e 4",
       "1 e 4",
-      "3 e 2 V 41 R = 6 ohm",
+      "3 e 2",
       "1 e 3",
       "3 e 4"
     ],
@@ -23574,7 +23574,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-788.svg"
-    ]
+    ],
+    "curationNotes": "Sem alternativa válida com a figura como impressa (ramo de 12 Ω): a derivação dá 680 mA e ≈6,0 Ω, par ausente das alternativas. A resolução do livro usa 20 Ω nesse ramo e fecha na D; candidata a adaptação (corrigir o rótulo da figura para 20 Ω) ao final, como pediu o curador."
   },
   {
     "id": 80000789,
@@ -24082,7 +24083,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletrodinâmica",
     "level": "Médio",
     "title": "UEL-PR - problema 806",
-    "text": "O circuito elétrico esquematizado é constituído de um gerador ideal de fem E, dois resistores\nde resistências R = 4,0 Ω e R = 6,0 Ω e um reostato\n1 2\nR , cuja resistência pode variar de 0 a 50 Ω.\nV\nR\n1\nE\nR R\n2 v\nE\nPara que a ddp nos terminais de R seja , o valor\n1 2\nde R , em ohms, deve ser:\nV",
+    "text": "O circuito elétrico esquematizado é constituído de um gerador ideal de fem E, dois resistores\nde resistências R = 4,0 Ω e R = 6,0 Ω e um reostato\n1 2\nR , cuja resistência pode variar de 0 a 50 Ω.\nV\nR\n1\nE\nR R\n2 v\nE\nPara que a ddp nos terminais de R₁ seja E/2, o valor\n1 2\nde R , em ohms, deve ser:\nV",
     "options": [
       "12",
       "9,0",
@@ -24123,15 +24124,16 @@ export const simuladaoQuestions: Question[] = [
       "1 Ω e 10 V",
       "2 Ω e 10 V"
     ],
-    "answer": 0,
-    "answerLabel": "A",
+    "answer": 4,
+    "answerLabel": "E",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 133,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-133.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido A→E em 16/12/2026 seguindo a derivação registrada (r = 2 Ω e ddp nos terminais = 10 V; 12 V é a fem, não a ddp com o resistor ligado)."
   },
   {
     "id": 80000808,
@@ -24620,19 +24622,20 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "1 300 W",
       "1 100 W",
-      "1 280 W trabalho mecânico",
+      "1 280 W",
       "130 W",
-      "O motor não realiza"
+      "O motor não realiza trabalho mecânico"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 0,
+    "answerLabel": "A",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 136,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-136.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido C→A em 16/12/2026 seguindo a derivação registrada (potência mecânica = E'i = 130 × 10 = 1 300 W)."
   },
   {
     "id": 80000825,
@@ -24648,14 +24651,14 @@ export const simuladaoQuestions: Question[] = [
     "title": "MACK-SP - problema 825",
     "text": "A ddp nos terminais de um receptor varia com a corrente conforme o gráfico.\nA fcem e a resistência interna desse receptor são,\nrespectivamente:\nU (V)",
     "options": [
-      "25 V e 5,0 W 25",
-      "22 V e 2,0 W 22",
-      "20 V e 1,0 W",
-      "12,5 V e 2,5 W",
-      "11 V e 1,0 W 0 0,2 5,0 i ("
+      "25 V e 5,0 Ω",
+      "22 V e 2,0 Ω",
+      "20 V e 1,0 Ω",
+      "12,5 V e 2,5 Ω",
+      "11 V e 1,0 Ω"
     ],
-    "answer": 0,
-    "answerLabel": "A",
+    "answer": 2,
+    "answerLabel": "C",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -24665,7 +24668,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-825.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido A→C em 16/12/2026 seguindo a derivação registrada (fcem = 20 V e r = 1,0 Ω). O gráfico da figura rotula o primeiro ponto como 0,2 A, mas a posição no eixo e o cálculo do livro mostram 2,0 A; corrigir o rótulo da figura é pendência de curadoria."
   },
   {
     "id": 80000826,
@@ -24949,7 +24953,7 @@ export const simuladaoQuestions: Question[] = [
       "32",
       "16",
       "8",
-      "4 R = 3 ohm R = 5 ohm 1 3 i 1 = 10A R 2 = 4 ohm i 3 = 2A Fonte 1 Fonte 2"
+      "4"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -25166,8 +25170,9 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "apenas I",
       "I e II",
-      "I e IVe) II e IV",
-      "II e III"
+      "I e IV",
+      "II e III",
+      "II e IV"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -25443,11 +25448,10 @@ export const simuladaoQuestions: Question[] = [
     "title": "UERJ - problema 851",
     "text": "As linhas de indução de um campo magnético uniforme são mostradas abaixo.\nDesignando por N o pólo norte e por S o pólo sul de\num ímã colocado no mesmo plano da figura, é possível concluir que o ímã permanecerá em repouso se\nestiver na seguinte posição:",
     "options": [
-      "Alternativa A conforme a figura/página original.",
-      "Alternativa B conforme a figura/página original.",
-      "Alternativa C conforme a figura/página original.",
-      "Alternativa D conforme a figura/página original.",
-      "Alternativa E conforme a figura/página original."
+      "S à esquerda e N à direita [ver figura]",
+      "S em cima e N embaixo [ver figura]",
+      "N à esquerda e S à direita [ver figura]",
+      "N em cima e S embaixo [ver figura]"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -25543,8 +25547,8 @@ export const simuladaoQuestions: Question[] = [
       "somente nos pontos P e P 1 2",
       "em P , P e P 1 2 3"
     ],
-    "answer": 3,
-    "answerLabel": "D",
+    "answer": 0,
+    "answerLabel": "A",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -25554,7 +25558,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-854.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido D→A em 16/12/2026 seguindo a derivação registrada (em P2 a simetria cancela só uma componente do campo; a outra se soma nos dois arranjos de polos, logo o campo só pode ser nulo em P1)."
   },
   {
     "id": 80000855,
@@ -25658,11 +25663,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Cesgranrio-RJ - problema 858",
     "text": "Um bloco de ferro é mantido\nem repouso sob o tampo de uma mesa, sustentado\nexclusivamente pela força magnética de um ímã,\napoiado sobre o tampo dessa mesa. As forças relevantes que atuam sobre o ímã e sobre o bloco de\nferro correspondem, em módulo, a:\nP : peso do ímã\n1\nF : força magnética sobre o ímã\n1\nN : compressão normal sobre o ímã\n1\nP : peso do bloco de ferro\n2\nF : força magnética sobre o bloco de ferro\n2\nN : compressão normal sobre o bloco de ferro\n2\nimã\nbloco de ferro\nSendo P = P , é correto escrever:\n1 2",
     "options": [
-      "N + N = 2 F",
-      "P = F",
-      "P + P = F 1 2 1",
-      "P + P = N 1 2 1 1 2 1",
-      "F + F + P + P = 0 1 2 1 2 1 2"
+      "$N_1+N_2=2F_1$",
+      "$P_1=F_2$",
+      "$P_1+P_2=F_1$",
+      "$P_1+P_2=N_1$",
+      "$F_1+F_2+P_1+P_2=0$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -26420,7 +26425,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UFRS - problema 882",
-    "text": "Uma partícula com carga negativa se\ndesloca no segundo quadrante paralelamente ao\neixo dos x, para a direita, com velocidade constante,\naté atingir o eixo dos y (conforme a figura). A partir\ndaí a sua trajetória se encurva.\ny\nx\nCom base nisso, é possível que no primeiro\nquadrante haja:\nI. somente um campo elétrico paralelo ao eixo dos y\nno sentido dos y negativos\nII. somente um campo magnético perpendicular ao\nplano xy, entrando no plano xy\nIII. um campo elé~ ˘co paralelo ao eixo dos x e um\ncampo magnético perpendicular ao plano xy\nQuais afirmativas estão corretas?",
+    "text": "Uma partícula com carga negativa se\ndesloca no segundo quadrante paralelamente ao\neixo dos x, para a direita, com velocidade constante,\naté atingir o eixo dos y (conforme a figura). A partir\ndaí a sua trajetória se encurva.\ny\nx\nCom base nisso, é possível que no primeiro\nquadrante haja:\nI. somente um campo elétrico paralelo ao eixo dos y\nno sentido dos y negativos\nII. somente um campo magnético perpendicular ao\nplano xy, entrando no plano xy\nIII. um campo elétrico paralelo ao eixo dos x e um\ncampo magnético perpendicular ao plano xy\nQuais afirmativas estão corretas?",
     "options": [
       "apenas I",
       "apenas II",
@@ -26543,7 +26548,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "ITA-SP - problema 886",
-    "text": "A figura mostra duas regiões nas quais\natuam campos magnéticos orientados em sentidos\nopostos e de magnitudes B e B , respectivamente.\n1 2\nB\n1\nB A B\n2\nUm próton de carga q e massa m é lançado do ponto A com uma velocidade v perpendicular às linhas\nde campo magnético. Após um certo tempo t, o\npróton passa por um ponto B com a mesma velocidade inicial v (em módulo, direção e sentido). Qual\né o menor valor desse tempo?\nmpi ⎛ B + B ⎞ 4mpi",
+    "text": "A figura mostra duas regiões nas quais\natuam campos magnéticos orientados em sentidos\nopostos e de magnitudes B e B , respectivamente.\n1 2\nB\n1\nB A B\n2\nUm próton de carga q e massa m é lançado do ponto A com uma velocidade v perpendicular às linhas\nde campo magnético. Após um certo tempo t, o\npróton passa por um ponto B com a mesma velocidade inicial v (em módulo, direção e sentido). Qual\né o menor valor desse tempo?",
     "options": [
       "$\\frac{\\pi m}{q}\\left(\\frac{B_1+B_2}{B_1 B_2}\\right)$",
       "$\\frac{2\\pi m}{qB_1}$",
@@ -26723,13 +26728,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "UEL-PR - problema 892",
-    "text": "Considere que, no Equador, o campo\nmagnético da Terra é horizontal, aponta para o norte e tem intensidade 1,0 x10–4 T. Lá, uma linha de\ntransmissão transporta corrente de 500 A de oeste\npara oeste. A força que o campo magnético da Terra exerce em 200 m da linha de transmissão tem\nmódulo, em newtons:",
+    "text": "Considere que, no Equador, o campo\nmagnético da Terra é horizontal, aponta para o norte e tem intensidade 1,0 x10–4 T. Lá, uma linha de\ntransmissão transporta corrente de 500 A de oeste\npara leste. A força que o campo magnético da Terra exerce em 200 m da linha de transmissão tem\nmódulo, em newtons:",
     "options": [
       "1,0",
-      "10",
-      "102",
-      "103",
-      "104"
+      "$10$",
+      "$10^2$",
+      "$10^3$",
+      "$10^4$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -26869,11 +26874,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "UFRGS - problema 897",
     "text": "Dois fios condutores, longos, retos e paralelos, são representados pela figura. Ao serem percorridos por correntes\nelétricas contínuas, de\nmesmo sentido e de ini i\n1 2\ntensidades i e i , os fios\n1 2 F 1\ninteragem através das\nforças F e F , confor1 2\nme indica a figura.\n ←\nF 2\n ←\na b\nSendo i = 2 i , os módulos F e F das forças são\n1 2 1 2\ntais que:\nF",
     "options": [
-      "F = 4 F",
-      "F = 2 F",
-      "F = F",
-      "F = 2 1 2 1 2",
-      "F = 2 1 2 1 2 1 4 F"
+      "$F_1=4F_2$",
+      "$F_1=2F_2$",
+      "$F_1=F_2$",
+      "$F_1=F_2/2$",
+      "$F_1=F_2/4$"
     ],
     "answer": 2,
     "answerLabel": "C",
