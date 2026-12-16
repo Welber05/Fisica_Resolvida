@@ -31,7 +31,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-091.svg"
+    ]
   },
   {
     "id": 92024096,
@@ -61,7 +64,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-096.svg"
+    ]
   },
   {
     "id": 92024099,
@@ -121,7 +127,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-100-1.svg",
+      "/sources/enem-2024/figures/q-100-2.svg"
+    ]
   },
   {
     "id": 92024101,
@@ -181,7 +191,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-103.svg"
+    ]
   },
   {
     "id": 92024106,
@@ -241,7 +254,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-119-1.svg",
+      "/sources/enem-2024/figures/q-119-2.svg"
+    ]
   },
   {
     "id": 92024121,
@@ -271,7 +288,12 @@ export const enemQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-10.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-121-1.svg",
+      "/sources/enem-2024/figures/q-121-2.svg",
+      "/sources/enem-2024/figures/q-121-3.svg"
+    ]
   },
   {
     "id": 92024122,
@@ -301,7 +323,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-11.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-122.svg"
+    ]
   },
   {
     "id": 92024127,
@@ -331,7 +356,13 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-127-1.svg",
+      "/sources/enem-2024/figures/q-127-2.svg",
+      "/sources/enem-2024/figures/q-127-3.svg",
+      "/sources/enem-2024/figures/q-127-4.svg"
+    ]
   },
   {
     "id": 92024129,
@@ -391,7 +422,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-130-1.svg",
+      "/sources/enem-2024/figures/q-130-2.svg"
+    ]
   },
   {
     "id": 92024131,
@@ -421,7 +456,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-131.svg"
+    ]
   },
   {
     "id": 92024132,
@@ -451,7 +489,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2024 · aplicação regular · Caderno 7 Azul",
     "sourceImage": "/sources/enem-2024/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2024/figures/q-132.svg"
+    ]
   },
   {
     "id": 92023091,
@@ -481,7 +522,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-02.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-091.svg"
+    ]
   },
   {
     "id": 92023092,
@@ -601,7 +645,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-098.svg"
+    ]
   },
   {
     "id": 92023101,
@@ -661,7 +708,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-102.svg"
+    ]
   },
   {
     "id": 92023106,
@@ -691,7 +741,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-06.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-106.svg"
+    ]
   },
   {
     "id": 92023114,
@@ -721,7 +774,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-114.svg"
+    ]
   },
   {
     "id": 92023115,
@@ -781,7 +837,12 @@ export const enemQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-119-1.svg",
+      "/sources/enem-2023/figures/q-119-2.svg",
+      "/sources/enem-2023/figures/q-119-3.svg"
+    ]
   },
   {
     "id": 92023130,
@@ -811,7 +872,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2023 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2023/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2023/figures/q-130.svg"
+    ]
   },
   {
     "id": 92023133,
@@ -991,7 +1055,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ENEM 2022 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2022/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2022/figures/q-099.svg"
+    ]
   },
   {
     "id": 92022105,
@@ -1051,7 +1118,15 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2022 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2022/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2022/figures/q-108-1.svg",
+      "/sources/enem-2022/figures/q-108-2.svg",
+      "/sources/enem-2022/figures/q-108-3.svg",
+      "/sources/enem-2022/figures/q-108-4.svg",
+      "/sources/enem-2022/figures/q-108-5.svg",
+      "/sources/enem-2022/figures/q-108-6.svg"
+    ]
   },
   {
     "id": 92022111,
@@ -1081,7 +1156,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ENEM 2022 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2022/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2022/figures/q-111.svg"
+    ]
   },
   {
     "id": 92022115,
@@ -1141,7 +1219,13 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2022 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2022/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2022/figures/q-118-1.svg",
+      "/sources/enem-2022/figures/q-118-2.svg",
+      "/sources/enem-2022/figures/q-118-3.svg",
+      "/sources/enem-2022/figures/q-118-4.svg"
+    ]
   },
   {
     "id": 92022119,
@@ -1171,7 +1255,15 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2022 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2022/page-12.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2022/figures/q-119-1.svg",
+      "/sources/enem-2022/figures/q-119-2.svg",
+      "/sources/enem-2022/figures/q-119-3.svg",
+      "/sources/enem-2022/figures/q-119-4.svg",
+      "/sources/enem-2022/figures/q-119-5.svg",
+      "/sources/enem-2022/figures/q-119-6.svg"
+    ]
   },
   {
     "id": 92022124,
@@ -1291,7 +1383,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "ENEM 2022 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2022/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2022/figures/q-132-1.svg",
+      "/sources/enem-2022/figures/q-132-2.svg"
+    ]
   },
   {
     "id": 92022133,
@@ -1351,7 +1447,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-093.svg"
+    ]
   },
   {
     "id": 92021096,
@@ -1411,7 +1510,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-099.svg"
+    ]
   },
   {
     "id": 92021104,
@@ -1441,7 +1543,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-05.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-104.svg"
+    ]
   },
   {
     "id": 92021105,
@@ -1471,7 +1576,12 @@ export const enemQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-105-1.svg",
+      "/sources/enem-2021/figures/q-105-2.svg",
+      "/sources/enem-2021/figures/q-105-3.svg"
+    ]
   },
   {
     "id": 92021107,
@@ -1501,7 +1611,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-07.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-107.svg"
+    ]
   },
   {
     "id": 92021111,
@@ -1531,7 +1644,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-09.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-111-1.svg",
+      "/sources/enem-2021/figures/q-111-2.svg"
+    ]
   },
   {
     "id": 92021112,
@@ -1621,7 +1738,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-11.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-116.svg"
+    ]
   },
   {
     "id": 92021117,
@@ -1651,7 +1771,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-117.svg"
+    ]
   },
   {
     "id": 92021121,
@@ -1681,7 +1804,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-121-1.svg",
+      "/sources/enem-2021/figures/q-121-2.svg",
+      "/sources/enem-2021/figures/q-121-3.svg",
+      "/sources/enem-2021/figures/q-121-4.svg",
+      "/sources/enem-2021/figures/q-121-5.svg"
+    ]
   },
   {
     "id": 92021126,
@@ -1741,7 +1871,13 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-14.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-127-1.svg",
+      "/sources/enem-2021/figures/q-127-2.svg",
+      "/sources/enem-2021/figures/q-127-3.svg",
+      "/sources/enem-2021/figures/q-127-4.svg"
+    ]
   },
   {
     "id": 92021128,
@@ -1771,7 +1907,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-15.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-128.svg"
+    ]
   },
   {
     "id": 92021134,
@@ -1801,7 +1940,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "ENEM 2021 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2021/page-16.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2021/figures/q-134.svg"
+    ]
   },
   {
     "id": 92020092,
@@ -1891,7 +2033,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ENEM 2020 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2020/page-03.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2020/figures/q-096.svg"
+    ]
   },
   {
     "id": 92020101,
@@ -1951,7 +2096,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ENEM 2020 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2020/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2020/figures/q-106-1.svg",
+      "/sources/enem-2020/figures/q-106-2.svg",
+      "/sources/enem-2020/figures/q-106-3.svg",
+      "/sources/enem-2020/figures/q-106-4.svg",
+      "/sources/enem-2020/figures/q-106-5.svg"
+    ]
   },
   {
     "id": 92020108,
@@ -1981,7 +2133,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2020 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2020/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2020/figures/q-108-1.svg",
+      "/sources/enem-2020/figures/q-108-2.svg",
+      "/sources/enem-2020/figures/q-108-3.svg",
+      "/sources/enem-2020/figures/q-108-4.svg",
+      "/sources/enem-2020/figures/q-108-5.svg"
+    ]
   },
   {
     "id": 92020109,
@@ -2101,7 +2260,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2020 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2020/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2020/figures/q-122.svg"
+    ]
   },
   {
     "id": 92020125,
@@ -2131,7 +2293,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2020 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2020/page-12.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2020/figures/q-125.svg"
+    ]
   },
   {
     "id": 92020130,
@@ -2191,7 +2356,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2020 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2020/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2020/figures/q-131.svg"
+    ]
   },
   {
     "id": 92020133,
@@ -2311,7 +2479,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ENEM 2019 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2019/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2019/figures/q-091.svg"
+    ]
   },
   {
     "id": 92019095,
@@ -2461,7 +2632,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "ENEM 2019 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2019/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2019/figures/q-109.svg"
+    ]
   },
   {
     "id": 92019113,
@@ -2491,7 +2665,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ENEM 2019 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2019/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2019/figures/q-113.svg"
+    ]
   },
   {
     "id": 92019117,
@@ -2521,7 +2698,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "ENEM 2019 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2019/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2019/figures/q-117.svg"
+    ]
   },
   {
     "id": 92019120,
@@ -2671,7 +2851,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "ENEM 2019 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2019/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2019/figures/q-131.svg"
+    ]
   },
   {
     "id": 92019132,
@@ -2731,7 +2914,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "ENEM 2019 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2019/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2019/figures/q-135-1.svg",
+      "/sources/enem-2019/figures/q-135-2.svg"
+    ]
   },
   {
     "id": 92018092,
@@ -2791,7 +2978,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 3,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-03.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-098.svg"
+    ]
   },
   {
     "id": 92018103,
@@ -2851,7 +3041,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-106.svg"
+    ]
   },
   {
     "id": 92018109,
@@ -2881,7 +3074,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-06.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-109.svg"
+    ]
   },
   {
     "id": 92018110,
@@ -2911,7 +3107,15 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-07.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-110-1.svg",
+      "/sources/enem-2018/figures/q-110-2.svg",
+      "/sources/enem-2018/figures/q-110-3.svg",
+      "/sources/enem-2018/figures/q-110-4.svg",
+      "/sources/enem-2018/figures/q-110-5.svg",
+      "/sources/enem-2018/figures/q-110-6.svg"
+    ]
   },
   {
     "id": 92018117,
@@ -2971,7 +3175,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-09.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-118.svg"
+    ]
   },
   {
     "id": 92018122,
@@ -3001,7 +3208,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-11.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-122.svg"
+    ]
   },
   {
     "id": 92018124,
@@ -3031,7 +3241,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-124-1.svg",
+      "/sources/enem-2018/figures/q-124-2.svg"
+    ]
   },
   {
     "id": 92018127,
@@ -3061,7 +3275,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-12.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-127-1.svg",
+      "/sources/enem-2018/figures/q-127-2.svg"
+    ]
   },
   {
     "id": 92018128,
@@ -3091,7 +3309,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "ENEM 2018 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2018/page-13.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2018/figures/q-128-1.svg",
+      "/sources/enem-2018/figures/q-128-2.svg"
+    ]
   },
   {
     "id": 92018131,
@@ -3181,7 +3403,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 2,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-02.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-093.svg"
+    ]
   },
   {
     "id": 92017097,
@@ -3241,7 +3466,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-099.svg"
+    ]
   },
   {
     "id": 92017101,
@@ -3271,7 +3499,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 4,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-04.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-101.svg"
+    ]
   },
   {
     "id": 92017102,
@@ -3331,7 +3562,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-103.svg"
+    ]
   },
   {
     "id": 92017108,
@@ -3361,7 +3595,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-108.svg"
+    ]
   },
   {
     "id": 92017111,
@@ -3391,7 +3628,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-111.svg"
+    ]
   },
   {
     "id": 92017113,
@@ -3421,7 +3661,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 8,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-08.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-113.svg"
+    ]
   },
   {
     "id": 92017123,
@@ -3451,7 +3694,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-123.svg"
+    ]
   },
   {
     "id": 92017124,
@@ -3481,7 +3727,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-124-1.svg",
+      "/sources/enem-2017/figures/q-124-2.svg",
+      "/sources/enem-2017/figures/q-124-3.svg",
+      "/sources/enem-2017/figures/q-124-4.svg",
+      "/sources/enem-2017/figures/q-124-5.svg"
+    ]
   },
   {
     "id": 92017125,
@@ -3541,7 +3794,7 @@ export const enemQuestions: Question[] = [
     "sourcePage": 13,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-13.png",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 92017130,
@@ -3601,7 +3854,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "ENEM 2017 · aplicação regular · Caderno 5 Amarelo",
     "sourceImage": "/sources/enem-2017/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2017/figures/q-134.svg"
+    ]
   },
   {
     "id": 92016047,
@@ -3661,7 +3917,13 @@ export const enemQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-049-1.svg",
+      "/sources/enem-2016/figures/q-049-2.svg",
+      "/sources/enem-2016/figures/q-049-3.svg",
+      "/sources/enem-2016/figures/q-049-4.svg"
+    ]
   },
   {
     "id": 92016054,
@@ -3721,7 +3983,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-055-1.svg",
+      "/sources/enem-2016/figures/q-055-2.svg"
+    ]
   },
   {
     "id": 92016057,
@@ -3781,7 +4047,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-21.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-059-1.svg",
+      "/sources/enem-2016/figures/q-059-2.svg"
+    ]
   },
   {
     "id": 92016063,
@@ -3811,7 +4081,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 22,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-22.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-063-1.svg",
+      "/sources/enem-2016/figures/q-063-2.svg",
+      "/sources/enem-2016/figures/q-063-3.svg",
+      "/sources/enem-2016/figures/q-063-4.svg",
+      "/sources/enem-2016/figures/q-063-5.svg"
+    ]
   },
   {
     "id": 92016066,
@@ -3841,7 +4118,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-23.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-066-1.svg",
+      "/sources/enem-2016/figures/q-066-2.svg"
+    ]
   },
   {
     "id": 92016070,
@@ -3901,7 +4182,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 25,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-25.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-074.svg"
+    ]
   },
   {
     "id": 92016077,
@@ -3931,7 +4215,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-27.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-077-1.svg",
+      "/sources/enem-2016/figures/q-077-2.svg"
+    ]
   },
   {
     "id": 92016082,
@@ -3961,7 +4249,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 29,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-29.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-082.svg"
+    ]
   },
   {
     "id": 92016084,
@@ -4021,7 +4312,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-30.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-086.svg"
+    ]
   },
   {
     "id": 92016088,
@@ -4081,7 +4375,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 31,
     "sourceFile": "ENEM 2016 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2016/page-31.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2016/figures/q-089.svg"
+    ]
   },
   {
     "id": 92015049,
@@ -4111,7 +4408,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-049-1.svg",
+      "/sources/enem-2015/figures/q-049-2.svg"
+    ]
   },
   {
     "id": 92015050,
@@ -4141,7 +4442,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-18.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-050-1.svg",
+      "/sources/enem-2015/figures/q-050-2.svg"
+    ]
   },
   {
     "id": 92015053,
@@ -4171,7 +4476,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-053.svg"
+    ]
   },
   {
     "id": 92015057,
@@ -4291,7 +4599,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-23.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-065.svg"
+    ]
   },
   {
     "id": 92015068,
@@ -4321,7 +4632,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-24.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-068-1.svg",
+      "/sources/enem-2015/figures/q-068-2.svg",
+      "/sources/enem-2015/figures/q-068-3.svg",
+      "/sources/enem-2015/figures/q-068-4.svg",
+      "/sources/enem-2015/figures/q-068-5.svg"
+    ]
   },
   {
     "id": 92015070,
@@ -4501,7 +4819,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 29,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-29.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-085.svg"
+    ]
   },
   {
     "id": 92015086,
@@ -4561,7 +4882,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "ENEM 2015 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2015/page-30.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2015/figures/q-088.svg"
+    ]
   },
   {
     "id": 92014046,
@@ -4621,7 +4945,7 @@ export const enemQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 92014055,
@@ -4651,7 +4975,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2014/figures/q-055.svg"
+    ]
   },
   {
     "id": 92014057,
@@ -4681,7 +5008,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-20.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2014/figures/q-057.svg"
+    ]
   },
   {
     "id": 92014062,
@@ -4711,7 +5041,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-21.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2014/figures/q-062.svg"
+    ]
   },
   {
     "id": 92014064,
@@ -4801,7 +5134,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-24.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2014/figures/q-067.svg"
+    ]
   },
   {
     "id": 92014068,
@@ -4861,7 +5197,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 26,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-26.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2014/figures/q-072.svg"
+    ]
   },
   {
     "id": 92014076,
@@ -4951,7 +5290,7 @@ export const enemQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-30.png",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 92014087,
@@ -5011,7 +5350,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 31,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-31.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2014/figures/q-090.svg"
+    ]
   },
   {
     "id": 92013046,
@@ -5041,7 +5383,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2013/figures/q-046.svg"
+    ]
   },
   {
     "id": 92013048,
@@ -5131,7 +5476,13 @@ export const enemQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2013/figures/q-057-1.svg",
+      "/sources/enem-2013/figures/q-057-2.svg",
+      "/sources/enem-2013/figures/q-057-3.svg",
+      "/sources/enem-2013/figures/q-057-4.svg"
+    ]
   },
   {
     "id": 92013061,
@@ -5191,7 +5542,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-21.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2013/figures/q-065.svg"
+    ]
   },
   {
     "id": 92013066,
@@ -5251,7 +5605,13 @@ export const enemQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-24.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2013/figures/q-072-1.svg",
+      "/sources/enem-2013/figures/q-072-2.svg",
+      "/sources/enem-2013/figures/q-072-3.svg",
+      "/sources/enem-2013/figures/q-072-4.svg"
+    ]
   },
   {
     "id": 92013075,
@@ -5341,7 +5701,7 @@ export const enemQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-27.png",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 92013082,
@@ -5401,7 +5761,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 28,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-28.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2013/figures/q-083.svg"
+    ]
   },
   {
     "id": 92013085,
@@ -5461,7 +5824,12 @@ export const enemQuestions: Question[] = [
     "sourcePage": 30,
     "sourceFile": "ENEM 2013 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2013/page-30.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2013/figures/q-087-1.svg",
+      "/sources/enem-2013/figures/q-087-2.svg",
+      "/sources/enem-2013/figures/q-087-3.svg"
+    ]
   },
   {
     "id": 92013089,
@@ -5611,7 +5979,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "ENEM 2012 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2012/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2012/figures/q-055-1.svg",
+      "/sources/enem-2012/figures/q-055-2.svg",
+      "/sources/enem-2012/figures/q-055-3.svg",
+      "/sources/enem-2012/figures/q-055-4.svg",
+      "/sources/enem-2012/figures/q-055-5.svg"
+    ]
   },
   {
     "id": 92012060,
@@ -5641,7 +6016,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 21,
     "sourceFile": "ENEM 2012 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2012/page-21.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2012/figures/q-060-1.svg",
+      "/sources/enem-2012/figures/q-060-2.svg",
+      "/sources/enem-2012/figures/q-060-3.svg",
+      "/sources/enem-2012/figures/q-060-4.svg",
+      "/sources/enem-2012/figures/q-060-5.svg"
+    ]
   },
   {
     "id": 92012061,
@@ -5731,7 +6113,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "ENEM 2012 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2012/page-24.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2012/figures/q-067.svg"
+    ]
   },
   {
     "id": 92012071,
@@ -5821,7 +6206,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 25,
     "sourceFile": "ENEM 2012 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2012/page-25.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2012/figures/q-073-1.svg",
+      "/sources/enem-2012/figures/q-073-2.svg"
+    ]
   },
   {
     "id": 92012074,
@@ -5851,7 +6240,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 26,
     "sourceFile": "ENEM 2012 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2012/page-26.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2012/figures/q-074.svg"
+    ]
   },
   {
     "id": 92012077,
@@ -6001,7 +6393,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-046.svg"
+    ]
   },
   {
     "id": 92011054,
@@ -6031,7 +6426,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 18,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-18.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-054.svg"
+    ]
   },
   {
     "id": 92011056,
@@ -6091,7 +6489,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 20,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-20.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-060.svg"
+    ]
   },
   {
     "id": 92011063,
@@ -6121,7 +6522,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 22,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-22.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-063-1.svg",
+      "/sources/enem-2011/figures/q-063-2.svg"
+    ]
   },
   {
     "id": 92011066,
@@ -6181,7 +6586,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 23,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-23.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-067.svg"
+    ]
   },
   {
     "id": 92011070,
@@ -6211,7 +6619,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 24,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-24.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-070.svg"
+    ]
   },
   {
     "id": 92011073,
@@ -6271,7 +6682,7 @@ export const enemQuestions: Question[] = [
     "sourcePage": 25,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-25.png",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 92011077,
@@ -6301,7 +6712,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 26,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-26.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-077.svg"
+    ]
   },
   {
     "id": 92011078,
@@ -6331,7 +6745,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-27.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-078.svg"
+    ]
   },
   {
     "id": 92011080,
@@ -6421,7 +6838,11 @@ export const enemQuestions: Question[] = [
     "sourcePage": 29,
     "sourceFile": "ENEM 2011 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2011/page-29.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2011/figures/q-086-1.svg",
+      "/sources/enem-2011/figures/q-086-2.svg"
+    ]
   },
   {
     "id": 92010047,
@@ -6481,7 +6902,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2010 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2010/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2010/figures/q-048.svg"
+    ]
   },
   {
     "id": 92010050,
@@ -6571,7 +6995,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "ENEM 2010 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2010/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2010/figures/q-054.svg"
+    ]
   },
   {
     "id": 92010056,
@@ -6601,7 +7028,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 17,
     "sourceFile": "ENEM 2010 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2010/page-17.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2010/figures/q-056.svg"
+    ]
   },
   {
     "id": 92010058,
@@ -6691,7 +7121,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 19,
     "sourceFile": "ENEM 2010 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2010/page-19.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2010/figures/q-063.svg"
+    ]
   },
   {
     "id": 92010067,
@@ -6781,7 +7214,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 22,
     "sourceFile": "ENEM 2010 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2010/page-22.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2010/figures/q-070.svg"
+    ]
   },
   {
     "id": 92010078,
@@ -6871,7 +7307,14 @@ export const enemQuestions: Question[] = [
     "sourcePage": 27,
     "sourceFile": "ENEM 2010 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2010/page-27.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2010/figures/q-084-1.svg",
+      "/sources/enem-2010/figures/q-084-2.svg",
+      "/sources/enem-2010/figures/q-084-3.svg",
+      "/sources/enem-2010/figures/q-084-4.svg",
+      "/sources/enem-2010/figures/q-084-5.svg"
+    ]
   },
   {
     "id": 92010089,
@@ -6961,7 +7404,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-05.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-014.svg"
+    ]
   },
   {
     "id": 92009017,
@@ -7021,7 +7467,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 6,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-06.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-018.svg"
+    ]
   },
   {
     "id": 92009019,
@@ -7051,7 +7500,12 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-07.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-019-1.svg",
+      "/sources/enem-2009/figures/q-019-2.svg",
+      "/sources/enem-2009/figures/q-019-3.svg"
+    ]
   },
   {
     "id": 92009020,
@@ -7081,7 +7535,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 7,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-07.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-020.svg"
+    ]
   },
   {
     "id": 92009024,
@@ -7111,7 +7568,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 9,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-09.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-024.svg"
+    ]
   },
   {
     "id": 92009027,
@@ -7141,7 +7601,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 10,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-10.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-027.svg"
+    ]
   },
   {
     "id": 92009029,
@@ -7171,7 +7634,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 11,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-11.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-029.svg"
+    ]
   },
   {
     "id": 92009030,
@@ -7261,7 +7727,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 12,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-12.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-032.svg"
+    ]
   },
   {
     "id": 92009035,
@@ -7321,7 +7790,7 @@ export const enemQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-14.png",
-    "essentialFigure": true
+    "essentialFigure": false
   },
   {
     "id": 92009038,
@@ -7381,7 +7850,10 @@ export const enemQuestions: Question[] = [
     "sourcePage": 15,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-15.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-039.svg"
+    ]
   },
   {
     "id": 92009045,
@@ -7411,6 +7883,9 @@ export const enemQuestions: Question[] = [
     "sourcePage": 16,
     "sourceFile": "ENEM 2009 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2009/page-16.png",
-    "essentialFigure": true
+    "essentialFigure": true,
+    "figureImages": [
+      "/sources/enem-2009/figures/q-045.svg"
+    ]
   }
 ];

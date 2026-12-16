@@ -759,6 +759,23 @@ export default function QuestionsClient({
             </div>
             <h1>{active.title}</h1>
             <p className="statement"><MathText text={active.text} /></p>
+            {active.figureImages && active.figureImages.length > 0 && (
+              <div className="source-panel figure-panel">
+                {active.figureImages.map((image, index) => (
+                  <img
+                    key={image}
+                    src={image}
+                    alt={
+                      'Figura recortada ' +
+                      (index + 1) +
+                      ' da questão ' +
+                      active.code
+                    }
+                  />
+                ))}
+                <p>Figura recortada da página original da prova.</p>
+              </div>
+            )}
             {isDiscursive(active) && questionImages(active).length > 0 && (
               <div className="source-panel figure-panel">
                 {questionImages(active).map((image, index) => (
@@ -1043,8 +1060,12 @@ export default function QuestionsClient({
                     <div>
                       <small>{question.code}</small>
                       <p><MathText text={question.text} /></p>
-                      {isDiscursive(question) &&
-                        questionImages(question).map((image, imageIndex) => (
+                      {(question.figureImages?.length
+                        ? question.figureImages
+                        : isDiscursive(question)
+                          ? questionImages(question)
+                          : []
+                      ).map((image, imageIndex) => (
                           <img
                             key={image}
                             className="paper-figure"

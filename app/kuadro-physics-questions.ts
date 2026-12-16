@@ -1949,7 +1949,7 @@ export const kuadroPhysicsQuestions: Question[] = [
   },
   {
     "id": 800042164,
-    "code": "AFA 2020 · Q56",
+    "code": "AFA 2020 · Q56 (adaptada_AFA_2020)",
     "institution": "AFA",
     "institutionName": "Academia da Força Aérea",
     "edition": "2020",
@@ -1958,17 +1958,17 @@ export const kuadroPhysicsQuestions: Question[] = [
     "number": 56,
     "topic": "Ciclo de carnot",
     "level": "Difícil",
-    "title": "Máquina de Carnot e projetos de máquinas térmicas (anulada)",
-    "text": "(AFA - 2020)\n\nConsidere uma máquina térmica ideal M que funciona realizando o ciclo de Carnot, como mostra a figura abaixo.\n\nEssa máquina retira uma quantidade de calor Q de um reservatório térmico à temperatura constante T, realiza um trabalho total $\\tau$ e rejeita um calor Q2 para a fonte fria à temperatura T/2, também constante.\n\nA partir das mesmas fontes quente e fria projeta-se quatro máquinas térmicas A, B, C e D, respectivamente, de acordo com as figuras 1, 2, 3 e 4 abaixo; para que realizem, cada uma, o mesmo trabalho $\\tau$ da máquina M rejeita $Q_2$ para a fonte fria a uma temperatura $\\frac{T}{2}$ \n\nNessas condições, as máquinas térmicas que poderiam ser construídas a partir dos projetos apresentados, seriam\n\na) A e B\n\nb) B e C\n\nc) C e D\n\nd) A e D",
+    "title": "(adaptada_AFA_2020) Máquina de Carnot e projetos de máquinas térmicas",
+    "text": "(adaptada_AFA_2020) (AFA - 2020)\n\nConsidere uma máquina térmica ideal M que funciona realizando o ciclo de Carnot, como mostra a figura abaixo.\n\nEssa máquina retira uma quantidade de calor Q de um reservatório térmico à temperatura constante T, realiza um trabalho total $\\tau$ e rejeita um calor Q2 para a fonte fria à temperatura T/2, também constante.\n\nA partir das mesmas fontes quente e fria projeta-se quatro máquinas térmicas A, B, C e D, respectivamente, de acordo com as figuras 1, 2, 3 e 4 abaixo; para que realizem, cada uma, o mesmo trabalho $\\tau$ da máquina M rejeita $Q_2$ para a fonte fria a uma temperatura $\\frac{T}{2}$ \n\nNessas condições, as máquinas térmicas que poderiam ser construídas a partir dos projetos apresentados, seriam",
     "options": [
       "A e B",
       "B e C",
-      "C e D",
+      "Somente C",
       "A e D"
     ],
-    "answer": null,
-    "answerLabel": null,
-    "status": "Anulada",
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 0,
@@ -1983,7 +1983,10 @@ export const kuadroPhysicsQuestions: Question[] = [
       "CN-H21"
     ],
     "paebesDescriptorCodes": [],
-    "curationNotes": "Mantida anulada: faltam no acervo as figuras 1 a 4 com os calores dos projetos A, B, C e D; sem elas não há gabarito seguro."
+    "curationNotes": "Figuras 1 a 4 recuperadas da prova oficial AFA 2020. Só a máquina C é viável: A e D superam o rendimento de Carnot (50%) e B viola a conservação de energia; como não havia alternativa \"somente C\", a questão foi anulada. Adaptada trocando a alternativa C para \"Somente C\".",
+    "figureImages": [
+      "/sources/kuadro/afa/42164-figuras.svg"
+    ]
   },
   {
     "id": 800047677,
