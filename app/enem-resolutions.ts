@@ -1,4 +1,5 @@
-// Resoluções textuais do ENEM: 2024-2013 (183 questões; levas 2024-2022, 2021-2019, 2018-2016 e 2015-2013).
+// Resoluções textuais do ENEM: 2024-2009 (247 questões, acervo completo;
+// levas 2024-2022, 2021-2019, 2018-2016, 2015-2013 e 2012-2009).
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -1283,5 +1284,449 @@ export const enemResolutions: Record<number, string[]> = {
     "Formalizando com $Q=mc\\Delta T$ e o mesmo calor específico dos dois lados: $m_{\\text{quente}}\\cdot40=m_{\\text{fria}}\\cdot5$.",
     "Isolando a razão pedida: $\\dfrac{m_{\\text{quente}}}{m_{\\text{fria}}}=\\dfrac{5}{40}=0{,}125$.",
     "Portanto, a razão entre a massa de água quente e a de água fria é **alternativa B (0,125)**"
+  ],
+  "92012088": [
+    "Pense na luz como uma chuva de pacotinhos de energia, os fótons: para a pele produzir melanina, cada pacotinho precisa ter energia suficiente para disparar a reação, como uma moeda que precisa ter o valor exato para a máquina funcionar.",
+    "A energia de cada fóton é decidida pela frequência da luz, $E=hf$: a ultravioleta tem frequência alta e fótons energéticos; a luz visível da lâmpada incandescente tem frequência bem menor e fótons 'fracos' demais para a reação.",
+    "Aumentar a intensidade, ou seja, mandar mais pacotinhos, não resolve: são muitos fótons, mas cada um continua sem energia suficiente, como tentar pagar com muitas moedas de valor menor que o exigido, uma de cada vez.",
+    "Logo, o bronzeamento não ocorreu porque a luz da lâmpada é de baixa frequência, e não por falta de intensidade ou por ter espectro contínuo.",
+    "Portanto: **alternativa B**."
+  ],
+  "92012083": [
+    "Imagine o motor como uma máquina que recebe calor da queima do combustível e tenta transformá-lo em movimento: parte vira trabalho útil, mas uma parte sempre escapa com os gases quentes do escapamento e pelo sistema de arrefecimento.",
+    "Isso não é defeito de projeto nem falta de tecnologia: é uma lei da natureza. A segunda lei da termodinâmica diz que nenhuma máquina térmica trabalhando em ciclos consegue converter todo o calor recebido em trabalho; sempre é preciso rejeitar uma parcela de calor para a fonte fria.",
+    "O rendimento, $\\eta=\\dfrac{W}{Q_{\\text{quente}}}$, tem portanto um teto menor que $100\\%$, dado no limite ideal pelo rendimento de Carnot, $\\eta_{\\text{máx}}=1-\\dfrac{T_{\\text{fria}}}{T_{\\text{quente}}}$.",
+    "Melhorar a ignição com plasma pode aproximar o motor desse limite, mas nunca ultrapassá-lo: o fator limitante é o princípio termodinâmico de que o rendimento nunca atinge o ideal.",
+    "Portanto: **alternativa B**."
+  ],
+  "92012078": [
+    "Imagine segurar uma caixa pesada tentando arrastá-la: você empurra cada vez mais forte e ela não sai do lugar, até que, num certo empurrão máximo, ela desgruda e desliza com uma força menor e constante. Com o pneu freando é igualzinho.",
+    "Sem ABS, ao apertar o pedal, a força de atrito estático cresce proporcionalmente à pressão $p$, até atingir o valor máximo no limiar do deslizamento. Se a roda trava, quem manda passa a ser o atrito cinético, menor que o máximo: a curva sobe, cai de repente e fica constante, $f_{at}=\\mu_c N$.",
+    "Com ABS, o sistema percebe a roda prestes a travar e alivia o freio por um instante, depois reaplica, repetindo esse ciclo várias vezes por segundo.",
+    "No gráfico, isso aparece como uma sequência de subidas até perto do atrito máximo, com pequenas quedas a cada alívio: um serrilhado que mantém a frenagem sempre perto do melhor valor, sem deixar a roda travar de vez.",
+    "O par de gráficos com essa cara — queda para um patamar constante sem ABS e serrilhado com ABS — é o da alternativa A.",
+    "Portanto: **alternativa A**."
+  ],
+  "92012077": [
+    "Pense na água que subiu no recipiente como uma 'fotografia' da parte mergulhada dos legumes: o nível foi de $1{,}0\\ \\text{L}$ para $1{,}5\\ \\text{L}$, então o volume submerso é $1{,}5-1{,}0=0{,}5\\ \\text{L}$.",
+    "Mas essa parte mergulhada é só o que ficou dentro d'água: como $\\dfrac13$ do volume ficou fora, o submerso corresponde a $\\dfrac23$ do volume total. Logo, $\\dfrac23V=0{,}5\\ \\text{L}$ e $V=0{,}75\\ \\text{L}=750\\ \\text{cm}^3$.",
+    "Agora entra a densidade: os legumes têm metade da densidade da água, ou seja, $\\rho=0{,}5\\ \\text{g/cm}^3$. Cada centímetro cúbico de legume pesa meio grama.",
+    "Multiplicando, $m=\\rho V=0{,}5\\times 750=375\\ \\text{g}=0{,}375\\ \\text{kg}$, bem menos que os $0{,}500\\ \\text{kg}$ registrados: a balança estava mesmo descalibrada.",
+    "Portanto: **alternativa D**."
+  ],
+  "92012074": [
+    "Imagine ultrapassar um carro mais lento na estrada: enquanto você passa, o outro carro parece andar para trás em relação à paisagem ao fundo, embora ele continue seguindo para a frente. Com Marte acontece a mesma ilusão.",
+    "Terra e Marte giram em torno do Sol no mesmo sentido, mas a Terra, mais perto do Sol, tem velocidade orbital maior e completa a volta em menos tempo.",
+    "Quando a Terra alcança e ultrapassa Marte, a linha de visada Terra–Marte, projetada contra as estrelas fixas ao fundo, gira no sentido contrário ao movimento usual, e Marte parece desenhar uma laçada, o chamado movimento retrógrado aparente.",
+    "Marte não volta para trás de verdade, nem sua órbita é irregular: é só o efeito do ponto de vista de quem ultrapassa, como no carro da estrada.",
+    "Portanto: **alternativa A**."
+  ],
+  "92012073": [
+    "Imagine dois interruptores como duas chaves de ferrovia ligadas por dois trilhos paralelos: cada chave escolhe por qual trilho a 'corrente-trem' vai passar, e a lâmpada acende quando as duas chaves apontam para o mesmo trilho, fechando o caminho.",
+    "Para isso funcionar, os dois terminais de um interruptor precisam estar ligados aos dois terminais do outro por dois fios, os chamados fios de retorno, enquanto o polo de um vai à rede e o polo do outro vai à lâmpada.",
+    "Assim, se os dois polos estão conectados ao mesmo fio de retorno, o circuito fecha e a lâmpada acende; virando qualquer um dos interruptores, o polo dele troca de fio, o caminho se abre e a lâmpada apaga. Virando de novo, qualquer um deles, volta a acender.",
+    "É exatamente esse o circuito em que os dois interruptores estão ligados terminal a terminal por dois fios paralelos, com a lâmpada em série com o conjunto. Nos outros desenhos, ou falta um dos fios de retorno, ou a lâmpada fica fora do caminho principal.",
+    "Portanto: **alternativa E**."
+  ],
+  "92012072": [
+    "Pense na viagem como duas pernas separadas: em cada trecho, o tempo é o caminho dividido pelo ritmo, como contar quantas horas cabem em tantos quilômetros andando a tantos quilômetros por hora.",
+    "No primeiro trecho, são $80\\ \\text{km}$ a $80\\ \\text{km/h}$: $t_1=\\dfrac{\\Delta s_1}{v_1}=\\dfrac{80}{80}=1{,}0\\ \\text{h}$.",
+    "No segundo, são $60\\ \\text{km}$ a $120\\ \\text{km/h}$: $t_2=\\dfrac{\\Delta s_2}{v_2}=\\dfrac{60}{120}=0{,}5\\ \\text{h}$, meia hora.",
+    "Somando as duas pernas, $t=t_1+t_2=1{,}0+0{,}5=1{,}5\\ \\text{h}$. Cuidado com a armadilha de tirar a média simples das velocidades: os trechos têm distâncias e tempos diferentes.",
+    "Portanto: **alternativa C**."
+  ],
+  "92012071": [
+    "Vamos casar o país com a fonte de energia, como escolher a roupa certa para o clima: o país é plano, chuvoso, com ventos constantes, pouca água represável e nenhum combustível fóssil.",
+    "Relevo plano e poucos recursos hídricos descartam a hidrelétrica, que precisa de queda d'água e reservatório; a chuva constante e o céu encoberto prejudicam a solar; sem fósseis, nada de termoelétrica a carvão ou gás.",
+    "A nuclear até caberia num país pequeno, mas traz o maior risco ambiental em caso de acidente e o problema dos resíduos radioativos.",
+    "Sobram os ventos constantes, que são justamente o 'combustível' da energia eólica: ela aproveita o que o país tem de sobra e, em operação, não emite gases do efeito estufa nem gera resíduos.",
+    "Portanto: **alternativa E**."
+  ],
+  "92012067": [
+    "Imagine a caixa d'água como uma pilha de água pesando sobre o cano: quanto mais alta a coluna de água acima do ponto de saída, maior o empurrão da água ali, como acontece no fundo de uma piscina, onde a pressão é maior.",
+    "O que importa, então, é a altura medida da superfície livre da água na caixa até o nível da ducha, nem a altura total da caixa, nem a distância até o piso.",
+    "Na figura, essa é exatamente a altura $h_3$: ela começa na superfície da água e desce até o nível em que a ducha é conectada. As outras alturas ou partem do fundo da caixa, ou vão até o piso, ou param em pontos que não são a saída.",
+    "A fórmula que traduz a ideia é a pressão hidrostática, $p=\\rho g h_3$: é esse $h_3$ que precisa ser grande o bastante para a pressão atingir os $20\\ \\text{kPa}$ mínimos do manual.",
+    "Portanto: **alternativa C**."
+  ],
+  "92012064": [
+    "Imagine olhar um canudo dentro de um copo de água: ele parece quebrado e deslocado, porque a luz que sai da parte mergulhada muda de direção ao passar da água para o ar. Com o peixe acontece o mesmo.",
+    "Os raios refletidos pelo peixe viajam na água, atravessam a superfície e se desviam ao entrar no ar, afastando-se da normal, pois o ar é um meio menos refringente. É a refração, descrita por $n_{\\text{água}}\\,\\text{sen}\\,\\theta_{\\text{água}}=n_{\\text{ar}}\\,\\text{sen}\\,\\theta_{\\text{ar}}$.",
+    "Nosso olho não percebe o desvio: ele prolonga o raio que chega em linha reta, como se a luz tivesse vindo sempre na mesma direção, e 'coloca' o peixe numa posição aparente, mais rasa e mais alta que a real.",
+    "Por isso, para acertar o peixe de verdade, o índio mira abaixo da posição em que o enxerga. E note: quem emite luz não são os olhos; os raios saem do peixe, refletidos por ele.",
+    "Portanto: **alternativa E**."
+  ],
+  "92012061": [
+    "Pense na eficiência como 'quanta luz eu ganho por cada watt que pago': é uma divisão, luz produzida dividida pela potência consumida, como quilômetros por litro num carro.",
+    "Para a incandescente de $40\\ \\text{W}$, essa conta é $\\dfrac{600\\ \\text{lm}}{40\\ \\text{W}}=15\\ \\text{lm/W}$.",
+    "Para a fluorescente, $\\dfrac{3\\,000\\ \\text{lm}}{40\\ \\text{W}}=75\\ \\text{lm/W}$, cinco vezes mais luz para o mesmo consumo. Como a razão é considerada linear, uma fluorescente de apenas $8\\ \\text{W}$ produz $75\\times 8=600\\ \\text{lm}$, a mesma luz da incandescente de $40\\ \\text{W}$.",
+    "Ou seja, a incandescente gasta cinco vezes mais potência para entregar a mesma quantidade de luz: a eficiência dela é menor que a da fluorescente de $8\\ \\text{W}$, que produz a mesma luz.",
+    "Portanto: **alternativa C**."
+  ],
+  "92012060": [
+    "Num gráfico de posição por tempo, pense na inclinação da curva como o velocímetro desenhado: quanto mais inclinada a curva, maior a velocidade; curva deitada significa trem parado.",
+    "No primeiro terço, o trem parte do repouso e acelera: a inclinação começa zero e vai crescendo, então a curva nasce deitada e vai ficando cada vez mais inclinada, uma parábola com concavidade para cima, como em $x=x_0+\\dfrac{at^2}{2}$.",
+    "No terço do meio, a velocidade é constante: a inclinação não muda, e o gráfico é um trecho reto e bem inclinado, $x=x_0+vt$. Repare que a posição continua aumentando, o trem não para no meio do caminho.",
+    "No trecho final, ele freia até parar: a inclinação vai diminuindo até zero, e a curva vai deitando, com concavidade para baixo, até ficar horizontal na estação seguinte.",
+    "O gráfico com esse formato de 'S' deitado — sobe curvando, depois reto, depois deita — é o da alternativa C.",
+    "Portanto: **alternativa C**."
+  ],
+  "92012055": [
+    "Imagine a porta pendurada pelas dobradiças como um quadro pendurado por um canto: o peso age para baixo no centro da porta, que fica afastado da linha das dobradiças, e isso tende a fazer a porta girar, 'caindo' para o lado livre.",
+    "Para a porta ficar em equilíbrio, as dobradiças precisam fazer duas coisas ao mesmo tempo: segurar o peso para cima e impedir esse giro.",
+    "O giro é impedido por um par de empurrões horizontais opostos: a dobradiça de cima puxa a porta para a esquerda e a de baixo empurra para a direita, formando um binário contrário ao giro do peso.",
+    "Somando com a sustentação para cima, cada força fica inclinada: a de cima aponta para cima e para a esquerda, e a de baixo, para cima e para a direita. As componentes horizontais se cancelam e as verticais somam o peso, $\\sum \\vec F=\\vec 0$.",
+    "Esse é o diagrama em que as duas setas sobem inclinadas em sentidos horizontais opostos.",
+    "Portanto: **alternativa D**."
+  ],
+  "92012054": [
+    "Imagine as cristas como marquinhas que cada gota deixa na água: se as gotas caem com menos frequência, cada nova marquinha nasce mais tarde, e nesse tempo a anterior já andou mais longe. Resultado: as cristas ficam mais espaçadas.",
+    "Já a velocidade com que cada crista viaja até a borda é decidida pela própria água da piscina, como a velocidade de uma ondinha numa corda depende da corda, e não de quantas vezes você balança a mão.",
+    "A relação que traduz esse desenho é $v=\\lambda f$: a frequência cai de $2\\ \\text{Hz}$ para $1\\ \\text{Hz}$, a velocidade $v$ continua a mesma, então o comprimento de onda $\\lambda$ precisa aumentar para compensar.",
+    "Ou seja, a distância entre cristas fica maior que $25\\ \\text{cm}$ e a velocidade continua igual a $1{,}0\\ \\text{m/s}$.",
+    "Portanto: **alternativa B**."
+  ],
+  "92012050": [
+    "Pense no carrinho puxado para trás como numa mola espremida guardando energia, igual a um elástico esticado esperando para soltar: enquanto está comprimida, a energia está armazenada, sem movimento.",
+    "Ao soltar, a mola volta à forma inicial e entrega essa energia guardada empurrando o carrinho: a energia potencial elástica, $E_{el}=\\dfrac{kx^2}{2}$, vai se transformando em energia cinética, $E_c=\\dfrac{mv^2}{2}$.",
+    "Agora procure, nas alternativas, quem faz a mesma troca: guardar energia deformando algo elástico e depois devolver como movimento.",
+    "É a atiradeira (estilingue): o elástico esticado guarda energia potencial elástica e, ao ser solto, transforma essa energia em energia cinética da pedrinha. Dínamo, freio, motor a combustão e usina hidrelétrica fazem outras conversões.",
+    "Portanto: **alternativa E**."
+  ],
+  "92012047": [
+    "Imagine pisar na neve com um sapato comum e depois com uma raquete de neve: o peso é o mesmo, mas a raquete espalha esse peso por uma área bem maior e você afunda muito menos.",
+    "Com o trator acontece a mesma coisa: o que compacta o solo não é só o peso da máquina, e sim o quanto esse peso fica concentrado em cada pedacinho de chão sob o pneu.",
+    "Essa concentração é a pressão, que escrevemos como $p=\\dfrac{F}{A}$: a força é o peso do trator, que não muda; se a área de contato $A$ aumenta, a pressão diminui.",
+    "Pneu mais largo significa maior área de contato com o solo, logo menor pressão e menos compactação. Pneu alto, sem ser mais largo, não aumenta essa área do mesmo jeito.",
+    "Portanto: **alternativa A**."
+  ],
+  "92011086": [
+    "Pense no salto como uma troca de 'moedas' de energia: o atleta chega correndo com energia de movimento, a vara guarda essa energia dobrando, e depois devolve tudo empurrando o atleta para cima, onde a energia vira altura.",
+    "Na etapa I, correndo com a vara, o que ele tem é energia cinética, $E_c=\\frac{mv^2}{2}$. Na etapa II, ao apoiar a vara no chão, ela se curva e armazena energia potencial elástica, $E_{el}=\\frac{kx^2}{2}$, como um arco esticado.",
+    "Na etapa III, no ponto mais alto, a vara já devolveu o que guardou e o atleta está elevado: a energia agora é potencial gravitacional, $E_{pg}=mgh$.",
+    "Desprezando as perdas por atrito e resistência do ar, para o salto ser o mais alto possível é preciso que a energia cinética da corrida (etapa I) seja totalmente convertida em energia potencial gravitacional na altura máxima (etapa III), passando pela vara como intermediária.",
+    "Portanto: **alternativa C**."
+  ],
+  "92011084": [
+    "Imagine uma onda chegando a uma abertura ou a um obstáculo: se o tamanho da abertura é comparável ao comprimento de onda, a onda 'dobra a esquina' e se espalha para o outro lado, como a água de um rio contornando uma pedra.",
+    "É o que a figura mostra com a luz ao fechar o orifício: em vez de seguir só em linha reta, ela se espalha. Esse fenômeno é a difração.",
+    "Com o som acontece o mesmo, e com ainda mais facilidade, porque seu comprimento de onda é da ordem de metros, comparável a muros e portas. Por isso o menino escondido atrás do muro ouve a conversa dos colegas: o som contorna o muro por difração.",
+    "As outras situações são fenômenos diferentes: eco é reflexão, ouvir pelo chão é propagação em outro meio, a ambulância é efeito Doppler e a taça quebrando é ressonância.",
+    "Portanto: **alternativa A**."
+  ],
+  "92011080": [
+    "Pense no impacto total como o produto de duas coisas: quanto cada fonte emite e o tamanho dela na matriz. Uma emissão 'por unidade' comparável à das termelétricas, multiplicada por uma participação gigante, vira um impacto gigante.",
+    "Os dados mostram que as hidrelétricas respondem por $80\\%$ da matriz elétrica brasileira, muito mais que todas as termelétricas juntas ($19{,}9\\%$).",
+    "E o texto avisa que as emissões de metano ($CH_4$) dos reservatórios podem ser comparáveis às emissões de $CO_2$ das termelétricas — ou seja, a hidrelétrica não é isenta de gases de efeito estufa.",
+    "Juntando as duas informações: emissão relevante vezes participação enorme significa contribuição alta para o efeito estufa; nesse critério, as hidrelétricas contam como fonte poluidora, e não como energia limpa.",
+    "Portanto: **alternativa D**."
+  ],
+  "92011078": [
+    "Imagine a diferença entre deixar uma torneira aberta 'no olho' e despejar um balde de tamanho fixo: com a torneira, a água corre enquanto você segura; com o balde, sai só o que estava dentro dele, nem uma gota a mais.",
+    "A válvula de descarga antiga é a torneira: ligada direto à rede, ela libera água sob pressão enquanto estiver acionada, e o gasto depende do tempo de acionamento.",
+    "Na caixa acoplada, o tanque guarda um volume fixo de água; ao acionar a alavanca, escoa somente aquele volume armazenado, e depois a caixa se enche de novo até o nível certo e para.",
+    "A pressão da coluna de água (Teorema de Stevin) ajuda a empurrar os rejeitos pelo sifão, mas quem limita o gasto a cada descarga é o volume do tanque.",
+    "Portanto: **alternativa B**."
+  ],
+  "92011077": [
+    "Pense na régua caindo como um carro que arranca do repouso acelerando sempre do mesmo jeito: no primeiro instante ela quase não anda, mas a cada instante seguinte ela está mais rápida e percorre um trecho maior.",
+    "Quem garante essa aceleração constante é a força peso, que não muda durante a queda: $P=mg$, gerando a aceleração da gravidade, $a=g$, sempre a mesma.",
+    "Com aceleração constante a partir do repouso, a distância cresce com o quadrado do tempo, $d=\\frac{g t^2}{2}$: dobrar o tempo quadruplica a distância. É por isso que, na tabela, o tempo cresce devagar ($0{,}14\\ \\text{s}$, $0{,}17\\ \\text{s}$, $0{,}24\\ \\text{s}$) enquanto a distância dispara ($0{,}10\\ \\text{m}$, $0{,}15\\ \\text{m}$, $0{,}30\\ \\text{m}$).",
+    "Conferindo: para $t=0{,}24\\ \\text{s}$, $d=\\frac{10\\cdot(0{,}24)^2}{2}\\approx0{,}29\\ \\text{m}$, bem perto dos $0{,}30\\ \\text{m}$ da tabela.",
+    "Logo, a distância aumenta mais rapidamente que o tempo porque o peso constante produz um movimento acelerado.",
+    "Portanto: **alternativa D**."
+  ],
+  "92011074": [
+    "Imagine procurar um objeto no fundo de uma piscina turva: a luz da lanterna é absorvida e espalhada pela água e pela sujeira, e logo não se enxerga mais nada; já um som emitido ali atravessa a água e volta como eco, contando onde as coisas estão.",
+    "É essa a situação do Titanic, a $4\\ \\text{km}$ de profundidade e coberto por camadas de sedimentos: a luz é fortemente atenuada na água e nos materiais do fundo, enquanto o som se propaga muito melhor nesse meio.",
+    "O sonar aproveita isso: emite pulsos sonoros, recebe os ecos refletidos nas camadas e, pelo tempo de ida e volta, monta o mapa do navio, mesmo através dos sedimentos.",
+    "O ponto decisivo, portanto, é que a atenuação da luz nesses materiais é muito diferente (bem maior) que a atenuação do som.",
+    "Portanto: **alternativa D**."
+  ],
+  "92011073": [
+    "Imagine segurar uma pedra dentro da água: ela parece mais leve porque a água empurra para cima, 'segurando' parte do peso. O dinamômetro sente exatamente isso: a leitura cai de $30\\ \\text{N}$ para $24\\ \\text{N}$.",
+    "Essa diferença de $30-24=6\\ \\text{N}$ é o empuxo, que corresponde ao peso da água deslocada pela parte submersa do cubo. Em massa, são $m=\\frac{6}{10}=0{,}6\\ \\text{kg}$ de água deslocada.",
+    "O cubo tem $10\\ \\text{cm}$ de aresta, logo volume de $10^3=1\\,000\\ \\text{cm}^3$; com metade submersa, o volume de água deslocada é $500\\ \\text{cm}^3=0{,}5\\ \\text{L}$.",
+    "Juntando a ideia: $0{,}6\\ \\text{kg}$ de água ocupando $0{,}5\\ \\text{L}$ dá densidade $d=\\frac{m}{V}=\\frac{0{,}6}{0{,}5}=1{,}2\\ \\text{kg/L}$, que é o mesmo que $1{,}2\\ \\text{g/cm}^3$. Em fórmula, é o empuxo $E=d\\,V_{\\text{sub}}\\,g$ rearranjado.",
+    "Portanto: **alternativa B (1,2 g/cm³)**."
+  ],
+  "92011070": [
+    "Pense no circuito como um caminho fechado de ida e volta: a corrente precisa sair de um polo da pilha, atravessar o filamento da lâmpada e voltar ao outro polo. Se faltar qualquer trecho, nada acende.",
+    "A lâmpada tem dois contatos na base: a pontinha central e a rosca lateral. Para acender, um contato precisa encostar num polo da pilha e o outro contato precisa ser ligado, pelo fio, ao polo oposto.",
+    "Conferindo montagem por montagem, só em (1), (3) e (7) os dois contatos da lâmpada estão ligados aos dois polos da pilha, fechando o caminho da corrente.",
+    "Nas demais, algum contato fica sem ligação ou o fio encosta onde não completa o circuito, e o caminho fica aberto: a lâmpada não acende.",
+    "Portanto: **alternativa D ((1), (3) e (7))**."
+  ],
+  "92011067": [
+    "Imagine tentar distinguir pessoas numa foto em preto e branco: a separação fica fácil quando cada uma aparece com um tom bem diferente das outras; se todos os tons forem parecidos, ninguém se destaca.",
+    "Com os alvos do satélite é a mesma ideia: a melhor banda é aquela em que as curvas de refletância estão mais afastadas umas das outras, cada alvo com seu 'tom' próprio.",
+    "Olhando o gráfico, nas faixas de $0{,}4$ a $0{,}7\\ \\mu\\text{m}$ várias curvas se cruzam ou ficam coladas (grama, água e asfalto, por exemplo, andam juntos perto de $10\\%$).",
+    "Já entre $0{,}8$ e $0{,}9\\ \\mu\\text{m}$ as curvas estão bem espalhadas: grama perto de $49\\%$, concreto em torno de $34\\%$, solo arenoso subindo de $23\\%$ a $26\\%$, asfalto perto de $8\\%$ e água praticamente em zero.",
+    "Com valores tão distintos, cada alvo é identificado sem confusão nessa banda do infravermelho próximo.",
+    "Portanto: **alternativa E (0,8 a 0,9 µm)**."
+  ],
+  "92011066": [
+    "Imagine o motor como uma máquina que recebe um pacote de energia do combustível e precisa transformá-lo em movimento: parte do pacote vira trabalho útil, mas uma parte sempre 'escapa' em forma de calor para o escapamento e para o ambiente.",
+    "Essa perda não é defeito de fabricação nem falta de capricho: é uma limitação da própria natureza, descrita pela Segunda Lei da Termodinâmica.",
+    "Na linguagem da Física, nenhum motor térmico consegue converter integralmente o calor recebido em trabalho; sempre sobra calor rejeitado para uma fonte fria, de modo que o rendimento é sempre menor que $100\\%$, $\\eta=\\frac{W}{Q_{\\text{recebido}}}<1$.",
+    "É exatamente isso que o texto descreve ao dizer que parte da energia da combustão não pode ser utilizada para realizar trabalho.",
+    "Portanto: **alternativa C**."
+  ],
+  "92011063": [
+    "Pense na cor de um objeto como o que sobra depois que ele 'come' parte da luz: a substância absorve algumas cores e devolve aos nossos olhos as restantes, e é esse resto que enxergamos.",
+    "No espectro da Figura 1, a absorção é máxima em torno de $500\\ \\text{nm}$, bem na região do verde do espectro visível. É essa cor que a substância está 'comendo' com mais apetite.",
+    "A roda de cores da Figura 2 traduz a ideia do resto: a cor percebida fica no lado oposto ao da cor absorvida. O setor do verde (entre $490\\ \\text{nm}$ e $560\\ \\text{nm}$) tem como oposto o setor do vermelho.",
+    "Logo, absorvendo principalmente o verde, a substância reflete/transmite o restante e é percebida como vermelha.",
+    "Portanto: **alternativa E (vermelho)**."
+  ],
+  "92011060": [
+    "Pense nos dois chuveiros como duas mangueiras entregando a mesma 'força' de aquecimento: o modelo B trabalha com tensão maior, então precisa de menos corrente para a mesma potência, e é por isso que o disjuntor dele é menor.",
+    "Da tabela, o modelo A é de $127\\ \\text{V}$ (disjuntor de $50\\ \\text{A}$) e o B, de $220\\ \\text{V}$ (disjuntor de $30\\ \\text{A}$, que é $40\\%$ menor). Ambos dissipam $4\\,400\\ \\text{W}$ na posição comparada.",
+    "A ideia de 'mesma potência, tensão maior, corrente menor' vira fórmula juntando $P=Vi$ com $V=Ri$: a potência dissipada num resistor é $P=\\frac{V^2}{R}$, ou seja, $R=\\frac{V^2}{P}$.",
+    "Como a potência é a mesma nos dois, ela cancela na razão, e sobra só o quadrado das tensões: $\\frac{R_A}{R_B}=\\left(\\frac{127}{220}\\right)^2\\approx(0{,}58)^2\\approx0{,}33$.",
+    "Ou seja, a resistência do modelo A é cerca de um terço da do modelo B, valor mais próximo de $0{,}3$.",
+    "Portanto: **alternativa A (0,3)**."
+  ],
+  "92011056": [
+    "Imagine o captador como um 'ouvido magnético': ele não escuta o som da corda no ar, e sim percebe a corda magnetizada se mexendo perto da bobina, como um ímã balançando na frente dela.",
+    "Com a corda de aço, o ímã permanente magnetiza a corda; ao vibrar, ela faz o fluxo magnético através da bobina variar, e essa variação induz a corrente que vai ao amplificador, $\\varepsilon=-\\frac{\\Delta\\Phi_B}{\\Delta t}$.",
+    "O náilon, porém, não é um material magnético: sob a ação do ímã, sua magnetização é desprezível. A corda vibra, mas magneticamente é como se não houvesse nada balançando ali.",
+    "Sem corda magnetizada, o fluxo na bobina praticamente não varia, nenhuma corrente é induzida e o amplificador fica mudo.",
+    "Portanto: **alternativa C**."
+  ],
+  "92011054": [
+    "Pense na liga como uma mistura em que cada metal 'pesa' na densidade final na proporção em que aparece: quanto mais chumbo, que é bem denso, maior a densidade da solda; quanto mais estanho, menor.",
+    "Na conta montada pela questão, a densidade de cada amostra é a média ponderada pelas porcentagens, $d=\\frac{\\%_{Sn}\\cdot7{,}3+\\%_{Pb}\\cdot11{,}3}{100}$, com as densidades em $\\text{g/mL}$.",
+    "Calculando uma a uma: I, $d=0{,}60\\cdot7{,}3+0{,}40\\cdot11{,}3=8{,}90$; II, $d=0{,}62\\cdot7{,}3+0{,}38\\cdot11{,}3=8{,}82$; III, $d=0{,}65\\cdot7{,}3+0{,}35\\cdot11{,}3=8{,}70$.",
+    "Continuando: IV, $d=0{,}63\\cdot7{,}3+0{,}37\\cdot11{,}3=8{,}78$; V, $d=0{,}59\\cdot7{,}3+0{,}41\\cdot11{,}3=8{,}94$, tudo em $\\text{g/mL}$.",
+    "A norma exige densidade entre $8{,}74\\ \\text{g/mL}$ e $8{,}82\\ \\text{g/mL}$. Dentro dessa faixa ficam apenas a amostra II ($8{,}82$) e a IV ($8{,}78$); I e V passam do máximo e III fica abaixo do mínimo.",
+    "Portanto: **alternativa C (II e IV)**."
+  ],
+  "92011046": [
+    "Imagine as palhetas como uma catraca de bicicleta recebendo empurrõezinhos de todos os lados: as moléculas do fluido batem nelas ora num sentido, ora no outro, sem preferência nenhuma.",
+    "Se os empurrões são igualmente prováveis nos dois sentidos, o efeito médio se cancela: o eixo balança para lá e para cá, mas não gira de forma contínua, e nenhum peso é levantado de maneira sustentada. É o equilíbrio estatístico do sistema.",
+    "O dente assimétrico com trava funciona como a catraca: ele deixa o eixo avançar num sentido e bloqueia o retorno no outro, 'escolhendo' os empurrões favoráveis e impedindo que os contrários desfaçam o avanço.",
+    "Ou seja, a engrenagem é necessária para determinar um sentido de movimento a partir de um processo aleatório cuja tendência natural é o equilíbrio, sem giro resultante.",
+    "Portanto: **alternativa D**."
+  ],
+  "92010089": [
+    "Antes de escolher a usina, leia o retrato do lugar: vale cercado de montanhas de difícil acesso, território pequeno, rio essencial para beber, irrigar e pescar — e Sol forte o ano todo. A melhor fonte é a que usa o que o lugar tem de sobra e mexe o mínimo com o que ele não pode perder.",
+    "Hidrelétrica represaria justamente o rio de que a cidade depende; termelétrica e nuclear trariam poluição, refrigeração e transporte difícil de combustível e resíduos para um vale isolado; e o vento, cercado de montanhas, não é o recurso generoso ali.",
+    "Já a fotovoltaica aproveita a alta incidência solar, ocupa pouco espaço, não represa rio nenhum e pode abastecer só aquele município, com o menor impacto ambiental entre as opções.",
+    "Portanto: **alternativa D (fotovoltaica)**."
+  ],
+  "92010084": [
+    "Num material comum, a luz que entra inclinada desvia para o outro lado da normal, como um carro que muda de direção ao entrar num terreno diferente. A lei que traduz esse desvio é a de Snell: $n_1\\sin\\theta_1=n_2\\sin\\theta_2$.",
+    "Agora vem o comportamento 'canhoto': se o índice de refração relativo $n_2$ é negativo, o sinal de $\\sin\\theta_2$ também fica negativo — ou seja, o raio refratado desvia para o mesmo lado da normal em que estava o raio incidente, ao contrário do que acontece nos materiais naturais.",
+    "Olhando as figuras: a que mostra o raio entrando no metamaterial e seguindo do mesmo lado da normal, 'dobrando para trás' em relação ao desvio comum, é a figura D. As demais mostram reflexão, refração comum ou desvios que não correspondem ao índice negativo.",
+    "Portanto: **alternativa D**."
+  ],
+  "92010081": [
+    "Quando a piscina enche, a água passa a 'segurar' a escultura de baixo para cima: é o empuxo, a força com que o fluido empurra qualquer corpo mergulhado, igual ao peso da água deslocada pelo volume da escultura, $E=\\rho_{\\text{água}}Vg$.",
+    "Repare nos detalhes que derrubam as outras alternativas: o peso da escultura não diminui — a massa e a gravidade são as mesmas; o que diminui é o peso aparente, porque agora o empuxo ajuda os trabalhadores. E o empuxo é proporcional ao volume submerso, não à massa da escultura.",
+    "Como o ferro é bem mais denso que a água, a escultura não flutua sozinha; mas a soma da força dos trabalhadores com o empuxo pode superar o peso, e levantá-la fica bem mais fácil.",
+    "Portanto: **alternativa E**."
+  ],
+  "92010078": [
+    "Imagine a caixa de metal como uma gaiola de Faraday: diante da onda eletromagnética do celular, as cargas livres do metal se rearranjam na superfície de um jeito que cancela o campo lá dentro, como um escudo que 'absorve' a perturbação na casca.",
+    "Com o campo praticamente nulo no interior, o sinal da operadora não chega ao aparelho — para a rede, é como se ele estivesse desligado ou fora de área. É a blindagem eletrostática (eletromagnética) proporcionada pelo metal.",
+    "A madeira, por ser isolante, não faz esse rearranjo de cargas e deixa a onda passar quase sem dificuldade; por isso o celular da caixa de madeira continuou recebendo ligações. Não é questão de área nem de espessura da caixa.",
+    "Portanto: **alternativa B (metal, blindagem eletrostática)**."
+  ],
+  "92010070": [
+    "Na tabela, o modelo de maior potência da versão $220\\ \\text{V}$, na posição quente, é o de $5500\\ \\text{W}$. Pense na resistência da torneira como um cano de largura fixa: ela foi feita para aquela tensão, e o 'cano' não muda quando ligamos no lugar errado.",
+    "Primeiro descobrimos a largura do cano, isto é, a resistência. Como $P=\\frac{U^2}{R}$, temos $R=\\frac{U^2}{P}=\\frac{220^2}{5500}=8{,}8\\ \\Omega$.",
+    "Agora ligamos essa mesma resistência em $127\\ \\text{V}$. A potência cai com o quadrado da tensão: $P'=\\frac{127^2}{8{,}8}\\approx1833\\ \\text{W}$. Repare como faz sentido: a tensão caiu para pouco mais da metade, e a potência, que depende do quadrado, caiu para cerca de um terço.",
+    "Portanto: **alternativa A (1.830 W)**."
+  ],
+  "92010068": [
+    "O medidor é como um odômetro de carro com quatro mostradores: da direita para a esquerda, unidade, dezena, centena e milhar de quilowatt-hora. Se o ponteiro está entre dois números, vale o último número que ele já ultrapassou.",
+    "Lendo os esquemas, a leitura do mês passado é $2563\\ \\text{kWh}$ e a leitura atual é $2783\\ \\text{kWh}$. O consumo do mês é a diferença, como na conta de luz de casa: $2783-2563=220\\ \\text{kWh}$.",
+    "Cada quilowatt-hora custa $0{,}20$ real, então o valor a pagar é o consumo vezes o preço: $220\\times0{,}20=44{,}00$ reais.",
+    "Portanto: **alternativa E (44 reais)**."
+  ],
+  "92010067": [
+    "Pense na reação como uma bateria química sendo carregada pelo Sol: o sinal '+ calor' do lado dos reagentes mostra que ela absorve energia para acontecer — é um processo endotérmico, que guarda energia nas substâncias formadas.",
+    "Os produtos, $\\text{CO}$ e $\\text{H}_2$, são combustíveis: mais tarde, ao reagirem de volta liberando calor, devolvem a energia guardada para gerar trabalho útil, justamente quando o Sol não estiver brilhando.",
+    "É exatamente a estratégia descrita no texto: estocar a energia solar, que é diluída e oscila ao longo do dia, em ligações químicas para uso posterior.",
+    "Como a reação direta absorve calor e forma substâncias combustíveis aproveitáveis depois, a estratégia é satisfatória.",
+    "Portanto: **alternativa D**."
+  ],
+  "92010063": [
+    "Na figura, repare no caminho dos elétrons: o hidrogênio entra de um lado, o oxigênio do outro, os elétrons são obrigados a passar pelo circuito externo — é aí que fazem trabalho elétrico — e, no fim, sai água.",
+    "Ou seja, a energia guardada nas ligações químicas do $\\text{H}_2$ e do $\\text{O}_2$ vira diretamente energia elétrica, sem precisar queimar combustível para esquentar água, gerar vapor e girar turbina, como nas termelétricas convencionais.",
+    "E o subproduto principal dessa reação é simplesmente água, $\\text{H}_2+\\frac{1}{2}\\text{O}_2\\rightarrow\\text{H}_2\\text{O}$, sem os gases poluentes da queima de combustíveis fósseis.",
+    "Portanto: **alternativa A**."
+  ],
+  "92010059": [
+    "Imagine a cidade como uma panela com tampa: os gases do efeito estufa seguram parte do calor que escaparia, e o asfalto e o concreto funcionam como pedras quentes, absorvendo calor de dia e devolvendo-o ao ar em forma de radiação térmica.",
+    "Juntando os dois efeitos, o ar urbano fica mais quente — são as ilhas de calor. E ar mais quente pede mais geladeira, mais ar-condicionado, mais refrigeração em casas e indústrias.",
+    "Refrigeração é trabalho feito por máquinas elétricas: quanto mais calor é preciso retirar dos ambientes, maior o consumo de energia elétrica.",
+    "Portanto: **alternativa D (aumenta, pela maior refrigeração)**."
+  ],
+  "92010058": [
+    "Ferver não é só 'estar quente': uma bolha de vapor dentro do líquido só consegue crescer se empurrar a pressão que aperta a superfície. Quanto maior a pressão externa, mais quente a água precisa estar para ferver; quanto menor a pressão, menor a temperatura de ebulição.",
+    "Na seringa tapada, a água já tinha esfriado um pouco e parado de ferver. Ao erguer o êmbolo, o garoto aumenta o volume disponível para o ar e o vapor lá dentro — e, com mais espaço, a pressão interna cai.",
+    "Com a pressão menor, o ponto de ebulição cai abaixo da temperatura em que a água já está. É como se, de repente, ela estivesse 'quente demais' para aquela pressão — e volta a ferver sem receber calor novo.",
+    "Não foi atrito nem entrada de calor: foi a queda de pressão diminuindo o ponto de ebulição.",
+    "Portanto: **alternativa D**."
+  ],
+  "92010056": [
+    "Olhe a figura como um desenho em corte da Terra: lá embaixo está o magma, rocha derretida e muito quente, e a água subterrânea que se aproxima dele esquenta, vira vapor e sobe para impulsionar turbinas e gerar energia elétrica.",
+    "É como uma chaleira gigante enterrada: o 'fogo' não é carvão queimando nem o Sol aquecendo a superfície, é o calor do interior do planeta, trazido pela circulação do magma no subsolo.",
+    "Essa é a energia geotérmica — geo, Terra; térmica, calor. Ela não depende de erupções constantes de vulcões nem de cinzas e detritos vulcânicos; aproveita o calor interno de forma contínua.",
+    "Portanto: **alternativa A (circulação do magma no subsolo)**."
+  ],
+  "92010054": [
+    "Pense em Júpiter como um palco iluminado pelo Sol: nós não vemos o planeta 'por dentro', vemos a luz do Sol que bate nas nuvens e volta para os telescópios. A faixa escura é uma região de nuvens que reflete menos luz que as vizinhas.",
+    "Se as camadas de nuvens se movimentam e a densidade delas muda — nuvens mais ralas ou mais espessas naquela região —, muda também a quantidade de luz refletida dali, e a faixa pode 'sumir' da imagem, coberta ou desfeita.",
+    "Repare que isso não exige mudar a composição química das nuvens, nem o campo gravitacional ou o formato do planeta: basta rearranjar o material que já está lá, alterando sua densidade.",
+    "Como a imagem nasce da reflexão nas nuvens, é a alteração na densidade delas que explica o desaparecimento da faixa sul.",
+    "Portanto: **alternativa E (densidade das nuvens)**."
+  ],
+  "92010052": [
+    "Imagine dois fornos esquentando amostras diferentes: não basta olhar quem entregou mais energia no total, nem quem terminou primeiro, porque as amostras têm massas e substâncias diferentes — cada uma pede uma quantidade própria de energia para subir os mesmos $10\\ ^\\circ\\text{C}$, $Q=mc\\Delta T$.",
+    "O que compara os fornos de forma justa é a rapidez com que cada um entrega energia, isto é, a potência útil: energia entregue dividida pelo tempo gasto, $P=\\frac{E}{\\Delta t}$.",
+    "Um forno que entrega muita energia, mas demora demais, pode ter potência menor que outro que entrega um pouco menos em bem menos tempo. Eficiência aqui é 'muita energia, pouco tempo'.",
+    "Logo, o forno mais eficiente é o que forneceu a maior quantidade de energia em menos tempo.",
+    "Portanto: **alternativa C**."
+  ],
+  "92010050": [
+    "No dia a dia, a gente mistura as palavras: 'que calor!' quer dizer 'que temperatura alta!'. Na Física, são coisas diferentes: temperatura mede o grau de agitação das partículas, e calor é energia em trânsito, passando de um corpo para outro.",
+    "Pense numa panela de água fervendo no fogão: a chama continua entregando energia à água, ou seja, continua entrando calor. Pela ideia corriqueira, a temperatura deveria subir sem parar.",
+    "Mas o termômetro teima em ficar parado em $100\\ ^\\circ\\text{C}$ enquanto a água ferve: a energia que chega é gasta para separar as moléculas e transformar líquido em vapor, o chamado calor latente, $Q=mL$, e não para agitar mais as partículas.",
+    "Ou seja, entra calor e a temperatura não muda — exatamente o que os conceitos do cotidiano não conseguem explicar.",
+    "Portanto: **alternativa A**."
+  ],
+  "92010048": [
+    "Pense no fusível como um porteiro que só aguenta certa fila de elétrons por segundo: se a corrente passa do limite dele, ele derrete e abre o circuito antes que a fiação sofra.",
+    "Primeiro, quanta corrente pede um farol? Potência é tensão vezes corrente, $P=Ui$, então a ideia se traduz em $i=\\frac{P}{U}=\\frac{55}{36}\\approx1{,}53\\ \\text{A}$ por farol.",
+    "Em paralelo, cada farol continua recebendo os mesmos $36\\ \\text{V}$ e puxando sua própria corrente; no fio comum, as correntes se somam, como dois chuveiros abertos na mesma tubulação: $i_{\\text{total}}\\approx1{,}53+1{,}53\\approx3{,}06\\ \\text{A}$.",
+    "Agora olhe a tabela com calma: azul $1{,}5\\ \\text{A}$ e amarelo $2{,}5\\ \\text{A}$ são menores que $3{,}06\\ \\text{A}$ e derreteriam no uso normal. O próximo, o laranja, suporta $5{,}0\\ \\text{A}$: aguenta os dois faróis e ainda protege o circuito.",
+    "Portanto: **alternativa C (laranja, 5,0 A)**."
+  ],
+  "92010047": [
+    "Imagine tentar enxergar alguém do outro lado de uma ladeira enorme: em linha reta, a curvatura da Terra fica no caminho. Com a onda de rádio acontece o mesmo — ela sairia reta e passaria por cima da região amazônica, sem 'dobrar' sozinha até lá.",
+    "A ionosfera, camada alta da atmosfera cheia de partículas carregadas, funciona como um espelho para certas ondas de rádio: a onda sobe do litoral, bate nessa camada e volta para a Terra bem mais longe, como uma bola quicando no teto.",
+    "Esse 'bater e voltar' para o mesmo meio é a reflexão. Não é refração, que seria atravessar para outro meio mudando de direção, nem difração, que é contornar obstáculos ou espalhar-se por uma abertura.",
+    "É esse quique na ionosfera que permite vencer a curvatura da Terra e ligar o litoral à Amazônia.",
+    "Portanto: **alternativa A (reflexão)**."
+  ],
+  "92009045": [
+    "Desenhe o circuito como caminhos de uma estrada: a corrente sai da bateria, passa por $L_1$ e chega a uma bifurcação. Ali, ela pode descer pelo ramo de $L_2$ e $L_3$ em série, ou seguir pelo ramo que começa em $L_4$; mais adiante, esse segundo ramo se divide de novo entre $L_5$ com $L_6$ e $L_7$ com $L_8$.",
+    "Todas as lâmpadas são iguais, cada uma com resistência $R$. No fundo do circuito, os ramos $L_5$+$L_6$ e $L_7$+$L_8$ têm $2R$ cada e estão em paralelo, valendo juntos $R$. Somando $L_4$ em série, o ramo da direita, visto da primeira bifurcação, tem $R+R=2R$.",
+    "O ramo da esquerda, $L_2$+$L_3$, também tem $2R$. Dois ramos de mesma resistência em paralelo dividem a corrente meio a meio: a corrente que desce por $L_2$ e $L_3$ é igual à que segue por $L_4$.",
+    "Como lâmpadas iguais com a mesma corrente têm o mesmo brilho ($P=Ri^2$), as três de brilho igual — e maior que o das demais, que dividem a corrente outra vez — são $L_2$, $L_3$ e $L_4$.",
+    "Portanto: **alternativa B (L2, L3 e L4)**."
+  ],
+  "92009039": [
+    "Pense na geladeira como uma 'bomba de calor': ela retira calor de dentro, onde está frio, e o despeja fora, onde está quente. Na natureza, o calor flui sozinho do quente para o frio; fazer o caminho inverso exige trabalho, fornecido pelo motor do compressor.",
+    "O ciclo funciona assim: na parte interna, o gás se expande e absorve calor dos alimentos; o compressor, na parte externa, comprime o gás, que então cede calor ao ambiente. É o trabalho do compressor que 'empurra' o calor morro acima, do frio para o quente.",
+    "Pela conservação da energia, o calor despejado fora é o calor retirado de dentro mais o trabalho do motor: $Q_{\\text{quente}}=Q_{\\text{fria}}+W$. Por isso abrir a porta não economiza nada — o calor retirado voltaria para dentro e o motor trabalharia ainda mais.",
+    "Logo, o processo é um fluxo de calor não-espontâneo, da parte mais fria para a mais quente, sustentado pelo trabalho do compressor.",
+    "Portanto: **alternativa B**."
+  ],
+  "92009038": [
+    "O truque do posto é vender 'volume inflado': ao aquecer, o álcool se dilata e ocupa mais litros, sem que haja mais álcool de verdade. A ideia é calcular quantos litros extras o aquecimento cria por dia.",
+    "A variação de temperatura é $\\Delta T=35-5=30\\ ^\\circ\\text{C}$. A dilatação volumétrica é $\\Delta V=V_0\\gamma\\Delta T=20000\\cdot1\\times10^{-3}\\cdot30=600$ litros extras por dia.",
+    "Esses $600$ litros 'nascidos do nada' são vendidos a R$ $1{,}60$ o litro: ganho de $600\\times1{,}60=960$ reais por dia, só por causa do aquecimento.",
+    "Em uma semana, $7\\times960=6720$ reais, valor que cai na faixa de R$ $6.000{,}00$ a R$ $6.900{,}00$.",
+    "Portanto: **alternativa D (R$ 6.720,00)**."
+  ],
+  "92009037": [
+    "Separe os dois tipos de sensores da retina: os cones são os 'sensores de cor', que distinguem vermelho, verde e azul; os bastonetes são 'sensores de brilho', que só percebem quanta luz chega, sem dizer de que cor ela é.",
+    "O objeto é branco, ou seja, reflete a luz que recebe; iluminado só com luz vermelha, ele reflete luz vermelha para o olho. A luz chega à retina normalmente — o problema do indivíduo é só nos cones.",
+    "Sem as informações dos cones, sobram os bastonetes: eles registram a intensidade da luz refletida, mas não a cor. Sem cor, o cérebro percebe apenas um tom de cinza, cuja claridade depende da intensidade.",
+    "Portanto, o objeto será percebido como cinza.",
+    "Portanto: **alternativa D (objeto cinza)**."
+  ],
+  "92009035": [
+    "Primeiro, a energia para esquentar a água: $1\\ \\text{m}^3$ são $1000\\ \\text{kg}$, subindo de $20\\ ^\\circ\\text{C}$ para $100\\ ^\\circ\\text{C}$, variação de $80\\ ^\\circ\\text{C}$. A ideia 'massa vezes calor específico vezes variação' vira $Q=mc\\Delta T=1000\\cdot4200\\cdot80=3{,}36\\times10^8\\ \\text{J}$.",
+    "Isso deve acontecer em uma hora, então a potência necessária é $P=\\frac{Q}{\\Delta t}=\\frac{3{,}36\\times10^8}{3600}\\approx9{,}3\\times10^4\\ \\text{W}$, cerca de $93\\ \\text{kW}$.",
+    "Cada metro quadrado do refletor recebe $800\\ \\text{W}$ do Sol e focaliza essa energia no receptor. A área necessária é, portanto, $A=\\frac{P}{800}\\approx\\frac{93000}{800}\\approx117\\ \\text{m}^2$.",
+    "O refletor tem $6\\ \\text{m}$ de largura; o comprimento é a área dividida pela largura: $L=\\frac{117}{6}\\approx19{,}5\\ \\text{m}$, dentro da faixa de $15\\ \\text{m}$ a $21\\ \\text{m}$.",
+    "Portanto: **alternativa A (entre 15 m e 21 m)**."
+  ],
+  "92009032": [
+    "A radiação descrita, com comprimento de onda bem menor que o do ultravioleta, é raio X: atravessa tecidos moles com facilidade, mas é barrada pelos materiais mais densos. Pense no filme como um papel que escurece onde a radiação chega: onde algo bloqueia os raios, o filme fica mais claro.",
+    "Na imagem do pescoço, as vértebras aparecem claras, sinal de que os ossos absorveram muito mais radiação que os tecidos ao redor. O osso é rico em cálcio, um átomo bem mais pesado (maior número atômico) que o carbono e os demais átomos dos tecidos moles, e átomos mais pesados absorvem raios X com muito mais eficiência.",
+    "Repare que absorver não é transmutar: ionizar um átomo de cálcio não o transforma em fósforo, pois o elemento é definido pelo número de prótons do núcleo, que a radiação não altera aqui.",
+    "Portanto, a imagem se forma pela maior absorção da radiação pelos átomos de cálcio dos ossos.",
+    "Portanto: **alternativa B**."
+  ],
+  "92009031": [
+    "Pense na antena como uma lâmpada acesa no escuro: a energia se espalha por uma esfera cada vez maior, e a intensidade que chega a uma distância $r$ cai com o quadrado da distância, $I=\\frac{P}{4\\pi r^2}$. É a geometria do espalhamento que manda no alcance.",
+    "O enunciado fixa as condições da comparação: mesma intensidade de transmissão e mesmo nível mínimo de recepção para as duas tecnologias. Com a mesma potência espalhada do mesmo jeito, o raio de cobertura — onde a intensidade ainda é suficiente — é o mesmo.",
+    "A frequência muda o comprimento de onda, $\\lambda=\\frac{c}{f}$ (o GSM, com $1800\\ \\text{MHz}$, tem onda mais curta), mas, nas condições dadas, não muda a forma como a intensidade decai com a distância; e a velocidade das ondas eletromagnéticas no ar é a mesma para as duas.",
+    "Logo, para a mesma cobertura, o número de antenas é o mesmo: pode-se escolher qualquer uma das duas tecnologias.",
+    "Portanto: **alternativa E**."
+  ],
+  "92009030": [
+    "Primeiro, quanto calor a água precisa receber? São $200$ litros, ou seja, $m=200000\\ \\text{g}$, aquecidos de $20\\ ^\\circ\\text{C}$ a $55\\ ^\\circ\\text{C}$, uma variação de $35\\ ^\\circ\\text{C}$. A ideia 'massa vezes calor específico vezes variação de temperatura' vira $Q=mc\\Delta T=200000\\cdot4{,}19\\cdot35\\approx2{,}9\\times10^7\\ \\text{J}$.",
+    "Na combustão direta, $1$ litro de gasolina fornece todo esse calor. No gerador, quem entrega o calor é o resistor de $11\\ \\Omega$ ligado a $110\\ \\text{V}$: a potência dissipada é $P=\\frac{U^2}{R}=\\frac{110^2}{11}=1100\\ \\text{W}$, isto é, $1100$ joules por segundo.",
+    "Para entregar $2{,}9\\times10^7\\ \\text{J}$ a esse ritmo, o tempo necessário é $\\Delta t=\\frac{Q}{P}\\approx\\frac{2{,}9\\times10^7}{1100}\\approx2{,}7\\times10^4\\ \\text{s}$, cerca de $7{,}4$ horas.",
+    "Como o gerador consome $1$ litro de gasolina por hora, serão gastos aproximadamente $7$ litros — sete vezes mais que na combustão direta, porque o gerador converte só uma fração da energia do combustível em eletricidade.",
+    "Portanto: **alternativa D (sete vezes maior)**."
+  ],
+  "92009029": [
+    "Leia o gráfico como um mapa: no eixo horizontal, o número de prótons $Z$; no vertical, o de nêutrons $N$. Os pontinhos dos núcleos estáveis formam uma faixa que, para núcleos leves, acompanha a linha $Z=N$, mas vai se afastando dela para cima conforme $Z$ cresce — núcleos pesados precisam de nêutrons extras para serem estáveis.",
+    "O antimônio tem $Z=50$ prótons. Subindo pela vertical $Z=50$ até encontrar a faixa dos núcleos estáveis, lemos $N$ aproximadamente entre $62$ e $74$ nêutrons.",
+    "Comparando com os $50$ prótons, são $62-50=12$ até $74-50=24$ nêutrons a mais que o número de prótons.",
+    "Portanto: **alternativa D (entre 12 e 24 nêutrons a mais)**."
+  ],
+  "92009027": [
+    "A primeira metade da frase está certa: massa é inércia, a 'teimosia' do telescópio em mudar de movimento, e isso não muda em órbita. Empurrar o Hubble continua difícil porque a massa dele é grande.",
+    "O problema está na segunda metade: peso é a força da gravidade da Terra sobre o telescópio, $P=mg$. A $560\\ \\text{km}$ de altura, a gravidade mal enfraqueceu — $g$ ainda vale cerca de $8{,}3\\ \\text{m/s}^2$, mais de $80\\%$ do valor na superfície.",
+    "É justamente esse peso, nada pequeno, que curva a trajetória do Hubble e o mantém em órbita, fazendo o papel de força centrípeta. Astronauta e telescópio 'flutuam' porque estão em queda livre juntos, não porque a gravidade sumiu.",
+    "Portanto a frase não se justifica: a força-peso existe, é considerável e é a responsável por manter o telescópio em órbita.",
+    "Portanto: **alternativa D**."
+  ],
+  "92009024": [
+    "Imagine o ar como uma esponja para vapor de água: quanto mais quente, maior a esponja, isto é, mais vapor ela consegue guardar antes de saturar. A umidade relativa compara o vapor que há com o máximo que caberia naquela temperatura: $UR=\\frac{\\text{vapor presente}}{\\text{vapor de saturação}}\\times100\\%$.",
+    "No gráfico, as duas curvas andam em sentidos opostos: de madrugada, com temperatura baixa (perto de $4\\ ^\\circ\\text{C}$), a umidade relativa é alta, acima de $70\\%$; à tarde, com o Sol aquecendo o ar até cerca de $11\\ ^\\circ\\text{C}$, ela cai para perto de $46\\%$.",
+    "Isso acontece porque, ao aquecer, a 'esponja' cresce: mesmo sem perder vapor, a fração ocupada diminui, e a umidade relativa cai. Quem comanda esse aquecimento ao longo do dia é a insolação.",
+    "Logo, não é o ar ganhando vapor ao aquecer, nem proporcionalidade direta — é o contrário: a insolação provoca a variação da umidade relativa.",
+    "Portanto: **alternativa A**."
+  ],
+  "92009020": [
+    "Olhe o esquema como uma máquina de transformar calor em eletricidade: o combustível aquece a caldeira, o vapor gira a turbina e o gerador, e o condensador joga fora, na água do lago, o calor que sobrou. Repare também na chaminé: os gases quentes da combustão escapam levando energia embora.",
+    "Melhorar o rendimento é aproveitar melhor a energia que já entra, sem gerar menos eletricidade. Energia que sai pela chaminé sem fazer trabalho é desperdício puro.",
+    "Se esse calor dos gases mover um outro gerador, parte do que era perda vira eletricidade extra com o mesmo combustível — rendimento maior, mesma capacidade de geração.",
+    "As outras propostas ou reduzem a geração (menos combustível), ou atrapalham o ciclo (menos água no condensador, bomba menor) ou aumentam as perdas (dutos conduzindo mais calor para o ambiente).",
+    "Portanto: **alternativa E**."
+  ],
+  "92009019": [
+    "Pense na conta como duas somas separadas: a dos aparelhos ligados e a das lâmpadas, cuja potência depende da área de cada cômodo na planta.",
+    "Somando os aparelhos que aparecem na planta — geladeira $200\\ \\text{W}$, chuveiro $3000\\ \\text{W}$, ferro $500\\ \\text{W}$, rádio $50\\ \\text{W}$, televisor $200\\ \\text{W}$ e aparelho de som $120\\ \\text{W}$ — obtemos $200+3000+500+50+200+120=4070\\ \\text{W}$.",
+    "Agora as lâmpadas, lendo as medidas da planta: a sala/cozinha tem $3\\ \\text{m}\\times3\\ \\text{m}=9\\ \\text{m}^2$, faixa de $100\\ \\text{W}$; o banheiro tem $1{,}5\\ \\text{m}\\times2{,}1\\ \\text{m}\\approx3{,}2\\ \\text{m}^2$, faixa de $60\\ \\text{W}$; o quarto tem $2{,}8\\ \\text{m}\\times3\\ \\text{m}=8{,}4\\ \\text{m}^2$, faixa de $100\\ \\text{W}$; e o corredor, pequeno, fica na faixa de $60\\ \\text{W}$.",
+    "Somando as quatro lâmpadas, $100+60+100+60=320\\ \\text{W}$. Juntando com os aparelhos, a potência total é $4070+320=4390\\ \\text{W}$.",
+    "Portanto: **alternativa D (4.390 W)**."
+  ],
+  "92009018": [
+    "Separe o problema em duas perguntas, como faria um instalador: primeiro, 'quanto calor preciso retirar do auditório?'; depois, 'quanta corrente vai passar nos fios?'. Cada pergunta pede uma informação da tabela.",
+    "Para manter a temperatura constante com 40 pessoas produzindo calor, o aparelho precisa retirar calor na mesma taxa em que ele é gerado. Quem mede essa taxa de retirada é a capacidade de refrigeração, em $\\text{kW}$ ou $\\text{BTU/h}$ — é ela que diz quantos e quais aparelhos bastam.",
+    "Já a espessura da fiação é dimensionada pela corrente que o fio terá de suportar sem aquecer demais: fio fino demais para a corrente esquenta e pode derreter. Quem informa isso é a corrente elétrica no ciclo frio, em ampères.",
+    "Vazão de ar, frequência e eficiência (COP) são dados úteis para outros fins, mas não são os essenciais para essas duas decisões.",
+    "Portanto: **alternativa E**."
+  ],
+  "92009017": [
+    "Imagine-se num carro fazendo uma curva fechada rápido demais: o corpo é 'jogado' para fora. É a aceleração centrípeta que segura o trem na curva, e o enunciado limita esse empurrão lateral a $0{,}1g=1\\ \\text{m/s}^2$ para o conforto dos passageiros.",
+    "Primeiro, a velocidade do trem: são $403\\ \\text{km}$ em $1\\ \\text{h}\\ 25\\ \\text{min}=5100\\ \\text{s}$. Traduzindo a ideia de 'distância dividida pelo tempo', $v=\\frac{403000}{5100}\\approx79\\ \\text{m/s}$, quase $285\\ \\text{km/h}$.",
+    "Numa curva de raio $R$, a aceleração lateral necessária é $a_c=\\frac{v^2}{R}$: quanto mais fechada a curva (menor $R$), maior o empurrão. Para não passar do limite, isolamos o raio: $R=\\frac{v^2}{a_c}$.",
+    "Substituindo os valores do quadro, $R\\approx\\frac{79^2}{1}\\approx6200\\ \\text{m}$, ou seja, curvas bem abertas, da ordem de $6{,}4\\ \\text{km}$ de raio.",
+    "Portanto: **alternativa E (6.400 m)**."
+  ],
+  "92009014": [
+    "Imagine a energia fazendo uma viagem com três pedágios: na usina, nas linhas de transmissão e na lâmpada. Em cada pedágio, só uma fração da energia segue viagem como energia útil; o resto se perde, em geral como calor.",
+    "Na figura, as frações que passam são $E_1=0{,}35$ na usina, $E_2=0{,}90$ nas linhas e $E_3=0{,}05$ na luz. Como as frações se multiplicam, a eficiência geral é $E=E_1\\cdot E_2\\cdot E_3=0{,}35\\cdot0{,}90\\cdot0{,}05\\approx0{,}016$, ou seja, só cerca de $1{,}6\\%$ da energia química vira luz.",
+    "Repare onde está o maior vazamento: a lâmpada incandescente aproveita só $5\\%$ — quase tudo vira calor. Trocar por lâmpadas fluorescentes aumenta bastante esse $E_3$, e usar condutores melhores diminui as perdas por efeito Joule nas linhas, aumentando $E_2$.",
+    "Queimar mais combustível só aumenta a entrada, sem melhorar fração nenhuma; cabos mais finos têm mais resistência e perdem mais. Logo, a proposta que ataca os vazamentos é a dos melhores condutores com lâmpadas fluorescentes.",
+    "Portanto: **alternativa E**."
+  ],
+  "92009005": [
+    "Pense na história como uma troca de desenhos do céu: Ptolomeu colocou a Terra no centro, Copérnico colocou o Sol no centro e Kepler, depois de anos observando Marte, percebeu que a órbita nem circular era — era uma elipse.",
+    "Em ciência, um desenho novo não vence por ser mais antigo ou mais bonito: ele vence quando faz previsões que podem ser conferidas com observações. É isso que chamamos de uma teoria testável.",
+    "Foi o caso de Kepler: a órbita elíptica encontrada para Marte pôde ser verificada e estendida aos demais planetas, ou seja, generalizada. As outras alternativas trocam os contextos históricos: Copérnico viveu bem antes do Rei Sol e numa época de forte controle religioso sobre as ideias, por exemplo.",
+    "Portanto: **alternativa E**."
   ]
 };
