@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.729 de 1.729 objetivas e 67 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.729 de 1.729 objetivas e 133 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -23,10 +23,19 @@
 // UFPE: 2010 a 1995 completas no acervo — UFPE fechada: 15 de 15.
 // FAMEMA 5/5, FAMERP 5/5, INSPER 4/4, IFCE 3/3 e avulsas IFBA, IFSC,
 // IFSP, UEM, UFSC e UFV 1/1 — objetivas do Kuadro fechadas: 1.729/1.729.
-// Discursivas: UNICAMP 2024-2014 completas no acervo (67 de 231 da
-// instituição; sem UNICAMP 2020). Restam 506 discursivas: UNICAMP
-// 2013-2001 (164), FUVEST 189, UNESP 58, UFPR 48, UFU 28, UEL 10 e
+// Discursivas: UNICAMP 2024-2008 completas no acervo (133 de 231 da
+// instituição; sem UNICAMP 2020). Restam 440 discursivas: UNICAMP
+// 2007-2001 (98), FUVEST 189, UNESP 58, UFPR 48, UFU 28, UEL 10 e
 // avulsas UERJ 3, UFMG 2, UFRJ 2, PUC 1, UFPE 1.
+// UNICAMP discursivas 2013-2008: figuras ausentes/incompletas com
+// pressuposto explicitado na resolução — 2011 termopar (circuito do
+// item b), 2010 Q1/Q2/Q3/Q8 1a fase (figura do espaco de resposta/
+// graficos de limiar auditivo), 2010 Q9b (circuito da tela), 2010 Q12a
+// (raios B-E), 2009 Q5 2a fase item b (figura 2 da ponte), 2009 Q12b
+// (esquema do espelho do Hubble). Garbled corrigidos com declaracao:
+// 2010 Q3 (6,4 nm, nao 64 nm), 2010 Q6 (f=v/2L e 220 Hz), 2011 grafeno
+// (d=1,4x10^-10 m). Candidatas a conferencia/reposicao de figura ao
+// final, como as demais adaptacoes.
 // UNICAMP 2023 Q14 (discursiva): esquema do circuito dos strain-gauges
 // ausente na fonte; resolução assume ponte de Wheatstone completa —
 // candidata a conferência/adaptação ao final. UNICAMP 2022 Q16
@@ -12459,5 +12468,649 @@ export const kuadroResolutions: Record<number, string[]> = {
     "b) Em série, as capacitâncias se combinam como resistores em paralelo: $\\dfrac{1}{C_{eq}}=\\dfrac{1}{C}+\\dfrac{1}{C}+\\dfrac{1}{C}=\\dfrac{3}{C}$, ou seja, $C_{eq}=\\dfrac{C}{3}=0{,}2\\ \\text{pF}$.",
     "b) A carga total acumulada no conjunto sob $V=5{,}0\\ \\text{V}$ é $Q=C_{eq}V=0{,}2\\times10^{-12}\\times5{,}0=1{,}0\\times10^{-12}\\ \\text{C}$.",
     "b) **b) $Q=1{,}0\\ \\text{pC}$**.",
+  ],
+  // UNICAMP 2013 · Q9 (discursiva)
+  "800037172": [
+    "a) Em movimento uniforme, o tempo é distância dividida pela velocidade: $t=\\dfrac{\\Delta s}{v}$.",
+    "a) Substituindo: $t=\\dfrac{1{,}5\\times10^{11}}{3{,}0\\times10^8}=0{,}5\\times10^3=500\\ \\text{s}$.",
+    "a) **a) $t=500\\ \\text{s}$**, cerca de $8{,}3\\ \\text{min}$ de viagem do Sol à Terra.",
+    "b) Na figura, cada haste faz $45^\\circ$ com a vertical e as cargas estão a $d=3\\ \\text{cm}=0{,}03\\ \\text{m}$ uma da outra; no equilíbrio, a componente horizontal da tração equilibra $F_e$ e a vertical equilibra o peso.",
+    "b) Dividindo as duas equações, $\\dfrac{F_e}{mg}=\\tan45^\\circ=1$, ou seja, $F_e=mg$. Com $m=0{,}004\\ \\text{g}=4\\times10^{-6}\\ \\text{kg}$ e $g=10\\ \\text{m/s}^2$: $F_e=4\\times10^{-5}\\ \\text{N}$.",
+    "b) Da lei de Coulomb, $F_e=k\\dfrac{q^2}{d^2}$, isolamos $q=d\\sqrt{\\dfrac{F_e}{k}}=0{,}03\\sqrt{\\dfrac{4\\times10^{-5}}{9\\times10^9}}=0{,}03\\times6{,}7\\times10^{-8}$.",
+    "b) **b) $q=2{,}0\\times10^{-9}\\ \\text{C}$** em cada haste.",
+  ],
+  // UNICAMP 2013 · Q10 (discursiva)
+  "800037174": [
+    "a) No gráfico 1, a terceira corrida percorre $7{,}5\\ \\text{km}$ em $0{,}5\\ \\text{h}$, logo a velocidade é $v=\\dfrac{7{,}5}{0{,}5}=15\\ \\text{km/h}$.",
+    "a) No gráfico 2, para $v=15\\ \\text{km/h}$ lê-se $C_{MET}\\approx60\\ \\text{kJ/(kg·h)}$ (leitura gráfica aproximada).",
+    "a) A energia é $E=C_{MET}mt\\approx60\\times70\\times0{,}5=2100\\ \\text{kJ}$.",
+    "a) **a) $E\\approx2{,}1\\times10^3\\ \\text{kJ}=2{,}1\\ \\text{MJ}$** gastos na terceira corrida.",
+    "b) Estimativa da área da sola: um pé tem cerca de $25\\ \\text{cm}$ de comprimento por $10\\ \\text{cm}$ de largura, mas nem tudo toca o chão; adotando contato efetivo de uns $150\\ \\text{cm}^2=1{,}5\\times10^{-2}\\ \\text{m}^2$.",
+    "b) Apoiado num pé só, a força sobre o solo é o peso: $P=mg=70\\times10=700\\ \\text{N}$.",
+    "b) A pressão é força por área: $p=\\dfrac{700}{1{,}5\\times10^{-2}}\\approx4{,}7\\times10^4\\ \\text{Pa}$.",
+    "b) **b) Área estimada $\\approx1{,}5\\times10^{-2}\\ \\text{m}^2$ e $p\\approx5\\times10^4\\ \\text{Pa}$** (estimativa de ordem de grandeza; o valor depende da área adotada).",
+  ],
+  // UNICAMP 2013 · Q11 (discursiva)
+  "800037176": [
+    "a) A gota começa a cair quando o peso empata com a força do vento: $mg=br$.",
+    "a) A massa da gota esférica é $m=\\rho\\dfrac{4}{3}\\pi r^3$; usando $\\pi\\approx3$, $\\rho=1{,}0\\times10^3\\ \\text{kg/m}^3$ e $g=10\\ \\text{m/s}^2$: $1{,}0\\times10^3\\times4\\times r^3\\times10=1{,}6\\times10^{-3}r$.",
+    "a) Cancelando um $r$: $r^2=\\dfrac{1{,}6\\times10^{-3}}{4\\times10^4}=4\\times10^{-8}\\ \\text{m}^2$, donde $r=2\\times10^{-4}\\ \\text{m}$.",
+    "a) **a) $r_{min}=2\\times10^{-4}\\ \\text{m}=0{,}2\\ \\text{mm}$**; gotas menores que isso são sustentadas pelo vento.",
+    "b) Índice de $20\\ \\text{mm}=0{,}020\\ \\text{m}$ sobre $1\\ \\text{m}^2$ significa volume $V=0{,}020\\ \\text{m}^3$ e massa $m=\\rho V=1000\\times0{,}020=20\\ \\text{kg}$ de água por metro quadrado.",
+    "b) Na colisão perfeitamente inelástica, as gotas param no solo, transferindo toda a quantidade de movimento: $I=mv=20\\times2{,}5=50\\ \\text{N·s}$.",
+    "b) **b) Impulso de $50\\ \\text{N·s}$ por metro quadrado** de solo.",
+  ],
+  // UNICAMP 2013 · Q12 (discursiva)
+  "800037177": [
+    "a) Pelo teorema do impulso, a força resultante média vezes o tempo iguala a variação da quantidade de movimento: $F\\Delta t=m\\Delta v$.",
+    "a) Com $\\Delta t=7\\ \\text{min}=420\\ \\text{s}$: $F=\\dfrac{1000\\times6000}{420}\\approx1{,}4\\times10^4\\ \\text{N}$.",
+    "a) **a) $F\\approx1{,}4\\times10^4\\ \\text{N}$** de força resultante média de desaceleração.",
+    "b) O trabalho da força de atrito é a variação da energia mecânica: $W_{at}=\\Delta E_c+\\Delta E_p$.",
+    "b) A energia cinética cai de $\\dfrac{1}{2}\\times1000\\times6000^2=1{,}8\\times10^{10}\\ \\text{J}$ para $\\dfrac{1}{2}\\times1000\\times4000^2=0{,}8\\times10^{10}\\ \\text{J}$: $\\Delta E_c=-1{,}0\\times10^{10}\\ \\text{J}$.",
+    "b) Descendo $25\\ \\text{km}$, a energia potencial também diminui: $\\Delta E_p=mg\\Delta h=1000\\times4\\times(-25000)=-1{,}0\\times10^8\\ \\text{J}$, cem vezes menor que a variação cinética.",
+    "b) Somando: $W_{at}\\approx-1{,}0\\times10^{10}-0{,}01\\times10^{10}\\approx-1{,}01\\times10^{10}\\ \\text{J}$.",
+    "b) **b) $W_{at}\\approx-1{,}0\\times10^{10}\\ \\text{J}$**; o sinal negativo indica energia retirada da sonda pelo atrito.",
+  ],
+  // UNICAMP 2013 · Q13 (discursiva)
+  "800037178": [
+    "a) Cada metro quadrado absorve $400\\ \\text{J}$ por segundo; a placa de $2\\ \\text{m}^2$ absorve $800\\ \\text{W}$.",
+    "a) Em $1{,}0\\ \\text{min}=60\\ \\text{s}$, a energia absorvida é $E=800\\times60=48000\\ \\text{J}$.",
+    "a) Essa energia aquece $6{,}0\\ \\text{kg}$ de ar: $E=mc\\Delta\\theta$, ou seja, $\\Delta\\theta=\\dfrac{48000}{6{,}0\\times1000}=8\\ ^\\circ\\text{C}$.",
+    "a) **a) $\\Delta\\theta=8\\ ^\\circ\\text{C}$** de aquecimento do ar.",
+    "b) A pressão constante e com número de moles fixo, o volume é proporcional à temperatura absoluta ($V\\propto T$); como a massa é fixa, a densidade é inversamente proporcional a $T$.",
+    "b) Logo $\\rho_2=\\rho_1\\dfrac{T_1}{T_2}=1{,}2\\times\\dfrac{290}{300}\\approx1{,}16\\ \\text{kg/m}^3$.",
+    "b) **b) $\\rho\\approx1{,}16\\ \\text{kg/m}^3$ a $300\\ \\text{K}$**, menor que a $290\\ \\text{K}$ — é por isso que o ar quente sobe na chaminé solar.",
+  ],
+  // UNICAMP 2013 · Q14 (discursiva)
+  "800037179": [
+    "a) Do deslocamento Doppler, $v=c\\dfrac{\\Delta\\lambda}{\\lambda_0}=0{,}092\\times3\\times10^8\\approx2{,}8\\times10^7\\ \\text{m/s}$ de afastamento.",
+    "a) Pela lei de Hubble, $v=Hr$, isolamos a distância: $r=\\dfrac{v}{H}=\\dfrac{2{,}76\\times10^7}{2{,}3\\times10^{-18}}=1{,}2\\times10^{25}\\ \\text{m}$.",
+    "a) **a) $r=1{,}2\\times10^{25}\\ \\text{m}$** de distância da Terra.",
+    "b) A energia liberada corresponde a uma massa $\\Delta m=\\dfrac{E}{c^2}=\\dfrac{3{,}24\\times10^{48}}{(3\\times10^8)^2}=\\dfrac{3{,}24\\times10^{48}}{9\\times10^{16}}=3{,}6\\times10^{31}\\ \\text{kg}$.",
+    "b) Somando com a massa final: $m_{inicial}=4{,}0\\times10^{30}+3{,}6\\times10^{31}=4{,}0\\times10^{31}\\ \\text{kg}$.",
+    "b) **b) $m_{inicial}=4{,}0\\times10^{31}\\ \\text{kg}$**, dez vezes a massa que restou após a explosão.",
+  ],
+  // UNICAMP 2013 · Q15 (discursiva)
+  "800037180": [
+    "a) Para qualquer onda, $c=\\lambda f$; isolando o comprimento de onda: $\\lambda=\\dfrac{c}{f}=\\dfrac{3\\times10^8}{60}=5\\times10^6\\ \\text{m}$.",
+    "a) **a) $\\lambda=5\\times10^6\\ \\text{m}=5000\\ \\text{km}$** (meio comprimento de onda seriam $2500\\ \\text{km}$ de linha).",
+    "b) Potência elétrica é tensão vezes corrente: $P=Ui$, logo $i=\\dfrac{P}{U}$.",
+    "b) Com $P=400\\ \\text{MW}=4\\times10^8\\ \\text{W}$ e $U=500\\ \\text{kV}=5\\times10^5\\ \\text{V}$: $i=\\dfrac{4\\times10^8}{5\\times10^5}=800\\ \\text{A}$.",
+    "b) **b) $i=800\\ \\text{A}$** na linha de transmissão.",
+  ],
+  // UNICAMP 2013 · Q16 (discursiva)
+  "800037181": [
+    "a) A intensidade que chega ao polarizador espalha a potência pela esfera de raio $d$: $I_0=\\dfrac{P_0}{4\\pi d^2}=\\dfrac{24}{4\\times3\\times2^2}=\\dfrac{24}{48}=0{,}5\\ \\text{W/m}^2$ (usando $\\pi\\approx3$).",
+    "a) Pela lei de Malus, atravessa a fração $\\cos^2 60^\\circ=(0{,}5)^2=0{,}25$: $I=0{,}5\\times0{,}25=0{,}125\\ \\text{W/m}^2$.",
+    "a) **a) $I\\approx0{,}13\\ \\text{W/m}^2$** após o polarizador.",
+    "b) No ângulo de Brewster, $\\theta_r=90^\\circ-\\theta_B=30^\\circ$; a lei de Snell dá $n_1\\,\\text{sen}\\,\\theta_B=n_2\\,\\text{sen}\\,\\theta_r$.",
+    "b) Substituindo: $1{,}0\\times\\dfrac{\\sqrt{3}}{2}=n_2\\times\\dfrac{1}{2}$, donde $n_2=\\sqrt{3}\\approx1{,}7$.",
+    "b) **b) $n_2\\approx1{,}7$** para o meio 2.",
+  ],
+  // UNICAMP 2012 · Q1 (discursiva)
+  "800047942": [
+    "a) Em cada volta, a estação percorre a circunferência $2\\pi R\\approx2\\times3\\times6800\\approx40800\\ \\text{km}$ (com $\\pi\\approx3$).",
+    "a) São $16$ voltas por dia: distância diária $\\approx16\\times40800\\approx6{,}5\\times10^5\\ \\text{km}$ em $24\\ \\text{h}$.",
+    "a) A velocidade média é $v\\approx\\dfrac{6{,}5\\times10^5}{24}\\approx2{,}7\\times10^4\\ \\text{km/h}$.",
+    "a) **a) $v\\approx2{,}7\\times10^4\\ \\text{km/h}$** (cerca de $7{,}6\\ \\text{km/s}$).",
+    "b) Energia cinética é $E_c=\\dfrac{1}{2}mv^2$, com $m=90$ toneladas $=9\\times10^4\\ \\text{kg}$.",
+    "b) Substituindo: $E_c=\\dfrac{1}{2}\\times9\\times10^4\\times8000^2=\\dfrac{1}{2}\\times9\\times10^4\\times6{,}4\\times10^7\\approx2{,}9\\times10^{12}\\ \\text{J}$.",
+    "b) **b) $E_c\\approx2{,}9\\times10^{12}\\ \\text{J}$** na reentrada.",
+  ],
+  // UNICAMP 2012 · Q2 (discursiva)
+  "800047950": [
+    "a) Na colisão, sem forças externas relevantes, a quantidade de movimento se conserva: $Mv=(M+m_a)v'$.",
+    "a) Substituindo: $9000\\times80=(9000+1000)v'$, ou seja, $v'=\\dfrac{720000}{10000}=72\\ \\text{km/h}$.",
+    "a) **a) $v'=72\\ \\text{km/h}$** para o conjunto grudado logo após a batida.",
+    "b) Na figura, a força de atrito da roda desalinhada aponta $3^\\circ$ para o lado da direção de movimento; a componente lateral é $F_L=F_{at}\\,\\text{sen}\\,3^\\circ$.",
+    "b) Com $\\text{sen}\\,3^\\circ=0{,}05$: $F_L=8000\\times0{,}05=400\\ \\text{N}$.",
+    "b) Essa força acelera o carro de lado: $a=\\dfrac{F_L}{m_b}=\\dfrac{400}{1600}=0{,}25\\ \\text{m/s}^2$.",
+    "b) **b) $a_{lateral}=0{,}25\\ \\text{m/s}^2$**, suficiente para puxar o carro para o lado continuamente.",
+  ],
+  // UNICAMP 2012 · Q3 (discursiva)
+  "800047956": [
+    "a) Da tabela, a densidade do óleo é $0{,}882\\ \\text{kg/litro}$ a $20\\ ^\\circ\\text{C}$ e $0{,}840\\ \\text{kg/litro}$ a $100\\ ^\\circ\\text{C}$.",
+    "a) A massa colocada é $m=0{,}882\\times4\\approx3{,}53\\ \\text{kg}$ e não muda com a temperatura.",
+    "a) A $100\\ ^\\circ\\text{C}$, o volume passa a $V=\\dfrac{m}{\\rho}=\\dfrac{3{,}53}{0{,}840}\\approx4{,}2$ litros.",
+    "a) **a) $V\\approx4{,}2$ litros** com o motor quente — o nível no cárter sobe cerca de $0{,}2$ litro.",
+    "b) Em cada ciclo o pistão percorre $6{,}0+6{,}0=12\\ \\text{cm}=0{,}12\\ \\text{m}$ contra o atrito, dissipando $W=F\\Delta s=3{,}0\\times0{,}12=0{,}36\\ \\text{J}$ por ciclo.",
+    "b) A frequência é $2500$ ciclos por minuto $=\\dfrac{2500}{60}\\approx42\\ \\text{Hz}$.",
+    "b) A potência média é energia por ciclo vezes ciclos por segundo: $P=0{,}36\\times42\\approx15\\ \\text{W}$.",
+    "b) **b) $P\\approx15\\ \\text{W}$** dissipados pelo atrito nesse cilindro.",
+  ],
+  // UNICAMP 2012 · Q4 (discursiva)
+  "800047960": [
+    "a) O empuxo é o peso do ar deslocado: $E=\\rho_{amb}Vg$, com $g=10\\ \\text{m/s}^2$.",
+    "a) O volume é $V=3{,}0\\times10^6$ litros $=3{,}0\\times10^3\\ \\text{m}^3$.",
+    "a) Logo $E=1{,}26\\times3{,}0\\times10^3\\times10\\approx3{,}8\\times10^4\\ \\text{N}$.",
+    "a) **a) $E\\approx3{,}8\\times10^4\\ \\text{N}$** de empuxo sobre o balão.",
+    "b) Com pressão e volume constantes, de $PV=nRT$ segue que $nT$ é constante; como $n$ é proporcional à densidade, $\\rho T$ também é constante.",
+    "b) Assim, $T_{quente}=T_{amb}\\dfrac{\\rho_{amb}}{\\rho_{quente}}=300\\times\\dfrac{1{,}26}{1{,}05}=300\\times1{,}2=360\\ \\text{K}$.",
+    "b) **b) $T_{quente}=360\\ \\text{K}$** (cerca de $87\\ ^\\circ\\text{C}$) dentro do balão.",
+  ],
+  // UNICAMP 2012 · Q5 (discursiva)
+  "800047971": [
+    "a) No gráfico, para $\\theta=72\\ ^\\circ\\text{C}$ lê-se $\\tau\\approx5{,}0\\ \\text{s}$ (leitura gráfica aproximada).",
+    "a) Nos instantes iniciais, $N(t)=N_0\\left(1-\\dfrac{2t}{\\tau}\\right)$ diminui à taxa constante $\\dfrac{2N_0}{\\tau}$ células por segundo.",
+    "a) Com $N_0=9{,}0\\times10^4$: taxa $=\\dfrac{2\\times9{,}0\\times10^4}{5{,}0}=3{,}6\\times10^4$ células por segundo.",
+    "a) **a) Morrem cerca de $3{,}6\\times10^4$ células por segundo** nos instantes iniciais.",
+    "b) O volume aspirado é $35\\ \\text{mL}=0{,}035$ litro; com volume molar de $28$ litros/mol, são $n=\\dfrac{0{,}035}{28}=1{,}25\\times10^{-3}\\ \\text{mol}$ de fumaça.",
+    "b) Esfriando de $72\\ ^\\circ\\text{C}$ para $37\\ ^\\circ\\text{C}$, $\\Delta\\theta=35\\ \\text{K}$; o calor cedido é $Q=nC\\Delta\\theta=1{,}25\\times10^{-3}\\times32\\times35$.",
+    "b) Calculando: $Q=1{,}25\\times10^{-3}\\times1120=1{,}4\\ \\text{J}$.",
+    "b) **b) $Q\\approx1{,}4\\ \\text{J}$** transferidos ao fumante em cada tragada.",
+  ],
+  // UNICAMP 2012 · Q6 (discursiva)
+  "800047973": [
+    "a) A capacitância total da membrana é a capacitância por área vezes a área: $C=0{,}8\\times10^{-6}\\times5\\times10^{-5}=4\\times10^{-11}\\ \\text{F}$.",
+    "a) A carga acumulada sob $80\\ \\text{mV}=0{,}080\\ \\text{V}$ é $Q=CV=4\\times10^{-11}\\times0{,}080=3{,}2\\times10^{-12}\\ \\text{C}$.",
+    "a) Cada íon carrega $e=1{,}6\\times10^{-19}\\ \\text{C}$, logo o número de íons é $N=\\dfrac{Q}{e}=\\dfrac{3{,}2\\times10^{-12}}{1{,}6\\times10^{-19}}=2\\times10^7$.",
+    "a) **a) $N=2\\times10^7$ íons** atravessaram a membrana.",
+    "b) A corrente de íons corresponde a $i=5\\times10^8\\times1{,}6\\times10^{-19}=8\\times10^{-11}\\ \\text{A}$ de carga por segundo.",
+    "b) A potência elétrica é $P=Ui$, com $U=20\\ \\text{mV}=0{,}020\\ \\text{V}$: $P=0{,}020\\times8\\times10^{-11}=1{,}6\\times10^{-12}\\ \\text{W}$.",
+    "b) **b) $P=1{,}6\\times10^{-12}\\ \\text{W}$** entregues ao conjunto de íons nesse instante.",
+  ],
+  // UNICAMP 2012 · Q7 (discursiva)
+  "800047980": [
+    "a) A menor frequência corresponde à maior haste, a da extremidade direita da figura: contando a grade (cada divisão vale $5\\ \\text{cm}$), ela tem $L\\approx30\\ \\text{cm}=0{,}30\\ \\text{m}$.",
+    "a) Na sintonia eficiente, $L\\sim\\dfrac{\\lambda}{2}$, ou seja, $\\lambda\\approx0{,}60\\ \\text{m}$.",
+    "a) Com $c=\\lambda f$: $f=\\dfrac{3\\times10^8}{0{,}60}=5\\times10^8\\ \\text{Hz}$.",
+    "a) **a) $f_{min}\\approx5\\times10^8\\ \\text{Hz}=500\\ \\text{MHz}$**, correspondente à haste mais longa (a da direita).",
+    "b) Para o polietileno, $K=2{,}25$, logo $n=\\sqrt{K}=1{,}5$ e a velocidade no cabo é $v=\\dfrac{c}{n}=\\dfrac{3\\times10^8}{1{,}5}=2\\times10^8\\ \\text{m/s}$.",
+    "b) O comprimento de onda é $\\lambda=\\dfrac{v}{f}=\\dfrac{2\\times10^8}{400\\times10^6}=0{,}50\\ \\text{m}$.",
+    "b) **b) $\\lambda=0{,}50\\ \\text{m}$** dentro do cabo coaxial.",
+  ],
+  // UNICAMP 2012 · Q8 (discursiva)
+  "800047986": [
+    "a) O fóton de maior energia tem a maior frequência e, portanto, o menor comprimento de onda emitido: no gráfico, a curva só começa em $\\lambda_{min}\\approx30\\times10^{-12}\\ \\text{m}$ (marque esse ponto no eixo, onde a intensidade sai do zero).",
+    "a) A energia desse fóton é $E=\\dfrac{hc}{\\lambda_{min}}=\\dfrac{6{,}6\\times10^{-34}\\times3\\times10^8}{30\\times10^{-12}}=\\dfrac{1{,}98\\times10^{-25}}{3{,}0\\times10^{-11}}=6{,}6\\times10^{-15}\\ \\text{J}$.",
+    "a) Como ela vem de toda a energia cinética do elétron, **a) $\\lambda_{min}\\approx30\\times10^{-12}\\ \\text{m}$ e $E_c=6{,}6\\times10^{-15}\\ \\text{J}$** por elétron incidente.",
+    "b) Na figura (b), o triângulo retângulo de hipotenusa $d$ e ângulo $\\theta$ dá $L=d\\,\\text{sen}\\,\\theta$; a interferência construtiva pede $2L=\\lambda$.",
+    "b) Logo $2d\\,\\text{sen}\\,\\theta=\\lambda$ e $d=\\dfrac{\\lambda}{2\\,\\text{sen}\\,14{,}5^\\circ}=\\dfrac{0{,}15\\ \\text{nm}}{2\\times0{,}25}=\\dfrac{0{,}15}{0{,}50}=0{,}30\\ \\text{nm}$.",
+    "b) **b) $d=0{,}30\\ \\text{nm}$** entre os planos atômicos.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049126": [
+    "a) A velocidade inicial é $72\\ \\text{km/h}=20\\ \\text{m/s}$ e o carro para em $0{,}1\\ \\text{s}$, logo a desaceleração é $a=\\dfrac{20}{0{,}1}=200\\ \\text{m/s}^2$.",
+    "a) Para o passageiro parar junto com o carro, o cinto precisa exercer $F=ma=70\\times200=14000\\ \\text{N}$.",
+    "a) **a) $F=1{,}4\\times10^4\\ \\text{N}$**, cerca de vinte vezes o peso do passageiro — daí a importância do cinto.",
+    "b) Numa queda de altura $h$, a energia potencial $mgh$ vira energia cinética no impacto; igualando a $E=12\\ \\text{kJ}=12000\\ \\text{J}$: $h=\\dfrac{E}{mg}$.",
+    "b) Com $m=60\\ \\text{kg}$ e $g=10\\ \\text{m/s}^2$: $h=\\dfrac{12000}{60\\times10}=20\\ \\text{m}$.",
+    "b) **b) $h=20\\ \\text{m}$**, o equivalente a cair de um edifício de vários andares.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049127": [
+    "a) A volta completa leva $T=240\\ \\text{s}$, então cada instante pedido é um quarto de volta: em $60\\ \\text{s}$ a criança está na altura do centro, $h=R=20\\ \\text{m}$; em $120\\ \\text{s}$, no topo, $h=2R=40\\ \\text{m}$.",
+    "a) Continuando: em $180\\ \\text{s}$ ela volta à altura do centro, $h=20\\ \\text{m}$, e em $240\\ \\text{s}$ fecha a volta na base, $h=0$.",
+    "a) Ligando os pontos, o gráfico é uma senoide que sobe devagar no início, rápido no meio e devagar perto do topo (e o mesmo na descida): $h=20\\left(1-\\cos\\dfrac{2\\pi t}{240}\\right)$, com $h$ em metros e $t$ em segundos.",
+    "a) **a) Pontos $(60\\ \\text{s},\\ 20\\ \\text{m})$, $(120\\ \\text{s},\\ 40\\ \\text{m})$, $(180\\ \\text{s},\\ 20\\ \\text{m})$ e $(240\\ \\text{s},\\ 0)$, ligados por uma curva senoidal**.",
+    "b) Estimativa do cotidiano: um carrossel leva da ordem de $20$ a $30\\ \\text{s}$ por volta; adotando $T\\approx30\\ \\text{s}$ e $\\pi\\approx3$, $\\omega_0=\\dfrac{2\\pi}{T}\\approx\\dfrac{6}{30}=0{,}20\\ \\text{rad/s}$ (é uma estimativa, outra escolha razoável muda o número, não a ideia).",
+    "b) A aceleração centrípeta aponta para o centro e tem módulo constante no movimento circular uniforme: $a_c=\\omega_0^2 r=(0{,}20)^2\\times4=0{,}16\\ \\text{m/s}^2$.",
+    "b) Como o módulo não depende do instante, vale o mesmo em $10$, $20$, $30$ e $40\\ \\text{s}$; o gráfico $a_c\\times t$ é uma reta horizontal em $0{,}16\\ \\text{m/s}^2$, com os quatro pontos sobre ela.",
+    "b) **b) $\\omega_0\\approx0{,}20\\ \\text{rad/s}$ (estimativa) e $a_c\\approx0{,}16\\ \\text{m/s}^2$ constante nos quatro instantes**.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049128": [
+    "a) Desenhe o braço horizontal: o peso da massa, $P=Mg=430\\times10=4300\\ \\text{N}$ (com $g=10\\ \\text{m/s}^2$), tenta girar o braço para baixo a uma distância $D=2{,}4\\ \\text{m}$ do eixo $O$.",
+    "a) A força do pistão faz $30^\\circ$ com a vertical, então só a componente vertical, $F\\cos30^\\circ=0{,}86F$, produz torque em relação a $O$, aplicada a $d=0{,}6\\ \\text{m}$ do eixo.",
+    "a) No equilíbrio os torques se cancelam: $0{,}86F\\times0{,}6=4300\\times2{,}4$, ou seja, $F=\\dfrac{10320}{0{,}516}=20000\\ \\text{N}$.",
+    "a) **a) $F=2{,}0\\times10^4\\ \\text{N}$** (bem maior que o peso, porque o pistão atua perto do eixo).",
+    "b) Na escala da figura, a faixa hachurada mede $3\\ \\text{cm}$ de comprimento por $0{,}2\\ \\text{mm}$ de espessura (leitura da escala graduada).",
+    "b) A área de contato é $A=3\\times10^{-2}\\ \\text{m}\\times0{,}2\\times10^{-3}\\ \\text{m}=6\\times10^{-6}\\ \\text{m}^2$, minúscula — é aí que mora o corte.",
+    "b) Pressão é força sobre área: $p=\\dfrac{F}{A}=\\dfrac{4{,}5}{6\\times10^{-6}}=7{,}5\\times10^5\\ \\text{Pa}$.",
+    "b) **b) $p=7{,}5\\times10^5\\ \\text{N/m}^2$**.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049129": [
+    "a) Na água a luz anda mais devagar: $v_l=\\dfrac{c}{n}=\\dfrac{3{,}0\\times10^8}{1{,}3}\\approx2{,}3\\times10^8\\ \\text{m/s}$.",
+    "a) Para não haver radiação Cerenkov, a partícula precisa ser mais lenta que isso; o limite é a própria velocidade da luz na água.",
+    "a) **a) $v_{\\text{máx}}\\approx2{,}3\\times10^8\\ \\text{m/s}$**.",
+    "b) A radiação percorreu $d=1{,}6\\ \\text{m}$ em $t=12\\ \\text{ns}=12\\times10^{-9}\\ \\text{s}$, logo a velocidade da luz nesse meio é $v_l=\\dfrac{1{,}6}{12\\times10^{-9}}\\approx1{,}3\\times10^8\\ \\text{m/s}$.",
+    "b) No cone da figura, a frente de onda é perpendicular ao raio emitido, e a geometria dá $\\cos\\theta=\\dfrac{v_l}{v_p}$: a partícula avança mais que a luz no mesmo tempo, e o cosseno é a razão entre os dois avanços.",
+    "b) Então $v_p=\\dfrac{v_l}{\\cos50^\\circ}=\\dfrac{1{,}33\\times10^8}{0{,}64}\\approx2{,}1\\times10^8\\ \\text{m/s}$.",
+    "b) **b) $v_p\\approx2{,}1\\times10^8\\ \\text{m/s}$**.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049130": [
+    "a) Primeiro conte as espiras por metro: $n=\\dfrac{25000}{0{,}65}\\approx3{,}8\\times10^4\\ \\text{espiras/m}$ — é uma bobina bem enrolada.",
+    "a) Agora $B=\\mu_0 n i=1{,}3\\times10^{-6}\\times3{,}85\\times10^4\\times80\\approx4{,}0\\ \\text{T}$.",
+    "a) **a) $B\\approx4{,}0\\ \\text{T}$** no interior da bobina (campo intenso, como prometido para os supercondutores).",
+    "b) O ímã sobe acelerando para cima, então a força magnética precisa vencer o peso e ainda sobrar para acelerar: $F_m-P=ma_R$, com $g=10\\ \\text{m/s}^2$.",
+    "b) Logo $F_m=m(g+a_R)=0{,}200\\times(10+0{,}5)=2{,}1\\ \\text{N}$, supondo $F_m$ constante nesse trecho curto.",
+    "b) O trabalho é força vezes deslocamento na mesma direção: $W=F_m d=2{,}1\\times2{,}0\\times10^{-3}=4{,}2\\times10^{-3}\\ \\text{J}$.",
+    "b) **b) $W\\approx4{,}2\\times10^{-3}\\ \\text{J}$**.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049131": [
+    "a) Leia o gráfico em torno de $300\\ \\text{K}$ (a folha está entre $300$ e $302\\ \\text{K}$): $k\\approx4{,}0\\times10^3\\ \\text{W/(m\\,K)}$ (leitura gráfica, valor aproximado).",
+    "a) Converta as medidas: $A=2{,}8\\ \\mu\\text{m}^2=2{,}8\\times10^{-12}\\ \\text{m}^2$, $d=1{,}4\\times10^{-10}\\ \\text{m}$ e $T_2-T_1=2\\ \\text{K}$.",
+    "a) Note a razão $\\dfrac{A}{d}=\\dfrac{2{,}8\\times10^{-12}}{1{,}4\\times10^{-10}}=0{,}020\\ \\text{m}$; então $\\Phi=k\\dfrac{A(T_2-T_1)}{d}=4{,}0\\times10^3\\times0{,}020\\times2\\approx160\\ \\text{W}$.",
+    "a) **a) $\\Phi\\approx1{,}6\\times10^2\\ \\text{W}$** — muito calor para uma folha tão fina, porque o grafeno conduz muito bem.",
+    "b) A folha funciona como um resistor: $R=\\rho\\dfrac{L}{A}=1{,}0\\times10^{-8}\\times\\dfrac{1{,}4\\times10^{-6}}{70\\times10^{-18}}=1{,}0\\times10^{-8}\\times2{,}0\\times10^{10}=200\\ \\Omega$.",
+    "b) Com corrente $i=40\\ \\mu\\text{A}=40\\times10^{-6}\\ \\text{A}$, a diferença de potencial é $U=Ri=200\\times40\\times10^{-6}=8{,}0\\times10^{-3}\\ \\text{V}$.",
+    "b) **b) $U=8{,}0\\ \\text{mV}$** entre os eletrodos.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049132": [
+    "a) Para o gás ideal, $\\dfrac{pV}{T}$ é constante: o volume quadruplica e a pressão cai por um fator $3$, então $T_f=T_i\\times\\dfrac{4}{3}=300\\times\\dfrac{4}{3}=400\\ \\text{K}$.",
+    "a) Leia o gráfico do termopar: em $300\\ \\text{K}$, $U_{\\text{inicial}}\\approx12\\ \\text{mV}$; em $400\\ \\text{K}$, $U_{\\text{final}}\\approx16\\ \\text{mV}$ (leituras do gráfico).",
+    "a) A variação é $\\Delta U=16-12=4\\ \\text{mV}$.",
+    "a) **a) $\\Delta U\\approx4\\ \\text{mV}$**.",
+    "b) O Peltier drena $Q=540\\ \\text{J}$ em $40\\ \\text{s}$, ou seja, uma potência de $\\dfrac{540}{40}=13{,}5\\ \\text{W}$; como isso é só $10\\%$ da potência dissipada, o circuito dissipa $P=\\dfrac{13{,}5}{0{,}10}=135\\ \\text{W}$.",
+    "b) No circuito da figura, $R_2$ e $R_3$ estão em paralelo: $R_{23}=\\dfrac{0{,}4\\times1{,}2}{0{,}4+1{,}2}=0{,}3\\ \\Omega$; em série com $R_1$, $R_{eq}=0{,}3+0{,}3=0{,}6\\ \\Omega$.",
+    "b) De $P=R_{eq}i_c^2$: $i_c=\\sqrt{\\dfrac{135}{0{,}6}}=\\sqrt{225}=15\\ \\text{A}$.",
+    "b) **b) $i_c=15\\ \\text{A}$**.",
+  ],
+  // UNICAMP 2011 (discursiva)
+  "800049133": [
+    "a) A energia do fóton é $E=h\\nu$ e, como $\\nu=\\dfrac{c}{\\lambda}$, ela é inversamente proporcional ao comprimento de onda: fóton de $\\lambda$ menor é mais energético.",
+    "a) Na razão, $h$ e $c$ se cancelam: $R=\\dfrac{E_{\\text{verde}}}{E_{\\text{vermelho}}}=\\dfrac{\\lambda_{\\text{vermelho}}}{\\lambda_{\\text{verde}}}=\\dfrac{650}{500}=1{,}3$.",
+    "a) **a) $R=1{,}30$** — o fóton verde carrega $30\\%$ a mais de energia que o vermelho.",
+    "b) O átomo ganha o momento do fóton, $p=\\dfrac{h}{\\lambda}=\\dfrac{6{,}6\\times10^{-34}}{660\\times10^{-9}}=1{,}0\\times10^{-27}\\ \\text{kg\\,m/s}$.",
+    "b) Essa variação de momento vira variação de velocidade: $\\Delta v=\\dfrac{p}{m}=\\dfrac{1{,}0\\times10^{-27}}{5{,}0\\times10^{-26}}=2{,}0\\times10^{-2}\\ \\text{m/s}$.",
+    "b) **b) $\\Delta v=0{,}020\\ \\text{m/s}$** (um empurrãozinho de $2\\ \\text{cm/s}$ a cada fóton absorvido).",
+  ],
+  // UNICAMP 2010 · Q1, 1ª fase (discursiva, id 800048054)
+  "800048054": [
+    "a) Pressão é força sobre área. Para o jovem, a área que suporta $F_1=24\\ \\text{N}$ é $A_1=\\dfrac{F_1}{P_1}=\\dfrac{24}{1{,}2\\times10^9}=2{,}0\\times10^{-8}\\ \\text{m}^2$.",
+    "a) No idoso a área cai para $A_2=0{,}8A_1=1{,}6\\times10^{-8}\\ \\text{m}^2$ e a pressão máxima também é bem menor, $P_2=2{,}0\\times10^8\\ \\text{N/m}^2$.",
+    "a) A força máxima é $F_2=P_2A_2=2{,}0\\times10^8\\times1{,}6\\times10^{-8}=3{,}2\\ \\text{N}$.",
+    "a) **a) $F_2=3{,}2\\ \\text{N}$** (muito menos que os $24\\ \\text{N}$ do jovem: pressão e área caem juntas).",
+    "b) Na figura, de A até O a cabeça descreve meia circunferência de diâmetro $h=50\\ \\text{cm}=0{,}50\\ \\text{m}$, um arco de $\\dfrac{\\pi h}{2}$; ida e volta somam $d=\\pi h$, e com $\\pi=3$, $d=3\\times0{,}50=1{,}5\\ \\text{m}$ por oscilação completa.",
+    "b) Em $10\\ \\text{s}$ a $0{,}6\\ \\text{m/s}$, a cabeça percorre $0{,}6\\times10=6{,}0\\ \\text{m}$; dividindo pelo arco de cada oscilação, $N=\\dfrac{6{,}0}{1{,}5}=4$ oscilações.",
+    "b) **b) $N=4$ oscilações completas (A–O–A)**.",
+  ],
+  // UNICAMP 2010 · Q1, 2ª fase (discursiva, id 800048247)
+  "800048247": [
+    "a) Medindo com a régua da figura, o ponteiro dos segundos tem comprimento de cerca de $r\\approx2{,}8\\ \\text{cm}$ (leitura da figura; valores próximos, como $3{,}0\\ \\text{cm}$, também são aceitáveis).",
+    "a) Ele dá uma volta por minuto, $T=60\\ \\text{s}$, percorrendo $2\\pi r$ nesse tempo; com $\\pi=3$, $v=\\dfrac{2\\pi r}{T}=\\dfrac{2\\times3\\times2{,}8}{60}=0{,}28\\ \\text{cm/s}$.",
+    "a) **a) $v\\approx2{,}8\\ \\text{mm/s}$** na extremidade do ponteiro dos segundos.",
+    "b) A pilha entrega $q=2{,}4\\ \\text{A\\,h}$ ao longo de $400$ dias $=400\\times24=9600\\ \\text{h}$ de funcionamento.",
+    "b) Corrente média é carga sobre tempo: $i=\\dfrac{q}{\\Delta t}=\\dfrac{2{,}4}{9600}=2{,}5\\times10^{-4}\\ \\text{A}$.",
+    "b) **b) $i=2{,}5\\times10^{-4}\\ \\text{A}=0{,}25\\ \\text{mA}$**.",
+  ],
+  // UNICAMP 2010 · Q2, 1ª fase (discursiva, id 800048060)
+  "800048060": [
+    "a) Trace a vertical em $f=6\\ \\text{kHz}$ nos dois gráficos e procure onde cada curva cruza o limiar $I_0=10^{-11}\\ \\text{W/m}^2$: no gráfico dos homens isso acontece na curva dos $35$ anos e, no das mulheres, na curva dos $45$ anos (leitura dos gráficos da prova).",
+    "a) **a) Homens: $35$ anos; mulheres: $45$ anos** (para o mesmo limiar a $6\\ \\text{kHz}$).",
+    "b) A saída tem $V_s=50V_e=50\\times10\\ \\text{mV}=500\\ \\text{mV}=0{,}50\\ \\text{V}$.",
+    "b) Potência é tensão vezes corrente, $P_s=V_si_s$; logo $i_s=\\dfrac{P_s}{V_s}=\\dfrac{0{,}3\\times10^{-3}}{0{,}50}=0{,}6\\times10^{-3}\\ \\text{A}$.",
+    "b) **b) $i_s=0{,}6\\ \\text{mA}$** no circuito de saída.",
+  ],
+  // UNICAMP 2010 · Q2, 2ª fase (discursiva, id 800048249)
+  "800048249": [
+    "a) A e Z partem do repouso um em direção ao outro, cada um com aceleração $3{,}0\\ \\text{m/s}^2$; juntos, eles fecham a distância com aceleração relativa de $6{,}0\\ \\text{m/s}^2$.",
+    "a) Para fechar os $12\\ \\text{m}$: $12=\\dfrac{1}{2}\\times6{,}0\\times t^2=3t^2$, donde $t^2=4$ e $t=2{,}0\\ \\text{s}$.",
+    "a) **a) L tem $2{,}0\\ \\text{s}$** para lançar antes que A encontre Z (e passe a ficar impedido).",
+    "b) Agora A e Z correm um contra o outro a $6{,}0\\ \\text{m/s}$ cada, ou seja, a distância entre eles diminui a $12\\ \\text{m/s}$.",
+    "b) No $0{,}1\\ \\text{s}$ de atraso do árbitro, eles se aproximam $12\\times0{,}1=1{,}2\\ \\text{m}$; para o árbitro ainda ver A atrás de Z, a distância no lançamento precisa ser maior que isso.",
+    "b) **b) Distância mínima de $1{,}2\\ \\text{m}$** entre A e Z no momento do lançamento.",
+  ],
+  // UNICAMP 2010 · Q3, 2ª fase (discursiva, id 800048250)
+  "800048250": [
+    "a) Na figura, as placas estão a $d=100\\ \\text{nm}=1{,}0\\times10^{-7}\\ \\text{m}$ uma da outra; a força de Casimir vale $F_c=\\dfrac{b}{d^4}=\\dfrac{9{,}6\\times10^{-39}}{(1{,}0\\times10^{-7})^4}=9{,}6\\times10^{-11}\\ \\text{N}$.",
+    "a) No equilíbrio, a alavanca defletida de $\\Delta x=6{,}4\\ \\text{nm}=6{,}4\\times10^{-9}\\ \\text{m}$ faz força igual: $k\\Delta x=F_c$, logo $k=\\dfrac{9{,}6\\times10^{-11}}{6{,}4\\times10^{-9}}=1{,}5\\times10^{-2}\\ \\text{N/m}$.",
+    "a) **a) $k=1{,}5\\times10^{-2}\\ \\text{N/m}$** (uma alavanca bem mole, como convém para medir forças tão pequenas).",
+    "b) A energia térmica é $E_T=k_BT=1{,}4\\times10^{-23}\\times300=4{,}2\\times10^{-21}\\ \\text{J}$; virando energia elástica, $\\dfrac{1}{2}k(\\Delta x)^2=E_T$ (aqui a constante elástica dada é $0{,}21\\ \\text{N/m}$).",
+    "b) Então $(\\Delta x)^2=\\dfrac{2\\times4{,}2\\times10^{-21}}{0{,}21}=4{,}0\\times10^{-20}\\ \\text{m}^2$ e $\\Delta x=2{,}0\\times10^{-10}\\ \\text{m}$.",
+    "b) **b) $\\Delta x=0{,}20\\ \\text{nm}$** de deflexão só pelo agito térmico.",
+  ],
+  // UNICAMP 2010 · Q4, 2ª fase (discursiva, id 800048251)
+  "800048251": [
+    "a) Como a Lua mostra sempre a mesma face, o período orbital é igual ao de rotação: $T=27$ dias $=27\\times24\\times3600\\approx2{,}3\\times10^6\\ \\text{s}$.",
+    "a) Numa órbita circular de raio $r=3{,}8\\times10^8\\ \\text{m}$, com $\\pi=3$: $v=\\dfrac{2\\pi r}{T}=\\dfrac{2\\times3\\times3{,}8\\times10^8}{2{,}3\\times10^6}\\approx9{,}8\\times10^2\\ \\text{m/s}$.",
+    "a) **a) $v\\approx1{,}0\\ \\text{km/s}$** em torno da Terra.",
+    "b) A energia pedida é a cinética do lançamento: $E_c=\\dfrac{1}{2}mv^2$ com $v=\\sqrt{2gR_T}$, ou seja, o $2$ cancela e sobra $E_c=mgR_T$.",
+    "b) Com $g=10\\ \\text{m/s}^2$: $E_c=70\\times10\\times6{,}4\\times10^6=4{,}5\\times10^9\\ \\text{J}$.",
+    "b) **b) $E_c\\approx4{,}5\\times10^9\\ \\text{J}$** só para o tripulante de $70\\ \\text{kg}$ (sem contar foguete, combustível etc.).",
+  ],
+  // UNICAMP 2010 · Q5, 2ª fase (discursiva, id 800048253)
+  "800048253": [
+    "a) Subir $700\\ \\text{m}$ tira $100-94=6\\ \\text{kPa}=6000\\ \\text{Pa}$ de pressão: é o peso da coluna de ar dessa altura sobre cada metro quadrado, $\\Delta P=\\rho g h$, com $g=10\\ \\text{m/s}^2$.",
+    "a) Logo $\\rho=\\dfrac{6000}{10\\times700}\\approx0{,}86\\ \\text{kg/m}^3$ (densidade média suposta uniforme nessa faixa).",
+    "a) **a) $\\rho\\approx0{,}86\\ \\text{kg/m}^3$**.",
+    "b) Leia os gráficos a $10\\ \\text{km}$ de altitude: $P\\approx25\\ \\text{kPa}$ e $T\\approx-50^\\circ\\text{C}=223\\ \\text{K}$ (leituras gráficas aproximadas).",
+    "b) Para um mol de gás ideal, $PV=RT$, então $V=\\dfrac{RT}{P}=\\dfrac{8{,}3\\times223}{25\\times10^3}\\approx7{,}4\\times10^{-2}\\ \\text{m}^3$.",
+    "b) **b) $V\\approx74$ litros por mol** a $10\\ \\text{km}$ (bem mais espaçoso que os cerca de $24$ litros ao nível do mar).",
+  ],
+  // UNICAMP 2010 · Q6, 2ª fase (discursiva, id 800048255)
+  "800048255": [
+    "a) Numa corda presa nas duas pontas, o fundamental tem meio comprimento de onda no comprimento $L$, ou seja, $f_1=\\dfrac{v}{2L}$; logo a velocidade da onda é $v=2Lf_1=2\\times0{,}5\\times220=220\\ \\text{m/s}$.",
+    "a) Como $v=\\sqrt{\\dfrac{\\tau}{\\mu}}$, a tensão é $\\tau=\\mu v^2=5\\times10^{-3}\\times220^2=5\\times10^{-3}\\times48400=242\\ \\text{N}$.",
+    "a) **a) $\\tau=242\\ \\text{N}$** (perto do peso de uma massa de $24\\ \\text{kg}$, com $g=10\\ \\text{m/s}^2$).",
+    "b) O batimento é a diferença entre o fundamental da fina ($220\\ \\text{Hz}$) e o segundo harmônico da grossa: $4=220-f_2^{\\text{grossa}}$, donde $f_2^{\\text{grossa}}=216\\ \\text{Hz}$.",
+    "b) O segundo harmônico é o dobro do fundamental, então $f_1^{\\text{grossa}}=\\dfrac{216}{2}=108\\ \\text{Hz}$ (um pouco abaixo dos $110\\ \\text{Hz}$ da afinação correta, pois a corda está frouxa).",
+    "b) **b) $f_1^{\\text{grossa}}=108\\ \\text{Hz}$**.",
+  ],
+  // UNICAMP 2010 · Q7, 2ª fase (discursiva, id 800048400)
+  "800048400": [
+    "a) O atrito precisa gastar toda a energia cinética inicial ao longo de $1{,}5\\ \\text{km}=1500\\ \\text{m}$: pelo trabalho, $F_{at}\\times1500=4{,}5\\times10^4\\ \\text{J}$.",
+    "a) Logo $F_{at}=\\dfrac{4{,}5\\times10^4}{1{,}5\\times10^3}=30\\ \\text{N}$ (força média, desprezando o trabalho do peso).",
+    "a) **a) $F_{at}=30\\ \\text{N}$**.",
+    "b) Aquecer a partícula pede $Q=mc\\Delta\\theta$, com $m=0{,}1\\ \\text{g}$, $c=0{,}90\\ \\text{J/(g\\,}^\\circ\\text{C)}$ e $\\Delta\\theta=2400\\ ^\\circ\\text{C}$.",
+    "b) Então $Q=0{,}1\\times0{,}90\\times2400=216\\ \\text{J}$.",
+    "b) **b) $Q=216\\ \\text{J}$** para elevar a temperatura da partícula.",
+  ],
+  // UNICAMP 2010 · Q8, 2ª fase (discursiva, id 800048402)
+  "800048402": [
+    "a) Sem forças externas, a quantidade de movimento total continua nula: o momento do painel para um lado é igual ao do astronauta recuando para o outro, $m_av_a=m_pv_p$.",
+    "a) Logo $v_a=\\dfrac{80\\times0{,}15}{60}=0{,}20\\ \\text{m/s}$, em sentido oposto ao do painel.",
+    "a) **a) $v_a=0{,}20\\ \\text{m/s}$** de recuo.",
+    "b) O impulso sobre o painel é a variação do seu momento: $I=m_pv_p=80\\times0{,}15=12\\ \\text{N\\,s}$.",
+    "b) No gráfico, a força sobe até $F_{\\text{máx}}$ em $0{,}3\\ \\text{s}$, fica constante até $0{,}6\\ \\text{s}$ e cai a zero em $0{,}9\\ \\text{s}$: a área é um trapézio de bases $0{,}9\\ \\text{s}$ e $0{,}3\\ \\text{s}$, $I=\\dfrac{0{,}9+0{,}3}{2}F_{\\text{máx}}=0{,}6F_{\\text{máx}}$.",
+    "b) Igualando: $F_{\\text{máx}}=\\dfrac{12}{0{,}6}=20\\ \\text{N}$.",
+    "b) **b) $F_{\\text{máx}}=20\\ \\text{N}$**.",
+  ],
+  // UNICAMP 2010 · Q9 (discursiva)
+  "800048403": [
+    "a) Estimativa: apertar uma tela ou tecla pede uma força parecida com o peso de uma massa de $100\\ \\text{g}$, ou seja, $F\\approx0{,}100\\times10=1{,}0\\ \\text{N}$ (adotando $g=10\\ \\text{m/s}^2$; outra estimativa da mesma ordem também é aceitável).",
+    "a) A área de contato é $A=0{,}25\\ \\text{cm}^2=0{,}25\\times10^{-4}\\ \\text{m}^2$.",
+    "a) A pressão é força dividida pela área: $p=\\dfrac{F}{A}=\\dfrac{1{,}0}{0{,}25\\times10^{-4}}=4{,}0\\times10^4\\ \\text{Pa}$.",
+    "a) **a) $F\\approx1{,}0\\ \\text{N}$ e $p\\approx4{,}0\\times10^4\\ \\text{Pa}$**.",
+    "b) Com o contato fechado apenas em A, entre C e D ficam dois resistores $R$ em paralelo, cuja resistência equivalente é $R_{CD}=\\dfrac{R}{2}=1{,}0\\ \\text{k}\\Omega$.",
+    "b) Esse conjunto está em série com outro resistor $R=2{,}0\\ \\text{k}\\Omega$, logo $R_{eq}=2{,}0+1{,}0=3{,}0\\ \\text{k}\\Omega$.",
+    "b) A corrente fornecida pela bateria é $i=\\dfrac{U}{R_{eq}}=\\dfrac{6}{3{,}0\\times10^3}=2{,}0\\times10^{-3}\\ \\text{A}$.",
+    "b) A diferença de potencial entre C e D é $U_{CD}=R_{CD}i=1{,}0\\times10^3\\times2{,}0\\times10^{-3}=2{,}0\\ \\text{V}$.",
+    "b) **b) $U_{CD}=2{,}0\\ \\text{V}$**.",
+  ],
+  // UNICAMP 2010 · Q10 (discursiva)
+  "800048408": [
+    "a) Pense por unidade de massa: o que entra na fórmula é $\\dfrac{\\Delta U}{m}=gR_T\\left(1-\\dfrac{R_T}{r}\\right)$, com $r\\approx4R_T$ (adotando $g=10\\ \\text{m/s}^2$).",
+    "a) Assim, $\\dfrac{\\Delta U}{m}=10\\times6{,}4\\times10^6\\times\\left(1-\\dfrac{1}{4}\\right)=4{,}8\\times10^7\\ \\text{J/kg}$.",
+    "a) A fração de adiantamento é $\\dfrac{\\Delta t}{t_{Terra}}=\\dfrac{\\Delta U}{mc^2}=\\dfrac{4{,}8\\times10^7}{(3{,}0\\times10^8)^2}\\approx5{,}3\\times10^{-10}$.",
+    "a) Em um dia, $\\Delta t\\approx5{,}3\\times10^{-10}\\times86400\\approx4{,}6\\times10^{-5}\\ \\text{s}$.",
+    "a) **a) O relógio do satélite adianta cerca de $4{,}6\\times10^{-5}\\ \\text{s}$ por dia** (umas dezenas de microssegundos).",
+    "b) Perto da superfície, subir uma altura $h$ aumenta a energia potencial por unidade de massa de $gh$, então $\\dfrac{\\Delta t}{t}=\\dfrac{gh}{c^2}$.",
+    "b) Para $\\Delta t=10^{-16}\\ \\text{s}$ em $t=1{,}0\\ \\text{s}$: $h=\\dfrac{c^2}{g}\\dfrac{\\Delta t}{t}=\\dfrac{9{,}0\\times10^{16}}{10}\\times10^{-16}=0{,}90\\ \\text{m}$.",
+    "b) **b) $h\\approx0{,}90\\ \\text{m}$** — relógios assim perceberiam diferenças de altitude da ordem de um metro só comparando o tempo.",
+  ],
+  // UNICAMP 2010 · Q11 (discursiva)
+  "800048425": [
+    "a) Num campo elétrico uniforme, a diferença de potencial entre dois pontos separados por $L$ é o campo vezes a distância: $\\Delta V=EL$.",
+    "a) Com $E=1{,}0\\times10^{-4}\\ \\text{V/m}$ e $L=2{,}0\\ \\text{cm}=2{,}0\\times10^{-2}\\ \\text{m}$: $\\Delta V=1{,}0\\times10^{-4}\\times2{,}0\\times10^{-2}=2{,}0\\times10^{-6}\\ \\text{V}$.",
+    "a) **a) $\\Delta V=2{,}0\\times10^{-6}\\ \\text{V}$** (2 microvolts, sinal bem pequeno).",
+    "b) No equilíbrio, a força elétrica cancela a magnética: $qE=qvB$, e a carga $q$ se cancela dos dois lados.",
+    "b) Logo $v=\\dfrac{E}{B}=\\dfrac{1{,}0\\times10^{-4}}{0{,}2}=5{,}0\\times10^{-4}\\ \\text{m/s}$.",
+    "b) **b) $v=5{,}0\\times10^{-4}\\ \\text{m/s}$** — é a velocidade de deriva dos elétrons, bem lenta mesmo.",
+  ],
+  // UNICAMP 2010 · Q12 (discursiva)
+  "800048427": [
+    "a) Na refração comum, o raio refratado passa para o outro lado da normal em relação ao incidente. O raio E, ao contrário, entra no Meio 2 do mesmo lado da normal de onde veio A: isso só ocorre com índice de refração negativo.",
+    "a) Pela figura, o raio E faz $\\theta_2=45^\\circ$ com a normal. Aplicando Snell em módulo: $|n_1|\\ \\text{sen}\\ 30^\\circ=|n_2|\\ \\text{sen}\\ 45^\\circ$.",
+    "a) Ou seja, $1{,}8\\times0{,}50=|n_2|\\times\\dfrac{\\sqrt{2}}{2}\\approx|n_2|\\times0{,}70$, donde $|n_2|\\approx\\dfrac{0{,}90}{0{,}70}\\approx1{,}3$.",
+    "a) **a) O raio é o E e $|n_2|\\approx1{,}3$** (o índice em si é negativo, $n_2\\approx-1{,}3$).",
+    "b) Primeiro a velocidade da luz no material: $v=\\dfrac{1}{\\sqrt{\\varepsilon\\mu}}=\\dfrac{1}{\\sqrt{2{,}0\\times10^{-11}\\times1{,}25\\times10^{-6}}}=\\dfrac{1}{\\sqrt{2{,}5\\times10^{-17}}}$.",
+    "b) Como $\\sqrt{2{,}5\\times10^{-17}}=5{,}0\\times10^{-9}$, resulta $v=2{,}0\\times10^8\\ \\text{m/s}$.",
+    "b) O índice é $n=\\dfrac{c}{v}=\\dfrac{3{,}0\\times10^8}{2{,}0\\times10^8}=1{,}5$.",
+    "b) **b) $n=1{,}5$**.",
+  ],
+  // UNICAMP 2009 · Q1 (discursiva)
+  "800048691": [
+    "a) Primeiro o avião: em $24\\ \\text{h}$ a $800\\ \\text{km/h}$, ele percorre $800\\times24=19200\\ \\text{km}$.",
+    "a) O navio percorreu o dobro: cerca de $38400\\ \\text{km}$, em $50$ dias $=50\\times24=1200\\ \\text{h}$.",
+    "a) A velocidade média do navio é $v=\\dfrac{38400}{1200}=32\\ \\text{km/h}$.",
+    "a) **a) $v\\approx32\\ \\text{km/h}$**.",
+    "b) Partindo do repouso com aceleração constante, a distância cresce com o quadrado do tempo: $\\Delta s=\\dfrac{1}{2}a_Rt^2$.",
+    "b) Com $\\Delta s=800\\ \\text{km}=8{,}0\\times10^5\\ \\text{m}$ e $a_R=10\\ \\text{m/s}^2$: $8{,}0\\times10^5=5t^2$, ou seja, $t^2=1{,}6\\times10^5$.",
+    "b) Logo $t=400\\ \\text{s}$.",
+    "b) **b) $t=400\\ \\text{s}$** (pouco menos de 7 minutos).",
+  ],
+  // UNICAMP 2009 · Q2 (discursiva)
+  "800048693": [
+    "a) Estimativa para um avião comercial: envergadura (comprimento total das asas) $L\\approx40\\ \\text{m}$ e velocidade de cruzeiro $V\\approx900\\ \\text{km/h}=250\\ \\text{m/s}$ (valores típicos; outra estimativa da mesma ordem é aceitável).",
+    "a) O número de Reynolds é $R=\\dfrac{VL}{b_{ar}}=\\dfrac{250\\times40}{1{,}5\\times10^{-5}}\\approx6{,}7\\times10^8$.",
+    "a) **a) $R\\approx7\\times10^8$** (ordem de grandeza de $10^8$ a $10^9$, conforme a estimativa adotada).",
+    "b) Para a bactéria, inverta a definição para achar a velocidade: $V=\\dfrac{Rb_{\\text{água}}}{L}=\\dfrac{1{,}5\\times10^{-5}\\times1{,}0\\times10^{-6}}{2{,}0\\times10^{-6}}=7{,}5\\times10^{-6}\\ \\text{m/s}$.",
+    "b) A energia cinética é $E_c=\\dfrac{1}{2}mV^2=\\dfrac{1}{2}\\times6{,}0\\times10^{-16}\\times(7{,}5\\times10^{-6})^2\\approx1{,}7\\times10^{-26}\\ \\text{J}$.",
+    "b) **b) $E_c\\approx1{,}7\\times10^{-26}\\ \\text{J}$** — um mundo em que a inércia praticamente não conta, ao contrário do avião.",
+  ],
+  // UNICAMP 2009 · Q3 (discursiva)
+  "800048694": [
+    "a) A força de atrito cinético vale $F_{at}=\\mu_CN=0{,}60\\times3{,}0=1{,}8\\ \\text{N}$, sempre contrária ao deslizamento.",
+    "a) Num deslocamento relativo de $2{,}0\\ \\text{cm}=2{,}0\\times10^{-2}\\ \\text{m}$, o trabalho do atrito é $W=-F_{at}d=-1{,}8\\times2{,}0\\times10^{-2}=-3{,}6\\times10^{-2}\\ \\text{J}$ (o sinal negativo indica energia mecânica virando calor).",
+    "a) **a) $W=-3{,}6\\times10^{-2}\\ \\text{J}$**, ou seja, $3{,}6\\times10^{-2}\\ \\text{J}$ dissipados em calor.",
+    "b) No gráfico, a tensão cresce linearmente com a pressão; para $20\\ \\text{kV}=2{,}0\\times10^4\\ \\text{V}$, lê-se uma pressão de aproximadamente $2{,}0\\times10^8\\ \\text{N/m}^2$ (leitura gráfica).",
+    "b) A área da ponta é $A=0{,}25\\ \\text{mm}^2=0{,}25\\times10^{-6}\\ \\text{m}^2=2{,}5\\times10^{-7}\\ \\text{m}^2$.",
+    "b) A força é pressão vezes área: $F=pA=2{,}0\\times10^8\\times2{,}5\\times10^{-7}=50\\ \\text{N}$.",
+    "b) **b) $F\\approx50\\ \\text{N}$** (o peso de uns 5 kg concentrado numa pontinha).",
+  ],
+  // UNICAMP 2009 · Q4 (discursiva)
+  "800048695": [
+    "a) Da frequência, tire a constante análoga: $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}$ dá $k=(2\\pi f)^2m$. Com $\\pi=3$ e $f=30\\ \\text{kHz}=3{,}0\\times10^4\\ \\text{Hz}$, $2\\pi f=1{,}8\\times10^5\\ \\text{s}^{-1}$.",
+    "a) Então $k=(1{,}8\\times10^5)^2\\times5{,}0\\times10^{-3}\\approx1{,}6\\times10^8\\ \\text{N/m}$ — um cristal bem rígido.",
+    "a) A deformação é $\\Delta x=0{,}020\\ \\mu\\text{m}=2{,}0\\times10^{-8}\\ \\text{m}$, e $E_p=\\dfrac{1}{2}k\\Delta x^2=\\dfrac{1}{2}\\times1{,}6\\times10^8\\times(2{,}0\\times10^{-8})^2\\approx3{,}2\\times10^{-8}\\ \\text{J}$.",
+    "a) **a) $E_p\\approx3{,}2\\times10^{-8}\\ \\text{J}$**.",
+    "b) No inverno o pêndulo encurta: $\\Delta L=-0{,}20\\ \\text{cm}$, com $L=90\\ \\text{cm}$.",
+    "b) Usando a relação dada: $\\dfrac{\\Delta t}{t}=\\dfrac{1}{2}\\dfrac{\\Delta L}{L}=\\dfrac{1}{2}\\times\\dfrac{-0{,}20}{90}\\approx-1{,}1\\times10^{-3}$.",
+    "b) Logo $\\Delta t\\approx-1{,}1\\times10^{-3}\\times1800=-2{,}0\\ \\text{s}$: o mesmo número de oscilações leva $1800-2=1798\\ \\text{s}$ (pêndulo mais curto oscila mais rápido, o relógio adianta).",
+    "b) **b) $t\\approx1798\\ \\text{s}$**, ou seja, 2 s a menos que no verão.",
+  ],
+  // UNICAMP 2009 · Q5 (discursiva, 1ª fase — tração animal; id 800048501)
+  "800048501": [
+    "a) No gráfico, a força fica constante em $F=800\\ \\text{N}$ entre $d=10\\ \\text{m}$ e $d=50\\ \\text{m}$ (leitura gráfica), um trecho de $40\\ \\text{m}$.",
+    "a) Nessa região o trabalho é a área do retângulo sob a curva: $W=F\\Delta d=800\\times40=3{,}2\\times10^4\\ \\text{J}$.",
+    "a) **a) $W=3{,}2\\times10^4\\ \\text{J}$**.",
+    "b) A potência máxima da moto é o trabalho dividido pelo tempo: $P=\\dfrac{444000}{40}=11100\\ \\text{W}$.",
+    "b) Convertendo com $1\\ \\text{CV}\\approx740\\ \\text{W}$: $P=\\dfrac{11100}{740}=15\\ \\text{CV}$.",
+    "b) **b) $P=15\\ \\text{CV}$**.",
+  ],
+  // UNICAMP 2009 · Q5 (discursiva, 2ª fase — pontes; id 800048696)
+  "800048696": [
+    "a) A componente vertical da tração é um quarto do peso: $T_V=\\dfrac{P}{4}=\\dfrac{1{,}2\\times10^7}{4}=3{,}0\\times10^6\\ \\text{N}$.",
+    "a) As componentes são perpendiculares, então Pitágoras: $T=\\sqrt{T_V^2+T_H^2}=\\sqrt{(3{,}0\\times10^6)^2+(4{,}0\\times10^6)^2}=5{,}0\\times10^6\\ \\text{N}$ (o clássico triângulo 3-4-5).",
+    "a) **a) $T=5{,}0\\times10^6\\ \\text{N}$**.",
+    "b) Na figura 2, o cabo AB faz $45^\\circ$ com a horizontal; o ponto de aplicação A está a uma distância horizontal de O igual a $OA=L\\ \\text{cos}\\ 45^\\circ=50\\times\\dfrac{\\sqrt{2}}{2}=25\\sqrt{2}\\ \\text{m}$.",
+    "b) Só a componente vertical da tração produz torque em relação a O (a horizontal passa pela linha da ponte): $T_{AB,V}=T_{AB}\\ \\text{sen}\\ 45^\\circ=1{,}8\\times10^7\\times\\dfrac{\\sqrt{2}}{2}\\ \\text{N}$.",
+    "b) O torque é essa componente vezes o braço $OA$: $\\tau=1{,}8\\times10^7\\times\\dfrac{\\sqrt{2}}{2}\\times25\\sqrt{2}=1{,}8\\times10^7\\times25=4{,}5\\times10^8\\ \\text{N}\\cdot\\text{m}$.",
+    "b) **b) $\\tau=4{,}5\\times10^8\\ \\text{N}\\cdot\\text{m}$**.",
+  ],
+  // UNICAMP 2009 · Q6 (discursiva, 1ª fase — pombo-correio; id 800048502)
+  "800048502": [
+    "a) Conte os quadradinhos da figura: o vetor do ímã sobe 3 unidades e o da Terra avança 4 unidades (cada unidade vale $1{,}0\\ \\text{m}$ na escala do deslocamento).",
+    "a) O campo total, soma dos dois, aponta na direção de 4 para a direita e 3 para cima; prolongando essa direção a partir de O, o pombo atinge o ponto da coluna da direita a $8{,}0\\ \\text{m}$ na horizontal e $6{,}0\\ \\text{m}$ na vertical.",
+    "a) O módulo do deslocamento é a hipotenusa: $\\Delta s=\\sqrt{8{,}0^2+6{,}0^2}=10\\ \\text{m}$ (triângulo 6-8-10).",
+    "a) **a) Deslocamento de $10\\ \\text{m}$**, na direção e sentido do campo magnético total (vetor de O até o ponto a 8 m à direita e 6 m acima).",
+    "b) Em voo horizontal com velocidade constante, a força das asas equilibra a resistência do ar: $F_{asas}=F_{res}=bv^2$.",
+    "b) Logo $v=\\sqrt{\\dfrac{F_{asas}}{b}}=\\sqrt{\\dfrac{0{,}72}{5{,}0\\times10^{-3}}}=\\sqrt{144}=12\\ \\text{m/s}$.",
+    "b) **b) $v=12\\ \\text{m/s}$** (cerca de 43 km/h).",
+  ],
+  // UNICAMP 2009 · Q6 (discursiva, 2ª fase — máquina a vapor; id 800048697)
+  "800048697": [
+    "a) Do diagrama, no ponto 5 a pressão é $P_5=5{,}0\\times10^5\\ \\text{Pa}$ e o volume é $V_5=8{,}3\\ \\text{L}=8{,}3\\times10^{-3}\\ \\text{m}^3$ (leituras do gráfico), para $n=1{,}0\\ \\text{mol}$.",
+    "a) Tratando o vapor como gás ideal: $T_5=\\dfrac{P_5V_5}{nR}=\\dfrac{5{,}0\\times10^5\\times8{,}3\\times10^{-3}}{1{,}0\\times8{,}3}=\\dfrac{4150}{8{,}3}=500\\ \\text{K}$.",
+    "a) **a) $T_5=500\\ \\text{K}$**.",
+    "b) No trecho 4 para 5 a pressão é constante e o volume cresce de $V_4=6{,}8\\ \\text{L}$ para $V_5=8{,}3\\ \\text{L}$, ou seja, $\\Delta V=1{,}5\\ \\text{L}=1{,}5\\times10^{-3}\\ \\text{m}^3$.",
+    "b) O trabalho é a área sob o trecho no diagrama $P\\times V$: $W=P\\Delta V=5{,}0\\times10^5\\times1{,}5\\times10^{-3}=750\\ \\text{J}$.",
+    "b) **b) $W=750\\ \\text{J}$** realizados pelo vapor na expansão.",
+  ],
+  // UNICAMP 2009 · Q7 (discursiva)
+  "800048698": [
+    "a) Um ponto da borda percorre a circunferência $2\\pi r$ a cada volta; com frequência $f$, sua velocidade é $v=2\\pi rf$.",
+    "a) Com $v=2{,}4\\ \\text{m/s}$, $f=0{,}20\\ \\text{Hz}$ e $\\pi=3$: $r=\\dfrac{v}{2\\pi f}=\\dfrac{2{,}4}{2\\times3\\times0{,}20}=2{,}0\\ \\text{m}$.",
+    "a) **a) $r=2{,}0\\ \\text{m}$**.",
+    "b) Some as massas: reagentes $1000+4=1004\\ \\text{g}$; produtos $612+378+13=1003\\ \\text{g}$. Faltam $\\Delta m=1\\ \\text{g}=1{,}0\\times10^{-3}\\ \\text{kg}$, que viraram energia.",
+    "b) Pela relação de Einstein: $E=\\Delta mc^2=1{,}0\\times10^{-3}\\times(3\\times10^8)^2=9\\times10^{13}\\ \\text{J}$.",
+    "b) **b) $E=9\\times10^{13}\\ \\text{J}$** — compare com os cerca de $1{,}4\\times10^8\\ \\text{J}$ diários da roda d'água do enunciado.",
+  ],
+  // UNICAMP 2009 · Q8 (discursiva)
+  "800048699": [
+    "a) A lâmpada incandescente consome $1{,}2\\ \\text{kWh}$ em um dia ($24\\ \\text{h}$), logo sua potência é $\\dfrac{1{,}2\\ \\text{kWh}}{24\\ \\text{h}}=0{,}050\\ \\text{kW}=50\\ \\text{W}$.",
+    "a) A de LEDs gasta a mesma energia em 10 dias, ou seja, em dez vezes mais tempo: sua potência é dez vezes menor, $P=5{,}0\\ \\text{W}$.",
+    "a) **a) $P=5{,}0\\ \\text{W}$**.",
+    "b) Na figura 1, a temperatura de operação é onde a curva sólida da potência elétrica da lâmpada de 100 W cruza a curva sólida da potência radiada: isso ocorre em torno de $2800\\ \\text{K}$, com potência de cerca de $100\\ \\text{W}$ (leitura gráfica).",
+    "b) Na figura 2, a curva de $2800\\ \\text{K}$ tem máximo em um comprimento de onda de aproximadamente $1000\\ \\text{nm}$ (leitura gráfica).",
+    "b) **b) Temperatura de operação $\\approx2800\\ \\text{K}$ e comprimento de onda de máxima emissão $\\approx1000\\ \\text{nm}$**, já no infravermelho — por isso tanta energia vira calor e não luz visível.",
+  ],
+  // UNICAMP 2009 · Q9 (discursiva)
+  "800048700": [
+    "a) Pela figura, o resistor $R=1000\\ \\Omega$ está ligado entre os terminais da base e do emissor, ou seja, sob a tensão $V_{be}=0{,}7\\ \\text{V}$.",
+    "a) A corrente nele é $i_R=\\dfrac{V_{be}}{R}=\\dfrac{0{,}7}{1000}=7{,}0\\times10^{-4}\\ \\text{A}=0{,}70\\ \\text{mA}$.",
+    "a) **a) $i_R=0{,}70\\ \\text{mA}$**.",
+    "b) Entre o polo positivo da bateria e o coletor estão os dois resistores de $300\\ \\Omega$ em paralelo (equivalente a $150\\ \\Omega$) em série com o de $50\\ \\Omega$: total $200\\ \\Omega$, percorridos pela corrente do coletor $i_c$.",
+    "b) Como a queda de tensão nesse caminho é $3{,}0\\ \\text{V}$: $i_c=\\dfrac{3{,}0}{200}=1{,}5\\times10^{-2}\\ \\text{A}=15\\ \\text{mA}$.",
+    "b) O ganho é $G=\\dfrac{i_c}{i_b}=\\dfrac{15\\ \\text{mA}}{0{,}30\\ \\text{mA}}=50$.",
+    "b) **b) $G=50$**.",
+  ],
+  // UNICAMP 2009 · Q10 (discursiva)
+  "800048701": [
+    "a) Na colisão elástica frontal, a velocidade de afastamento iguala a de aproximação: $v'+V=v_0$, onde $v'$ é a velocidade de retorno do nêutron.",
+    "a) Logo $v'=v_0-V=4\\times10^7-5\\times10^6=3{,}5\\times10^7\\ \\text{m/s}$.",
+    "a) Conservando a quantidade de movimento (nêutron voltando tem sinal contrário): $mv_0=-mv'+MV$, ou seja, $m(v_0+v')=MV$.",
+    "a) Substituindo: $m=\\dfrac{14\\times5\\times10^6}{4\\times10^7+3{,}5\\times10^7}=\\dfrac{7{,}0\\times10^7}{7{,}5\\times10^7}\\approx0{,}93\\ \\text{u}$.",
+    "a) **a) $m\\approx0{,}93\\ \\text{u}$**, próximo de 1 u, como se espera para o nêutron.",
+    "b) De $E=\\dfrac{hc}{\\lambda}$, isole o comprimento de onda: $\\lambda=\\dfrac{hc}{E}=\\dfrac{4\\times10^{-15}\\times3\\times10^8}{7\\times10^{12}}\\approx1{,}7\\times10^{-19}\\ \\text{m}$.",
+    "b) **b) $\\lambda\\approx1{,}7\\times10^{-19}\\ \\text{m}$** — é essa escala minúscula que o LHC consegue sondar.",
+  ],
+  // UNICAMP 2009 · Q11 (discursiva)
+  "800048702": [
+    "a) Primeiro a força eletrostática entre os prótons: $F_E=K\\dfrac{q^2}{d^2}=9{,}0\\times10^9\\times\\dfrac{(1{,}6\\times10^{-19})^2}{(1{,}6\\times10^{-15})^2}$.",
+    "a) Note que $\\dfrac{q}{d}=\\dfrac{1{,}6\\times10^{-19}}{1{,}6\\times10^{-15}}=10^{-4}$, então $F_E=9{,}0\\times10^9\\times10^{-8}=90\\ \\text{N}$ — uma repulsão enorme para partículas tão leves.",
+    "a) A força nuclear forte é vinte vezes isso: $F_N=20F_E=20\\times90=1{,}8\\times10^3\\ \\text{N}$.",
+    "a) **a) $F_N=1{,}8\\times10^3\\ \\text{N}$**.",
+    "b) Num campo elétrico, a força sobre uma carga é $F=qE$.",
+    "b) Para o próton: $F=1{,}6\\times10^{-19}\\times1{,}6\\times10^6\\approx2{,}6\\times10^{-13}\\ \\text{N}$.",
+    "b) **b) $F\\approx2{,}6\\times10^{-13}\\ \\text{N}$**, muitíssimo menor que as forças nucleares do item a).",
+  ],
+  // UNICAMP 2009 · Q12 (discursiva)
+  "800048705": [
+    "a) Primeiro a distância Terra–Lua: a luz leva $1{,}3\\ \\text{s}$ a $3{,}0\\times10^8\\ \\text{m/s}$, então $d_L=c\\,t=3{,}0\\times10^8\\times1{,}3=3{,}9\\times10^8\\ \\text{m}$.",
+    "a) Na figura, o triângulo Terra–Lua–Sol é retângulo na Lua; o ângulo $\\alpha$ na Terra tem como cateto adjacente $d_L$ e hipotenusa $d_S$, logo $\\cos\\alpha=\\dfrac{d_L}{d_S}$.",
+    "a) Isolando: $d_S=\\dfrac{d_L}{\\cos\\alpha}=\\dfrac{3{,}9\\times10^8}{2{,}6\\times10^{-3}}=1{,}5\\times10^{11}\\ \\text{m}$.",
+    "a) **a) $d_S=1{,}5\\times10^{11}\\ \\text{m}$** (cerca de $150$ milhões de quilômetros, a distância Terra–Sol).",
+    "b) O espelho primário do Hubble é côncavo, e valem os raios notáveis: todo raio que chega paralelo ao eixo principal reflete passando pelo foco $F$.",
+    "b) Reciprocamente, todo raio que chega passando pelo foco $F$ reflete saindo paralelo ao eixo principal (e um raio que passasse pelo centro de curvatura voltaria sobre si mesmo).",
+    "b) **b) Desenho: o raio incidente paralelo ao eixo é refletido em direção a $F$, e o raio incidente que passa por $F$ é refletido paralelamente ao eixo**.",
+  ],
+  // UNICAMP 2008 · 800051077 (discursiva)
+  "800051077": [
+    "a) Velocidade média é distância dividida pelo tempo: são $400\\ \\text{km}$ em $1\\ \\text{h}\\ 40\\ \\text{min}=\\dfrac{5}{3}\\ \\text{h}$.",
+    "a) Logo $v_m=\\dfrac{400}{5/3}=240\\ \\text{km/h}$.",
+    "a) **a) $v_m=240\\ \\text{km/h}$**.",
+    "b) Na frenagem uniforme até parar, use Torricelli: $v^2=v_0^2-2a\\Delta s$, com $v=0$, $a=0{,}06\\ \\text{m/s}^2$ e $\\Delta s=30\\ \\text{km}=3{,}0\\times10^4\\ \\text{m}$.",
+    "b) Então $v_0^2=2\\times0{,}06\\times3{,}0\\times10^4=3600$, ou seja, $v_0=60\\ \\text{m/s}$.",
+    "b) **b) $v_0=60\\ \\text{m/s}=216\\ \\text{km/h}$** no início da desaceleração.",
+  ],
+  // UNICAMP 2008 · 800051078 (discursiva)
+  "800051078": [
+    "a) Na queda livre a partir do repouso, $v^2=2gh$; adotando $g=10\\ \\text{m/s}^2$ e $h=0{,}80\\ \\text{m}$, vem $v^2=2\\times10\\times0{,}80=16$.",
+    "a) **a) $v=4{,}0\\ \\text{m/s}$** ao atingir o solo.",
+    "b) Estimativa cotidiana: uma bolinha de pingue-pongue tem massa da ordem de $m\\approx2{,}5\\ \\text{g}$ (a oficial é cerca de $2{,}7\\ \\text{g}$).",
+    "b) Na colisão entre as bolas, a quantidade de movimento se conserva (o impulso do peso durante o choque é desprezível). Tomando para cima como positivo: $MV-mV=MV'_b+mV'_p$.",
+    "b) Substituindo $V=5{,}0$, $V'_b=4{,}95$ e $V'_p=7{,}0\\ \\text{m/s}$: $M(5{,}0-4{,}95)=m(7{,}0+5{,}0)$, isto é, $0{,}05\\,M=12\\,m$, logo $M=240\\,m$.",
+    "b) Com $m\\approx2{,}5\\ \\text{g}$: $M\\approx240\\times2{,}5=600\\ \\text{g}$.",
+    "b) **b) $M\\approx0{,}60\\ \\text{kg}$** (estimativa, proporcional à massa adotada para a bolinha), valor típico de uma bola de basquete.",
+  ],
+  // UNICAMP 2008 · 800051080 (discursiva)
+  "800051080": [
+    "a) O cabo se comporta como mola: a força elástica é $F=k\\Delta L$, com $k=10^{10}\\dfrac{A}{L}$ e deformação $\\Delta L=1{,}0\\%$ de $L$, ou seja, $\\Delta L=0{,}010\\,L$.",
+    "a) Então $F=10^{10}\\dfrac{A}{L}\\times0{,}010\\,L=10^8A$; repare que o $L$ cancela — só importa a deformação relativa.",
+    "a) Para sustentar o Homem-aranha, $F=Mg=70\\times10=700\\ \\text{N}$ (adotando $g=10\\ \\text{m/s}^2$), logo $A=\\dfrac{700}{10^8}=7{,}0\\times10^{-6}\\ \\text{m}^2$.",
+    "a) **a) $A=7{,}0\\times10^{-6}\\ \\text{m}^2=7{,}0\\ \\text{mm}^2$** — um cabinho de uns $3\\ \\text{mm}$ de diâmetro bastaria.",
+    "b) Entre o instante em que o cabo estica (velocidade $V_0$, deformação nula) e o ponto mais baixo (velocidade nula, deformação $\\Delta L=2{,}0\\ \\text{m}$), a energia mecânica se conserva: a cinética inicial mais a potencial gravitacional perdida viram energia elástica.",
+    "b) Ou seja, $\\dfrac{1}{2}MV_0^2+Mg\\Delta L=\\dfrac{1}{2}k(\\Delta L)^2$.",
+    "b) Numericamente: $\\dfrac{1}{2}\\times7700\\times(2{,}0)^2=15400\\ \\text{J}$ de energia elástica, dos quais $Mg\\Delta L=70\\times10\\times2{,}0=1400\\ \\text{J}$ vêm da descida; sobram $14000\\ \\text{J}$ para a cinética inicial.",
+    "b) Logo $\\dfrac{1}{2}\\times70\\times V_0^2=14000$, isto é, $V_0^2=400$.",
+    "b) **b) $V_0=20\\ \\text{m/s}$**.",
+  ],
+  // UNICAMP 2008 · 800051081 (discursiva)
+  "800051081": [
+    "a) Uma lata boia se sua densidade média for menor que a da água, $1{,}0\\ \\text{g/cm}^3$; o volume total das duas é $350\\ \\text{ml}=350\\ \\text{cm}^3$.",
+    "a) Lata comum: massa total $302\\ \\text{g}$ de água $+\\ 40\\ \\text{g}$ de açúcar $+\\ 15{,}0\\ \\text{g}$ da lata $=357\\ \\text{g}$, densidade média $\\dfrac{357}{350}\\approx1{,}02\\ \\text{g/cm}^3$, maior que a da água — ela afunda.",
+    "a) Lata dietética: massa total $328+15{,}0=343\\ \\text{g}$, densidade média $\\dfrac{343}{350}\\approx0{,}98\\ \\text{g/cm}^3$, menor que a da água — ela boia.",
+    "a) **a) Boia a lata dietética; a comum afunda**.",
+    "b) Da lei dos gases ideais, $PV=nRT$, a quantidade de gás por volume é $\\dfrac{n}{V}=\\dfrac{P}{RT}=\\dfrac{3{,}0\\times10^5}{8{,}3\\times300}\\approx1{,}2\\times10^2\\ \\text{mol/m}^3$.",
+    "b) Multiplicando pela massa molar, $44\\ \\text{g/mol}$: a densidade é $d=1{,}2\\times10^2\\times44\\approx5{,}3\\times10^3\\ \\text{g/m}^3$.",
+    "b) **b) $d\\approx5{,}3\\ \\text{kg/m}^3$** (cerca de cinco vezes a densidade do ar à pressão atmosférica, como esperado para um gás a $3$ atm).",
+  ],
+  // UNICAMP 2008 · 800051082 (discursiva)
+  "800051082": [
+    "a) Cada força é perpendicular ao respectivo raio, então o torque de cada jato é simplesmente $\\tau=Fr=0{,}2\\times0{,}060=0{,}012\\ \\text{N}\\cdot\\text{m}$.",
+    "a) Os três torques têm o mesmo sentido de rotação (é isso que faz o irrigador girar), logo se somam: $\\tau_{total}=3\\times0{,}012=0{,}036\\ \\text{N}\\cdot\\text{m}$.",
+    "a) **a) $\\tau_{total}=3{,}6\\times10^{-2}\\ \\text{N}\\cdot\\text{m}$**.",
+    "b) Lançada horizontalmente, a água cai em queda livre de $h=0{,}80\\ \\text{m}$: $h=\\dfrac{1}{2}gt^2$, com $g=10\\ \\text{m/s}^2$, dá $t=\\sqrt{\\dfrac{2\\times0{,}80}{10}}=0{,}40\\ \\text{s}$.",
+    "b) Nesse tempo, com velocidade horizontal constante de $8{,}0\\ \\text{m/s}$, ela avança $x=vt=8{,}0\\times0{,}40=3{,}2\\ \\text{m}$.",
+    "b) **b) $x=3{,}2\\ \\text{m}$** do ponto de lançamento.",
+  ],
+  // UNICAMP 2008 · 800051083 (discursiva)
+  "800051083": [
+    "a) Leia um ponto fácil do gráfico: em $r=1{,}0\\times10^{20}\\ \\text{m}$, a força é $F_G=1{,}0\\times10^{20}\\ \\text{N}$ (confere também no outro extremo: em $r=2{,}0\\times10^{20}\\ \\text{m}$, $F_G\\approx2{,}5\\times10^{19}\\ \\text{N}$, um quarto do valor, como manda o $1/r^2$).",
+    "a) De $F_G=\\dfrac{GMm}{r^2}$, isole $M=\\dfrac{F_Gr^2}{Gm}=\\dfrac{1{,}0\\times10^{20}\\times(1{,}0\\times10^{20})^2}{6{,}7\\times10^{-11}\\times1{,}0\\times10^{30}}=\\dfrac{1{,}0\\times10^{60}}{6{,}7\\times10^{19}}\\approx1{,}5\\times10^{40}\\ \\text{kg}$.",
+    "a) **a) $M\\approx1{,}5\\times10^{40}\\ \\text{kg}$**.",
+    "b) Em órbita circular, a gravidade faz o papel de força centrípeta: $\\dfrac{GMm}{r^2}=\\dfrac{mv^2}{r}$, ou seja, $v=\\sqrt{\\dfrac{GM}{r}}$.",
+    "b) Com $r=1{,}6\\times10^{20}\\ \\text{m}$: $v=\\sqrt{\\dfrac{6{,}7\\times10^{-11}\\times1{,}5\\times10^{40}}{1{,}6\\times10^{20}}}=\\sqrt{6{,}3\\times10^9}\\approx7{,}9\\times10^4\\ \\text{m/s}$.",
+    "b) **b) $v\\approx7{,}9\\times10^4\\ \\text{m/s}$** (cerca de $79\\ \\text{km/s}$).",
+  ],
+  // UNICAMP 2008 · 800051088 (discursiva)
+  "800051088": [
+    "a) O feixe chega à superfície do CD com ângulo de $30^\\circ$ em relação à normal, vindo do ar ($n_1\\approx1$) para o plástico ($n_2=1{,}5$); pela lei de Snell, $\\text{sen}\\,\\theta_2=\\dfrac{\\text{sen}\\,30^\\circ}{1{,}5}=\\dfrac{0{,}50}{1{,}5}\\approx0{,}33$, ou seja, $\\theta_2\\approx19^\\circ$ dentro da camada protetora — o feixe se fecha ao entrar no plástico.",
+    "a) Na geometria da figura, o raio do feixe na superfície e a espessura da camada formam um triângulo: $\\tan\\theta_2=\\dfrac{R}{1{,}2\\ \\text{mm}}$, com $\\tan19^\\circ\\approx0{,}35$.",
+    "a) Logo $R=1{,}2\\times0{,}35\\approx0{,}42\\ \\text{mm}$.",
+    "a) **a) $R\\approx0{,}42\\ \\text{mm}$** na superfície do CD (enquanto no ponto de leitura o raio é praticamente nulo).",
+    "b) A velocidade linear do ponto de leitura, $v=\\omega r$, deve ser a mesma nas duas posições: $\\omega_1r_1=\\omega_2r_2$.",
+    "b) Portanto $\\dfrac{\\omega_1}{\\omega_2}=\\dfrac{r_2}{r_1}=\\dfrac{10}{2{,}0}=5{,}0$: perto do centro o disco precisa girar bem mais rápido.",
+    "b) **b) $\\dfrac{\\omega_1}{\\omega_2}=5{,}0$**.",
+  ],
+  // UNICAMP 2008 · 800051089 (discursiva)
+  "800051089": [
+    "a) No gráfico, a curva tracejada é a do asfalto emborrachado (intensidade menor); em $1000\\ \\text{Hz}$, no pico, ela vale $I\\approx3{,}0\\times10^{-6}\\ \\text{W/m}^2$ (leitura do gráfico).",
+    "a) De $I=\\dfrac{P}{4\\pi r^2}$, com $r=10\\ \\text{m}$: $P=I\\cdot4\\pi r^2=3{,}0\\times10^{-6}\\times4\\times3{,}14\\times10^2\\approx3{,}8\\times10^{-3}\\ \\text{W}$.",
+    "a) **a) $P\\approx3{,}8\\times10^{-3}\\ \\text{W}$** nessa frequência.",
+    "b) O comprimento de onda do som de $1000\\ \\text{Hz}$ é $\\lambda=\\dfrac{v}{f}=\\dfrac{340}{1000}=0{,}34\\ \\text{m}$.",
+    "b) No modo fundamental do tubo aberto nas duas extremidades, $\\lambda=2L$, logo $L=\\dfrac{0{,}34}{2}=0{,}17\\ \\text{m}$.",
+    "b) **b) $L=0{,}17\\ \\text{m}=17\\ \\text{cm}$**, compatível com o comprimento da região de contato do pneu com o solo.",
+  ],
+  // UNICAMP 2008 · 800051091 (discursiva)
+  "800051091": [
+    "a) Na figura, o ponto da alça está a $r=2{,}5\\ \\text{cm}=2{,}5\\times10^{-2}\\ \\text{m}$ do fio; de $B=\\dfrac{\\mu_0i}{2\\pi r}$, isole $i=\\dfrac{2\\pi rB}{\\mu_0}$.",
+    "a) Substituindo $B=1{,}0\\times10^{-5}\\ \\text{T}$ e $\\mu_0=4\\pi\\times10^{-7}\\ \\text{T}\\cdot\\text{m/A}$: $i=\\dfrac{2\\pi\\times2{,}5\\times10^{-2}\\times1{,}0\\times10^{-5}}{4\\pi\\times10^{-7}}=1{,}25\\ \\text{A}$ (os $\\pi$ se cancelam).",
+    "a) **a) $i\\approx1{,}3\\ \\text{A}$**.",
+    "b) O fluxo numa espira é $\\Phi=BA$; a variação é $\\Delta\\Phi=A\\,\\Delta B=0{,}6\\times10^{-4}\\times5{,}0\\times10^{-6}=3{,}0\\times10^{-10}\\ \\text{T}\\cdot\\text{m}^2$ (convertendo $0{,}6\\ \\text{cm}^2=0{,}6\\times10^{-4}\\ \\text{m}^2$).",
+    "b) Pela lei de Faraday, o módulo da fem induzida é $|\\varepsilon|=\\dfrac{\\Delta\\Phi}{\\Delta t}=\\dfrac{3{,}0\\times10^{-10}}{2{,}0\\times10^{-3}}=1{,}5\\times10^{-7}\\ \\text{V}$.",
+    "b) **b) $|\\varepsilon|=1{,}5\\times10^{-7}\\ \\text{V}$ por espira** — é por isso que a bobina precisa de muitas espiras e de um amplificador.",
+  ],
+  // UNICAMP 2008 · 800051093 (discursiva)
+  "800051093": [
+    "a) No Positrônio, elétron e pósitron têm a mesma massa, $m_e=m_p$, então o denominador da fórmula vale $1+\\dfrac{m_e}{m_p}=1+1=2$.",
+    "a) Logo $E_1=\\dfrac{-13{,}6}{2}=-6{,}8\\ \\text{eV}$: o átomo é duas vezes menos ligado que o hidrogênio.",
+    "a) **a) $E_1=-6{,}8\\ \\text{eV}$**.",
+    "b) Na aniquilação, toda a energia de repouso das duas partículas vira energia dos dois fótons: $E_{total}=2m_ec^2=2\\times9\\times10^{-31}\\times(3{,}0\\times10^8)^2=1{,}62\\times10^{-13}\\ \\text{J}$.",
+    "b) Como são dois fótons idênticos (saindo em sentidos opostos, para conservar a quantidade de movimento), cada um carrega metade: $E_{\\text{fóton}}=\\dfrac{1{,}62\\times10^{-13}}{2}=8{,}1\\times10^{-14}\\ \\text{J}$.",
+    "b) **b) $E_{\\text{fóton}}=8{,}1\\times10^{-14}\\ \\text{J}$** por fóton gama.",
+  ],
+  // UNICAMP 2008 · 800051095 (discursiva)
+  "800051095": [
+    "a) A pessoa está a $p=4{,}0\\ \\text{m}$ do espelho e a imagem virtual se forma $20\\ \\text{cm}$ atrás dele; na convenção da equação, imagem virtual tem $p'=-0{,}20\\ \\text{m}$.",
+    "a) Substituindo em $\\dfrac{1}{p}+\\dfrac{1}{p'}=\\dfrac{2}{R}$: $\\dfrac{1}{4{,}0}+\\dfrac{1}{-0{,}20}=0{,}25-5{,}0=-4{,}75\\ \\text{m}^{-1}$.",
+    "a) Logo $R=\\dfrac{2}{-4{,}75}\\approx-0{,}42\\ \\text{m}$; o sinal negativo confirma que o espelho é convexo (centro de curvatura atrás do espelho).",
+    "a) **a) $|R|\\approx0{,}42\\ \\text{m}=42\\ \\text{cm}$**.",
+    "b) O aumento linear é $A=\\dfrac{-p'}{p}=\\dfrac{0{,}20}{4{,}0}=0{,}050$: imagem direita (sinal positivo) e reduzida a $5\\%$ do tamanho real.",
+    "b) Assim, $h=A\\,H=0{,}050\\times1{,}60=0{,}080\\ \\text{m}$.",
+    "b) **b) $h=8{,}0\\ \\text{cm}$**.",
+  ],
+  // UNICAMP 2008 · Q7 (discursiva)
+  "800050512": [
+    "a) Por dia, o mosquito voa $2$ horas $=7200\\ \\text{s}$ a $0{,}50\\ \\text{m/s}$, percorrendo $0{,}50\\times7200=3600\\ \\text{m}=3{,}6\\ \\text{km}$ por dia.",
+    "a) Em $30$ dias de vida: $30\\times3{,}6=108\\ \\text{km}$ de trajetória total (embora o raio de voo, distância ao ponto de origem, seja bem menor, pois ele vai e volta).",
+    "a) **a) $108\\ \\text{km}$** ao longo da vida.",
+    "b) Pressão é força por área, $P=\\dfrac{F}{A}$, logo a força mínima é $F=PA=2{,}0\\times10^7\\times2{,}5\\times10^{-11}=5{,}0\\times10^{-4}\\ \\text{N}$.",
+    "b) **b) $F=5{,}0\\times10^{-4}\\ \\text{N}$** (o peso de uma massinha de cerca de $0{,}05\\ \\text{g}$).",
+  ],
+  // UNICAMP 2008 · Q8 (discursiva)
+  "800050526": [
+    "a) Da condição de ressonância, $f=\\gamma B$, o campo necessário para absorver $63\\ \\text{MHz}$ é $B=\\dfrac{f}{\\gamma}=\\dfrac{63}{42}=1{,}5\\ \\text{T}$.",
+    "a) No gráfico, $B$ cresce linearmente com $x$, de cerca de $1{,}475\\ \\text{T}$ em $x=0$ até $1{,}512\\ \\text{T}$ em $x=1{,}5\\ \\text{m}$; o valor $B=1{,}50\\ \\text{T}$ ocorre em $x\\approx1{,}0\\ \\text{m}$ (leitura do gráfico).",
+    "a) **a) $x\\approx1{,}0\\ \\text{m}$**.",
+    "b) Num período $T=\\dfrac{1}{f}$, a onda avança um comprimento de onda: $\\lambda=\\dfrac{v}{f}=\\dfrac{3{,}0\\times10^8}{63\\times10^6}\\approx4{,}8\\ \\text{m}$.",
+    "b) **b) $\\lambda\\approx4{,}8\\ \\text{m}$**.",
+  ],
+  // UNICAMP 2008 · Q9 (discursiva)
+  "800051090": [
+    "a) A potência dissipada na resistência é $P=\\dfrac{V^2}{R_1}=\\dfrac{200^2}{10}=4000\\ \\text{W}$.",
+    "a) Em um minuto, essa potência entrega $Q=4000\\times60=2{,}4\\times10^5\\ \\text{J}$ aos $3{,}0$ litros de água que passam, cuja massa é $m=3{,}0\\ \\text{kg}$ (densidade $1000\\ \\text{kg/m}^3$).",
+    "a) De $Q=mc\\Delta\\theta$: $\\Delta\\theta=\\dfrac{2{,}4\\times10^5}{3{,}0\\times4\\times10^3}=20\\ ^\\circ\\text{C}$.",
+    "a) **a) A água sai a $20+20=40\\ ^\\circ\\text{C}$**.",
+    "b) Com o ponto $B$ em contato com a carcaça, a pessoa que toca o chuveiro fica ligada entre $B$ e a terra: a resistência do corpo, $R_2=1000\\ \\Omega$, fica em paralelo com a resistência do chuveiro, $R_1=10\\ \\Omega$, ambas sob a tensão total de $200\\ \\text{V}$.",
+    "b) A corrente pela resistência do chuveiro continua $i_1=\\dfrac{200}{10}=20\\ \\text{A}$, e a que atravessa a pessoa é $i_2=\\dfrac{200}{1000}=0{,}20\\ \\text{A}$.",
+    "b) O ramo $AB$ alimenta os dois caminhos, então conduz a soma: $i_{AB}=20+0{,}20=20{,}2\\ \\text{A}$.",
+    "b) **b) $i_{AB}=20{,}2\\ \\text{A}$** — e os $0{,}20\\ \\text{A}$ pelo corpo já são uma corrente perigosíssima, daí a importância do fio terra.",
   ],
 };
