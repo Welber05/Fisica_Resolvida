@@ -8814,7 +8814,8 @@ const importedQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/ita-2017/figures/q-14.svg"
-    ]
+    ],
+    "curationNotes": "Avaliado em 16/12/2026, sem adaptação: os tempos por trecho do gráfico somam 4+2+1+2=9 min (média escalar de 40 km/h), incompatível com os 36 km/h do enunciado, que dão 10 min e o gabarito oficial B. Corrigir um trecho do gráfico para fechar em 10 min não é único (ex.: ré a -40 km/h, ou último trecho a 20 km/h) e a figura seguiria mostrando o valor original; mantida a questão original, com observação na resolução."
   },
   {
     "id": 2017015,
@@ -10146,7 +10147,7 @@ const importedQuestionsBase: Question[] = [
   },
   {
     "id": 12016017,
-    "code": "IME 2015/2016 · Q17",
+    "code": "IME 2015/2016 · Q17 (adaptada_IME_2016)",
     "institution": "IME",
     "institutionName": "Instituto Militar de Engenharia",
     "edition": "2015/2016",
@@ -10155,18 +10156,18 @@ const importedQuestionsBase: Question[] = [
     "number": 17,
     "topic": "Eletromagnetismo",
     "level": "Difícil",
-    "title": "Força normal de carga em campo magnético",
-    "text": "Uma partícula de massa m e carga + Q encontra-se confinada no plano XY entre duas lâminas infinitas de vidro, movimentando-se sem atrito com vetor velocidade ( v,0,0) no instante t = 0, quando um dispositivo externo passa a gerar um campo magnético dependente do tempo, cujo vetor é (f(t),f(t),B), onde B é uma constante. Pode-se afirmar que a força normal exercida sobre as lâminas é nula quando t é Consideração: • desconsidere o efeito gravitacional.",
+    "title": "(adaptada_IME_2016) Força normal de carga em campo magnético",
+    "text": "(adaptada_IME_2016) Uma partícula de massa m e carga + Q encontra-se confinada no plano XY entre duas lâminas infinitas de vidro, movimentando-se sem atrito com vetor velocidade ( v,0,0) no instante t = 0, quando um dispositivo externo passa a gerar um campo magnético dependente do tempo, cujo vetor é (f(t),f(t),B), onde B é uma constante. Pode-se afirmar que a força normal exercida sobre as lâminas é nula quando t é Consideração: • desconsidere o efeito gravitacional.",
     "options": [
       "$(\\frac{m}{QB})\\pi /8$",
-      "$(\\frac{m}{QB})\\pi /4$",
+      "$\\frac{3\\pi m}{4QB}$",
       "$(\\frac{m}{QB})\\pi /2$",
       "$(\\frac{m}{QB})\\pi$",
       "$2(\\frac{m}{QB})\\pi$"
     ],
     "answer": 1,
     "answerLabel": "B",
-    "status": "Importada",
+    "status": "Adaptada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 8,
@@ -10175,7 +10176,8 @@ const importedQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/ime-2016/figures/q-17.svg"
-    ]
+    ],
+    "curationNotes": "Adaptada em 16/12/2026: na prova, com B em +z e velocidade inicial (v,0,0), o giro dá vy=-v·sen(ωt) e a normal se anula primeiro em t=3πm/(4QB), valor ausente das alternativas; a banca gabaritou B com πm/(4QB), tomando o giro contrário. Alternativa B alterada para 3πm/(4QB), mantendo o gabarito B e o enunciado original."
   },
   {
     "id": 12016018,
@@ -11543,7 +11545,8 @@ const importedQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/ime-2015/figures/q-25.svg"
-    ]
+    ],
+    "curationNotes": "Avaliado em 16/12/2026, sem adaptação: estritamente Q=ΔU+W, com W=(k/2)(x²-x0²), não é exatamente proporcional a Δ(xh); a condição que fecharia a proporcionalidade (x0=h0, donde x=h) também tornaria (x+h)²=4xh uma alternativa correta, duplicando o gabarito. Mantida a questão original (E, grandeza pretendida pela banca), com observação de rigor na resolução."
   },
   {
     "id": 12015026,

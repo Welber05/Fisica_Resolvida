@@ -165,7 +165,7 @@ export const simuladaoResolutions: Record<number, string[]> = {
   "80000027": [
     "Olhe o velocímetro como uma escada: a cada minuto, a velocidade sobe um degrau igual, de $12$ para $18$, $24$, $30\\ \\text{km/h}$ — sempre $+6\\ \\text{km/h}$ por minuto.",
     "Aceleração média é justamente esse ganho de velocidade por tempo: $a_m=\\dfrac{\\Delta v}{\\Delta t}=6\\ \\text{km/h}$ por minuto. O movimento é acelerado, não uniforme nem retardado.",
-    "Observação para a curadoria: a alternativa E diz a mesma coisa em outra unidade ($6\\ \\text{km/h}$ por minuto $=0{,}1\\ \\text{km/h}$ por segundo); o gabarito esperado é o da B.",
+    "Em segundos, esse ganho seria $\\dfrac{6}{60}=0{}1\\ \\text{km/h}$ por segundo — e não $0{}2\\ \\text{km/h}$ por segundo, como diz a alternativa E.",
     "Portanto: **alternativa B**.",
   ],
   "80000028": [
@@ -812,8 +812,8 @@ export const simuladaoResolutions: Record<number, string[]> = {
   "80000133": [
     "No carrossel com velocidade angular constante, o cavalinho descreve um movimento circular uniforme: o módulo da velocidade não muda, só a direção dela gira.",
     "A velocidade é sempre tangente à trajetória. Já a aceleração é centrípeta, apontando para o centro do carrossel, e a resultante das forças tem o mesmo sentido da aceleração, também para o centro: $\\vec{R}=m\\vec{a}$.",
-    "O esquema esperado, portanto, traz $\\vec{v}$ tangente e $\\vec{a}$ e $\\vec{R}$ radiais, para dentro. Observação de curadoria: na figura impressa, as letras a e b aparecem idênticas, com a aceleração desenhada tangente, o que não corresponde a esse esquema; o gabarito aponta a letra b como a pretendida.",
-    "Pelo esquema pretendido pela questão, **alternativa B**.",
+    "É esse o esquema descrito na alternativa B: $\\vec{v}$ tangente à trajetória e $\\vec{a}$ e $\\vec{R}$ radiais, apontando para o centro. Nos demais esquemas, ou a velocidade não é tangente, ou a aceleração e a resultante não apontam para o centro.",
+    "Portanto: **alternativa B**.",
   ],
   "80000134": [
     "a) Enquanto o fio existe, ele puxa a pedra para o centro e a obriga a fazer a curva; a velocidade da pedra, em cada instante, é tangente à circunferência. No instante em que o fio rompe, some a força para o centro — e a pedra simplesmente continua na direção em que já estava indo: pela reta tangente à circunferência no ponto do rompimento. Na figura C, a pedra está no ponto mais à direita e o fio está horizontal, logo a trajetória após o rompimento é a reta vertical tangente à circunferência nesse ponto, no sentido do movimento naquele instante.",
@@ -1032,10 +1032,10 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Logo, a energia cinética da bola é quatro vezes maior que a do carrinho: **alternativa A**.",
   ],
   "80000171": [
-    "Os corpos pendurados têm a mesma massa, $2{,}0\\ \\text{kg}$ de cada lado: enquanto um desce e ganha energia potencial, o outro sobe e perde a mesma quantidade. No saldo, só o atrito tira energia do conjunto.",
-    "O atrito sobre $B$ vale $f=\\mu m_Bg=0{,}2\\times 5{,}0\\times 10=10\\ \\text{N}$, e em $0{,}25\\ \\text{m}$ ele dissiparia $10\\times 0{,}25=2{,}5\\ \\text{J}$.",
-    "Mas a energia cinética total em $X$ é só $E_c=\\dfrac{1}{2}(2{,}0+5{,}0+2{,}0)\\times 0{,}50^2\\approx 1{,}1\\ \\text{J}$, menos que os $2{,}5\\ \\text{J}$ que o atrito tiraria até $Y$. O conjunto para após cerca de $\\dfrac{1{,}1}{10}\\approx 0{,}11\\ \\text{m}$, antes de $B$ chegar a $Y$.",
-    "Com os dados da figura, $B$ nunca passa por $Y$: **sem alternativa válida** (o gabarito B, $1{,}25\\ \\text{J}$, não se sustenta; questão pede adaptação).",
+    "Os corpos pendurados têm a mesma massa, $2{}0\\ \\text{kg}$ de cada lado: enquanto um desce e ganha energia potencial, o outro sobe e perde a mesma quantidade. No saldo, só o atrito tira energia do conjunto — é ele quem freia o movimento entre $X$ e $Y$.",
+    "O atrito sobre $B$ vale $f=\\mu m_Bg=0{}045\\times 5{}0\\times 10=2{}25\\ \\text{N}$ (com $g=10\\ \\text{m/s}^2$). No trecho $XY$, de $0{}25\\ \\text{m}$, ele dissipa $2{}25\\times 0{}25=0{}5625\\ \\text{J}$.",
+    "A energia cinética total em $X$ é $E_c=\\dfrac{1}{2}(2{}0+5{}0+2{}0)\\times 0{}50^2=1{}125\\ \\text{J}$. Descontando o que o atrito dissipou, restam $1{}125-0{}5625=0{}5625\\ \\text{J}$ para o conjunto em $Y$.",
+    "Como os três corpos se movem juntos, com a mesma velocidade, a energia cinética se reparte na proporção das massas: a de $A$ é a fração $\\dfrac{2{}0}{9{}0}$ do total, ou seja, $\\dfrac{2}{9}\\times 0{}5625=0{}125\\ \\text{J}$: **alternativa A (0,125 J)**.",
   ],
   "80000172": [
     "Na rampa de $30^\\circ$, o caixote sobe com velocidade constante, sem atrito: a força $F$ só precisa equilibrar a componente do peso ao longo da rampa, $F=mg\\,\\text{sen}\\,30^\\circ=\\dfrac{mg}{2}$.",
@@ -2264,8 +2264,8 @@ export const simuladaoResolutions: Record<number, string[]> = {
   ],
   "80000418": [
     "A bolha sobe à temperatura constante, então vale Boyle, $pV=\\text{constante}$: para o volume triplicar, a pressão sobre ela tem de cair a um terço da inicial. No fundo, a profundidade é $h$; subindo, a pressão hidrostática diminui na proporção da profundidade que resta.",
-    "Triplicar o volume pede profundidade $h/3$. Na figura, cada marca vale $h/6$: o ponto $D$ está a $2\\times\\dfrac{h}{6}=\\dfrac{h}{3}$ da superfície, exatamente a profundidade procurada (isto supõe a pressão no topo desprezível diante da hidrostática, que é a leitura que torna o problema determinado).",
-    "No ponto $B$ a profundidade ainda é $\\dfrac{2h}{3}$, e o volume no máximo cresceria $1{,}5$ vez — não triplica. O volume triplica próximo do ponto $D$: **alternativa A**.",
+    "Triplicar o volume pede profundidade $h/3$. Na figura, cada marca vale $h/6$: o ponto $D$ está a $2\\times\\dfrac{h}{6}=\\dfrac{h}{3}$ da superfície, exatamente a profundidade procurada. Isso vale porque, como diz o enunciado, a pressão no topo do recipiente é desprezível diante da hidrostática, de modo que a pressão sobre a bolha é proporcional à profundidade.",
+    "No ponto $B$ a profundidade ainda é $\\dfrac{2h}{3}$, e o volume no máximo cresceria $1{}5$ vez — não triplica. O volume triplica próximo do ponto $D$: **alternativa A**.",
   ],
   "80000419": [
     "Primeiro contamos quantos mols há: $6{,}4\\times10^{-2}\\ \\text{kg}=64\\ \\text{g}$ de $\\text{O}_2$, com massa molar $32\\ \\text{g/mol}$, dão $n=\\dfrac{64}{32}=2{,}0\\ \\text{mol}$.",
@@ -2293,9 +2293,9 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Somando os dois trechos, $\\tau=1{,}5\\times10^6\\ \\text{J}$: **alternativa C ($1{,}5\\times10^6$ J)**.",
   ],
   "80000425": [
-    "A energia mecânica que o gás entrega é o trabalho de empurrar o pistão. Como a pressão se mantém constante durante a expansão, esse trabalho é simplesmente $\\tau=p\\,\\Delta V$ — pressão vezes quanto o volume cresceu.",
-    "Convertendo as unidades: $p=5{,}00\\ \\text{N/cm}^2=5{,}00\\times10^4\\ \\text{N/m}^2$ e $\\Delta V=7{,}50-5{,}00=2{,}50\\ \\ell=2{,}50\\times10^{-3}\\ \\text{m}^3$.",
-    "Multiplicando: $\\tau=5{,}00\\times10^4\\times2{,}50\\times10^{-3}=125\\ \\text{J}$: **alternativa B (125 J)**.",
+    "A chama aquece o gás e o pistão se desloca mantendo a pressão constante — é a temperatura que sobe durante a expansão. A energia mecânica que o gás entrega é o trabalho de empurrar o pistão: $\\tau=p\\,\\Delta V$, pressão vezes quanto o volume cresceu.",
+    "Convertendo as unidades: $p=5{}00\\ \\text{N/cm}^2=5{}00\\times10^4\\ \\text{N/m}^2$ e $\\Delta V=7{}50-5{}00=2{}50\\ \\ell=2{}50\\times10^{-3}\\ \\text{m}^3$.",
+    "Multiplicando: $\\tau=5{}00\\times10^4\\times2{}50\\times10^{-3}=125\\ \\text{J}$: **alternativa B (125 J)**.",
   ],
   "80000427": [
     "Pense na energia interna como um saldo: entra calor, o saldo sobe; fazem trabalho sobre o sistema (comprimindo, por exemplo), o saldo também sobe. Aqui as duas coisas acontecem a favor do sistema.",
@@ -2318,9 +2318,9 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "A energia interna aumenta de $16\\ \\text{J}$ entre $A$ e $B$: **alternativa B (16 J)**.",
   ],
   "80000434": [
-    "Em cada ciclo a máquina retira $800\\ \\text{J}$ da fonte quente e devolve $400\\ \\text{J}$ à fonte fria: a diferença, $400\\ \\text{J}$, é o trabalho útil. O rendimento é o que se aproveita do que se retira: $\\eta=\\dfrac{400}{800}=0{,}50$, ou seja, $50\\%$ (os 10 ciclos por segundo não mudam o rendimento, só a potência).",
-    "Tratando a máquina pelo limite de Carnot — é esse o pressuposto do enunciado ao pedir a temperatura da fonte quente —, vale $\\eta=1-\\dfrac{T_f}{T_q}$, com as temperaturas em kelvin: $T_f=27+273=300\\ \\text{K}$.",
-    "Então $0{,}50=1-\\dfrac{300}{T_q}$, donde $\\dfrac{300}{T_q}=0{,}50$ e $T_q=600\\ \\text{K}$.",
+    "Em cada ciclo a máquina retira $800\\ \\text{J}$ da fonte quente e devolve $400\\ \\text{J}$ à fonte fria: a diferença, $400\\ \\text{J}$, é o trabalho útil. O rendimento é o que se aproveita do que se retira: $\\eta=\\dfrac{400}{800}=0{}50$, ou seja, $50\\%$ (os 10 ciclos por segundo não mudam o rendimento, só a potência).",
+    "Como a máquina é de Carnot, de rendimento máximo, vale $\\eta=1-\\dfrac{T_f}{T_q}$, com as temperaturas em kelvin: $T_f=27+273=300\\ \\text{K}$.",
+    "Então $0{}50=1-\\dfrac{300}{T_q}$, donde $\\dfrac{300}{T_q}=0{}50$ e $T_q=600\\ \\text{K}$.",
     "Rendimento de $50\\%$ e fonte quente a $600\\ \\text{K}$: **alternativa B (50%, 600 K)**.",
   ],
   "80000435": [
@@ -3026,8 +3026,8 @@ export const simuladaoResolutions: Record<number, string[]> = {
   ],
   "80000589": [
     "O canal do ouvido é um tubo fechado numa ponta (o tímpano) e aberto na outra. No modo fundamental, cabe um quarto de onda no tubo: $L=\\dfrac{\\lambda}{4}$, como uma corda presa de um lado só.",
-    "Com $L=2{,}5\\ \\text{cm}=0{,}025\\ \\text{m}$, vem $\\lambda=4\\times 0{,}025=0{,}10\\ \\text{m}$ e $f=\\dfrac{v}{\\lambda}=\\dfrac{330}{0{,}10}=3\\,300\\ \\text{Hz}=3{,}3\\times 10^{3}\\ \\text{Hz}$.",
-    "Esse valor não aparece em nenhuma alternativa (a mais próxima, $6{,}6\\times 10^{3}\\ \\text{Hz}$, é o dobro do correto), então a questão fica como candidata a adaptação, sem forçar o gabarito.",
+    "Com $L=2{}5\\ \\text{cm}=0{}025\\ \\text{m}$, vem $\\lambda=4\\times 0{}025=0{}10\\ \\text{m}$ e $f=\\dfrac{v}{\\lambda}=\\dfrac{330}{0{}10}=3\\,300\\ \\text{Hz}=3{}3\\times 10^{3}\\ \\text{Hz}$.",
+    "Portanto, a frequência fundamental de ressonância do ouvido é $3{}3\\times 10^{3}\\ \\text{Hz}$: **alternativa E**.",
   ],
   "80000590": [
     "Num tubo fechado, o fundamental encaixa um quarto de onda no comprimento do tubo: $L=\\dfrac{\\lambda}{4}$ — na boca fechada o ar não se move, e na aberta ele vibra ao máximo, como mostra a figura.",
@@ -3332,7 +3332,7 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Por simetria, as componentes horizontais dos campos das duas cargas em $P$ se cancelam e o resultante aponta na direção $y$ positivo, para cima.",
     "A distância de cada carga até $P=(0,\\,3\\sqrt{3})$ é $d=\\sqrt{3^2+(3\\sqrt{3})^2}=\\sqrt{9+27}=6\\ \\text{m}$, então cada campo vale $E_1=k\\,\\dfrac{q}{6^2}=\\dfrac{kq}{36}$.",
     "De cada campo, só a componente vertical sobrevive: ela é a fração $\\dfrac{3\\sqrt{3}}{6}=\\dfrac{\\sqrt{3}}{2}$ do campo. Somando as duas cargas: $E=2\\times\\dfrac{kq}{36}\\times\\dfrac{\\sqrt{3}}{2}=\\dfrac{\\sqrt{3}}{36}\\,kq$, na direção $y$ positivo.",
-    "Esse valor, $\\dfrac{\\sqrt{3}}{36}\\,kq$, não aparece entre as alternativas como impressas (que trazem $\\sqrt{\\dfrac{3}{36}}\\,kq$, seis vezes maior, repetido em duas opções); a questão fica registrada para adaptação, sem letra final forçada.",
+    "Logo, $E=\\dfrac{\\sqrt{3}}{36}kq$ N/C, na direção $y$ positivo: **alternativa A**.",
   ],
   "80000647": [
     "A diagonal do retângulo de lados $3{,}0\\ \\text{cm}$ e $4{,}0\\ \\text{cm}$ vale $5{,}0\\ \\text{cm}$ (o triângulo $3$-$4$-$5$). No vértice mais distante, $E=k\\,\\dfrac{q}{5^2}$, usando centímetros nas distâncias.",
@@ -3349,8 +3349,7 @@ export const simuladaoResolutions: Record<number, string[]> = {
   "80000649": [
     "Olhe o losango por pares de vértices opostos: as cargas $+q$ estão em pontas opostas da diagonal maior, à mesma distância do centro, e os campos que elas criam no centro têm o mesmo módulo e sentidos opostos — cancelam-se.",
     "Com as cargas $-q$ das pontas da diagonal menor acontece o mesmo: campos de mesmo módulo no centro, um apontando para cima e outro para baixo, que também se cancelam.",
-    "Somando os quatro vetores, o campo resultante no centro é nulo, qualquer que seja a relação entre as diagonais: $E=0$.",
-    "Como nenhuma alternativa traz campo nulo, a questão fica registrada para adaptação, sem letra final forçada.",
+    "Somando os quatro vetores, o campo resultante no centro é nulo, qualquer que seja a relação entre as diagonais: $E=0$: **alternativa E**.",
   ],
   "80000652": [
     "A linha de força é como a trilha do campo: em cada ponto, o vetor campo é tangente à linha e aponta no sentido da seta desenhada nela.",
@@ -3560,10 +3559,9 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Portanto, a carga é $+10^{-9}\\ \\text{C}$: **alternativa C**.",
   ],
   "80000697": [
-    "Do exercício anterior, a esfera tem raio $R=1\\ \\text{cm}$ e, fora dela, o campo cai com o inverso do quadrado da distância ao centro: $E=\\dfrac{k_0Q}{d^2}$, sempre menor que o valor da superfície, $E_{\\text{sup}}=\\dfrac{k_0Q}{R^2}$, para qualquer ponto externo.",
-    "Como está enunciado, pedir um ponto externo com campo de mesma intensidade que o da superfície é pedir $\\dfrac{k_0Q}{d^2}=\\dfrac{k_0Q}{R^2}$, o que só acontece em $d=R=1\\ \\text{cm}$: a própria superfície, e não um ponto externo.",
-    "Esse valor, $1{,}0\\ \\text{cm}$, não aparece entre as opções de (a) a (d).",
-    "Portanto, nenhuma das alternativas anteriores: **alternativa E (n.d.a.)**.",
+    "Do exercício anterior, a esfera tem raio $R=1\\ \\text{cm}$ e, fora dela, o campo cai com o inverso do quadrado da distância ao centro: $E=\\dfrac{k_0Q}{d^2}$, enquanto na superfície ele vale $E_{\\text{sup}}=\\dfrac{k_0Q}{R^2}$.",
+    "Queremos o ponto externo onde o campo é metade do da superfície: $\\dfrac{k_0Q}{d^2}=\\dfrac{1}{2}\\dfrac{k_0Q}{R^2}$. Cancelando $k_0Q$, sobra $d^2=2R^2$, ou seja, $d=R\\sqrt{2}$ — para o campo cair à metade, a distância cresce pelo fator $\\sqrt{2}$.",
+    "Com $R=1{}0\\ \\text{cm}$: $d=1{}0\\times\\sqrt{2}\\approx1{}4\\ \\text{cm}$ do centro: **alternativa B (1,4 cm)**.",
   ],
   "80000698": [
     "A carga positiva no centro da cavidade atrai cargas negativas para a superfície interna da esfera oca, por indução: para o campo dentro do metal ser nulo, a superfície interna precisa guardar exatamente $-5{,}0\\times 10^{-6}\\ \\text{C}$, cancelando a carga central.",
@@ -3867,10 +3865,10 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Portanto, nenhuma lâmpada se queimará e o amperímetro acusará $1\\ \\text{A}$: **alternativa A**.",
   ],
   "80000788": [
-    "Separe o circuito em dois blocos em série. À esquerda, o ramo do amperímetro $A_1$, com $12\\ \\Omega$, está em paralelo com o resistor de $5\\ \\Omega$. Como $A_1$ indica $200\\ \\text{mA}=0{,}20\\ \\text{A}$, a tensão nesse bloco é $U=12\\times0{,}20=2{,}4\\ \\text{V}$.",
-    "Essa mesma tensão empurra pelo resistor de $5\\ \\Omega$ uma corrente de $\\dfrac{2{,}4}{5}=0{,}48\\ \\text{A}$. A corrente total, leitura do amperímetro principal, é $0{,}20+0{,}48=0{,}68\\ \\text{A}=680\\ \\text{mA}$.",
-    "À direita, os fios de ligação colocam os dois resistores de $4\\ \\Omega$ em paralelo ($2\\ \\Omega$), os dois de $6\\ \\Omega$ em paralelo ($3\\ \\Omega$) e esse conjunto em paralelo com o de $5\\ \\Omega$: o bloco vale $\\dfrac{5\\times5}{5+5}=2{,}5\\ \\Omega$. Somando com o bloco da esquerda, $\\dfrac{12\\times5}{12+5}\\approx3{,}5\\ \\Omega$, a resistência equivalente é aproximadamente $6{,}0\\ \\Omega$.",
-    "O par obtido, $680\\ \\text{mA}$ e cerca de $6{,}0\\ \\Omega$, não aparece em nenhuma alternativa: **sem alternativa válida**.",
+    "Separe o circuito em dois blocos em série. À esquerda, o ramo do amperímetro $A_1$, com $20\\ \\Omega$ (dado do enunciado adaptado; o rótulo da figura impressa traz $12\\ \\Omega$), está em paralelo com o resistor de $5\\ \\Omega$. Como $A_1$ indica $200\\ \\text{mA}=0{}20\\ \\text{A}$, a tensão nesse bloco é $U=20\\times0{}20=4{}0\\ \\text{V}$.",
+    "Essa mesma tensão empurra pelo resistor de $5\\ \\Omega$ uma corrente de $\\dfrac{4{}0}{5}=0{}80\\ \\text{A}$. A corrente total, leitura do amperímetro $A_2$, é $0{}20+0{}80=1{}00\\ \\text{A}=1\\,000\\ \\text{mA}$.",
+    "À direita, os fios de ligação colocam os dois resistores de $4\\ \\Omega$ em paralelo ($2\\ \\Omega$), os dois de $6\\ \\Omega$ em paralelo ($3\\ \\Omega$) e esse conjunto em paralelo com o de $5\\ \\Omega$: o bloco vale $\\dfrac{5\\times5}{5+5}=2{}5\\ \\Omega$. Somando com o bloco da esquerda, $20\\ \\Omega$ em paralelo com $5\\ \\Omega$, que vale $\\dfrac{20\\times5}{20+5}=4{}0\\ \\Omega$, a resistência equivalente é $4{}0+2{}5=6{}5\\ \\Omega$.",
+    "Portanto, $A_2$ indica $1\\,000\\ \\text{mA}$ e a resistência equivalente é $6{}5\\ \\Omega$: **alternativa D**.",
   ],
   "80000790": [
     "O circuito é uma ponte de Wheatstone: quatro resistores formando um losango, com o fio de resistência $R$ ligando os vértices do meio. Corrente nula nesse fio significa ponte em equilíbrio — os dois vértices do meio estão no mesmo potencial.",
