@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 832 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 917 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -6,7 +6,7 @@
 // no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
 // AFA: 2023 a 2007 completas no acervo — AFA fechada: 264 de 264.
 // UNESP: 2024 a 2000 completas no acervo — UNESP fechada: 227 de 227.
-// ESPCEX: 2023 a 2020 (40 de 192; 2020 parcial, até a Q25).
+// ESPCEX: 2023 a 2013 (125 de 192).
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -5802,5 +5802,558 @@ export const kuadroResolutions: Record<number, string[]> = {
     "O trabalho da força elétrica é a carga de prova vezes a queda de potencial entre os pontos: $W=q(V_X-V_Y)$, com $V=\\dfrac{k_0Q}{d}$ em cada ponto.",
     "Com $k_0Q=9\\cdot 10^9\\cdot 5{,}0\\cdot 10^{-6}=4{,}5\\cdot 10^4$, temos $V_X=\\dfrac{4{,}5\\cdot 10^4}{0{,}20}=2{,}25\\cdot 10^5\\ \\text{V}$ e $V_Y=\\dfrac{4{,}5\\cdot 10^4}{1{,}50}=0{,}30\\cdot 10^5\\ \\text{V}$.",
     "A diferença é $1{,}95\\cdot 10^5\\ \\text{V}$; multiplicando por $q=2\\cdot 10^{-8}\\ \\text{C}$: $W=1{,}95\\cdot 10^5\\cdot 2\\cdot 10^{-8}=3{,}9\\cdot 10^{-3}\\ \\text{J}$: **alternativa E**",
+  ],
+  // ESPCEX 2020 · Q26
+  "800054775": [
+    "A máquina recebe calor da fonte quente, realiza trabalho e rejeita o restante para a fonte fria: é um motor térmico, e a conta de energia fecha, pois $400\\ \\text{J}=200\\ \\text{J}+200\\ \\text{J}$, atendendo à 1ª lei da termodinâmica.",
+    "O rendimento é a fração do calor recebido que vira trabalho: $\\eta=\\dfrac{W}{Q_{\\text{quente}}}=\\dfrac{200}{400}=0{,}50$.",
+    "Logo, I é motor térmico, II atende à 1ª lei e III o rendimento é igual a $50\\%$: **alternativa E**",
+  ],
+  // ESPCEX 2020 · Q27
+  "800054770": [
+    "Em Y, no ponto mais à direita do semicírculo, a normal da pista aponta horizontalmente para o centro O e o peso aponta para baixo: são forças perpendiculares, e a normal é a força centrípeta, $N=\\dfrac{mv_Y^2}{R}$.",
+    "Como a resultante vale $\\sqrt{5}\\,mg$, Pitágoras dá $N^2+(mg)^2=5(mg)^2$, ou seja, $N=2mg$ e $\\dfrac{mv_Y^2}{R}=2mg$, donde $v_Y^2=2gR$.",
+    "Sem dissipação, a energia em Y, a uma altura $R$, vira energia potencial no ponto mais alto da rampa: $mgR+\\dfrac{mv_Y^2}{2}=mgh_{\\text{máx}}$.",
+    "Substituindo $v_Y^2=2gR$: $mgh_{\\text{máx}}=mgR+mgR=2mgR$, logo $h_{\\text{máx}}=2R$: **alternativa A**",
+  ],
+  // ESPCEX 2020 · Q28
+  "800054777": [
+    "A afirmação I é verdadeira: num condutor em equilíbrio eletrostático, as cargas livres já se redistribuíram e o campo elétrico no interior é nulo.",
+    "A II é falsa: a força sobre uma carga negativa é contrária ao campo, então ela se desloca do menor para o maior potencial elétrico, e não o contrário.",
+    "A III também é falsa: a indução concentra cargas de sinais opostos nos lados próximo e afastado do objeto carregado, sem distribuição uniforme.",
+    "Na IV, $V_A-V_B=\\dfrac{W_{AB}}{q}=\\dfrac{1\\cdot 10^{-5}}{1\\cdot 10^{-6}}=10\\ \\text{V}$, e não $100\\ \\text{V}$; portanto, só a I está correta: **alternativa A**",
+  ],
+  // ESPCEX 2020 · Q29
+  "800054757": [
+    "Seguindo os fios do desenho, os três resistores ficam ligados entre os mesmos dois nós, ou seja, em paralelo: $\\dfrac{1}{R_{\\text{eq}}}=\\dfrac{1}{8}+\\dfrac{1}{12}+\\dfrac{1}{24}=\\dfrac{6}{24}$, donde $R_{\\text{eq}}=4\\ \\Omega$.",
+    "A corrente que atravessa o trecho KLM é a corrente total do gerador: $i=\\dfrac{40}{4}=10\\ \\text{A}$.",
+    "No campo perpendicular ao plano, cada trecho sofre $F=BiL$: em KL, $F_{KL}=0{,}40\\cdot 10\\cdot 8{,}0=32\\ \\text{N}$, e em LM, $F_{LM}=0{,}40\\cdot 10\\cdot 6{,}0=24\\ \\text{N}$, em direções perpendiculares entre si.",
+    "Somando por Pitágoras, $F=\\sqrt{32^2+24^2}=\\sqrt{1600}=40\\ \\text{N}$: **alternativa B**",
+  ],
+  // ESPCEX 2020 · Q30
+  "800054771": [
+    "Como $V_{CD}=0$, os pontos C e D estão no mesmo potencial e não passa corrente por $R_1$; tome $V_C=V_D=0$.",
+    "Pela polaridade desenhada, $E_2$ deixa A $4\\ \\text{V}$ abaixo de C, $V_A=-4\\ \\text{V}$, e $E_1$ deixa B abaixo de D de $E_1$, isto é, $V_B=-E_1$.",
+    "Olhe o conjunto formado por A e C: $E_2$ só transfere corrente entre esses dois pontos, então a soma das correntes que entram no conjunto pelos resistores é nula: $\\dfrac{V_B-V_A}{R_3}+\\dfrac{V_D-V_A}{R_4}+\\dfrac{V_B-V_C}{R_2}=0$.",
+    "Substituindo os valores: $\\dfrac{4-E_1}{2}+\\dfrac{4}{4}-E_1=0$, ou seja, $3=\\dfrac{3E_1}{2}$ e $E_1=2\\ \\text{V}$: **alternativa B**",
+  ],
+  // ESPCEX 2020 · Q31
+  "800054764": [
+    "Quando B está prestes a deslizar para a direita, o atrito entre A e B arrasta A para a direita e segura B para a esquerda; em A, esse atrito equilibra a componente horizontal da tração: $f_{AB}=T\\cos\\theta=0{,}6T$.",
+    "A componente vertical da tração aperta A contra B, aumentando a normal: $N_A=6+T\\operatorname{sen}\\theta=6+0{,}8T$; na iminência do deslizamento relativo, $f_{AB}=0{,}3N_A$.",
+    "Igualando: $0{,}6T=0{,}3(6+0{,}8T)=1{,}8+0{,}24T$, donde $T=5\\ \\text{N}$, $N_A=10\\ \\text{N}$ e $f_{AB}=3\\ \\text{N}$.",
+    "Sobre B, a normal do solo vale $20+10=30\\ \\text{N}$ e o atrito máximo com o solo é $0{,}2\\cdot 30=6\\ \\text{N}$; para vencer esse atrito mais os $3\\ \\text{N}$ do contato com A, $F=6+3=9\\ \\text{N}$: **alternativa B**",
+  ],
+  // ESPCEX 2020 · Q32
+  "800054759": [
+    "A esfera imersa recebe empuxo para cima: $E=\\rho Vg=1000\\cdot 0{,}020\\cdot 10=200\\ \\text{N}$; como ela pesa $500\\ \\text{N}$, o fio puxa a extremidade A para baixo com $500-200=300\\ \\text{N}$.",
+    "Em torno do pino B, o torque dessa tração usa como braço a distância horizontal de A até B: $AB\\cos 45^\\circ=0{,}8\\cdot\\dfrac{\\sqrt{2}}{2}$, gerando torque de $300\\cdot 0{,}8\\cdot\\dfrac{\\sqrt{2}}{2}=120\\sqrt{2}\\ \\text{N}\\cdot\\text{m}$.",
+    "A força $\\vec{F}$ é perpendicular a BC, então seu torque em torno de B é simplesmente $F\\cdot BC=0{,}6F$, no sentido contrário.",
+    "No equilíbrio, $0{,}6F=120\\sqrt{2}$, logo $F=200\\sqrt{2}\\ \\text{N}$: **alternativa A**",
+  ],
+  // ESPCEX 2019 · Q1
+  "800043586": [
+    "As duas pilhas em série fornecem $2V$; pelo desenho, $L_4$ está em série com o conjunto em que $L_1$ e $L_2$, em série entre si, ficam em paralelo com $L_3$.",
+    "Chamando de $R$ a resistência de cada lâmpada, o ramo $L_1$–$L_2$ vale $2R$ e, em paralelo com $L_3$, resulta $\\dfrac{2R\\cdot R}{2R+R}=\\dfrac{2R}{3}$; a tensão nesse conjunto é a fração $\\dfrac{2R/3}{R+2R/3}=\\dfrac{2}{5}$ dos $2V$, ou seja, $\\dfrac{4V}{5}$.",
+    "Assim, $L_3$ recebe sozinha $\\dfrac{4V}{5}$, enquanto $L_1$ e $L_2$ dividem essa tensão, ficando com $\\dfrac{2V}{5}$ cada uma; como o brilho cresce com a potência dissipada, $L_3$ brilha mais que $L_2$: **alternativa D**",
+  ],
+  // ESPCEX 2019 · Q2
+  "800043592": [
+    "No centro de uma espira, $B=\\dfrac{\\mu_0 i}{2R}$; pelo desenho, as correntes circulam em sentidos opostos nas duas espiras, então os campos no centro têm sentidos contrários e se subtraem.",
+    "Na espira menor: $B_1=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 6}{2\\cdot 2\\pi}=6\\cdot 10^{-7}\\ \\text{T}$; na maior: $B_2=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 8}{2\\cdot 4\\pi}=4\\cdot 10^{-7}\\ \\text{T}$.",
+    "O campo resultante é a diferença: $B=B_1-B_2=(6-4)\\cdot 10^{-7}=2\\cdot 10^{-7}\\ \\text{T}$: **alternativa A**",
+  ],
+  // ESPCEX 2019 · Q3
+  "800043588": [
+    "A correia não escorrega, então os pontos da borda das duas polias têm a mesma velocidade linear: $v_A=v_B$.",
+    "Como $v=2\\pi Rf$, fica $R_Af_A=R_Bf_B$, ou seja, $60\\cdot 30=20f_B$.",
+    "Logo, $f_B=\\dfrac{1800}{20}=90\\ \\text{rpm}$ — a polia menor gira três vezes mais rápido: **alternativa D**",
+  ],
+  // ESPCEX 2019 · Q4
+  "800043596": [
+    "Cada polia móvel dobra a força: a corda puxada com $100\\ \\text{N}$ sustenta a primeira polia móvel com $2\\cdot 100=200\\ \\text{N}$ no seu eixo.",
+    "Esse eixo puxa a corda da segunda polia móvel com $200\\ \\text{N}$, cujo eixo exerce $400\\ \\text{N}$ sobre a corda da terceira.",
+    "Na terceira polia móvel, a corda tem tração de $400\\ \\text{N}$ dos dois lados, sustentando o corpo X com $2\\cdot 400=800\\ \\text{N}$, que é o seu peso.",
+    "A mola está em série com essa última corda e sofre a tração de $400\\ \\text{N}$; sua deformação é $x=\\dfrac{400}{50}=8\\ \\text{cm}$: **alternativa D**",
+  ],
+  // ESPCEX 2019 · Q5
+  "800043590": [
+    "Marque as posições a partir da extremidade esquerda: o apoio A está a $100-44=56\\ \\text{cm}$, o centro do bloco Y, de $20\\ \\text{cm}$ de largura, a $10\\ \\text{cm}$, o centro da viga a $50\\ \\text{cm}$ e o centro do bloco X, de $8\\ \\text{cm}$ de largura, a $96\\ \\text{cm}$.",
+    "Em relação ao apoio, Y está $46\\ \\text{cm}$ à esquerda, o centro da viga $6\\ \\text{cm}$ à esquerda e X $40\\ \\text{cm}$ à direita.",
+    "No equilíbrio, os torques dos dois lados se igualam: $20\\cdot 46+10\\cdot 6=P_X\\cdot 40$, ou seja, $920+60=40P_X$.",
+    "Portanto, $P_X=\\dfrac{980}{40}=24{,}5\\ \\text{N}$: **alternativa E**",
+  ],
+  // ESPCEX 2019 · Q6
+  "800043589": [
+    "Pense na energia interna como um cofre: entra calor de $300\\ \\text{J}$ vindo da fonte e entram mais $600\\ \\text{J}$ de trabalho realizado pelo agente externo ao comprimir o gás.",
+    "Como as duas parcelas aumentam a energia do gás, elas se somam: $\\Delta U=Q+W_{\\text{sobre o gás}}=300+600$.",
+    "Logo, $\\Delta U=900\\ \\text{J}$: **alternativa A**",
+  ],
+  // ESPCEX 2019 · Q7
+  "800043582": [
+    "O ponto antiprincipal A fica a uma distância $2f$ da lente, pois $\\overline{OF}=\\overline{FA}$; é a posição simétrica do ponto A' do outro lado.",
+    "Um objeto sobre A tem sua imagem formada sobre A', do lado oposto da lente: imagem real e invertida, como num projetor ajustado no ponto de simetria.",
+    "Nessa posição, objeto e imagem estão à mesma distância da lente, então têm o mesmo tamanho: real, invertida e do mesmo tamanho que $\\overline{XY}$: **alternativa A**",
+  ],
+  // ESPCEX 2019 · Q8
+  "800043579": [
+    "Em Z, o campo da carga em X aponta ao longo de XZ, afastando-se de X, e o da carga em Y aponta ao longo de YZ, afastando-se de Y: são perpendiculares entre si, pois o triângulo é retângulo em Z.",
+    "Os módulos são $E_X=\\dfrac{9\\cdot 10^9\\cdot 6\\cdot 10^{-9}}{(3{,}0\\cdot 10^{-2})^2}=\\dfrac{54}{9\\cdot 10^{-4}}=6\\cdot 10^4\\ \\text{N/C}$ e $E_Y=\\dfrac{9\\cdot 10^9\\cdot 8\\cdot 10^{-9}}{9\\cdot 10^{-4}}=8\\cdot 10^4\\ \\text{N/C}$.",
+    "Somando por Pitágoras: $E=\\sqrt{(6\\cdot 10^4)^2+(8\\cdot 10^4)^2}=10\\cdot 10^4=10^5\\ \\text{N/C}$: **alternativa E**",
+  ],
+  // ESPCEX 2019 · Q9
+  "800043594": [
+    "Subindo com velocidade constante e sem atrito, a força $F$ apenas equilibra a componente do peso ao longo do plano: $F=mg\\operatorname{sen}60^\\circ$, ou seja, $4=m\\cdot 10\\cdot\\dfrac{\\sqrt{3}}{2}$.",
+    "Daí, $m=\\dfrac{8}{10\\sqrt{3}}=\\dfrac{4\\sqrt{3}}{15}\\ \\text{kg}$.",
+    "O trabalho do peso no deslocamento de $1{,}6\\ \\text{m}$ ao longo do plano é o negativo da componente do peso vezes a distância: $W_P=-mg\\operatorname{sen}60^\\circ\\cdot 1{,}6=-F\\cdot 1{,}6=-4\\cdot 1{,}6=-6{,}4\\ \\text{J}$, pois o bloco ganha altura.",
+    "Portanto, massa de $\\dfrac{4\\sqrt{3}}{15}\\ \\text{kg}$ e trabalho do peso de $-6{,}4\\ \\text{J}$: **alternativa B**",
+  ],
+  // ESPCEX 2019 · Q10
+  "800043587": [
+    "Compare com a forma geral $x=A\\cos(\\omega t+\\varphi_0)$: o número que multiplica $t$ dentro do cosseno é a pulsação, $\\omega=\\dfrac{\\pi}{4}\\ \\text{rad/s}$, e o termo somado é a fase inicial, $\\varphi_0=\\pi\\ \\text{rad}$.",
+    "O período é o tempo de um ciclo completo: $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{\\pi/4}=8\\ \\text{s}$.",
+    "Logo, pulsação de $\\dfrac{\\pi}{4}\\ \\text{rad/s}$, fase inicial de $\\pi\\ \\text{rad}$ e período de $8\\ \\text{s}$: **alternativa E**",
+  ],
+  // ESPCEX 2019 · Q11
+  "800043580": [
+    "Leia o gráfico: a reta parte de $s=3\\ \\text{m}$ em $t=0$ e passa por $s=12\\ \\text{m}$ em $t=3\\ \\text{s}$.",
+    "A velocidade é a inclinação da reta: $v=\\dfrac{12-3}{3-0}=3\\ \\text{m/s}$, constante, como pede o movimento uniforme.",
+    "Em $t=10\\ \\text{s}$: $s=3+3\\cdot 10=33\\ \\text{m}$: **alternativa C**",
+  ],
+  // ESPCEX 2019 · Q12
+  "800043584": [
+    "Na situação 1, a energia mecânica é só cinética: $E_1=\\dfrac{2\\cdot 8^2}{2}=64\\ \\text{J}$.",
+    "Na situação 2, o corpo parou $2{,}0\\ \\text{m}$ acima, então sua energia mecânica é só potencial: $E_2=mgh=2\\cdot 10\\cdot 2{,}0=40\\ \\text{J}$.",
+    "A diferença foi dissipada pelo atrito na subida: $64-40=24\\ \\text{J}$: **alternativa C**",
+  ],
+  // ESPCEX 2018 · Q1
+  "800032392": [
+    "Primeiro o teto de Carnot: convertendo para kelvin, a fonte quente está a $327+273=600\\ \\text{K}$ e a fria a $27+273=300\\ \\text{K}$, então $\\eta_Y=1-\\dfrac{300}{600}=0{,}50$.",
+    "A máquina X rende $40\\%$ disso: $\\eta_X=0{,}40\\cdot 0{,}50=0{,}20$, ou seja, de cada $100\\ \\text{J}$ que entram, $20\\ \\text{J}$ viram trabalho e $80\\ \\text{J}$ são rejeitados.",
+    "Se o calor rejeitado é $500\\ \\text{J}$ e ele corresponde a $80\\%$ do calor recebido, o calor recebido é $Q=\\dfrac{500}{0{,}80}=625\\ \\text{J}$.",
+    "O trabalho é a diferença: $W=625-500=125\\ \\text{J}$: **alternativa B**",
+  ],
+  // ESPCEX 2018 · Q2
+  "800032416": [
+    "Pela figura, o ponto C está a $6{,}0\\ \\text{m}$ do fio 1 e a $8{,}0\\ \\text{m}$ do fio 2, e as retas que ligam C aos fios formam ângulo reto em C.",
+    "O campo de um fio longo vale $B=\\dfrac{\\mu_0 i}{2\\pi d}$ e é perpendicular à reta que liga o fio ao ponto; como essas retas são perpendiculares entre si, $\\vec{B}_1$ e $\\vec{B}_2$ também são perpendiculares.",
+    "Calculando: $B_1=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 6}{2\\pi\\cdot 6}=2\\cdot 10^{-7}\\ \\text{T}$ e $B_2=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 8}{2\\pi\\cdot 8}=2\\cdot 10^{-7}\\ \\text{T}$ — os dois módulos são iguais.",
+    "Somando dois vetores perpendiculares de mesmo módulo: $B=\\sqrt{(2\\cdot 10^{-7})^2+(2\\cdot 10^{-7})^2}=2\\sqrt{2}\\cdot 10^{-7}\\ \\text{T}$: **alternativa E**",
+  ],
+  // ESPCEX 2018 · Q3
+  "800032421": [
+    "Olhe a figura com calma: as três pilhas em paralelo mantêm a ddp em $25\\ \\text{V}$ (paralelo não soma tensão); $R_1$ está em série com a associação de $R_2$ e $R_3$ em paralelo, o amperímetro mede a corrente total e o voltímetro está sobre o par $R_2$–$R_3$.",
+    "O par em paralelo vale $\\dfrac{20\\cdot 20}{20+20}=10\\ \\Omega$; somando com $R_1=10\\ \\Omega$ em série, a resistência total é $20\\ \\Omega$.",
+    "A corrente total é $i=\\dfrac{25}{20}=1{,}25\\ \\text{A}$, que é a leitura do amperímetro.",
+    "Sobre o par em paralelo caem $V=1{,}25\\cdot 10=12{,}50\\ \\text{V}$, leitura do voltímetro: **alternativa D**",
+  ],
+  // ESPCEX 2018 · Q4
+  "800032422": [
+    "Pela figura, a haste tem $4{,}0\\ \\text{m}$: o peso de $20\\ \\text{N}$ está a $1{,}0\\ \\text{m}$ de A, a mola prende em C, a $2{,}0\\ \\text{m}$, o peso de $40\\ \\text{N}$ a $3{,}0\\ \\text{m}$ e o de $60\\ \\text{N}$ na extremidade B; a mola faz $60^\\circ$ com a parede vertical.",
+    "Quem segura a haste contra a rotação é a componente vertical da força da mola, $F\\cos 60^\\circ=\\dfrac{F}{2}$, aplicada a $2{,}0\\ \\text{m}$ de A; a componente horizontal não produz torque em torno de A porque atua ao longo da direção da haste.",
+    "Equilibrando os torques em torno da articulação A: $\\dfrac{F}{2}\\cdot 2{,}0=20\\cdot 1{,}0+40\\cdot 3{,}0+60\\cdot 4{,}0=380$, logo $F=380\\ \\text{N}$.",
+    "Com deformação de $10\\ \\text{cm}=0{,}10\\ \\text{m}$, a constante é $k=\\dfrac{F}{x}=\\dfrac{380}{0{,}10}=3800\\ \\text{N/m}$: **alternativa C**",
+  ],
+  // ESPCEX 2018 · Q5
+  "800032418": [
+    "Separe em dois atos: primeiro o choque (curtíssimo, conserva a quantidade de movimento) e depois a subida do conjunto, em que a energia cinética vira altura.",
+    "Na subida de $h=80\\ \\text{cm}=0{,}80\\ \\text{m}$, a velocidade logo após o choque satisfaz $\\dfrac{V^2}{2}=gh$, ou seja, $V=\\sqrt{2\\cdot 10\\cdot 0{,}80}=4\\ \\text{m/s}$.",
+    "No choque, o projétil de $0{,}100\\ \\text{kg}$ entrega seu momento ao conjunto de $10{,}1\\ \\text{kg}$: $0{,}100\\,v=10{,}1\\cdot 4=40{,}4$.",
+    "Logo, $v=\\dfrac{40{,}4}{0{,}100}=404\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // ESPCEX 2018 · Q6
+  "800032419": [
+    "Desenhe as forças na subida: o peso puxa para baixo e, como a carga é positiva e o campo aponta para baixo, a força elétrica também puxa para baixo — as duas freiam a esfera.",
+    "Os módulos coincidem: peso $mg=10^{-6}\\cdot 10=10^{-5}\\ \\text{N}$ e força elétrica $qE=10^{-3}\\cdot 10^{-2}=10^{-5}\\ \\text{N}$; somadas, dão aceleração de $a=\\dfrac{2\\cdot 10^{-5}}{10^{-6}}=20\\ \\text{m/s}^2$ para baixo, o dobro da gravidade.",
+    "Até parar, $0=v_0^2-2ah$, ou seja, $h=\\dfrac{50^2}{2\\cdot 20}=\\dfrac{2500}{40}=62{,}5\\ \\text{m}$: **alternativa C**",
+  ],
+  // ESPCEX 2018 · Q7
+  "800032417": [
+    "Imagem direita e maior que o objeto, num espelho esférico, só acontece no espelho côncavo, com o rosto entre o foco e o vértice — é o espelho de maquiagem clássico; o convexo sempre diminui.",
+    "O aumento é $A=+3$ (positivo porque a imagem é direita) e vale $A=-\\dfrac{p'}{p}$, logo $p'=-3\\cdot 30=-90\\ \\text{cm}$: imagem virtual, $90\\ \\text{cm}$ atrás do espelho.",
+    "Pela equação de Gauss, $\\dfrac{1}{f}=\\dfrac{1}{30}+\\dfrac{1}{-90}=\\dfrac{2}{90}$, ou seja, $f=45\\ \\text{cm}$ e o raio de curvatura é $R=2f=90\\ \\text{cm}$, maior que $60\\ \\text{cm}$: **alternativa A**",
+  ],
+  // ESPCEX 2018 · Q8
+  "800032420": [
+    "Pense no conjunto como um corpo só: as duas esferas estão totalmente imersas e em equilíbrio, então o empuxo total sobre os dois volumes equilibra o peso total de $1+5=6\\ \\text{kg}$.",
+    "Como a densidade do líquido é $1\\ \\text{kg/dm}^3$, o empuxo equilibra $6\\ \\text{kg}$ quando o volume total imerso é $V_A+V_B=6\\ \\text{dm}^3$.",
+    "O volume de B sai da sua densidade: $V_B=\\dfrac{m_B}{d_B}=\\dfrac{5}{2{,}5}=2\\ \\text{dm}^3$.",
+    "Portanto, $V_A=6-2=4\\ \\text{dm}^3$: **alternativa C**",
+  ],
+  // ESPCEX 2018 · Q9
+  "800032413": [
+    "Rendimento é energia útil dividida pela energia total gasta; a útil aqui é a energia potencial que a água ganha ao subir $15\\ \\text{m}$.",
+    "A massa de água é $9\\cdot 10^4\\ \\text{L}\\cdot 1\\ \\text{kg/L}=9\\cdot 10^4\\ \\text{kg}$, e o ganho é $E_{\\text{útil}}=mgh=9\\cdot 10^4\\cdot 10\\cdot 15=1{,}35\\cdot 10^7\\ \\text{J}$.",
+    "Em $5\\ \\text{h}=18000\\ \\text{s}$, o motor consome $E_{\\text{total}}=1500\\cdot 18000=2{,}7\\cdot 10^7\\ \\text{J}$, exatamente o dobro.",
+    "Logo, $\\eta=\\dfrac{1{,}35\\cdot 10^7}{2{,}7\\cdot 10^7}=0{,}50=50\\%$: **alternativa B**",
+  ],
+  // ESPCEX 2018 · Q10
+  "800032414": [
+    "A afirmação I é verdadeira: onda mecânica é vibração de matéria (som, onda na corda), então precisa de um meio material para se propagar.",
+    "A II é falsa: as ondas eletromagnéticas se propagam no vácuo, mas também atravessam meios materiais, como a luz no vidro e na água.",
+    "A III também é falsa: micro-ondas são ondas eletromagnéticas, logo se propagam inclusive no vácuo — é assim que o sinal de satélite chega até nós.",
+    "Só a afirmação I está correta: **alternativa A**",
+  ],
+  // ESPCEX 2018 · Q11
+  "800032415": [
+    "Leia o gráfico $v\\times t$: a motocicleta mantém $60\\ \\text{km/h}$ constantes (linha horizontal) e o carro parte do repouso e acelera, chegando também a $60\\ \\text{km/h}$ em $t=2\\ \\text{h}$; logo, a I é falsa, pois o movimento da moto é uniforme.",
+    "Distância é a área sob o gráfico: até $2\\ \\text{h}$, o carro percorre a área do triângulo, $\\dfrac{2\\cdot 60}{2}=60\\ \\text{km}$, e a moto, a do retângulo, $2\\cdot 60=120\\ \\text{km}$ — a II é verdadeira.",
+    "O carro ganha $60\\ \\text{km/h}$ em $2\\ \\text{h}$, ou seja, $30\\ \\text{km/h}$ a cada hora: a III é verdadeira.",
+    "Em $t=2\\ \\text{h}$ eles têm a mesma velocidade, mas não a mesma posição ($60\\ \\text{km}$ contra $120\\ \\text{km}$), então a IV é falsa; restam II e III: **alternativa D**",
+  ],
+  // ESPCEX 2018 · Q12
+  "800032412": [
+    "No MHS linear, o ponto oscila em torno de uma única posição de equilíbrio, indo e voltando entre dois extremos simétricos — a primeira afirmação já cai.",
+    "Sem atrito, a energia mecânica se conserva: ela só troca de forma entre cinética e potencial ao longo do movimento, e seu valor é proporcional ao quadrado da amplitude, não inversamente proporcional a ela.",
+    "Período e frequência são inversos um do outro, $T=\\dfrac{1}{f}$, e não diretamente proporcionais.",
+    "O que sobra é a marca registrada do MHS: o período depende do sistema (massa e mola, por exemplo), mas não da amplitude da oscilação: **alternativa E**",
+  ],
+  // ESPCEX 2017 · Q1
+  "800025187": [
+    "Redesenhe o circuito seguindo os fios: o nó do topo está ligado por fio ao ponto G e o nó da direita está ligado por fio ao ponto F; assim, os três ramos — gerador de $8\\ \\text{V}$ com $2\\ \\Omega$, receptor de $4\\ \\text{V}$ com $4\\ \\Omega$ e resistor de $4\\ \\Omega$ — ficam todos entre os mesmos dois pontos, F e G, com os polos positivos (placa maior) voltados para o lado de F.",
+    "Chame de $U$ a ddp entre F e G que o voltímetro mede; as correntes que chegam a F pelos ramos com fonte são $\\dfrac{8-U}{2}$ e $\\dfrac{4-U}{4}$, e a que sai de F pelo resistor de $4\\ \\Omega$ é $\\dfrac{U}{4}$.",
+    "No nó, o que chega é igual ao que sai: $\\dfrac{8-U}{2}+\\dfrac{4-U}{4}=\\dfrac{U}{4}$; multiplicando por $4$, $16-2U+4-U=U$, ou seja, $20=4U$.",
+    "Portanto, $U=5{,}0\\ \\text{V}$: **alternativa D**",
+  ],
+  // ESPCEX 2017 · Q1
+  "800025919": [
+    "Em equilíbrio na piscina, o empuxo equilibra o peso de cada objeto: quem flutua com metade do volume submerso tem $\\rho\\dfrac{V}{2}=m$, e quem está totalmente submerso tem $\\rho V=m$, sendo $\\rho$ a densidade do líquido.",
+    "Para A e D, que flutuam pela metade: $V_A=\\dfrac{2m_A}{\\rho}$ e $V_D=\\dfrac{2m_D}{\\rho}$; como $m_A>m_D$, segue $V_A>V_D$.",
+    "Para B e C, totalmente submersos: $V_B=\\dfrac{m_B}{\\rho}$ e $V_C=\\dfrac{m_C}{\\rho}$; como $m_B=m_C$, temos $V_B=V_C$.",
+    "E como $m_D=m_B$, o volume de D é o dobro do de B: juntando tudo, $V_A>V_D>V_B=V_C$: **alternativa C**",
+  ],
+  // ESPCEX 2017 · Q2
+  "800037774": [
+    "Primeiro, quanto o plano inclinado exige: subindo em velocidade constante, a tração total sobre o bloco precisa vencer a componente do peso ao longo do plano mais o atrito, que aponta para baixo porque o bloco sobe.",
+    "A componente do peso vale $mg\\operatorname{sen}37^\\circ=100\\cdot 10\\cdot 0{,}60=600\\ \\text{N}$ e o atrito dinâmico, $\\mu mg\\cos 37^\\circ=0{,}50\\cdot 100\\cdot 10\\cdot 0{,}80=400\\ \\text{N}$; no total, são $1000\\ \\text{N}$ para segurar.",
+    "Agora o truque das roldanas: são três roldanas móveis em cascata, e cada uma dobra a força — a corda puxada com $F$ sustenta $2F$ na primeira, $4F$ na segunda e $8F$ no bloco.",
+    "Então $8F=1000\\ \\text{N}$, ou seja, $F=125\\ \\text{N}$: **alternativa A**",
+  ],
+  // ESPCEX 2017 · Q3
+  "800024358": [
+    "O espelho convexo espalha os raios refletidos: eles nunca se encontram na frente do espelho, só os seus prolongamentos se cruzam atrás dele.",
+    "Por isso, para um objeto real, a imagem é sempre virtual e direita — é o que permite enxergar um campo de visão bem amplo no retrovisor.",
+    "E ela é sempre menor que o objeto, pois o objeto está além do foco virtual em qualquer posição: imagem virtual e menor: **alternativa B**",
+  ],
+  // ESPCEX 2017 · Q6
+  "800047594": [
+    "O capacitor carregado guarda energia no campo elétrico entre as armaduras; ao ligá-lo ao resistor, toda essa energia acaba virando calor, sem sobrar nada.",
+    "A energia armazenada é $E=\\dfrac{CV^2}{2}$, com $C=2\\ \\mu\\text{F}=2\\cdot 10^{-6}\\ \\text{F}$ e $V=3\\ \\text{V}$.",
+    "Calculando: $E=\\dfrac{2\\cdot 10^{-6}\\cdot 3^2}{2}=9{,}0\\cdot 10^{-6}\\ \\text{J}$ transformados em calor no resistor: **alternativa C**",
+  ],
+  // ESPCEX 2017 · Q7
+  "800024107": [
+    "O gráfico mostra a velocidade caindo de $6\\ \\text{m/s}$ até zero: o bloco perde toda a energia cinética, e quem faz esse trabalho é a força de atrito.",
+    "A energia cinética inicial é $E_c=\\dfrac{mv^2}{2}=\\dfrac{1{,}5\\cdot 6^2}{2}=27\\ \\text{J}$.",
+    "Como a final é zero, o trabalho do atrito é $-27\\ \\text{J}$ (negativo porque freia); em valor absoluto, $27\\ \\text{J}$: **alternativa D**",
+  ],
+  // ESPCEX 2017 · Q8
+  "800026042": [
+    "A força magnética sobre uma carga é $F=|q|vB\\operatorname{sen}\\theta$, sempre perpendicular ao plano formado pela velocidade e pelo campo — nunca ao longo de um deles.",
+    "Se a carga está em repouso, $v=0$ e a força é nula: campo magnético não age sobre carga parada.",
+    "Ela é máxima quando velocidade e campo são perpendiculares ($\\operatorname{sen}90^\\circ=1$) e nula quando são paralelos, o contrário do que dizem as outras afirmações: **alternativa B**",
+  ],
+  // ESPCEX 2017 · Q9
+  "800022271": [
+    "Primeiro, o calor que a água precisa receber: $Q=mc\\Delta T$, com $m=1000\\ \\text{kg}=10^6\\ \\text{g}$, $c=4{,}0\\ \\text{J/(g}\\cdot^\\circ\\text{C)}$ e $\\Delta T=12{,}0\\ ^\\circ\\text{C}$.",
+    "Isso dá $Q=10^6\\cdot 4{,}0\\cdot 12{,}0=4{,}8\\cdot 10^7\\ \\text{J}$ de energia útil.",
+    "Mas o sistema só aproveita $60\\%$ do que o painel coleta, então a energia coletada precisa ser maior: $E=\\dfrac{4{,}8\\cdot 10^7}{0{,}60}=8{,}0\\cdot 10^7\\ \\text{J}$: **alternativa E**",
+  ],
+  // ESPCEX 2017 · Q10
+  "800022618": [
+    "A partícula positiva, de massa $0{,}1\\ \\text{g}=10^{-4}\\ \\text{kg}$ e carga $+10^{-8}\\ \\text{C}$, gira em torno da carga fixa de $-10^{-8}\\ \\text{C}$ a $10\\ \\text{cm}=0{,}10\\ \\text{m}$ de distância; a atração elétrica é a força que faz o papel de centrípeta.",
+    "Igualando as duas: $\\dfrac{k|q_1||q_2|}{r^2}=\\dfrac{mv^2}{r}$, ou seja, $v^2=\\dfrac{k|q_1||q_2|}{mr}$.",
+    "Substituindo $k=9\\cdot 10^9\\ \\text{N}\\cdot\\text{m}^2/\\text{C}^2$: $v^2=\\dfrac{9\\cdot 10^9\\cdot 10^{-8}\\cdot 10^{-8}}{10^{-4}\\cdot 0{,}10}=\\dfrac{9\\cdot 10^{-7}}{10^{-5}}=0{,}09$.",
+    "Logo, $v=\\sqrt{0{,}09}=0{,}3\\ \\text{m/s}$: **alternativa A**",
+  ],
+  // ESPCEX 2017 · Q11
+  "800024288": [
+    "O equipamento desce como um pêndulo de comprimento $L=3\\ \\text{m}$, partindo do repouso $1{,}20\\ \\text{m}$ acima do ponto mais baixo; sem atrito, a altura vira velocidade.",
+    "No ponto mais baixo, $mgh=\\dfrac{mv^2}{2}$, ou seja, $v^2=2gh=2\\cdot 10\\cdot 1{,}20=24\\ \\text{m}^2/\\text{s}^2$.",
+    "Nesse ponto, a tração precisa segurar o peso e ainda fornecer a força centrípeta: $T-P=\\dfrac{mv^2}{L}$, com $m=\\dfrac{500}{10}=50\\ \\text{kg}$.",
+    "Calculando: $T=500+\\dfrac{50\\cdot 24}{3}=500+400=900\\ \\text{N}$: **alternativa E**",
+  ],
+  // ESPCEX 2016 · Q1
+  "800023737": [
+    "Desenhe a normal ao espelho: o raio chega fazendo $30^\\circ$ com a superfície, ou seja, $60^\\circ$ com a normal; na reflexão ele sai com os mesmos $60^\\circ$ do outro lado da normal.",
+    "Como o líquido também é horizontal, o raio refletido chega à sua superfície fazendo $60^\\circ$ com a normal, e dentro do líquido ele passa a fazer $30^\\circ$ com a normal.",
+    "Pela lei de Snell, $n_{\\text{ar}}\\operatorname{sen}60^\\circ=n\\operatorname{sen}30^\\circ$, isto é, $1\\cdot\\dfrac{\\sqrt{3}}{2}=n\\cdot\\dfrac{1}{2}$.",
+    "Isolando, $n=\\sqrt{3}$: **alternativa C**",
+  ],
+  // ESPCEX 2016 · Q2
+  "800021885": [
+    "O trem só sai por completo quando a sua traseira abandona o túnel: nesse tempo, a frente do trem percorre o comprimento do túnel mais o comprimento do próprio trem.",
+    "Com velocidade constante, esse percurso é $\\Delta s=vt=16\\cdot 50=800\\ \\text{m}$.",
+    "Descontando os $150\\ \\text{m}$ do trem, o túnel mede $800-150=650\\ \\text{m}$: **alternativa B**",
+  ],
+  // ESPCEX 2016 · Q3
+  "800024764": [
+    "Comece pela barra II: o peso de $200\\ \\text{N}$ está em M, a $3{,}0\\ \\text{m}$ do apoio D, e a extremidade C, a $4{,}0\\ \\text{m}$ de D, apoia-se sobre a barra I; pelo equilíbrio de torques em torno de D, $F_C\\cdot 4{,}0=200\\cdot 3{,}0$, logo $F_C=150\\ \\text{N}$ para cima sobre a barra II.",
+    "Pela ação e reação, a barra II empurra a barra I para baixo em B com esses mesmos $150\\ \\text{N}$, a $2{,}0\\ \\text{m}$ do apoio N.",
+    "Na barra I, o cone do teto em A, a $4{,}0\\ \\text{m}$ de N, precisa equilibrar esse torque empurrando a barra para baixo: $F_A\\cdot 4{,}0=150\\cdot 2{,}0$, ou seja, $F_A=75\\ \\text{N}$.",
+    "Na vertical, o apoio N sustenta as duas forças para baixo: $F_N=75+150=225\\ \\text{N}$; em A e N, respectivamente, $75\\ \\text{N}$ e $225\\ \\text{N}$: **alternativa D**",
+  ],
+  // ESPCEX 2016 · Q4
+  "800040114": [
+    "Desenhe as forças no cubo imerso: para baixo, o peso $\\rho Vg$ e a mola distendida puxando com $kx$; para cima, o empuxo $\\rho_0Vg$ e a tração $T$ do fio.",
+    "No equilíbrio, $T+\\rho_0Vg=\\rho Vg+kx$, ou seja, $T=Vg(\\rho-\\rho_0)+kx$.",
+    "A roldana A é móvel e o mesmo fio a sustenta pelos dois lados, cada um com tração $T$; para equilibrar a força aplicada no seu eixo, $F=2T$.",
+    "Portanto, $F=2\\left[Vg(\\rho-\\rho_0)+kx\\right]$: **alternativa E**",
+  ],
+  // ESPCEX 2016 · Q5
+  "800040381": [
+    "É uma malha única: o gerador de $8\\ \\text{V}$ empurra a corrente e o receptor de $6\\ \\text{V}$ segura, então sobram $8-6=2\\ \\text{V}$ para os resistores.",
+    "Os resistores estão em série: $3+4+3=10\\ \\Omega$, e a corrente da malha é $i=\\dfrac{2}{10}=0{,}20\\ \\text{A}$.",
+    "No resistor de $4\\ \\Omega$, a potência dissipada é $P=Ri^2=4\\cdot(0{,}20)^2=4\\cdot 0{,}04=0{,}16\\ \\text{W}$: **alternativa A**",
+  ],
+  // ESPCEX 2016 · Q6
+  "800025488": [
+    "Partindo do repouso com aceleração constante, o deslocamento é $\\Delta s=\\dfrac{at^2}{2}$; com $9\\ \\text{m}$ em $3\\ \\text{s}$, vem $9=\\dfrac{a\\cdot 9}{2}$, ou seja, $a=2\\ \\text{m/s}^2$.",
+    "A força vale $F=ma=4\\cdot 2=8\\ \\text{N}$, e o seu impulso em $3\\ \\text{s}$ é $I=F\\Delta t=8\\cdot 3=24\\ \\text{N}\\cdot\\text{s}$.",
+    "A velocidade final é $v=at=2\\cdot 3=6\\ \\text{m/s}$, e a quantidade de movimento, $p=mv=4\\cdot 6=24\\ \\text{kg}\\cdot\\text{m/s}$ — igual ao impulso, como manda o teorema: **alternativa C**",
+  ],
+  // ESPCEX 2016 · Q7
+  "800040391": [
+    "Pela regra da mão direita, no centro da espira o campo do fio da esquerda, com corrente para cima, aponta para dentro da página; o do fio da direita, com corrente para baixo, também aponta para dentro da página — eles se somam.",
+    "Cada fio está a $3R$ do centro, então $B_{\\text{fios}}=\\dfrac{\\mu_0i_1}{2\\pi\\cdot 3R}+\\dfrac{\\mu_0i_2}{2\\pi\\cdot 3R}=\\dfrac{\\mu_0(i_1+i_2)}{6\\pi R}$, para dentro da página.",
+    "Para anular, a espira precisa produzir campo de mesmo módulo para fora da página, o que pede corrente no sentido anti-horário; no centro, $B_{\\text{espira}}=\\dfrac{\\mu_0i}{2R}$.",
+    "Igualando os módulos, $\\dfrac{\\mu_0i}{2R}=\\dfrac{\\mu_0(i_1+i_2)}{6\\pi R}$, donde $i=\\dfrac{i_1+i_2}{3\\pi}$, no sentido anti-horário: **alternativa E**",
+  ],
+  // ESPCEX 2016 · Q8
+  "800037673": [
+    "Comprimir é diminuir o volume do gás, e o trabalho realizado sobre ele entra como energia interna, pois o processo é adiabático e não há troca de calor.",
+    "Energia interna maior num gás perfeito significa temperatura maior: o gás esquenta ao ser comprimido.",
+    "Com volume menor e temperatura maior, a pressão também aumenta: volume diminuiu, temperatura e pressão aumentaram: **alternativa D**",
+  ],
+  // ESPCEX 2016 · Q9
+  "800024294": [
+    "Subindo com velocidade constante, o trabalho útil é o de vencer o peso: $W=mgh$, com $m=6\\ \\text{ton}=6000\\ \\text{kg}$.",
+    "Então $W=6000\\cdot 10\\cdot 20=1{,}2\\cdot 10^6\\ \\text{J}$.",
+    "A potência média é esse trabalho dividido pelo tempo: $P=\\dfrac{1{,}2\\cdot 10^6}{10}=1{,}2\\cdot 10^5\\ \\text{W}=120\\ \\text{kW}$: **alternativa A**",
+  ],
+  // ESPCEX 2016 · Q11
+  "800024098": [
+    "Sem atrito, a energia mecânica se conserva: a energia potencial gravitacional do ponto de partida vira energia potencial elástica na compressão máxima da mola, quando a esfera para por um instante.",
+    "Assim, $mgh=\\dfrac{kx^2}{2}$, isto é, $0{,}8\\cdot 10\\cdot 4=\\dfrac{400x^2}{2}$, ou $32=200x^2$.",
+    "Logo, $x^2=0{,}16$ e $x=0{,}40\\ \\text{m}=40\\ \\text{cm}$: **alternativa E**",
+  ],
+  // ESPCEX 2016 · Q12
+  "800022092": [
+    "Em equilíbrio, a força elétrica precisa cancelar o peso: ela aponta para cima, no mesmo sentido do campo, e isso só acontece se a carga for positiva.",
+    "Igualando os módulos, $|q|E=mg$, com $m=10^{-6}\\ \\text{kg}$, $g=10\\ \\text{m/s}^2$ e $E=10^5\\ \\text{N/C}$.",
+    "Então $|q|=\\dfrac{10^{-6}\\cdot 10}{10^5}=10^{-10}\\ \\text{C}=10^{-4}\\ \\mu\\text{C}$, e a carga é positiva: **alternativa D**",
+  ],
+  // ESPCEX 2015 · id 800004512
+  "800004512": [
+    "Faça o balanço de energia até a entrada do looping: a queda de $40\\ \\text{m}$ rende $mg\\cdot 40$, mas o atrito no trecho BC consome $\\mu mg\\cdot 40=0{,}25\\cdot mg\\cdot 40=mg\\cdot 10$; sobra $\\dfrac{mv_C^2}{2}=mg\\cdot 30$, ou seja, $v_C^2=600\\ \\text{m}^2/\\text{s}^2$.",
+    "Subindo até o topo do looping, a $2R$ de altura, a velocidade cai para $v_{\\text{topo}}^2=v_C^2-4gR=600-40R$.",
+    "Para não perder o contato no topo, é preciso pelo menos $v_{\\text{topo}}^2=gR=10R$, quando só o peso faz o papel de centrípeta.",
+    "No limite, $600-40R=10R$, donde $50R=600$ e $R=12\\ \\text{m}$, o maior raio possível: **alternativa C**",
+  ],
+  // ESPCEX 2015 · id 800005177
+  "800005177": [
+    "Não enxergar bem de perto, com o ponto próximo afastado além dos $25\\ \\text{cm}$, é hipermetropia: a imagem se formaria atrás da retina, e a correção pede lente convergente, que ajuda a focalizar antes.",
+    "A vergência é o inverso da distância focal: $V=\\dfrac{1}{f}$, com $f$ em metros.",
+    "Com $V=2{,}0$ dioptrias, $f=\\dfrac{1}{2{,}0}=0{,}50\\ \\text{m}=50\\ \\text{cm}$: lentes convergentes de $50\\ \\text{cm}$: **alternativa D**",
+  ],
+  // ESPCEX 2015 · id 800022093
+  "800022093": [
+    "Monte a função horária com os sinais da orientação: posição inicial $40\\ \\text{m}$, velocidade inicial $-30\\ \\text{m/s}$ (contra o sentido positivo) e aceleração $+10\\ \\text{m/s}^2$.",
+    "Assim, $s=40-30t+\\dfrac{10t^2}{2}=40-30t+5t^2$.",
+    "Em $t=4\\ \\text{s}$: $s=40-120+5\\cdot 16=40-120+80=0\\ \\text{m}$: **alternativa A**",
+  ],
+  // ESPCEX 2015 · id 800022094
+  "800022094": [
+    "Desenhe as três forças na esfera: o peso para baixo, a tração ao longo do fio inclinado de $\\theta$ da vertical e a força elétrica horizontal, empurrando a esfera para longe da placa onde o fio está preso.",
+    "Do triângulo de forças, $\\operatorname{tg}\\theta=\\dfrac{F_{\\text{el}}}{P}=\\dfrac{qE}{mg}$, com $\\operatorname{tg}\\theta=\\dfrac{\\operatorname{sen}\\theta}{\\cos\\theta}=\\dfrac{0{,}6}{0{,}8}=0{,}75$.",
+    "Então $qE=0{,}75\\cdot mg=0{,}75\\cdot 0{,}1\\cdot 10=0{,}75\\ \\text{N}$ e $E=\\dfrac{0{,}75}{1{,}5\\cdot 10^{-6}}=5\\cdot 10^5\\ \\text{N/C}$.",
+    "Como a carga é positiva e a força elétrica aponta da esquerda para a direita, o campo é horizontal, da esquerda para a direita: **alternativa B**",
+  ],
+  // ESPCEX 2015 · id 800022272
+  "800022272": [
+    "Primeiro é preciso esquentar os $4{,}0$ litros, ou seja, $4{,}0\\ \\text{kg}$ de água, de $20\\ ^\\circ\\text{C}$ até $100\\ ^\\circ\\text{C}$: $Q_1=mc\\Delta\\theta=4{,}0\\cdot 4\\cdot 80=1280\\ \\text{kJ}$.",
+    "Depois, vaporizar $2{,}0\\ \\text{kg}$ pede $Q_2=mL=2{,}0\\cdot 2230=4460\\ \\text{kJ}$; no total, $Q=1280+4460=5740\\ \\text{kJ}$.",
+    "O resistor dissipa $P=\\dfrac{E^2}{R}=\\dfrac{50^2}{1}=2500\\ \\text{W}$, toda essa energia indo para a água.",
+    "O tempo é $\\Delta t=\\dfrac{Q}{P}=\\dfrac{5740\\cdot 10^3}{2500}=2296\\ \\text{s}$: **alternativa D**",
+  ],
+  // ESPCEX 2015 · id 800023782
+  "800023782": [
+    "Olhe a rede entre A e B: são três caminhos em paralelo, cada um com dois resistores em série, $R+R=2\\ \\Omega$ por caminho.",
+    "Três resistores iguais de $2\\ \\Omega$ em paralelo equivalem a $R_{AB}=\\dfrac{2}{3}\\ \\Omega$.",
+    "No circuito todo, esse equivalente está em série com o resistor de $1{,}0\\ \\Omega$ junto à fonte: $R_{\\text{total}}=\\dfrac{2}{3}+1=\\dfrac{5}{3}\\ \\Omega$, e a corrente que sai da fonte é $i=\\dfrac{5{,}0}{5/3}=3{,}0\\ \\text{A}$.",
+    "A diferença de potencial entre A e B é a queda no equivalente: $V_{AB}=iR_{AB}=3{,}0\\cdot\\dfrac{2}{3}=2{,}0\\ \\text{V}$: **alternativa B**",
+  ],
+  // ESPCEX 2015 · id 800024100
+  "800024100": [
+    "Separe o lançamento: na vertical, a componente inicial da velocidade se gasta até zerar no topo; por Torricelli, $v_{0y}^2=2gH=2\\cdot 10\\cdot 8{,}45=169$, logo $v_{0y}=13\\ \\text{m/s}$.",
+    "O tempo de subida é $t_{\\text{subida}}=\\dfrac{v_{0y}}{g}=\\dfrac{13}{10}=1{,}3\\ \\text{s}$, e o voo inteiro dura o dobro: $2{,}6\\ \\text{s}$.",
+    "Na horizontal não há aceleração, e a velocidade é a do topo, $9{,}0\\ \\text{m/s}$; o alcance é $A=9{,}0\\cdot 2{,}6=23{,}4\\ \\text{m}$: **alternativa D**",
+  ],
+  // ESPCEX 2015 · id 800025180
+  "800025180": [
+    "Pela simetria da estrutura, cada peça sustenta metade do cilindro: a componente vertical da força de contato de cada lado vale $\\dfrac{1000}{2}=500\\ \\text{N}$.",
+    "Como as peças formam $90^\\circ$ entre si e estão simétricas, cada uma está inclinada de $45^\\circ$, e a força de contato, perpendicular à peça, também faz $45^\\circ$ com a vertical.",
+    "A $45^\\circ$, componente horizontal e vertical têm o mesmo módulo: a horizontal também vale $500\\ \\text{N}$, empurrando cada peça para fora.",
+    "É o cabo DE, horizontal, que segura esse empurrão, então a sua tensão é $T=500\\ \\text{N}$: **alternativa C**",
+  ],
+  // ESPCEX 2015 · id 800039537
+  "800039537": [
+    "Na colisão, a quantidade de movimento se conserva em cada direção: o caminhão 1 traz $p_1=2000\\cdot 30=60000\\ \\text{kg}\\cdot\\text{m/s}$ numa direção e o caminhão 2 traz $p_2=4000\\cdot 20=80000\\ \\text{kg}\\cdot\\text{m/s}$ na perpendicular.",
+    "Somando os vetores perpendiculares, $p=\\sqrt{60000^2+80000^2}=100000\\ \\text{kg}\\cdot\\text{m/s}$ — um triângulo $3$-$4$-$5$ disfarçado.",
+    "Unidos, os dois somam $6000\\ \\text{kg}$, então $v=\\dfrac{100000}{6000}\\approx 16{,}7\\ \\text{m/s}$, que vezes $3{,}6$ dá $60\\ \\text{km/h}$: **alternativa C**",
+  ],
+  // ESPCEX 2015 · Q31
+  "800047577": [
+    "Na esfera, o peso $\\rho Vg$ para baixo é aliviado pelo empuxo dos dois líquidos: $0{,}6\\rho_1Vg$ da parte imersa no líquido 1 mais $0{,}4\\rho_2Vg$ da parte no líquido 2; o que sobra é segurado pela corda BC, com tração $T_{BC}=Vg(\\rho-0{,}6\\rho_1-0{,}4\\rho_2)$.",
+    "No nó B, essa tração puxa para baixo, a mola puxa na horizontal e a corda AB, inclinada de $60^\\circ$ da vertical, segura o conjunto.",
+    "Na vertical, só a componente da tração de AB equilibra o puxão de BC: $T_{AB}\\cos 60^\\circ=T_{BC}$, ou seja, $T_{AB}\\cdot\\dfrac{1}{2}=T_{BC}$.",
+    "Portanto, $T_{AB}=2Vg(\\rho-0{,}6\\rho_1-0{,}4\\rho_2)$: **alternativa E**",
+  ],
+  // ESPCEX 2014 · 800040297
+  "800040297": [
+    "Pense no balanço como um pêndulo simples de comprimento $L=1{,}60\\ \\text{m}$: para oscilações de pequeno ângulo, o período depende só de $L$ e de $g$ — nem da massa da criança, nem da altura que ela atinge.",
+    "A fórmula é $T=2\\pi\\sqrt{\\dfrac{L}{g}}=2\\pi\\sqrt{\\dfrac{1{,}60}{10}}=2\\pi\\sqrt{0{,}16}=2\\pi\\cdot 0{,}40$.",
+    "Logo, uma oscilação completa leva $T=0{,}8\\pi\\ \\text{s}$ (a frequência seria $\\dfrac{1}{0{,}8\\pi}\\approx 0{,}40\\ \\text{Hz}$, e os $80\\ \\text{cm}$ são a altura em relação ao solo, não a amplitude): **alternativa C**",
+  ],
+  // ESPCEX 2014 · Q1
+  "800037811": [
+    "Para a luz ficar presa dentro da fibra, o núcleo precisa ser mais refringente que a casca: o feixe vai do meio mais refringente para o menos refringente, ao contrário do que diz a afirmativa I.",
+    "A reflexão total só acontece quando o ângulo de incidência $\\alpha$ supera o ângulo limite da superfície — se fosse inferior, parte da luz refrataria para a casca; logo, a afirmativa II também é falsa.",
+    "O ângulo limite é dado por $\\operatorname{sen}L=\\dfrac{n_{\\text{casca}}}{n_{\\text{núcleo}}}$, ou seja, depende dos dois índices de refração: afirmativa III correta.",
+    "E, havendo reflexão total, não há raio refratado para a casca: afirmativa IV correta. Restam III e IV: **alternativa B**",
+  ],
+  // ESPCEX 2014 · Q2
+  "800040112": [
+    "Imagine a superfície do líquido como uma única lâmina: nos vasos comunicantes abertos, todos os pontos da superfície estão sob a mesma pressão atmosférica.",
+    "Se um vaso estivesse com o nível mais alto, a pressão na base da ligação seria maior desse lado e empurraria líquido para os outros até igualar.",
+    "No equilíbrio, portanto, os três níveis ficam na mesma altura, qualquer que seja a largura de cada vaso: $h_F=h_G=h_H$: **alternativa A**",
+  ],
+  // ESPCEX 2014 · Q3
+  "800040310": [
+    "Leia o perfil da onda no gráfico: há crista em $x=0$, vale em $x=2{,}0\\ \\text{m}$ e nova crista em $x=4{,}0\\ \\text{m}$; de crista a crista vai um comprimento de onda, $\\lambda=4{,}0\\ \\text{m}$.",
+    "A boia volta ao ponto mais alto a cada $8\\ \\text{s}$, ou seja, esse é o período da onda: $T=8\\ \\text{s}$.",
+    "A velocidade de propagação é $v=\\dfrac{\\lambda}{T}=\\dfrac{4{,}0}{8}=0{,}50\\ \\text{m/s}$: **alternativa D**",
+  ],
+  // ESPCEX 2014 · Q4
+  "800040113": [
+    "Primeiro ache a constante da mola: sem água, o peso $Mg=40\\cdot 10=400\\ \\text{N}$ deforma $5\\ \\text{cm}=0{,}05\\ \\text{m}$, logo $k=\\dfrac{400}{0{,}05}=8000\\ \\text{N/m}$.",
+    "Com metade do cubo submersa, o empuxo ajuda a sustentar: o volume do cubo é $(0{,}40)^3=0{,}064\\ \\text{m}^3$, metade é $0{,}032\\ \\text{m}^3$ e $E=1000\\cdot 0{,}032\\cdot 10=320\\ \\text{N}$.",
+    "Sobra para a mola segurar $400-320=80\\ \\text{N}$, o que deforma $x=\\dfrac{80}{8000}=0{,}010\\ \\text{m}=1{,}0\\ \\text{cm}$: **alternativa E**",
+  ],
+  // ESPCEX 2014 · Q5
+  "800005764": [
+    "Desenhe as forças magnéticas: em cada lado, $F=BiL=0{,}05\\cdot 6{,}0\\cdot 0{,}18=0{,}054\\ \\text{N}$, perpendicular ao lado, com o campo entrando no plano da espira.",
+    "No lado horizontal, a corrente vai para a esquerda e a força aponta para baixo; nos lados inclinados, as forças apontam para fora do triângulo, com componente vertical para cima de $F\\cos 60^\\circ=0{,}054\\cdot 0{,}50=0{,}027\\ \\text{N}$ em cada um.",
+    "Somando: para cima, $2\\cdot 0{,}027=0{,}054\\ \\text{N}$, exatamente o empurrão para baixo do lado horizontal — as forças magnéticas se cancelam (as componentes horizontais também).",
+    "Restam o peso e as duas trações: $2T=mg=0{,}004\\cdot 10=0{,}04\\ \\text{N}$, ou seja, $T=0{,}02\\ \\text{N}$ em cada corda: **alternativa B**",
+  ],
+  // ESPCEX 2014 · Q6
+  "800047708": [
+    "Conte as polias móveis do desenho: são três, e cada uma divide a força por dois; assim, a corda presa em $B$ puxa a barra para cima com apenas $\\dfrac{P}{2^3}=\\dfrac{P}{8}$.",
+    "Para a barra ficar horizontal em equilíbrio, os torques em relação à articulação $A$ devem se cancelar: o torque da força $F$, para baixo a uma distância $AX$, iguala o torque da corda em $B$, a uma distância $L$.",
+    "Então $F\\cdot AX=\\dfrac{P}{8}\\cdot L$, e isolando a distância: $AX=\\dfrac{P\\cdot L}{8\\cdot F}$: **alternativa A**",
+  ],
+  // ESPCEX 2014 · Q8
+  "800047710": [
+    "Desenhe a escada: $5\\ \\text{m}$ de comprimento, pé a $4\\ \\text{m}$ da parede, logo o topo está a $3\\ \\text{m}$ de altura (triângulo $3$-$4$-$5$); a parede sem atrito empurra a escada horizontalmente com força $N_B$, e o atrito no piso segura com $f=N_B$.",
+    "O torque em relação ao pé $A$ equilibra: $N_B\\cdot 3$ (força da parede, a $3\\ \\text{m}$ de altura) contra o peso do trabalhador, a $4\\ \\text{m}$ horizontais de $A$, e o da escada, cujo centro fica a $2\\ \\text{m}$: $3N_B=700\\cdot 4+100\\cdot 2=3000$, donde $N_B=1000\\ \\text{N}$.",
+    "A normal do piso sustenta os dois pesos: $N_A=(70+10)\\cdot 10=800\\ \\text{N}$; na iminência de deslizar, $f=\\mu_e N_A$.",
+    "Portanto $\\mu_e=\\dfrac{1000}{800}=1{,}25$: **alternativa E**",
+  ],
+  // ESPCEX 2014 · Q10
+  "800004724": [
+    "Redesenhe o circuito: há dois ramos em paralelo, $R_1+R_2=0{,}3+0{,}6=0{,}9\\ \\Omega$ em cima e $R_3+R_4=0{,}6+0{,}3=0{,}9\\ \\Omega$ embaixo, e esse conjunto está em série com $R_5=0{,}15\\ \\Omega$ e o amperímetro.",
+    "O paralelo vale $\\dfrac{0{,}9}{2}=0{,}45\\ \\Omega$; somando $R_5$, a resistência total é $0{,}60\\ \\Omega$ e a corrente total, que o amperímetro lê, é $i=\\dfrac{1{,}5}{0{,}60}=2{,}50\\ \\text{A}$.",
+    "Como os ramos são iguais, cada um carrega metade: $1{,}25\\ \\text{A}$; no ramo de cima, a queda em $R_1$ é $1{,}25\\cdot 0{,}3=0{,}375\\ \\text{V}$ e, no de baixo, a queda em $R_3$ é $1{,}25\\cdot 0{,}6=0{,}750\\ \\text{V}$.",
+    "O voltímetro liga os pontos médios dos dois ramos, então lê a diferença dessas quedas: $0{,}750-0{,}375=0{,}375\\ \\text{V}$; leituras de $0{,}375\\ \\text{V}$ e $2{,}50\\ \\text{A}$: **alternativa A**",
+  ],
+  // ESPCEX 2014 · Q11
+  "800003695": [
+    "A balança não mede o peso, e sim a força normal que ela exerce sobre a pessoa; acelerando para cima, essa força precisa vencer o peso e ainda fornecer a aceleração.",
+    "Pela segunda lei de Newton: $N-mg=ma$, ou seja, $N=m(g+a)=80\\cdot(10+2{,}0)=80\\cdot 12$.",
+    "A balança indica $N=960\\ \\text{N}$: **alternativa D**",
+  ],
+  // ESPCEX 2014 · Q12
+  "800022732": [
+    "Leia o gráfico: $F$ está a $2{,}0\\cdot 10^5\\ \\text{N/m}^2$ e $0{,}15\\ \\text{m}^3$, $G$ a $0{,}50\\ \\text{m}^3$, $H$ a $1{,}0\\cdot 10^5\\ \\text{N/m}^2$ e $1{,}0\\ \\text{m}^3$, e $I$ a $0{,}25\\ \\text{m}^3$; num ciclo fechado, a variação total de energia interna é zero.",
+    "Em $FG$, expansão isobárica: o trabalho é $W_{FG}=2{,}0\\cdot 10^5\\cdot(0{,}50-0{,}15)=70\\ \\text{kJ}$ e, recebendo $200\\ \\text{kJ}$ de calor, $\\Delta U_{FG}=200-70=130\\ \\text{kJ}$; em $GH$, isotérmica, $\\Delta U_{GH}=0$.",
+    "Em $HI$, compressão isobárica: $W_{HI}=1{,}0\\cdot 10^5\\cdot(0{,}25-1{,}0)=-75\\ \\text{kJ}$ e, perdendo $220\\ \\text{kJ}$ de calor, $\\Delta U_{HI}=-220-(-75)=-145\\ \\text{kJ}$.",
+    "Para o ciclo fechar com variação total nula, $\\Delta U_{IF}=-130-0+145=15\\ \\text{kJ}$: **alternativa C**",
+  ],
+  // ESPCEX 2013 · Q21
+  "800004648": [
+    "As tomadas estão em paralelo, então as potências se somam; o disjuntor de $25\\ \\text{A}$ em $127\\ \\text{V}$ suporta no máximo $P=127\\cdot 25=3175\\ \\text{W}$.",
+    "Some cada combinação: micro-ondas, lava-louça e geladeira dão $2000+1500+250=3750\\ \\text{W}$, acima do limite; as demais ficam abaixo ($1950$, $2450$, $1050$ e $2800\\ \\text{W}$).",
+    "Só a primeira combinação desarma o disjuntor: **alternativa A**",
+  ],
+  // ESPCEX 2013 · Q22
+  "800022273": [
+    "Calcule a água do mês: são $4$ pessoas $\\cdot\\ 80\\ \\text{L}$ por dia $\\cdot\\ 30$ dias $=9600\\ \\text{L}$, ou seja, $9600\\ \\text{kg}=9{,}6\\cdot 10^6\\ \\text{g}$ para aquecer de $20^\\circ\\text{C}$ a $60^\\circ\\text{C}$.",
+    "O calor necessário é $Q=mc\\Delta T=9{,}6\\cdot 10^6\\cdot 4{,}2\\cdot 40\\approx 1{,}61\\cdot 10^9\\ \\text{J}$ no mês.",
+    "Cada metro quadrado recebe $2{,}016\\cdot 10^8\\ \\text{J}$ no mês, mas só metade vira aquecimento: $1{,}008\\cdot 10^8\\ \\text{J/m}^2$ úteis.",
+    "A área necessária é $A=\\dfrac{1{,}61\\cdot 10^9}{1{,}008\\cdot 10^8}=16{,}0\\ \\text{m}^2$: **alternativa E**",
+  ],
+  // ESPCEX 2013 · Q23
+  "800004979": [
+    "Com a chave aberta, $L_1$ e $L_2$ estão em série sob as duas pilhas ($2V$): cada uma fica com $V$ e corrente $\\dfrac{V}{R}$, enquanto $L_3$ está apagada.",
+    "Ao fechar a chave, $L_3$ entra em paralelo com $L_2$; esse paralelo vale $\\dfrac{R}{2}$ e fica em série com $L_1$, totalizando $\\dfrac{3R}{2}$.",
+    "A corrente de $L_1$ passa a $\\dfrac{2V}{3R/2}=\\dfrac{4V}{3R}$, maior que antes; a tensão sobre o paralelo cai para $\\dfrac{2V}{3}$, então $L_2$ diminui e $L_3$, que estava apagada, passa a conduzir.",
+    "Duas lâmpadas têm a corrente aumentada, $L_1$ e $L_3$: **alternativa A**",
+  ],
+  // ESPCEX 2013 · Q24
+  "800047848": [
+    "Flutuando em equilíbrio, o peso do cubo iguala o empuxo: o que importa é a fração submersa do volume.",
+    "A parte submersa tem $32\\ \\text{cm}$ dos $40\\ \\text{cm}$ de aresta, ou seja, $\\dfrac{32}{40}=0{,}80$ do volume está dentro da água.",
+    "Logo, a densidade do cubo é $0{,}80$ da densidade da água: $0{,}80\\ \\dfrac{\\text{g}}{\\text{cm}^3}$: **alternativa E**",
+  ],
+  // ESPCEX 2013 · Q25
+  "800004767": [
+    "O peso de $800\\ \\text{N}$ atua no centro do portão, a $0{,}80\\ \\text{m}$ (metade da largura de $1{,}60\\ \\text{m}$) da linha das dobradiças, tendendo a girar o portão para fora do muro.",
+    "Quem segura esse giro é o par de forças horizontais das dobradiças, separadas por $1{,}60\\ \\text{m}$: uma empurra num sentido, a outra no oposto, formando um binário de momento $H\\cdot 1{,}60$.",
+    "Equilibrando os momentos: $H\\cdot 1{,}60=800\\cdot 0{,}80=640$, donde $H=400\\ \\text{N}$ em cada dobradiça: **alternativa C**",
+  ],
+  // ESPCEX 2013 · Q26
+  "800040004": [
+    "A carga $Q$ é atraída pela carga $-q$ ao longo do próprio fio que a prende em $A$ (a $30^\\circ$ da vertical), então a tração nesse fio vale a força elétrica: $F_e=\\dfrac{K_0Qq}{d^2}$, puxando $A$ para baixo com componente vertical $F_e\\cos 30^\\circ$.",
+    "Do outro lado, o fio $BC$ faz $60^\\circ$ com a vertical e puxa $B$ para baixo com componente vertical $T_{BC}\\cos 60^\\circ=\\dfrac{T_{BC}}{2}$.",
+    "No equilíbrio da barra, os torques em relação ao apoio $O$ se cancelam; como $BO$ é o triplo de $AO$, o lado $B$ tem o triplo de alavanca: $F_e\\cdot\\dfrac{\\sqrt{3}}{2}\\cdot AO=\\dfrac{T_{BC}}{2}\\cdot 3\\,AO$.",
+    "Isolando, $T_{BC}=\\dfrac{\\sqrt{3}}{3}F_e=\\dfrac{\\sqrt{3}K_0Qq}{3d^2}$: **alternativa C**",
+  ],
+  // ESPCEX 2013 · Q27
+  "800047850": [
+    "A corda puxa o trabalhador em direção à polia, inclinada de $\\theta$: a componente horizontal, $T\\cos\\theta=0{,}8T$, tenta arrastá-lo, e a vertical, $T\\operatorname{sen}\\theta=0{,}6T$, alivia o peso sobre o chão.",
+    "A normal fica $N=700-0{,}6T$ e o atrito máximo é $\\mu_e N=1{,}0\\cdot(700-0{,}6T)$; no limite de deslizar, $0{,}8T=700-0{,}6T$.",
+    "Daí $1{,}4T=700$ e $T=500\\ \\text{N}$; como cada telha pesa $2\\cdot 10=20\\ \\text{N}$, são $\\dfrac{500}{20}=25$ telhas: **alternativa B**",
+  ],
+  // ESPCEX 2013 · Q28
+  "800047852": [
+    "Use a regra da mão direita em cada fonte: o fio $B$, com corrente para cima, cria em $O$ (a $2{,}0\\ \\text{m}$ à sua direita) campo entrando no plano, de módulo $\\dfrac{\\mu_0 i}{2\\pi\\cdot 2}=1{,}0\\cdot 10^{-7}\\ \\text{T}$.",
+    "O fio $A$, com corrente para baixo e a $4{,}0\\ \\text{m}$ de $O$, cria campo saindo do plano, de módulo $\\dfrac{\\mu_0 i}{2\\pi\\cdot 4}=0{,}5\\cdot 10^{-7}\\ \\text{T}$.",
+    "A espira, percorrida no sentido anti-horário, cria no centro campo saindo do plano: $B=\\dfrac{\\mu_0 i}{2R}=\\dfrac{4\\pi\\cdot 10^{-7}\\cdot 1}{2\\cdot\\pi/4}=8{,}0\\cdot 10^{-7}\\ \\text{T}$.",
+    "Somando com os sinais (saindo positivo): $8{,}0+0{,}5-1{,}0=7{,}5$, ou seja, $7{,}5\\cdot 10^{-7}\\ \\text{T}$: **alternativa D**",
+  ],
+  // ESPCEX 2013 · Q29
+  "800015797": [
+    "Separe o movimento: na horizontal, a esfera mantém $5\\ \\text{m/s}$ e percorre $5\\ \\text{m}$, levando $t=\\dfrac{5}{5}=1\\ \\text{s}$ até o solo.",
+    "Nesse $1\\ \\text{s}$ de queda, a gravidade constrói a componente vertical $v_y=gt=10\\cdot 1=10\\ \\text{m/s}$.",
+    "Combinando as componentes perpendiculares: $v=\\sqrt{5^2+10^2}=\\sqrt{125}=5\\sqrt{5}\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // ESPCEX 2013 · Q30
+  "800037807": [
+    "Para raios quase verticais (ângulos pequenos), a profundidade aparente é a profundidade real reduzida pela razão entre os índices: a luz sai da água para o ar e se afasta da normal, fazendo a fonte parecer mais rasa.",
+    "A relação é $h=H\\cdot\\dfrac{n_{\\text{ar}}}{n_{\\text{água}}}=1{,}33\\cdot\\dfrac{1}{1{,}33}$.",
+    "Logo, a fonte parece estar a $h=1{,}00\\ \\text{m}$ de profundidade: **alternativa B**",
+  ],
+  // ESPCEX 2013 · Q31
+  "800039392": [
+    "No choque, o projétil se aloja no bloco: a quantidade de movimento se conserva, $mv=(M+m)V$, ou seja, $0{,}020\\cdot 200=0{,}200\\cdot V$ e o conjunto sai com $V=20\\ \\text{m/s}$.",
+    "A energia cinética do conjunto é $\\dfrac{1}{2}\\cdot 0{,}200\\cdot 20^2=40\\ \\text{J}$, e é ela que vai virar energia potencial elástica na compressão máxima.",
+    "Então $\\dfrac{1}{2}kx^2=40$, isto é, $\\dfrac{1}{2}\\cdot 2\\cdot 10^3\\cdot x^2=40$, donde $x^2=0{,}04$ e $x=0{,}20\\ \\text{m}=20{,}0\\ \\text{cm}$: **alternativa D**",
+  ],
+  // ESPCEX 2013 · Q32
+  "800040296": [
+    "Compare $x=8\\cos(8\\pi t)$ com a forma geral do MHS, $x=A\\cos(\\omega t)$: a amplitude é $8\\ \\text{cm}$ e a frequência angular é $\\omega=8\\pi\\ \\text{rad/s}$.",
+    "Como $\\omega=2\\pi f$, temos $f=\\dfrac{8\\pi}{2\\pi}=4\\ \\text{Hz}$.",
+    "A peneira executa $4$ oscilações a cada segundo: **alternativa B**",
   ],
 };
