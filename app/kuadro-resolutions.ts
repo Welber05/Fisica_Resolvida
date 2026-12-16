@@ -1,4 +1,4 @@
-// Resoluções textuais do Kuadro: 1.729 de 1.729 objetivas e 320 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.729 de 1.729 objetivas e 420 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
@@ -25,9 +25,19 @@
 // IFSP, UEM, UFSC e UFV 1/1 — objetivas do Kuadro fechadas: 1.729/1.729.
 // Discursivas: UNICAMP 2024-2001 completas no acervo — UNICAMP
 // discursiva fechada: 231 de 231 (sem UNICAMP 2020). FUVEST discursiva
-// 2024-2012 completas no acervo (89 de 189; sem FUVEST 2023). Restam
-// 253 discursivas: FUVEST 100 (2011-1998), UNESP 58, UFPR 48, UFU 28,
+// 2024-1998 completas no acervo — FUVEST discursiva fechada: 189 de 189
+// (sem FUVEST 2023, 2006 e 1999-2000 no acervo). Restam
+// 153 discursivas: UNESP 58, UFPR 48, UFU 28,
 // UEL 10 e avulsas UERJ 3, UFMG 2, UFRJ 2, PUC 1, UFPE 1.
+// FUVEST discursivas 2011-1998: figura incompleta com resolucao
+// condicional/simbólica — 2007 seta luminosa e duas lentes (id
+// 800044882; SVG recortado, sem grade/pontos A/B/focos; candidata a
+// reposicao da folha original). Pressupostos declarados: 2004 Q10
+// campo terrestre horizontal ausente (B_T=0,20 gauss; so o item a
+// depende), 2002 caixa d'agua calor especifico ausente (c=4,2
+// J/(g.C)), 2008 P1/P2 ausentes na figura (assumidos no eixo x).
+// Questoes sem numero: 2011 x3, 2010 Q3/Q4 duplicados, 2009 x2,
+// 2008 x10, 2007 x10, 2002 x10 e 1998 x1 (comentarios com id).
 // FUVEST discursivas 2022-2012: figuras/"note e adote" ausentes com
 // pressuposto explicitado — 2021 Q4 (faltam Figura 2 e diagramas da
 // folha de respostas; geometria reconstruida, conferir no original),
@@ -14796,5 +14806,887 @@ export const kuadroResolutions: Record<number, string[]> = {
     "c) **c) $E_c=1{,}7\\ \\text{eV}$**.",
     "d) A emissão só é possível se o fóton tiver pelo menos a energia de extração, $hf_0=W$. A frequência mínima, ou de corte, é $f_0=\\dfrac{W}{h}=\\dfrac{2{,}3}{4\\times10^{-15}}\\approx5{,}8\\times10^{14}\\ \\text{Hz}$. Abaixo dela, por mais intensa que seja a luz, nenhum fóton individual tem energia para arrancar um elétron do sódio — é a assinatura do efeito fotoelétrico.",
     "d) **d) $f_0\\approx5{,}8\\times10^{14}\\ \\text{Hz}$**.",
+  ],
+  // FUVEST 2011 · Q1 (discursiva)
+  "800036272": [
+    "a) A tampa tem área $0{,}40\\ \\text{m}\\times0{,}50\\ \\text{m}=0{,}20\\ \\text{m}^{2}$. Como cada metro quadrado recebe $1\\ \\text{kW}=1000\\ \\text{W}$, a potência que entra é um quinto disso: $P=1000\\times0{,}20=200\\ \\text{W}$, toda absorvida pela água, pela hipótese do enunciado.",
+    "a) **a) $P=200\\ \\text{W}$**.",
+    "b) $300\\ \\text{ml}$ de água têm massa $300\\ \\text{g}$ (densidade $1\\ \\text{g/cm}^{3}$). Aquecer de $25\\ ^{\\circ}\\text{C}$ a $100\\ ^{\\circ}\\text{C}$ é variar $75\\ ^{\\circ}\\text{C}$; com calor específico $4\\ \\text{J/(g}\\ ^{\\circ}\\text{C)}$, a energia é $E=mc\\Delta T=300\\times4\\times75=90000\\ \\text{J}$.",
+    "b) **b) $E=9{,}0\\times10^{4}\\ \\text{J}$**.",
+    "c) Evaporar $1/3$ da água é evaporar $100\\ \\text{g}$, o que custa $100\\times2200=220000\\ \\text{J}$, além dos $90000\\ \\text{J}$ do aquecimento: total de $310000\\ \\text{J}$. Recebendo $200\\ \\text{J}$ por segundo, o tempo é $T=\\dfrac{310000}{200}=1550\\ \\text{s}$, cerca de $26\\ \\text{min}$.",
+    "c) **c) $T=1550\\ \\text{s}\\approx26\\ \\text{min}$**.",
+  ],
+  // FUVEST 2011 · Q2 (discursiva)
+  "800036273": [
+    "a) Caindo $5\\ \\text{m}$ a partir do repouso, o saco troca altura por velocidade: $v=\\sqrt{2gh}=\\sqrt{2\\times10\\times5}=10\\ \\text{m/s}$ ao tocar a tábua.",
+    "a) **a) $v=10\\ \\text{m/s}$**.",
+    "b) Parar em $0{,}05\\ \\text{s}$ significa anular a quantidade de movimento $mv=20\\times10=200\\ \\text{kg}\\cdot\\text{m/s}$ nesse intervalo: a força resultante média para cima é $\\dfrac{200}{0{,}05}=4000\\ \\text{N}$. Somando o peso do saco, $mg=200\\ \\text{N}$, que a tábua também precisa sustentar, a força média total sobre o peito é $4000+200=4200\\ \\text{N}$ (peso da tábua desprezado, como manda o enunciado).",
+    "b) **b) $F_{\\text{média}}=4200\\ \\text{N}$**.",
+    "c) Os $4200\\ \\text{N}$ se repartem igualmente pelos $400$ pregos: cada um empurra com $\\dfrac{4200}{400}=10{,}5\\ \\text{N}$. A ponta de cada prego tem $4\\ \\text{mm}^{2}=0{,}04\\ \\text{cm}^{2}$, logo a pressão de cada prego é $\\dfrac{10{,}5}{0{,}04}=262{,}5\\ \\text{N/cm}^{2}$ — é a repartição entre muitos pregos que torna o número de circo suportável.",
+    "c) **c) $262{,}5\\ \\text{N/cm}^{2}$ por prego**.",
+  ],
+  // FUVEST 2011 · Q3 (discursiva)
+  "800036274": [
+    "a) $288\\ \\text{km/h}$ são $80\\ \\text{m/s}$. A energia cinética final do trem de $500\\ \\text{t}=5\\times10^{5}\\ \\text{kg}$ é $\\dfrac{1}{2}mv^{2}=\\dfrac{1}{2}\\times5\\times10^{5}\\times80^{2}=1{,}6\\times10^{9}\\ \\text{J}$. Com os motores entregando $8\\ \\text{MW}=8\\times10^{6}\\ \\text{J}$ por segundo o tempo todo, o tempo é $\\dfrac{1{,}6\\times10^{9}}{8\\times10^{6}}=200\\ \\text{s}$, pouco mais de $3\\ \\text{min}$.",
+    "a) **a) $t=200\\ \\text{s}$**.",
+    "b) Na curva de raio mínimo $5\\ \\text{km}=5000\\ \\text{m}$, a força centrípeta total necessária é $\\dfrac{mv^{2}}{R}=\\dfrac{5\\times10^{5}\\times80^{2}}{5000}=6{,}4\\times10^{5}\\ \\text{N}$, fornecida pelo contato rodas–trilhos. Repartida igualmente entre as $80$ rodas: $\\dfrac{6{,}4\\times10^{5}}{80}=8000\\ \\text{N}$ por roda, na direção horizontal, apontando para o centro da curva.",
+    "b) **b) $8000\\ \\text{N}$ por roda**.",
+    "c) Freando como gerador de $8\\ \\text{MW}$ a $80\\ \\text{m/s}$, a força de frenagem é $F=\\dfrac{P}{v}=\\dfrac{8\\times10^{6}}{80}=1{,}0\\times10^{5}\\ \\text{N}$. A aceleração (retardadora) é $a=\\dfrac{F}{m}=\\dfrac{1{,}0\\times10^{5}}{5\\times10^{5}}=0{,}20\\ \\text{m/s}^{2}$, no sentido oposto ao do movimento.",
+    "c) **c) $a=0{,}20\\ \\text{m/s}^{2}$, retardando o trem**.",
+  ],
+  // FUVEST 2011 · Q4 (discursiva)
+  "800036275": [
+    "a) Marque os pontos da tabela no plano $I\\times U$ e ligue-os por uma curva suave: a corrente fica praticamente constante em $1{,}0\\ \\text{A}$ de $U=0{,}10\\ \\text{V}$ até $U=0{,}30\\ \\text{V}$, cai pouco até $0{,}40\\ \\text{V}$ ($0{,}98\\ \\text{A}$) e depois desce cada vez mais rápido — $0{,}90\\ \\text{A}$ em $0{,}50\\ \\text{V}$, $0{,}80\\ \\text{A}$ em $0{,}52\\ \\text{V}$, $0{,}62\\ \\text{A}$ em $0{,}56\\ \\text{V}$, $0{,}40\\ \\text{A}$ em $0{,}58\\ \\text{V}$ — até zerar em $U=0{,}60\\ \\text{V}$. É a curva característica típica de uma célula fotovoltaica: fonte de corrente quase ideal até perto da tensão de circuito aberto.",
+    "a) **a) Curva com patamar de $I\\approx1{,}0\\ \\text{A}$ até $U\\approx0{,}3\\ \\text{V}$ e queda acentuada até $I=0$ em $U=0{,}60\\ \\text{V}$**.",
+    "b) A potência fornecida é $P=UI$ em cada ponto da tabela: $0{,}40\\times0{,}98\\approx0{,}39\\ \\text{W}$; $0{,}50\\times0{,}90=0{,}45\\ \\text{W}$; $0{,}52\\times0{,}80\\approx0{,}42\\ \\text{W}$; $0{,}54\\times0{,}75\\approx0{,}41\\ \\text{W}$. O máximo está em torno de $U=0{,}50\\ \\text{V}$ e $I=0{,}90\\ \\text{A}$: $P_{m}\\approx0{,}45\\ \\text{W}$. A resistência nessa condição é $R=\\dfrac{U}{I}=\\dfrac{0{,}50}{0{,}90}\\approx0{,}56\\ \\Omega$.",
+    "b) **b) $P_{m}\\approx0{,}45\\ \\text{W}$, com $R\\approx0{,}56\\ \\Omega$**.",
+    "c) Com $U=0{,}3\\ \\text{V}$, a tabela dá $I=1{,}0\\ \\text{A}$, ou seja, potência fornecida de $0{,}3\\times1{,}0=0{,}30\\ \\text{W}$. A potência incidente sobre a célula de $20\\ \\text{cm}^{2}=2{,}0\\times10^{-3}\\ \\text{m}^{2}$, sob $1\\ \\text{kW/m}^{2}$, é $1000\\times2{,}0\\times10^{-3}=2{,}0\\ \\text{W}$. A eficiência é $\\dfrac{0{,}30}{2{,}0}=0{,}15$, isto é, $15\\%$.",
+    "c) **c) Eficiência de $15\\%$**.",
+  ],
+  // FUVEST 2011 · Q5 (discursiva)
+  "800036276": [
+    "a) Dados da figura e do \"note e adote\": o peixe está a $1\\ \\text{m}$ de profundidade, o raio sai da água a $x=0{,}9\\ \\text{m}$ da vertical do peixe, $n_{\\text{água}}=1{,}3$ e $n_{\\text{ar}}=1$. Dentro da água, o ângulo $\\alpha$ com a normal satisfaz $\\operatorname{tg}\\alpha=\\dfrac{0{,}9}{1}=0{,}90$; pela tabela da figura, $\\operatorname{tg}42^{\\circ}=0{,}90$, logo $\\alpha=42^{\\circ}$.",
+    "a) **a) $\\alpha=42^{\\circ}$**.",
+    "b) Ao sair para o ar, o raio se afasta da normal. Por Snell, $n_{\\text{água}}\\operatorname{sen}\\alpha=n_{\\text{ar}}\\operatorname{sen}\\theta$, ou seja, $\\operatorname{sen}\\theta=1{,}3\\times\\operatorname{sen}42^{\\circ}=1{,}3\\times0{,}67\\approx0{,}87$; pela tabela, $\\theta=60^{\\circ}$ com a normal. A lança é atirada ao longo desse raio aparente, fazendo com a superfície o ângulo complementar: $\\beta=90^{\\circ}-60^{\\circ}=30^{\\circ}$.",
+    "b) **b) $\\beta=30^{\\circ}$**.",
+    "c) O jovem enxerga o peixe ao longo do prolongamento da lança, sobre a vertical do peixe real. Nesse triângulo, $\\operatorname{tg}\\beta=\\dfrac{y}{x}$, com $\\operatorname{tg}30^{\\circ}=0{,}58$ da tabela: $y=0{,}9\\times0{,}58\\approx0{,}52\\ \\text{m}$. O peixe parece estar a cerca de metade da profundidade real — por isso a lança, atirada na direção aparente, passa acima dele.",
+    "c) **c) $y\\approx0{,}52\\ \\text{m}$**.",
+  ],
+  // FUVEST 2011 · Q6 (discursiva)
+  "800036277": [
+    "a) Pelo esquema da folha de respostas, a extremidade da cauda é o ponto $O$, o centro de massa está a $16\\ \\text{cm}$ de $O$ na direção da força $C$, que faz $30^{\\circ}$ com o tronco vertical, e o peso vale $P=1\\ \\text{N}$. A força $C$ é aplicada no próprio ponto $O$, logo seu momento em relação a $O$ é nulo. Já o peso age no CM, cuja distância horizontal ao tronco é $16\\operatorname{sen}30^{\\circ}=16\\times0{,}5=8\\ \\text{cm}=0{,}08\\ \\text{m}$; o momento do peso em relação a $O$ é $M_{P}=1\\times0{,}08=0{,}08\\ \\text{N}\\cdot\\text{m}$, tendendo a afastar o corpo do tronco.",
+    "a) **a) $M_{P}=0{,}08\\ \\text{N}\\cdot\\text{m}$ e $M_{C}=0$**.",
+    "b) A força $T$ dos pés passa pelo CM e, pelo esquema, é perpendicular à linha $O$–CM; sua distância ao ponto $O$ é, portanto, os próprios $16\\ \\text{cm}=0{,}16\\ \\text{m}$, e seu momento vale $M_{T}=0{,}16\\,T$, em sentido oposto ao do peso. No equilíbrio, os momentos se cancelam: $0{,}16\\,T=0{,}08$, donde $T=0{,}5\\ \\text{N}$.",
+    "b) **b) $M_{T}=0{,}16\\,T$ (em $\\text{N}\\cdot\\text{m}$, com $T$ em newtons) e $T=0{,}5\\ \\text{N}$**.",
+    "c) No equilíbrio de forças, as componentes horizontais de $T$ e $C$ se cancelam. $T$ faz $30^{\\circ}$ com a horizontal e $C$ faz $30^{\\circ}$ com a vertical, logo $T\\cos30^{\\circ}=C\\operatorname{sen}30^{\\circ}$, ou seja, $C=T\\dfrac{\\cos30^{\\circ}}{\\operatorname{sen}30^{\\circ}}=0{,}5\\times\\dfrac{0{,}87}{0{,}5}\\approx0{,}87\\ \\text{N}$. Conferindo na vertical: $C\\cos30^{\\circ}+T\\operatorname{sen}30^{\\circ}\\approx0{,}75+0{,}25=1{,}0\\ \\text{N}$, exatamente o peso.",
+    "c) **c) $C\\approx0{,}87\\ \\text{N}$**.",
+  ],
+  // FUVEST 2011 · cachorro de brinquedo com mola (discursiva, id 800044722)
+  "800044722": [
+    "a) O conjunto anda com velocidade constante, então a força do menino só precisa vencer o atrito cinético das duas partes. Com $\\mu=0{,}3$ e $g=10\\ \\text{m/s}^{2}$: atrito em $A$: $0{,}3\\times0{,}5\\times10=1{,}5\\ \\text{N}$; atrito em $B$: $0{,}3\\times1\\times10=3{,}0\\ \\text{N}$. Somando, $T=4{,}5\\ \\text{N}$.",
+    "a) **a) $T=4{,}5\\ \\text{N}$**.",
+    "b) Em $2\\ \\text{min}=120\\ \\text{s}$ a $0{,}1\\ \\text{m/s}$, o brinquedo avança $0{,}1\\times120=12\\ \\text{m}$. O trabalho da força do menino é força vezes distância: $W=4{,}5\\times12=54\\ \\text{J}$, todo dissipado pelo atrito, já que a velocidade não muda.",
+    "b) **b) $W=54\\ \\text{J}$**.",
+    "c) A parte $A$ também se move com velocidade constante: a única força horizontal para a frente sobre ela é a da mola, que deve equilibrar seu atrito de $1{,}5\\ \\text{N}$. Logo $F=1{,}5\\ \\text{N}$.",
+    "c) **c) $F=1{,}5\\ \\text{N}$**.",
+    "d) Uma força de $1{,}5\\ \\text{N}$ numa mola de $k=10\\ \\text{N/m}$ a estica de $\\Delta x=\\dfrac{F}{k}=\\dfrac{1{,}5}{10}=0{,}15\\ \\text{m}=15\\ \\text{cm}$. Somando o comprimento relaxado de $10\\ \\text{cm}$, a mola em movimento mede $x=25\\ \\text{cm}$.",
+    "d) **d) $x=25\\ \\text{cm}$**.",
+  ],
+  // FUVEST 2011 · montanha-russa e fases históricas (discursiva, id 800047429)
+  "800047429": [
+    "a) Primeira fase, a ascensão contínua do século XVI a meados do século XIX: é a formação do mundo moderno — expansão marítima e colonial europeia, acumulação de capital, iluminismo e Revolução Industrial —, um processo longo e aparentemente progressivo, como a subida metódica do carrinho. Segunda fase, a queda vertiginosa por volta de 1870: com a segunda Revolução Industrial, o imperialismo, as grandes cidades e as massas, o ritmo das mudanças acelera de repente e as referências tradicionais de espaço, tempo e costumes se perdem — não por acaso, é a época em que surgem os parques de diversões e a própria montanha-russa. (A terceira fase, o \"loop\", seria a contemporaneidade globalizada, de mudanças ainda mais rápidas e radicais.)",
+    "a) **a) Ascensão: expansão colonial, capitalismo e industrialização entre os séculos XVI e XIX; queda: aceleração brusca das mudanças a partir de cerca de 1870, com imperialismo, urbanização e perda das referências tradicionais**.",
+    "b) 1. Pela figura, no trecho retilíneo do ponto $2$ a pista desce $10\\ \\text{m}$ na vertical para $3\\ \\text{m}$ na horizontal, ou seja, o trecho mede $\\sqrt{10^{2}+3^{2}}=\\sqrt{109}\\approx10{,}4\\ \\text{m}$ e o seno do ângulo com a horizontal é $\\dfrac{10}{10{,}4}\\approx0{,}96$. A aceleração tangencial é a componente do peso ao longo da pista: $a_{t}=g\\operatorname{sen}\\theta\\approx10\\times0{,}96=9{,}6\\ \\text{m/s}^{2}$, quase a queda livre, de tão inclinado o trecho.",
+    "b) **b) 1. $a_{t}\\approx9{,}6\\ \\text{m/s}^{2}$**.",
+    "b) 2. Pela figura, o ponto $1$ está a $20\\ \\text{m}$ de altura e o loop tem raio $8\\ \\text{m}$, de modo que o ponto $3$, no topo do loop, está a $16\\ \\text{m}$. Sem atrito, a energia mecânica se conserva: o carrinho perde $4\\ \\text{m}$ de altura entre $1$ e $3$, convertidos em energia cinética, $\\dfrac{1}{2}mv^{2}=mg\\times4$, donde $v=\\sqrt{2\\times10\\times4}=\\sqrt{80}\\approx8{,}9\\ \\text{m/s}$.",
+    "b) **b) 2. $v\\approx8{,}9\\ \\text{m/s}$**.",
+  ],
+  // FUVEST 2011 · modelos: bola de futebol e débito cardíaco (discursiva, id 800047431)
+  "800047431": [
+    "a) O passe cai nos pés do companheiro quando a altura é zero a $d=32\\ \\text{m}$, com $v_{0}=72\\ \\text{km/h}=20\\ \\text{m/s}$. No modelo dado (o enunciado importado traz a fórmula com a tangente garbled, lida aqui como $\\operatorname{tg}\\theta$), $h=d\\operatorname{tg}\\theta-5\\left(\\dfrac{d^{2}}{v_{0}^{2}}\\right)(1+\\operatorname{tg}^{2}\\theta)$; fazendo $h=0$: $0=32\\operatorname{tg}\\theta-5\\times\\dfrac{32^{2}}{20^{2}}(1+\\operatorname{tg}^{2}\\theta)=32\\operatorname{tg}\\theta-12{,}8(1+\\operatorname{tg}^{2}\\theta)$. Dividindo por $6{,}4$, vem $2\\operatorname{tg}^{2}\\theta-5\\operatorname{tg}\\theta+2=0$, cujas raízes são $\\operatorname{tg}\\theta=\\dfrac{5\\pm3}{4}$, ou seja, $0{,}5$ (chute baixo, cerca de $27^{\\circ}$) ou $2$ (chute alto, cerca de $63^{\\circ}$) — os dois passes chegam ao mesmo lugar.",
+    "a) **a) $\\operatorname{tg}\\theta=0{,}5$ ou $\\operatorname{tg}\\theta=2$**.",
+    "b) Pressuposto do modelo: o volume sistólico de cada jogador permanece o mesmo ao acelerar o ritmo. Chamando de $V$ o volume sistólico de $B$, o de $A$ é $\\dfrac{4}{5}V$. A variação do débito de $B$ é $V\\times(150-120)=30V$; igualando à de $A$, $\\dfrac{4}{5}V\\times(\\text{FC}_{A}-120)=30V$, donde $\\text{FC}_{A}-120=37{,}5$ e $\\text{FC}_{A}=157{,}5$ batimentos por minuto — $A$, com menor volume por batida, precisa acelerar mais o coração para o mesmo aumento de débito.",
+    "b) **b) $157{,}5$ batimentos por minuto**.",
+  ],
+  // FUVEST 2010 · Q1 (discursiva)
+  "800044742": [
+    "a) A massa total que se converte em energia é $1\\ \\text{g}+1\\ \\text{g}=2\\ \\text{g}=2\\times10^{-3}\\ \\text{kg}$. Com $c=3{,}0\\times10^{8}\\ \\text{m/s}$ do \"note e adote\" da figura, $E=mc^{2}=2\\times10^{-3}\\times(3{,}0\\times10^{8})^{2}=1{,}8\\times10^{14}\\ \\text{J}$ — é a energia de apenas dois gramas de matéria, porque $c^{2}$ é um número enorme.",
+    "a) **a) $E=1{,}8\\times10^{14}\\ \\text{J}$**.",
+    "b) Pelo \"note e adote\", a \"Little Boy\" liberou $60\\times10^{12}\\ \\text{J}=6{,}0\\times10^{13}\\ \\text{J}$. Dividindo: $\\dfrac{1{,}8\\times10^{14}}{6{,}0\\times10^{13}}=3$. A reação de $1\\ \\text{g}$ de antimatéria com $1\\ \\text{g}$ de matéria equivale a três bombas de Hiroshima.",
+    "b) **b) $3$ \"Little Boy\"**.",
+    "c) A cidade consome $9\\ \\text{MW}=9\\times10^{6}\\ \\text{J}$ por segundo. A energia duraria $\\dfrac{1{,}8\\times10^{14}}{9\\times10^{6}}=2{,}0\\times10^{7}\\ \\text{s}$; com $1\\ \\text{mês}\\approx2{,}5\\times10^{6}\\ \\text{s}$ do \"note e adote\", são $\\dfrac{2{,}0\\times10^{7}}{2{,}5\\times10^{6}}=8$ meses de energia elétrica para a cidade inteira.",
+    "c) **c) $8$ meses**.",
+  ],
+  // FUVEST 2010 · Q2 (discursiva)
+  "800044743": [
+    "a) Sobre a massa do fio de prumo agem duas forças: o peso, vertical para baixo, e a tração do fio, ao longo dele, apontando da massa para o ponto de suspensão. Como o trem acelera, a resultante dessas duas forças não é nula: é horizontal, no sentido da aceleração do trem — é isso que mantém o fio inclinado de $14^{\\circ}$ em relação à vertical.",
+    "a) **a) Peso vertical para baixo e tração ao longo do fio, da massa para o suporte; a resultante é horizontal**.",
+    "b) Na figura da folha de respostas, a massa está deslocada para a esquerda do suporte, ou seja, o fio \"ficou para trás\": a aceleração do trem aponta para a direita da figura. Como o trem partiu do repouso, ele se move nesse mesmo sentido, para a direita.",
+    "b) **b) O trem se move para o lado oposto ao deslocamento da massa (para a direita na figura)**.",
+    "c) Do triângulo de forças, a resultante horizontal vale $mg\\operatorname{tg}14^{\\circ}$, e ela é a massa vezes a aceleração do trem: $a=g\\operatorname{tg}14^{\\circ}$. Com $\\operatorname{tg}14^{\\circ}=0{,}25$ e $g=10\\ \\text{m/s}^{2}$ do \"note e adote\" da figura, $a=10\\times0{,}25=2{,}5\\ \\text{m/s}^{2}$.",
+    "c) **c) $a=2{,}5\\ \\text{m/s}^{2}$**.",
+  ],
+  // FUVEST 2010 · Q3 · Pedro atravessa o rio a nado (discursiva)
+  "800044744": [
+    "a) Ana boia com a água, então o que ela vê é o movimento de Pedro em relação à água: uma trajetória perpendicular às margens, atravessando os $60\\ \\text{m}$ de largura em $2\\ \\text{min}=120\\ \\text{s}$. A velocidade de Pedro em relação à água é $\\dfrac{60}{120}=0{,}50\\ \\text{m/s}$, no sentido sul–norte.",
+    "a) **a) $0{,}50\\ \\text{m/s}$**.",
+    "b) Para Marta, na margem, Pedro se move inclinado de $\\theta$ em relação à perpendicular, mas a componente perpendicular do movimento continua sendo os $0{,}50\\ \\text{m/s}$ que atravessam o rio. Como $\\cos\\theta=\\dfrac{3}{5}$, vale $v\\cos\\theta=0{,}50$, donde $v=\\dfrac{0{,}50}{3/5}\\approx0{,}83\\ \\text{m/s}$ em relação à margem.",
+    "b) **b) Aproximadamente $0{,}83\\ \\text{m/s}$**.",
+    "c) A componente ao longo do rio, que arrasta Pedro para nordeste, é a velocidade da água: $v_{\\text{água}}=v\\operatorname{sen}\\theta\\approx0{,}83\\times\\dfrac{4}{5}\\approx0{,}67\\ \\text{m/s}$, no sentido da correnteza (para leste, na figura).",
+    "c) **c) Aproximadamente $0{,}67\\ \\text{m/s}$**.",
+  ],
+  // FUVEST 2010 · Q3 · corredores na pista (discursiva)
+  "800044800": [
+    "a) Correndo em sentidos opostos, os atletas se encontram cada vez que, juntos, completam uma volta de $300\\ \\text{m}$. Entre o primeiro e o terceiro encontro há dois intervalos de encontro, ou seja, $600\\ \\text{m}$ relativos em $80\\ \\text{s}$: $V_{A}+V_{B}=\\dfrac{600}{80}=7{,}5\\ \\text{m/s}$. Pela figura, $A$ corre no sentido anti-horário e o terceiro encontro $A'B'$ está $20\\ \\text{m}$ \"atrás\" do primeiro nesse sentido; logo, em $80\\ \\text{s}$, $A$ percorreu $300-20=280\\ \\text{m}$ e $B$, os outros $320\\ \\text{m}$. Assim, $V_{A}=\\dfrac{280}{80}=3{,}5\\ \\text{m/s}$ e $V_{B}=\\dfrac{320}{80}=4{,}0\\ \\text{m/s}$ — o que também coloca o segundo encontro, aos $40\\ \\text{s}$, a $140\\ \\text{m}$ do primeiro, no lado oposto da pista, como diz o enunciado.",
+    "a) **a) $V_{A}=3{,}5\\ \\text{m/s}$ e $V_{B}=4{,}0\\ \\text{m/s}$**.",
+    "b) Entre encontros consecutivos passam $40\\ \\text{s}$ (metade dos $80\\ \\text{s}$). Nesse tempo, $A$ percorre $3{,}5\\times40=140\\ \\text{m}$ ao longo da pista.",
+    "b) **b) $140\\ \\text{m}$**.",
+    "c) Para $B$ dar $8$ voltas são $8\\times300=2400\\ \\text{m}$ a $4{,}0\\ \\text{m/s}$, ou seja, $600\\ \\text{s}$. Nesse tempo, $A$ percorre $3{,}5\\times600=2100\\ \\text{m}$, que são $\\dfrac{2100}{300}=7$ voltas.",
+    "c) **c) $7$ voltas**.",
+  ],
+  // FUVEST 2010 · Q4 · caixas com resistores (discursiva)
+  "800024947": [
+    "a) A caixa $C$, de menor corrente ($0{,}06\\ \\text{A}$), é a de maior resistência equivalente: nela, $R_{1}$ e $R_{2}$ estão em série. A caixa $C'$, de maior corrente ($0{,}25\\ \\text{A}$), é a de menor resistência equivalente: nela, $R_{1}$ e $R_{2}$ estão em paralelo. Nos dois desenhos, a associação fica em série com a bateria de $3\\ \\text{V}$ e com o amperímetro (de resistência interna desprezível, conforme a figura).",
+    "a) **a) Caixa $C$: $R_{1}$ e $R_{2}$ em série; caixa $C'$: $R_{1}$ e $R_{2}$ em paralelo**.",
+    "b) Em série, a resistência equivalente é $\\dfrac{3}{0{,}06}=50\\ \\Omega$, ou seja, $R_{1}+R_{2}=50\\ \\Omega$. Em paralelo, a equivalente é $\\dfrac{3}{0{,}25}=12\\ \\Omega$, ou seja, $\\dfrac{R_{1}R_{2}}{R_{1}+R_{2}}=12\\ \\Omega$, donde $R_{1}R_{2}=12\\times50=600\\ \\Omega^{2}$. Dois números com soma $50$ e produto $600$ são as raízes de $t^{2}-50t+600=0$: $20\\ \\Omega$ e $30\\ \\Omega$. Os dados não distinguem qual deles é $R_{1}$ e qual é $R_{2}$ — trocar os nomes não muda nenhuma das duas correntes.",
+    "b) **b) $R_{1}$ e $R_{2}$ valem $20\\ \\Omega$ e $30\\ \\Omega$ (em qualquer ordem)**.",
+  ],
+  // FUVEST 2010 · Q4 · prisma e lâmpada de mercúrio (discursiva)
+  "800044790": [
+    "a) Pela figura, o feixe entra perpendicular à face vertical do prisma, sem desviar, e atinge a face inclinada por dentro. Essa face faz $30^{\\circ}$ com a vertical, de modo que sua normal faz $30^{\\circ}$ com a horizontal: o ângulo de incidência interno é $30^{\\circ}$. Por Snell, com $n=1{,}532$ para o violeta (tabela da figura) e $n=1$ no ar, $\\operatorname{sen}\\theta=1{,}532\\times\\operatorname{sen}30^{\\circ}=1{,}532\\times0{,}500=0{,}766$, que pela tabela corresponde a $\\theta=50^{\\circ}$ com a normal. Como a normal já está $30^{\\circ}$ acima da horizontal, o raio sai $50^{\\circ}-30^{\\circ}=20^{\\circ}$ abaixo da direção de incidência: o desvio é $\\alpha=20^{\\circ}$, para baixo.",
+    "a) **a) $\\alpha=20^{\\circ}$, para baixo em relação à direção de incidência**.",
+    "b) Desenhe o raio violeta saindo da face inclinada do prisma inclinado $20^{\\circ}$ abaixo da horizontal (a direção original do feixe), afastando-se da normal daquela face — na figura da folha de respostas, é o raio que cruza a escala angular na marca correspondente a $20^{\\circ}$ abaixo da linha tracejada da incidência.",
+    "b) **b) Raio emergente $20^{\\circ}$ abaixo da direção de incidência, afastando-se da normal da face inclinada**.",
+    "c) Quanto maior o índice de refração, maior o desvio para baixo e mais baixa a linha no anteparo (menor $y$). Pela tabela da figura, $n$ diminui do violeta ($1{,}532$) para o azul ($1{,}528$), o verde ($1{,}519$) e o amarelo ($1{,}515$). Logo, de baixo para cima: $L_{1}$ é a linha violeta, $L_{2}$ a azul, $L_{3}$ a verde e $L_{4}$ a amarela — repare que os espaçamentos da figura acompanham as diferenças de $n$: violeta e azul bem próximas, um salto maior até o verde.",
+    "c) **c) $L_{1}$: violeta; $L_{2}$: azul; $L_{3}$: verde; $L_{4}$: amarela**.",
+  ],
+  // FUVEST 2010 · Q5 (discursiva)
+  "800044791": [
+    "a) Pela figura, a densidade do ar a $27\\ ^{\\circ}\\text{C}$ e à pressão atmosférica local é $1{,}2\\ \\text{kg/m}^{3}$. No envelope de $1500\\ \\text{m}^{3}$ caberia, nessas condições, $M_{1}=1{,}2\\times1500=1800\\ \\text{kg}$ de ar.",
+    "a) **a) $M_{1}=1800\\ \\text{kg}$**.",
+    "b) À mesma pressão e no mesmo volume, a massa de ar é inversamente proporcional à temperatura absoluta. De $27\\ ^{\\circ}\\text{C}=300\\ \\text{K}$ para $127\\ ^{\\circ}\\text{C}=400\\ \\text{K}$ (com $T(\\text{K})=T(^{\\circ}\\text{C})+273$, da figura), a massa cai na razão $\\dfrac{300}{400}=\\dfrac{3}{4}$: $M_{2}=1800\\times\\dfrac{3}{4}=1350\\ \\text{kg}$ de ar quente dentro do envelope.",
+    "b) **b) $M_{2}=1350\\ \\text{kg}$**.",
+    "c) O empuxo é o peso do ar externo deslocado: $M_{1}g=1800\\times10=18000\\ \\text{N}$ para cima (empuxo das partes sólidas desprezado, como manda a figura). O peso total é o do balão com passageiros ($400\\ \\text{kg}$) mais o do ar quente ($1350\\ \\text{kg}$): $1750\\times10=17500\\ \\text{N}$ para baixo. Sobram $500\\ \\text{N}$ para cima acelerando a massa total de $1750\\ \\text{kg}$: $a=\\dfrac{500}{1750}\\approx0{,}29\\ \\text{m/s}^{2}$, para cima — uma subida suave, como convém a um balão.",
+    "c) **c) $a\\approx0{,}29\\ \\text{m/s}^{2}$, para cima**.",
+  ],
+  // FUVEST 2010 · Q6 (discursiva)
+  "800044793": [
+    "a) Na primeira parte, o íon positivo sofre a força elétrica $qE$, para baixo, e a força magnética $qvB_{1}$, em sentido oposto (pela figura, $B_{1}$ entra na folha e $v$ é horizontal). Só atravessam as fendas os íons que não desviam, isto é, com as duas forças se cancelando: $qE=qvB_{1}$, donde $v=\\dfrac{E}{B_{1}}$ — um seletor de velocidades, que não depende nem da massa nem da carga.",
+    "a) **a) $v=\\dfrac{E}{B_{1}}$**.",
+    "b) Na segunda parte, a força magnética $qvB_{2}$ faz o papel de centrípeta na trajetória circular de raio $R$: $qvB_{2}=\\dfrac{mv^{2}}{R}$, ou seja, $\\dfrac{m}{q}=\\dfrac{B_{2}R}{v}$. Substituindo a velocidade do item anterior, $\\dfrac{m}{q}=\\dfrac{B_{1}B_{2}R}{E}$ — medindo o raio, mede-se a razão massa/carga do íon.",
+    "b) **b) $\\dfrac{m}{q}=\\dfrac{B_{1}B_{2}R}{E}$**.",
+    "c) Com a velocidade mantida pelo seletor, o raio é inversamente proporcional ao campo: $R=\\dfrac{mv}{qB_{2}}$. Dobrando $B_{2}$, o raio cai pela metade: $R'=\\dfrac{R}{2}$.",
+    "c) **c) $R'=\\dfrac{R}{2}$**.",
+  ],
+  // FUVEST 2010 · Q15 (discursiva)
+  "800051418": [
+    "a) Em cada volta o próton percorre os $27\\ \\text{km}$ do túnel, e são $11000$ voltas por segundo: $v=11000\\times27=297000\\ \\text{km/s}$ em relação ao solo.",
+    "a) **a) $v=297000\\ \\text{km/s}$**.",
+    "b) Comparando com $c=300000\\ \\text{km/s}$: $\\dfrac{297000}{300000}=0{,}99$, ou seja, o próton viaja a $99\\%$ da velocidade da luz — por isso os efeitos relativísticos são centrais no LHC.",
+    "b) **b) $99\\%$ da velocidade da luz**.",
+    "c) Além da ciência básica, os países do consórcio ganham, por exemplo: desenvolvimento tecnológico de ponta — ímãs supercondutores, criogenia, vácuo, detectores e computação distribuída — com aplicações fora da física de partículas, como na medicina (aceleradores e imageamento) e na indústria; e formação de cientistas e engenheiros altamente qualificados, além de contratos industriais e prestígio científico para os países participantes.",
+    "c) **c) Desenvolvimento tecnológico e aplicações (medicina, indústria, computação) e formação de pessoal qualificado, além de retorno industrial e prestígio científico**.",
+  ],
+  // FUVEST 2010 · Q16 (discursiva)
+  "800051419": [
+    "a) Pela figura, com o norte para cima: $A$ fica no vértice superior esquerdo do triângulo, $C$ no vértice inferior esquerdo (o ângulo reto, já que $A$–$C$ é norte–sul e $C$–$B$ é oeste–leste) e $B$ no vértice inferior direito. Assim, $A$ está a noroeste de $B$, como diz o enunciado, e a hipotenusa $AB$ é a rota direta de retorno.",
+    "a) **a) $A$ no vértice superior esquerdo, $C$ no vértice do ângulo reto (inferior esquerdo) e $B$ no vértice inferior direito**.",
+    "b) Os trechos $AC$ e $CB$ têm a mesma extensão $L$ e são os catetos de um triângulo retângulo isósceles de hipotenusa $85\\ \\text{km}$: $L\\sqrt{2}=85$, donde $L=\\dfrac{85}{\\sqrt{2}}=\\dfrac{85\\sqrt{2}}{2}\\approx\\dfrac{85\\times1{,}4}{2}\\approx60\\ \\text{km}$ em cada trecho.",
+    "b) **b) Aproximadamente $60\\ \\text{km}$ em cada trecho**.",
+    "c) O novo trajeto soma $60+60=120\\ \\text{km}$, contra os $85\\ \\text{km}$ da linha reta: são $120-85=35\\ \\text{km}$ a mais de percurso.",
+    "c) **c) $35\\ \\text{km}$ a mais**.",
+    "d) Os $35\\ \\text{km}$ extras gastam $\\dfrac{35}{7}=5$ litros de diesel, a $2$ reais o litro: $10$ reais de combustível. O tempo extra, a $70\\ \\text{km/h}$, é $\\dfrac{35}{70}=0{,}5\\ \\text{h}$, cobrado a $200$ reais por hora: $100$ reais. Somando, o preço mínimo para aceitar o trabalho é $10+100=110$ reais.",
+    "d) **d) $110$ reais**.",
+  ],
+  // FUVEST 2009 · Q2 (discursiva)
+  "800044728": [
+    "a) A energia potencial é o peso vezes a altura: com $M=0{,}60\\ \\text{kg}$ e $g=10\\ \\text{m/s}^{2}$, $E_P=MgH=6H$, ou seja, o gráfico de $E_P$ tem exatamente a forma do gráfico de $H(t)$, só muda a escala. No início, $H_0=1{,}6\\ \\text{m}$ dá $E_P=9{,}6\\ \\text{J}$; ela cai em parábola até zero no primeiro choque $t_1$. Depois do choque, a altura máxima lida no gráfico é $0{,}40\\ \\text{m}$, logo $E_P$ sobe até $2{,}4\\ \\text{J}$ no meio do intervalo e volta a zero em $t_2$. No trecho seguinte, a altura máxima é $0{,}10\\ \\text{m}$, com $E_P$ máxima de $0{,}60\\ \\text{J}$, zerando em $t_3$; depois, altura máxima de cerca de $0{,}025\\ \\text{m}$ e $E_P$ máxima de $0{,}15\\ \\text{J}$. Desenhe arcos de parábola entre os choques, com esses máximos marcados na escala.",
+    "a) **a) $E_P(t)$ com a mesma forma de $H(t)$: máximos de $9{,}6\\ \\text{J}$, $2{,}4\\ \\text{J}$, $0{,}60\\ \\text{J}$ e $0{,}15\\ \\text{J}$, zerando em $t_1$, $t_2$ e $t_3$**.",
+    "b) Entre dois choques, sem resistência do ar, a energia mecânica total se conserva: ela é constante e igual à energia potencial máxima daquele trecho (no topo, a velocidade é nula). Assim, $E_T$ é uma escada descendente: $9{,}6\\ \\text{J}$ até $t_1$; cai bruscamente no choque para $2{,}4\\ \\text{J}$, valor mantido até $t_2$; cai para $0{,}60\\ \\text{J}$ entre $t_2$ e $t_3$; e para $0{,}15\\ \\text{J}$ depois de $t_3$. A energia perdida em cada choque vira deformação, som e calor.",
+    "b) **b) $E_T(t)$ constante por trechos: $9{,}6\\ \\text{J}$, $2{,}4\\ \\text{J}$, $0{,}60\\ \\text{J}$ e $0{,}15\\ \\text{J}$, com quedas bruscas em $t_1$, $t_2$ e $t_3$**.",
+    "c) A velocidade ao atingir o chão vem da queda de $H_0$: $V_I=\\sqrt{2gH_0}$; a velocidade de saída vem da altura que ela volta a atingir, $0{,}40\\ \\text{m}$: $V_R=\\sqrt{2g\\times0{,}40}$. Na razão, $2g$ cancela: $C_R=\\dfrac{V_R}{V_I}=\\sqrt{\\dfrac{0{,}40}{1{,}6}}=\\sqrt{0{,}25}=0{,}50$. Conferindo nos choques seguintes: $\\sqrt{0{,}10/0{,}40}=0{,}50$, o mesmo valor, como o enunciado anuncia.",
+    "c) **c) $C_R\\approx0{,}50$**.",
+  ],
+  // FUVEST 2009 · Q3 (discursiva)
+  "800044729": [
+    "a) Sobre o acrobata agem só duas forças: o peso, vertical para baixo, e a tração da corda, ao longo dela, apontando para o ponto fixo $Q$, a $45^{\\circ}$ da vertical. Como ele descreve um círculo horizontal, a resultante é horizontal, apontando para o centro do círculo: é a componente horizontal da tração. Em escala: a componente vertical da tração equilibra o peso $M_Ag=60\\times10=600\\ \\text{N}$; como o ângulo é $45^{\\circ}$, a componente horizontal também vale $600\\ \\text{N}$ e a tração, hipotenusa, vale $600\\sqrt{2}\\approx850\\ \\text{N}$. Desenhe o peso e a componente horizontal com o mesmo comprimento e a tração cerca de $1{,}4$ vez maior.",
+    "a) **a) Peso de $600\\ \\text{N}$ para baixo e tração de aproximadamente $850\\ \\text{N}$ ao longo da corda, para $Q$; a resultante horizontal, de $600\\ \\text{N}$, aponta para o centro do círculo**.",
+    "b) A resultante horizontal é a força centrípeta: $600=\\dfrac{M_Av^{2}}{R}=\\dfrac{60v^{2}}{4{,}9}$, donde $v^{2}=49$ e $v=7{,}0\\ \\text{m/s}$. Uma volta tem comprimento $2\\pi R$; com $\\pi=3$, são $2\\times3\\times4{,}9=29{,}4\\ \\text{m}$, percorridos a $7{,}0\\ \\text{m/s}$: $t_A=29{,}4/7{,}0=4{,}2\\ \\text{s}$.",
+    "b) **b) $t_A\\approx4{,}2\\ \\text{s}$**.",
+    "c) No teste, a corda vertical deve suportar três vezes a tração da apresentação: $3\\times850\\approx2550\\ \\text{N}$. Com o bloco parado, a tração é o peso dele: $M_0g=2550$, ou seja, $M_0\\approx255\\ \\text{kg}$ — mais de quatro vezes a massa do acrobata, porque a tração já é maior que o peso dele e ainda entra o fator de segurança três.",
+    "c) **c) $M_0\\approx2{,}5\\times10^{2}\\ \\text{kg}$**.",
+  ],
+  // FUVEST 2009 · Q5 (discursiva)
+  "800044787": [
+    "a) A plataforma está em equilíbrio: a pressão do ar empurrando para cima equilibra a pressão atmosférica empurrando para baixo mais o peso da plataforma distribuído pela área. O peso é $160\\times10=1600\\ \\text{N}$ sobre $S=0{,}16\\ \\text{m}^{2}$, ou seja, $1600/0{,}16=1{,}0\\times10^{4}\\ \\text{Pa}$ a mais que a atmosfera. Logo $P_1=P_0+1{,}0\\times10^{4}=1{,}00\\times10^{5}+0{,}10\\times10^{5}=1{,}10\\times10^{5}\\ \\text{Pa}$.",
+    "a) **a) $P_1=1{,}10\\times10^{5}\\ \\text{Pa}$**.",
+    "b) O aquecimento é a pressão constante (a plataforma sobe livremente), então o volume cresce na mesma proporção da temperatura absoluta. O volume é área vezes altura: a altura vai de $4{,}0\\ \\text{m}$ para $6{,}0\\ \\text{m}$, um fator $1{,}5$. Portanto $T_2=1{,}5\\times T_1=1{,}5\\times300=450\\ \\text{K}$.",
+    "b) **b) $T_2=450\\ \\text{K}$**.",
+    "c) O ganho de energia potencial da plataforma é peso vezes subida: $\\Delta E_P=160\\times10\\times(6{,}0-4{,}0)=3200\\ \\text{J}$. O calor recebido aquece o ar a pressão constante: a massa de ar é densidade vezes volume inicial, $1{,}1\\times(0{,}16\\times4{,}0)=1{,}1\\times0{,}64\\approx0{,}70\\ \\text{kg}$; com $C_P=1{,}0\\times10^{3}\\ \\text{J/(kg}\\cdot\\text{K)}$ e $\\Delta T=150\\ \\text{K}$, $Q=0{,}70\\times1{,}0\\times10^{3}\\times150\\approx1{,}1\\times10^{5}\\ \\text{J}$. A razão é $R=\\dfrac{3200}{1{,}06\\times10^{5}}\\approx0{,}030$: só cerca de $3\\%$ do calor vira energia potencial da plataforma; o resto aumenta a energia interna do ar e empurra a atmosfera.",
+    "c) **c) $R\\approx0{,}030$, ou seja, cerca de $3\\%$**.",
+  ],
+  // FUVEST 2009 · Q6 (discursiva)
+  "800044788": [
+    "a) Na figura, a escala indica $3\\ \\text{m}$ em $6$ quadrinhos: cada quadrinho vale $0{,}50\\ \\text{m}$. A crista mais externa, a frente da onda, tem raio de $3$ quadrinhos ($1{,}5\\ \\text{m}$) em $t_0=0$ e de $4$ quadrinhos ($2{,}0\\ \\text{m}$) em $t=2\\ \\text{s}$, quando encosta na borda. Ela avançou $0{,}50\\ \\text{m}$ em $2\\ \\text{s}$: $V=0{,}50/2=0{,}25\\ \\text{m/s}$.",
+    "a) **a) $V\\approx0{,}25\\ \\text{m/s}$**.",
+    "b) As cristas vizinhas distam um quadrinho uma da outra: o comprimento de onda é $\\lambda=0{,}50\\ \\text{m}$. Como a onda avança um comprimento de onda por período, $V=\\lambda f$ dá $f=\\dfrac{0{,}25}{0{,}50}=0{,}50\\ \\text{Hz}$, ou seja, uma crista nova a cada $2\\ \\text{s}$ — é por isso que em $t=2\\ \\text{s}$ aparece uma crista a mais que em $t_0=0$.",
+    "b) **b) $f\\approx0{,}50\\ \\text{Hz}$**.",
+    "c) Em $t=6{,}0\\ \\text{s}$, as cristas diretas, centradas em $P$, têm raios de $0{,}50\\ \\text{m}$, $1{,}0\\ \\text{m}$, $1{,}5\\ \\text{m}$ e $2{,}0\\ \\text{m}$ (esta última encostando na borda). Além delas, há as refletidas: a frente que bateu na borda em $t=2\\ \\text{s}$ já voltou $1{,}0\\ \\text{m}$ para dentro do tanque, e a crista seguinte, que bateu em $t=4\\ \\text{s}$, voltou $0{,}50\\ \\text{m}$. As refletidas são arcos de círculos centrados no ponto imagem de $P$ em relação à borda (o espelho da fonte, $2{,}0\\ \\text{m}$ abaixo da borda), com raios de $3{,}0\\ \\text{m}$ e $2{,}5\\ \\text{m}$: na linha que passa por $P$ perpendicular à borda, elas ficam a $1{,}0\\ \\text{m}$ e $0{,}50\\ \\text{m}$ da borda, para dentro do tanque, cruzando as cristas diretas.",
+    "c) **c) Cristas diretas de raios $0{,}50$, $1{,}0$, $1{,}5$ e $2{,}0\\ \\text{m}$ em torno de $P$, mais dois arcos refletidos centrados na imagem de $P$ em relação à borda, a $1{,}0\\ \\text{m}$ e $0{,}50\\ \\text{m}$ da borda na perpendicular por $P$**.",
+  ],
+  // FUVEST 2009 · Q7 (discursiva)
+  "800049915": [
+    "a) A esfera está deslocada para o lado da placa $P_2$, com a haste a $45^{\\circ}$ da vertical. O peso $P=Mg=0{,}015\\times10=0{,}15\\ \\text{N}$ aponta verticalmente para baixo. Para haver equilíbrio de torques em torno de $O$, a força elétrica, horizontal (o campo entre placas paralelas é perpendicular a elas), deve apontar para $P_2$, de modo que seu torque cancele o do peso. Como os braços de alavanca são iguais quando o ângulo é $45^{\\circ}$ (a distância horizontal e a vertical da esfera a $O$ são as mesmas), os módulos são iguais: $F_E=P=0{,}15\\ \\text{N}$. Desenhe $P$ para baixo e $F_E$ horizontal para $P_2$, com vetores de mesmo comprimento.",
+    "a) **a) $P=0{,}15\\ \\text{N}$ para baixo e $F_E=0{,}15\\ \\text{N}$ horizontal, em direção a $P_2$**.",
+    "b) A força elétrica é carga vezes campo: $F_E=|Q|E$. Com $E=500\\ \\text{kV/m}=5{,}0\\times10^{5}\\ \\text{V/m}$, $|Q|=\\dfrac{0{,}15}{5{,}0\\times10^{5}}=3{,}0\\times10^{-7}\\ \\text{C}$. O sinal é o da placa para a qual ela é atraída se o campo apontar de $P_1$ para $P_2$; em módulo, são $0{,}30\\ \\mu\\text{C}$.",
+    "b) **b) $|Q|\\approx3{,}0\\times10^{-7}\\ \\text{C}$**.",
+    "c) Solta da haste, a esfera parte do repouso sob duas forças constantes e iguais: o peso para baixo e $F_E$ horizontal para $P_2$. A resultante é constante, a $45^{\\circ}$ abaixo da horizontal, apontando para baixo e para $P_2$. Com aceleração constante e velocidade inicial nula, a trajetória $T$ é uma reta nessa direção: desenhe uma semirreta saindo da posição da esfera, inclinada de $45^{\\circ}$ para baixo, em direção à placa $P_2$.",
+    "c) **c) Trajetória $T$ retilínea, a $45^{\\circ}$ abaixo da horizontal, em direção a $P_2$**.",
+  ],
+  // FUVEST 2009 · Q8 (discursiva)
+  "800049920": [
+    "a) Cada próton tem $7{,}0\\times10^{12}\\ \\text{eV}$; convertendo, $7{,}0\\times10^{12}\\times1{,}6\\times10^{-19}\\approx1{,}1\\times10^{-6}\\ \\text{J}$ por próton — pouco mais de um microjoule. Com $N=3{,}0\\times10^{14}$ prótons, $E_C=3{,}0\\times10^{14}\\times1{,}1\\times10^{-6}\\approx3{,}4\\times10^{8}\\ \\text{J}$, energia comparável à de um trem em movimento, como mostra o item seguinte.",
+    "a) **a) $E_C\\approx3{,}4\\times10^{8}\\ \\text{J}$**.",
+    "b) Igualando $\\dfrac{1}{2}mV^{2}=E_C$, com $m=400\\ \\text{t}=4{,}0\\times10^{5}\\ \\text{kg}$: $V=\\sqrt{\\dfrac{2\\times3{,}36\\times10^{8}}{4{,}0\\times10^{5}}}=\\sqrt{1680}\\approx41\\ \\text{m/s}$. Multiplicando por $3{,}6$, são cerca de $150\\ \\text{km/h}$: o feixe guarda a energia cinética de um trem de 400 toneladas a velocidade de rodovia rápida.",
+    "b) **b) $V\\approx1{,}5\\times10^{2}\\ \\text{km/h}$**.",
+    "c) A carga total do feixe é $Nq=3{,}0\\times10^{14}\\times1{,}6\\times10^{-19}=4{,}8\\times10^{-5}\\ \\text{C}$, e ela passa por cada ponto do tubo uma vez por volta. Uma volta de $27\\ \\text{km}$ à velocidade da luz leva $t=\\dfrac{27\\times10^{3}}{3{,}0\\times10^{8}}=9{,}0\\times10^{-5}\\ \\text{s}$. A corrente é carga por tempo: $I=\\dfrac{4{,}8\\times10^{-5}}{9{,}0\\times10^{-5}}\\approx0{,}53\\ \\text{A}$.",
+    "c) **c) $I\\approx0{,}53\\ \\text{A}$**.",
+  ],
+  // FUVEST 2009 · Q9 (discursiva)
+  "800049922": [
+    "a) Na situação I, a resistência de $12\\ \\Omega$ está ligada direto nos $120\\ \\text{V}$: a corrente é $120/12=10\\ \\text{A}$ e a potência, $P_0=VI=120\\times10=1200\\ \\text{W}$, toda entregue à água.",
+    "a) **a) $P_0=1200\\ \\text{W}$**.",
+    "b) Na situação II, pela figura, $R_1$ e $R_2$ estão em paralelo, ambas sob os mesmos $120\\ \\text{V}$. Com tensão igual, quem tem menor resistência dissipa mais potência, na razão inversa: para $R_1$ dissipar o dobro de $R_2$, é preciso $R_2=2R_1$. Como os dois pedaços vieram do filamento de $12\\ \\Omega$ cortado, $R_1+R_2=12\\ \\Omega$, ou seja, $3R_1=12$ e $R_1=4\\ \\Omega$, $R_2=8\\ \\Omega$ (o pedaço mais curto fica com a menor resistência e aquece mais).",
+    "b) **b) $R_1=4\\ \\Omega$ e $R_2=8\\ \\Omega$**.",
+    "c) Em paralelo, as potências se somam: $P=\\dfrac{120^{2}}{4}+\\dfrac{120^{2}}{8}=3600+1800=5400\\ \\text{W}$. Comparando com a situação I, $\\dfrac{P}{P_0}=\\dfrac{5400}{1200}=4{,}5$: cortar o filamento e ligar os pedaços em paralelo multiplica a potência por quatro e meio — a água ferve bem mais rápido, se a fonte aguentar a corrente.",
+    "c) **c) $P/P_0=4{,}5$**.",
+  ],
+  // FUVEST 2009 · Q10 (discursiva)
+  "800049925": [
+    "a) Com a chave $A$ aberta e $C$ fechada, a corrente percorre só o segmento $P_3P_4$ (os demais trechos estão paralelos ao campo ou fora do circuito), e a força eletromagnética sobre ele é vertical. O fio está em equilíbrio horizontal com a massa $M_1$ pendurada no meio de $P_3P_4$, a $0{,}15\\ \\text{m}$ do eixo $OO'$ — mesma distância do ponto de aplicação de $F_1$. Torques iguais pedem forças iguais: $F_1=M_1g=0{,}008\\times10=0{,}080\\ \\text{N}$, apontando para cima, contra o peso da massa.",
+    "a) **a) $F_1=0{,}080\\ \\text{N}$, vertical para cima**.",
+    "b) O segmento $P_3P_4$ tem $0{,}20\\ \\text{m}$ e é perpendicular ao campo, logo $F_1=iB_0L$ dá $B_0=\\dfrac{F_1}{iL}=\\dfrac{0{,}080}{2{,}0\\times0{,}20}=0{,}20\\ \\text{T}$.",
+    "b) **b) $B_0=0{,}20\\ \\text{T}$**.",
+    "c) Com $A$ fechada e $C$ aberta, a corrente percorre o fio inteiro: passa por $P_1P_2$ e por $P_3P_4$ em sentidos opostos, gerando forças verticais opostas nos dois segmentos — uma para cima de um lado do eixo e outra para baixo do outro. Os torques dos dois lados se somam, dobrando o efeito em relação à situação anterior, e o sentido do torque total se inverte. Para equilibrar, é preciso o dobro da massa, agora pendurada no meio do segmento $P_1P_2$: $M_2=2M_1=0{,}016\\ \\text{kg}$.",
+    "c) **c) $M_2=0{,}016\\ \\text{kg}$, pendurada no meio do segmento $P_1P_2$**.",
+  ],
+  // FUVEST 2009 · salto da medalha de ouro (discursiva, id 800044353)
+  "800044353": [
+    "a) Na vertical, o centro de massa sobe $1{,}25\\ \\text{m}$ até parar de subir. Subir $1{,}25\\ \\text{m}$ sob gravidade $g=10\\ \\text{m/s}^{2}$ leva o mesmo tempo que cair essa altura do repouso: $1{,}25=\\dfrac{g t_1^{2}}{2}=5t_1^{2}$, donde $t_1^{2}=0{,}25$ e $t_1=0{,}50\\ \\text{s}$.",
+    "a) **a) $t_1=0{,}50\\ \\text{s}$**.",
+    "b) Sem resistência do ar, a velocidade horizontal é constante durante todo o salto. Até o ponto mais alto, ela percorreu $3{,}0\\ \\text{m}$ em $0{,}50\\ \\text{s}$: $V_h=3{,}0/0{,}50=6{,}0\\ \\text{m/s}$, que é também a velocidade horizontal média do salto inteiro.",
+    "b) **b) $V_h=6{,}0\\ \\text{m/s}$**.",
+    "c) Do ponto mais alto até o fim do salto restam $7{,}04-3{,}0=4{,}04\\ \\text{m}$ na horizontal, percorridos aos mesmos $6{,}0\\ \\text{m/s}$: $t_2=4{,}04/6{,}0\\approx0{,}67\\ \\text{s}$. É mais que o tempo de subida porque o centro de massa termina o salto bem abaixo da altura inicial, com a atleta sentada na areia: nesse tempo ele cai cerca de $2{,}25\\ \\text{m}$ a partir do topo, terminando aproximadamente $1{,}0\\ \\text{m}$ abaixo do nível de partida.",
+    "c) **c) $t_2\\approx0{,}67\\ \\text{s}$**.",
+  ],
+  // FUVEST 2009 · bandeirinhas e lente (discursiva, id 800044730)
+  "800044730": [
+    "a) Na primeira montagem, contando os quadrinhos da vista lateral, a bandeirinha está a $4$ quadrinhos da lente e a tela a $8$ quadrinhos dela, do outro lado; a imagem tracejada tem o dobro do tamanho do objeto, invertida, como manda a razão $8/4=2$. O raio que sai do topo $A$ de $B_1$ paralelo ao eixo ótico (a horizontal pelo centro da lente, na altura do centro de $B_1$) refrata na lente e passa pelo foco, seguindo até o vértice inferior da imagem na tela. Traçando essa reta, ela cruza o eixo a cerca de $2{,}7$ quadrinhos da lente, em direção à tela — é o que dá também a relação $\\dfrac{1}{f}=\\dfrac{1}{4}+\\dfrac{1}{8}$, ou seja, $f=\\dfrac{8}{3}\\approx2{,}7$ quadrinhos. Marque $F$ nesse ponto do eixo (o outro foco fica simétrico, do lado das bandeirinhas).",
+    "a) **a) $F$ sobre o eixo ótico da primeira montagem, a aproximadamente $2{,}7$ quadrinhos da lente, em direção à tela**.",
+    "b) Na segunda montagem a lente desceu até o eixo passar pelo centro de $B_2$, sem mudar as distâncias horizontais: a ampliação continua $-2$ (imagem invertida e com o dobro do tamanho). $B_2$ tem $2$ quadrinhos de altura e $4$ de largura, logo sua imagem é um losango de $4$ quadrinhos de altura e $8$ de largura, centrado na altura do centro de $B_2$. O ponto $C$, vértice superior de $B_2$, vai para $C'$, vértice inferior da imagem, $2$ quadrinhos abaixo do eixo; $D$, vértice inferior, vai para $D'$, vértice superior, $2$ quadrinhos acima. Como a inversão é de $180^{\\circ}$, o quadrante sombreado de $B_2$, que está embaixo à esquerda, aparece na imagem em cima à direita. Trace os raios pelo centro da lente e paralelos ao eixo a partir de $C$ e $D$ para confirmar $C'$ e $D'$.",
+    "b) **b) Imagem de $B_2$ invertida e dobrada ($4$ quadrinhos de altura por $8$ de largura), centrada no eixo da lente, com $C'$ embaixo, $D'$ em cima e o quadrante sombreado no alto, à direita**.",
+    "c) Agora $B_1$ está acima do eixo: seu centro fica $3$ quadrinhos acima do centro da lente. Com ampliação $-2$, a imagem de $B_1$ é um losango do mesmo tamanho da imagem de $B_2$ ($4$ por $8$ quadrinhos), mas centrado $6$ quadrinhos abaixo do eixo. O vértice $A$, o mais alto de $B_1$, vai para $A'$, o vértice mais baixo da imagem, $8$ quadrinhos abaixo do eixo; $B$ vai para $B'$, vértice superior da imagem, $4$ quadrinhos abaixo do eixo. Desenhe os raios de construção a partir de $A$ e $B$ (pelo centro da lente e paralelo ao eixo, refratando pelo foco) e feche o losango ligando os vértices laterais.",
+    "c) **c) Imagem de $B_1$ invertida e dobrada, centrada $6$ quadrinhos abaixo do eixo da lente, com $A'$ no vértice inferior e $B'$ no vértice superior**.",
+  ],
+  // FUVEST 2008 · esferas e rampa (discursiva, id 800015882)
+  "800015882": [
+    "a) Pela figura, $A$ parte a $1{,}6\\ \\text{m}$ de $B$, com velocidade constante de $2{,}0\\ \\text{m/s}$ (sem atrito): o tempo até a colisão é $t_A=1{,}6/2{,}0=0{,}80\\ \\text{s}$.",
+    "a) **a) $t_A=0{,}80\\ \\text{s}$**.",
+    "b) No choque elástico entre massas iguais, as esferas trocam de velocidade: $A$ para e $B$ sai a $+2{,}0\\ \\text{m/s}$. $B$ percorre os $1{,}6\\ \\text{m}$ até a rampa em $0{,}80\\ \\text{s}$ (chega lá em $t=1{,}6\\ \\text{s}$), sobe desacelerando uniformemente até parar no alto em $t=2{,}0\\ \\text{s}$, desce ganhando velocidade e volta à base da rampa em $t=2{,}4\\ \\text{s}$ com $-2{,}0\\ \\text{m/s}$. Segue a $-2{,}0\\ \\text{m/s}$ até colidir com $A$, parada, em $t=3{,}2\\ \\text{s}$: trocam de novo, $B$ para e $A$ sai a $-2{,}0\\ \\text{m/s}$ em direção à parede. No gráfico de $v_B$: zero até $0{,}8\\ \\text{s}$; patamar em $+2{,}0\\ \\text{m/s}$ de $0{,}8$ a $1{,}6\\ \\text{s}$; reta descendo de $+2{,}0$ a $-2{,}0\\ \\text{m/s}$ entre $1{,}6$ e $2{,}4\\ \\text{s}$, cruzando o zero em $2{,}0\\ \\text{s}$; patamar em $-2{,}0\\ \\text{m/s}$ de $2{,}4$ a $3{,}2\\ \\text{s}$; e zero daí em diante, até o ciclo recomeçar.",
+    "b) **b) $v_B$: $0$ até $0{,}8\\ \\text{s}$; $+2{,}0\\ \\text{m/s}$ de $0{,}8$ a $1{,}6\\ \\text{s}$; descida linear até $-2{,}0\\ \\text{m/s}$ em $2{,}4\\ \\text{s}$; $-2{,}0\\ \\text{m/s}$ até $3{,}2\\ \\text{s}$; $0$ depois disso**.",
+    "c) Depois da colisão em $t=3{,}2\\ \\text{s}$, $A$ volta a $-2{,}0\\ \\text{m/s}$, percorre $1{,}6\\ \\text{m}$ até a parede em $0{,}80\\ \\text{s}$, bate elasticamente e retorna a $+2{,}0\\ \\text{m/s}$. Em $t=4{,}0\\ \\text{s}$ ela está de volta à posição de partida, com a velocidade inicial, e $B$ está parada na posição inicial: a situação de $t=0$ se repete. O período é, portanto, $T=4{,}0\\ \\text{s}$ (a colisão seguinte de $A$ com $B$ ocorre em $t=4{,}8\\ \\text{s}$, como a primeira ocorreu em $0{,}8\\ \\text{s}$).",
+    "c) **c) $T=4{,}0\\ \\text{s}$**.",
+  ],
+  // FUVEST 2008 · pacote na ladeira (discursiva, id 800044810)
+  "800044810": [
+    "a) As duas forças são verticais e o pacote sobe com velocidade constante, sem girar: o torque de $F_1$ em torno do centro de massa equilibra o de $F_2$. O que importa é a distância horizontal de cada ponto de aplicação à vertical que passa pelo CM. Medindo no esquema quadriculado, $C_1$ está a $4$ quadrinhos dessa vertical, de um lado, e $C_2$ a $8$ quadrinhos, do outro. Logo $F_1\\times4=F_2\\times8$, ou seja, $R=\\dfrac{F_1}{F_2}=2$: o carregador de baixo, mais perto da vertical do CM, faz o dobro da força.",
+    "a) **a) $R=F_1/F_2\\approx2$**.",
+    "b) Somadas, as forças sustentam o peso do pacote: $F_1+F_2=Mg=90\\times10=900\\ \\text{N}$. Com $F_1=2F_2$, vem $3F_2=900$, ou seja, $F_2=300\\ \\text{N}$ e $F_1=600\\ \\text{N}$.",
+    "b) **b) $F_1\\approx600\\ \\text{N}$ e $F_2\\approx300\\ \\text{N}$**.",
+    "c) Para as forças serem iguais, os torques em torno do CM pedem distâncias horizontais iguais à vertical do CM. Mantido $C_1$ a $4$ quadrinhos de um lado, o carregador 2 deve sustentar o pacote num ponto $V$ cuja vertical fique $4$ quadrinhos do outro lado da vertical do CM — sobre a borda inferior do pacote, a cerca de dois terços do caminho de $C_1$ até $C_2$, bem mais perto do CM que o ponto $C_2$ atual. Aí cada um faz $450\\ \\text{N}$.",
+    "c) **c) $V$ sobre a borda inferior do pacote, com a vertical por $V$ a $4$ quadrinhos da vertical do CM, do lado oposto a $C_1$ (cerca de $2/3$ do trecho $C_1C_2$)**.",
+  ],
+  // FUVEST 2008 · Itaipu (discursiva, id 800044811)
+  "800044811": [
+    "a) Uma turbina fornece $680\\ \\text{MW}$; em $3$ horas (das 17h30 às 20h30), a energia que deixaria de ser gerada é $680\\times3=2040\\ \\text{MWh}$, ou $2{,}04\\times10^{6}\\ \\text{kWh}$. A $4\\ \\text{kWh}$ por domicílio nesse período, são $2{,}04\\times10^{6}/4=5{,}1\\times10^{5}$ domicílios — mais de meio milhão de casas por uma única turbina parada no horário de pico.",
+    "a) **a) $N\\approx5{,}1\\times10^{5}$ domicílios**.",
+    "b) A vazão é $600\\ \\text{m}^{3}\\text{/s}$ e cada metro cúbico de água tem massa de $10^{3}\\ \\text{kg}$ (densidade dada na figura): $M=600\\times10^{3}=6{,}0\\times10^{5}\\ \\text{kg}$ de água por segundo em cada turbina.",
+    "b) **b) $M=6{,}0\\times10^{5}\\ \\text{kg/s}$**.",
+    "c) Cada segundo, essa massa desce $120\\ \\text{m}$, perdendo energia potencial $Mgh=6{,}0\\times10^{5}\\times10\\times120=7{,}2\\times10^{8}\\ \\text{J}$ por segundo. A potência mecânica da água é, portanto, $P=7{,}2\\times10^{8}\\ \\text{W}=720\\ \\text{MW}$ por turbina — dos quais $680\\ \\text{MW}$ viram eletricidade, um rendimento de cerca de $94\\%$.",
+    "c) **c) $P\\approx720\\ \\text{MW}$**.",
+  ],
+  // FUVEST 2008 · pressão atmosférica com tubo de água (discursiva, id 800044813)
+  "800044813": [
+    "a) Pela tabela da figura, $V_0=500\\ \\text{mL}$, $\\Delta V=25\\ \\text{mL}$ e $h=50\\ \\text{cm}$. O ar preso no tubo começa à pressão atmosférica, com volume $V_0$, e termina com volume $V_0+\\Delta V=525\\ \\text{mL}$, à temperatura constante. Pela lei de Boyle, $P_{atm}V_0=P(V_0+\\Delta V)$, donde $R=\\dfrac{P}{P_{atm}}=\\dfrac{500}{525}\\approx0{,}95$: a pressão do ar preso cai só uns $5\\%$ ao se expandir.",
+    "a) **a) $R=P/P_{atm}\\approx0{,}95$**.",
+    "b) No ponto $A$, na abertura do tubo, a pressão de dentro tem de igualar a atmosférica de fora, pois a água parou de escoar. De dentro, a pressão em $A$ é a pressão $P$ do ar preso mais a pressão da coluna de água de altura $h$: $P_{atm}=P+\\rho g h$, com $\\rho$ a densidade da água.",
+    "b) **b) $P_{atm}=P+\\rho g h$**.",
+    "c) A coluna de $h=0{,}50\\ \\text{m}$ de água vale $\\rho g h=10^{3}\\times10\\times0{,}50=5{,}0\\times10^{3}\\ \\text{Pa}$ (adotando $\\rho=1{,}0\\times10^{3}\\ \\text{kg/m}^{3}$ e $g=10\\ \\text{m/s}^{2}$). Essa é a diferença $P_{atm}-P$; como $P\\approx0{,}95P_{atm}$, a diferença é cerca de $0{,}048P_{atm}$. Logo $P_{atm}\\approx\\dfrac{5{,}0\\times10^{3}}{0{,}048}\\approx1{,}05\\times10^{5}\\ \\text{N/m}^{2}$, bem perto do valor conhecido da pressão atmosférica — o experimento funciona.",
+    "c) **c) $P_{atm}\\approx1{,}0\\times10^{5}\\ \\text{N/m}^{2}$**.",
+  ],
+  // FUVEST 2008 · gelo seco do roqueiro (discursiva, id 800044817)
+  "800044817": [
+    "a) Da compra, às 18 h, até o show, à meia-noite, são $6$ horas $=21600\\ \\text{s}$ recebendo calor a $60\\ \\text{W}$: $Q=60\\times21600\\approx1{,}30\\times10^{6}\\ \\text{J}$. Com o calor latente de sublimação de $648\\ \\text{J/g}$ (dado na figura), a massa que sublima é $\\dfrac{1{,}30\\times10^{6}}{648}\\approx2000\\ \\text{g}=2{,}0\\ \\text{kg}$. Para ainda restarem os $2\\ \\text{kg}$ do show, ele deve comprar $2{,}0+2{,}0=4{,}0\\ \\text{kg}$ de gelo seco.",
+    "a) **a) $M_{gelo}\\approx4{,}0\\ \\text{kg}$**.",
+    "b) Os $2\\ \\text{kg}$ de $\\text{CO}_{2}$ são $\\dfrac{2000}{44}\\approx45$ mols; em CNTP, a $22{,}4\\ \\text{L}$ por mol, ocupam $45\\times22{,}4\\approx1{,}0\\times10^{3}\\ \\text{L}=1{,}0\\times10^{6}\\ \\text{cm}^{3}$ de gás. Incorporando $0{,}01\\ \\text{g}$ de água por $\\text{cm}^{3}$, a névoa carrega $1{,}0\\times10^{6}\\times0{,}01=1{,}0\\times10^{4}\\ \\text{g}$ de água: cerca de $10\\ \\text{kg}$ de água viram névoa — cinco vezes a massa do gelo seco.",
+    "b) **b) $M_{\\text{água}}\\approx10\\ \\text{kg}$**.",
+  ],
+  // FUVEST 2008 · lente do museu (discursiva, id 800044820)
+  "800044820": [
+    "a) Na Figura 1, a escala indica $50\\ \\text{cm}$ em $5$ quadrinhos: cada quadrinho vale $10\\ \\text{cm}$. Contando na vista lateral, o quadro está a $24$ quadrinhos ($2{,}4\\ \\text{m}$) da lente e a tela a $8$ quadrinhos ($0{,}80\\ \\text{m}$) dela; a imagem no monitor tem um terço do tamanho do quadro, como manda a razão $8/24$. O raio que sai do topo do losango escuro paralelo ao eixo ótico refrata na lente e segue até o ponto correspondente da imagem na tela; essa reta cruza o eixo a $6$ quadrinhos ($60\\ \\text{cm}$) da lente, em direção à tela. Confere com $\\dfrac{1}{f}=\\dfrac{1}{2{,}4}+\\dfrac{1}{0{,}80}$, que dá $f=0{,}60\\ \\text{m}$. Marque $F$ nesse ponto do eixo.",
+    "a) **a) $F$ sobre o eixo ótico, a $60\\ \\text{cm}$ (6 quadrinhos) da lente, em direção à tela**.",
+    "b) Na Figura 2, a lente foi aproximada do quadro: agora está a $18$ quadrinhos ($1{,}8\\ \\text{m}$) dele. A distância focal continua $f=0{,}60\\ \\text{m}$, então a imagem se forma a $p'$ dado por $\\dfrac{1}{p'}=\\dfrac{1}{f}-\\dfrac{1}{p}=\\dfrac{1}{0{,}60}-\\dfrac{1}{1{,}8}$, ou seja, $p'=0{,}90\\ \\text{m}$. A tela deve ser afastada da lente até $9$ quadrinhos dela (um quadrinho além da posição da Figura 1 em relação à lente): marque $T$ nessa posição. Repare no padrão: objeto mais perto da lente, imagem mais longe dela.",
+    "b) **b) $T$ a $0{,}90\\ \\text{m}$ (9 quadrinhos) da lente, do lado oposto ao quadro**.",
+    "c) A ampliação agora é $-\\dfrac{p'}{p}=-\\dfrac{0{,}90}{1{,}8}=-0{,}50$: a imagem é invertida (girada de $180^{\\circ}$) e tem metade do tamanho linear do quadro — maior que a da Figura 1, que tinha um terço. Desenhe no monitor o losango escuro centrado, com os quatro triângulos claros ao redor, ocupando metade da largura e da altura do quadro original; como o desenho é simétrico por rotação de $180^{\\circ}$, o motivo parece o mesmo, só maior e com os triângulos de cima e de baixo trocados de lugar.",
+    "c) **c) Imagem invertida, centrada e com metade do tamanho linear do quadro (maior que a da Figura 1)**.",
+  ],
+  // FUVEST 2008 · ondas no tanque de 200 m (discursiva, id 800044823)
+  "800044823": [
+    "a) No gráfico do detector em $x=15\\ \\text{m}$, as cristas $A$, $B$, $C$, $D$ e $E$ passam em instantes espaçados de cerca de $5\\ \\text{s}$ (aproximadamente $5$, $10$, $15$, $20$ e $25\\ \\text{s}$). O período é $T\\approx5\\ \\text{s}$, logo a frequência é $f=1/T\\approx0{,}20\\ \\text{Hz}$.",
+    "a) **a) $f\\approx0{,}20\\ \\text{Hz}$**.",
+    "b) No perfil espacial em $t=25\\ \\text{s}$, as cristas estão em torno de $x=15$, $40$, $65$, $90$ e $115\\ \\text{m}$: cristas vizinhas distam cerca de $25\\ \\text{m}$. Esse é o comprimento de onda, $L\\approx25\\ \\text{m}$.",
+    "b) **b) $L\\approx25\\ \\text{m}$**.",
+    "c) A onda avança um comprimento de onda por período: $V=Lf=25\\times0{,}20=5{,}0\\ \\text{m/s}$.",
+    "c) **c) $V\\approx5{,}0\\ \\text{m/s}$**.",
+    "d) Cada crista viaja a $5{,}0\\ \\text{m/s}$ a partir do detector em $x=15\\ \\text{m}$. A crista $E$ está passando pelo detector justamente em $t=25\\ \\text{s}$: ela é a crista em $x\\approx15\\ \\text{m}$ no perfil espacial. $D$ passou $5\\ \\text{s}$ antes e avançou $25\\ \\text{m}$: está em $x\\approx40\\ \\text{m}$. Do mesmo modo, $C$ está em $x\\approx65\\ \\text{m}$, $B$ em $x\\approx90\\ \\text{m}$ e $A$, a mais antiga, em $x\\approx115\\ \\text{m}$ — justamente a de menor amplitude, pois as ondas vão perdendo amplitude ao se propagar.",
+    "d) **d) $E$ em $x\\approx15\\ \\text{m}$, $D$ em $40\\ \\text{m}$, $C$ em $65\\ \\text{m}$, $B$ em $90\\ \\text{m}$ e $A$ em $115\\ \\text{m}$**.",
+  ],
+  // FUVEST 2008 · elétron entre esferas carregadas (discursiva, id 800044908)
+  "800044908": [
+    "a) Pressuposto declarado: $P_1$ e $P_2$ são pontos do eixo $x$, um de cada lado de $P_0$ (a folha de respostas com $P_1$ e $P_2$ não veio na figura importada). As esferas têm carga negativa e o elétron também: há repulsão das duas. Como o elétron está equidistante das esferas, as componentes perpendiculares ao eixo $x$ se cancelam e sobra só a componente ao longo de $x$, empurrando o elétron para longe do plano das esferas. Assim, em $P_1$, à esquerda de $P_0$, a resultante $F_1$ aponta para a esquerda ($-x$), freando o elétron; em $P_2$, à direita, $F_2$ aponta para a direita ($+x$), acelerando-o para longe.",
+    "a) **a) $F_1$ ao longo de $-x$ (para a esquerda) e $F_2$ ao longo de $+x$ (para a direita), sem componente perpendicular ao eixo**.",
+    "b) O potencial é soma dos potenciais das duas esferas. Pela figura, $P_0$ está a $6\\ \\text{cm}=0{,}06\\ \\text{m}$ de cada uma. Com $K=9\\times10^{9}\\ \\text{N}\\cdot\\text{m}^{2}\\text{/C}^{2}$ (note e adote da figura), cada esfera contribui com $\\dfrac{KQ}{r}=\\dfrac{9\\times10^{9}\\times(-4{,}8\\times10^{-9})}{0{,}06}=-720\\ \\text{V}$. Somando as duas, $V=-1440\\ \\text{V}$.",
+    "b) **b) $V=-1440\\ \\text{V}$**.",
+    "c) Para o elétron, de carga $-e$, estar em $P_0$ custa energia potencial $U=(-e)\\times(-1440\\ \\text{V})=+1440\\ \\text{eV}$ em relação ao infinito, onde $V=0$. É o ponto mais alto da barreira ao longo do caminho: para atravessá-lo e sair do outro lado, a energia cinética inicial tem de ser pelo menos esse valor, chegando a $P_0$ praticamente parado no caso limite.",
+    "c) **c) $E_{min}\\approx1440\\ \\text{eV}$**.",
+  ],
+  // FUVEST 2008 · carregando duas baterias (discursiva, id 800044909)
+  "800044909": [
+    "a) Pela figura, o ponto $A$ alimenta os dois ramos: à esquerda, $R_1=25\\ \\Omega$ em série com a bateria B-1, de $15\\ \\text{V}$; à direita, $R_2=30\\ \\Omega$ em série com B-2, de $10\\ \\text{V}$; os negativos das baterias estão no potencial de referência do gerador. Carregar uma bateria é empurrar corrente para dentro do seu terminal positivo, então a tensão em $A$ precisa vencer a tensão da bateria mais a queda no resistor: $V_A=15+25i_1$ pelo ramo esquerdo e $V_A=10+30i_2$ pelo direito. Com $i_1=i_2=i$, igualando: $15+25i=10+30i$, donde $5i=5$ e $i=1{,}0\\ \\text{A}$ em cada bateria.",
+    "a) **a) $i=1{,}0\\ \\text{A}$**.",
+    "b) O voltímetro mede a tensão do ponto $A$ em relação ao negativo do gerador: $V_A=15+25\\times1{,}0=40\\ \\text{V}$ (conferindo pelo outro ramo: $10+30\\times1{,}0=40\\ \\text{V}$).",
+    "b) **b) $V_A=40\\ \\text{V}$**.",
+    "c) O resistor $R_3=6\\ \\Omega$, entre o gerador e o ponto $A$, é percorrido pela soma das duas correntes, $i_1+i_2=2{,}0\\ \\text{A}$, com queda de $6\\times2{,}0=12\\ \\text{V}$. O gerador precisa fornecer essa queda mais a tensão em $A$: $V_0=40+12=52\\ \\text{V}$.",
+    "c) **c) $V_0=52\\ \\text{V}$**.",
+  ],
+  // FUVEST 2008 · LED e barra móvel (discursiva, id 800044910)
+  "800044910": [
+    "a) Pela tabela da figura, o LED opera com potência de $24\\ \\text{mW}$ e corrente de $20\\ \\text{mA}$. Como $P=VI$, a tensão nos terminais deve ser $V=\\dfrac{24\\times10^{-3}}{20\\times10^{-3}}=1{,}2\\ \\text{V}$.",
+    "a) **a) $V=1{,}2\\ \\text{V}$**.",
+    "b) Ao deslizar de $X_1$ até $X_2$, a barra varre uma área a mais dentro da espira: pela figura, o deslocamento é $0{,}40\\ \\text{m}$ e a largura da espira é $0{,}60\\ \\text{m}$, ou seja, $\\Delta A=0{,}40\\times0{,}60=0{,}24\\ \\text{m}^{2}$. Com o campo de $1{,}1\\ \\text{T}$ perpendicular ao plano, a variação de fluxo é $\\Delta\\phi=B\\Delta A=1{,}1\\times0{,}24\\approx0{,}26\\ \\text{Wb}$ (o fluxo aumenta, pois a área atravessada pelo campo cresce).",
+    "b) **b) $\\Delta\\phi\\approx0{,}26\\ \\text{Wb}$**.",
+    "c) A força eletromotriz induzida é $\\varepsilon=\\dfrac{\\Delta\\phi}{\\Delta t}$ em módulo (note e adote da figura). Para ela atingir os $1{,}2\\ \\text{V}$ que o LED pede, o deslocamento deve levar $\\Delta t=\\dfrac{0{,}264}{1{,}2}=0{,}22\\ \\text{s}$ — um movimento rápido de mão, varrendo $0{,}40\\ \\text{m}$ em cerca de um quinto de segundo, com a polaridade certa para o LED conduzir.",
+    "c) **c) $\\Delta t\\approx0{,}22\\ \\text{s}$**.",
+  ],
+  // FUVEST 2007 — plutônio e gerador de placas (discursiva, id 800040064)
+  "800040064": [
+    "a) Pense em quanta carga chega à outra placa a cada segundo. São $5\\times10^{14}$ desintegrações por segundo e só $1/4$ das partículas alfa alcança a outra placa: chegam $\\dfrac{1}{4}\\times5\\times10^{14}=1{,}25\\times10^{14}$ partículas por segundo. Cada uma carrega $Q=2\\times1{,}6\\times10^{-19}=3{,}2\\times10^{-19}\\ \\text{C}$. Corrente é carga por tempo: $I=1{,}25\\times10^{14}\\times3{,}2\\times10^{-19}=4{,}0\\times10^{-5}\\ \\text{A}$.",
+    "a) **a) $I=4{,}0\\times10^{-5}\\ \\text{A}$**.",
+    "b) Essa corrente atravessa o dispositivo, que se comporta como um resistor de $R=3{,}0\\times10^{9}\\ \\Omega$. Pela lei de Ohm, a diferença de potencial entre as placas é $V=RI=3{,}0\\times10^{9}\\times4{,}0\\times10^{-5}=1{,}2\\times10^{5}\\ \\text{V}$ — uma tensão enorme, mas com uma corrente minúscula.",
+    "b) **b) $V=1{,}2\\times10^{5}\\ \\text{V}$**.",
+    "c) Potência elétrica é tensão vezes corrente: $P_E=VI=1{,}2\\times10^{5}\\times4{,}0\\times10^{-5}=4{,}8\\ \\text{W}$. Conferindo por $P_E=RI^{2}$, obtém-se o mesmo valor.",
+    "c) **c) $P_E=4{,}8\\ \\text{W}$**.",
+  ],
+  // FUVEST 2007 — fogos de artifício vistos do morro (discursiva, id 800044874)
+  "800044874": [
+    "a) A luz chega praticamente na hora; quem demora é o som. Em $3\\ \\text{s}$, a $333\\ \\text{m/s}$, o som percorre $L=333\\times3=999\\ \\text{m}$, ou seja, cerca de $1{,}0\\ \\text{km}$.",
+    "a) **a) $L\\approx1{,}0\\times10^{3}\\ \\text{m}$**.",
+    "b) É semelhança de triângulos: a régua de $3\\ \\text{cm}$ a $75\\ \\text{cm}$ do rosto cobre o mesmo ângulo que o diâmetro $D$ a $L\\approx1000\\ \\text{m}$. A razão é $3/75=0{,}04$, logo $D=0{,}04\\times1000=40\\ \\text{m}$.",
+    "b) **b) $D\\approx40\\ \\text{m}$**.",
+    "c) A altura da explosão é $H=2{,}5D=2{,}5\\times40=100\\ \\text{m}$. Para elevar $0{,}3\\ \\text{kg}$ até aí (com $g=10\\ \\text{m/s}^{2}$), a energia é o peso vezes a altura: $E=mgH=0{,}3\\times10\\times100=300\\ \\text{J}$.",
+    "c) **c) $E\\approx300\\ \\text{J}$**.",
+    "d) Cada grama de pólvora libera $2000\\ \\text{J}$, mas só $1\\%$ é aproveitado: são $20\\ \\text{J}$ úteis por grama. Para conseguir $300\\ \\text{J}$, bastam $Q=300/20=15\\ \\text{g}$ de pólvora.",
+    "d) **d) $Q\\approx15\\ \\text{g}$**.",
+  ],
+  // FUVEST 2007 — carro de corrida e resistência do ar (discursiva, id 800044875)
+  "800044875": [
+    "a) Com velocidade constante na pista horizontal, toda a potência do motor vence a resistência do ar. Como potência é força vezes velocidade, $F_R=\\dfrac{P_1}{V_0}=\\dfrac{120\\times10^{3}}{60}=2000\\ \\text{N}$.",
+    "a) **a) $F_R=2{,}0\\times10^{3}\\ \\text{N}$**.",
+    "b) Descendo com o motor desligado e velocidade constante, quem empurra o carro é a componente do peso ao longo da ladeira, e ela precisa equilibrar a mesma resistência do ar: $Mg\\,\\text{sen}\\,\\alpha=F_R$. Com $M=800\\ \\text{kg}$ e $g=10\\ \\text{m/s}^{2}$, o peso é $8000\\ \\text{N}$, logo $\\text{sen}\\,\\alpha=2000/8000=0{,}25$.",
+    "b) **b) $\\text{sen}\\,\\alpha=0{,}25$**.",
+    "c) Subindo com $\\text{sen}\\,\\theta=0{,}3$, o motor precisa vencer a resistência do ar e ainda a componente do peso, que agora puxa para trás: $F=F_R+Mg\\,\\text{sen}\\,\\theta=2000+8000\\times0{,}3=4400\\ \\text{N}$. A $60\\ \\text{m/s}$, a potência é $P_3=4400\\times60=264000\\ \\text{W}=264\\ \\text{kW}$, mais que o dobro da pista plana.",
+    "c) **c) $P_3=264\\ \\text{kW}$**.",
+  ],
+  // FUVEST 2007 — bola chutada da laje (discursiva, id 800044876)
+  "800044876": [
+    "a) Dados da figura: a laje está a $H_1=3{,}2\\ \\text{m}$ do chão, o ponto $A$ fica a $1{,}6\\ \\text{m}$ da parede e, depois do quique, a bola sobe até $H_2=1{,}8\\ \\text{m}$; no choque, a velocidade horizontal não muda. Na vertical, a bola cai de $3{,}2\\ \\text{m}$ partindo do repouso: $H_1=\\dfrac{1}{2}gT^{2}$, com $g=10\\ \\text{m/s}^{2}$, dá $T^{2}=2\\times3{,}2/10=0{,}64$, ou seja, $T=0{,}8\\ \\text{s}$.",
+    "a) **a) $T=0{,}8\\ \\text{s}$**.",
+    "b) Primeiro ache a velocidade horizontal: em $0{,}8\\ \\text{s}$ a bola avança $1{,}6\\ \\text{m}$, logo $V_0=1{,}6/0{,}8=2{,}0\\ \\text{m/s}$, e ela se mantém após o quique. Depois do impacto, a bola sobe até $1{,}8\\ \\text{m}$; o tempo de subida é o tempo de queda dessa altura, $\\sqrt{2\\times1{,}8/10}=0{,}6\\ \\text{s}$, e o voo completo entre $A$ e $B$ dura o dobro, $1{,}2\\ \\text{s}$. Nesse tempo, com $2{,}0\\ \\text{m/s}$ na horizontal, ela avança $D=2{,}0\\times1{,}2=2{,}4\\ \\text{m}$.",
+    "b) **b) $D=2{,}4\\ \\text{m}$**.",
+    "c) Logo após o impacto em $A$, a bola sai para cima com a velocidade que, sob a gravidade, a leva até $1{,}8\\ \\text{m}$: $V_A^{2}=2gH_2=2\\times10\\times1{,}8=36$, donde $V_A=6{,}0\\ \\text{m/s}$.",
+    "c) **c) $V_A=6{,}0\\ \\text{m/s}$**.",
+  ],
+  // FUVEST 2007 — volume de sangue com substância radioativa (discursiva, id 800044878)
+  "800044878": [
+    "a) Uma hora são três meias-vidas de $20\\ \\text{min}$. A cada meia-vida, as contagens caem pela metade: $160000\\to80000\\to40000\\to20000$. Logo, a amostra de controle indica $N_{B2}=20000$ contagens por minuto.",
+    "a) **a) $N_{B2}=2{,}0\\times10^{4}$ contagens por minuto**.",
+    "b) A amostra $C$, de $10\\ \\text{cm}^{3}$ de sangue, indica só $40$ contagens por minuto, contra $20000$ da amostra de controle de mesmo volume. A razão é $40/20000=1/500$: o material injetado se diluiu por um volume $500$ vezes maior que os $10\\ \\text{cm}^{3}$ da amostra. Portanto $V=500\\times10=5000\\ \\text{cm}^{3}=5{,}0\\ \\text{L}$ de sangue.",
+    "b) **b) $V=5{,}0\\ \\text{L}$**.",
+  ],
+  // FUVEST 2007 — garrafa e temperatura do ar quente (discursiva, id 800044881)
+  "800044881": [
+    "a) A garrafa tem $20\\ \\text{cm}$ de altura e a água sobe $4\\ \\text{cm}$ dentro dela, ocupando a parte de baixo. Restam $20-4=16\\ \\text{cm}$ de altura para o ar, com base de $50\\ \\text{cm}^{2}$: $V_A=50\\times16=800\\ \\text{cm}^{3}$.",
+    "a) **a) $V_A=800\\ \\text{cm}^{3}$**.",
+    "b) Pressuposto declarado: o enunciado não traz a densidade da água; adoto o valor usual $\\rho=1{,}0\\times10^{3}\\ \\text{kg/m}^{3}$ e $g=10\\ \\text{m/s}^{2}$. Na Situação 2, a coluna de água de $h=4\\ \\text{cm}=0{,}04\\ \\text{m}$ dentro da garrafa sustenta a diferença entre a pressão atmosférica, fora, e a pressão do ar preso, dentro: $\\Delta P=\\rho gh=1{,}0\\times10^{3}\\times10\\times0{,}04=400\\ \\text{N/m}^{2}$. Ou seja, a pressão do ar cai $400\\ \\text{N/m}^{2}$ da Situação 1 para a 2 — uma variação pequena diante da pressão atmosférica.",
+    "b) **b) $\\Delta P=4{,}0\\times10^{2}\\ \\text{N/m}^{2}$ (a pressão diminui desse valor)**.",
+    "c) Desprezando essa pequena variação de pressão, o ar preso obedece a $V/T$ constante. Na Situação 1 ele ocupava a garrafa inteira, $V_1=50\\times20=1000\\ \\text{cm}^{3}$, à temperatura $T_0$; na Situação 2, ocupa $800\\ \\text{cm}^{3}$ a $27\\ ^{\\circ}\\text{C}=300\\ \\text{K}$. Logo $\\dfrac{1000}{T_0}=\\dfrac{800}{300}$, donde $T_0=375\\ \\text{K}=102\\ ^{\\circ}\\text{C}$.",
+    "c) **c) $T_0=102\\ ^{\\circ}\\text{C}$**.",
+  ],
+  // FUVEST 2007 — seta luminosa e duas lentes (discursiva, id 800044882)
+  "800044882": [
+    "a) Ausência declarada: a figura importada veio recortada — mostra a seta, $L_1$, $L_2$ e a parede, mas não traz a grade da folha de respostas, os pontos $A$ e $B$ da seta nem os focos $F_1$ sinalizados; sem essas posições não dá para marcar $A_1$ e $B_1$ em centímetros, e não invento a escala. O traçado, porém, é o de sempre para uma lente convergente: de cada ponto da seta, trace o raio paralelo ao eixo óptico, que refrata passando pelo foco $F_1$ do lado da parede, e o raio que passa pelo centro de $L_1$, que segue sem desvio; o cruzamento dos dois raios é a imagem do ponto. Como a seta está além do foco de $L_1$ (é o que permite projetar), $A_1B_1$ é real e invertida em relação à seta: a imagem da ponta aparece do lado oposto do eixo em relação à ponta.",
+    "a) **a) $A_1$ e $B_1$ são os cruzamentos, para $A$ e para $B$, do raio paralelo ao eixo (refratado por $F_1$) com o raio pelo centro de $L_1$; $A_1B_1$ é real e invertida (posições em cm não determináveis na figura importada, recortada)**.",
+    "b) Para a imagem final na parede ter o mesmo sentido da seta, ela precisa ser invertida uma segunda vez, e quem faz isso é $L_2$. Portanto $L_2$ deve ficar entre a imagem intermediária $A_1B_1$ e a parede, de modo que $A_1B_1$ funcione como objeto real para $L_2$ e a imagem que $L_2$ forma dela caia exatamente sobre a parede, ampliada. Na prática do traçado: escolha a posição de $L_2$ tal que os raios que saem de $A_1$ e $B_1$, refratados por $L_2$, cruzem o plano da parede nos pontos da imagem final, com a ponta do mesmo lado do eixo que a ponta da seta; para haver ampliação, $A_1B_1$ deve estar entre o foco de $L_2$ e o dobro da distância focal dela. Sem a grade da folha, a posição exata em centímetros fica indeterminada — é o dado que falta na figura importada.",
+    "b) **b) $L_2$ entre $A_1B_1$ e a parede, com $A_1B_1$ como objeto real dela e imagem final ampliada sobre a parede (posição em cm não determinável na figura importada, recortada)**.",
+    "c) Com a posição de $L_2$ traçada na grade, meça $p_2$, a distância de $A_1B_1$ até $L_2$, e $p_2'$, a distância de $L_2$ até a parede, ambas em centímetros na escala da folha. A distância focal sai da equação das lentes delgadas, $\\dfrac{1}{f_2}=\\dfrac{1}{p_2}+\\dfrac{1}{p_2'}$, ou seja, $f_2=\\dfrac{p_2p_2'}{p_2+p_2'}$. Como a figura importada não traz a grade nem as distâncias, nenhum valor numérico de $f_2$ pode ser derivado dela sem inventar dados; a resposta fica condicionada a essas duas medidas na folha de respostas original.",
+    "c) **c) $f_2=\\dfrac{p_2p_2'}{p_2+p_2'}$, com $p_2$ e $p_2'$ medidos na grade da folha (valor em cm não determinável na figura importada, recortada)**.",
+  ],
+  // FUVEST 2007 — equipamento em ilha e baterias (discursiva, id 800044893)
+  "800044893": [
+    "a) O equipamento consome $240\\ \\text{W}$ operando em $12\\ \\text{V}$. Como potência é tensão vezes corrente, $I=240/12=20\\ \\text{A}$.",
+    "a) **a) $I=20\\ \\text{A}$**.",
+    "b) Ligado $20\\ \\text{h}$ por dia a $20\\ \\text{A}$, o equipamento retira das baterias uma carga de $20\\times20=400\\ \\text{A}\\cdot\\text{h}$ por dia. Cada bateria armazena $50\\ \\text{A}\\cdot\\text{h}$ e, pela figura, elas estão em paralelo (todas em $12\\ \\text{V}$, somando as cargas). São necessárias $N=400/50=8$ baterias, no mínimo.",
+    "b) **b) $N=8$ baterias**.",
+    "c) Para repor os $400\\ \\text{A}\\cdot\\text{h}$ em apenas $4\\ \\text{h}$ de gerador, a corrente de carga precisa ser $400/4=100\\ \\text{A}$. Essa corrente atravessa a resistência de $0{,}2\\ \\Omega$, onde cai $0{,}2\\times100=20\\ \\text{V}$. O gerador precisa fornecer a tensão das baterias mais essa queda: $V=12+20=32\\ \\text{V}$.",
+    "c) **c) $V=32\\ \\text{V}$**.",
+  ],
+  // FUVEST 2007 — bobinas, espira e força eletromotriz induzida (discursiva, id 800044923)
+  "800044923": [
+    "a) A força eletromotriz induzida é proporcional à rapidez com que o fluxo varia, e o fluxo acompanha a corrente nas bobinas: o que manda é a inclinação do gráfico de $I$ em função de $t$, não o valor de $I$. No Gráfico A, a corrente é nula e constante de $0$ a $1\\ \\text{s}$ (inclinação zero, $\\varepsilon=0$), cresce linearmente de $1$ a $3\\ \\text{s}$ (inclinação constante, $\\varepsilon$ constante e igual ao valor medido, $1{,}0\\ \\text{V}$) e fica constante de $3$ a $6\\ \\text{s}$ ($\\varepsilon=0$ de novo). O gráfico $R_A$ é, portanto, um pulso retangular de $+1{,}0\\ \\text{V}$ entre $1$ e $3\\ \\text{s}$, e zero fora desse intervalo.",
+    "a) **a) $R_A$: $\\varepsilon=0$ de $0$ a $1\\ \\text{s}$, $\\varepsilon=+1{,}0\\ \\text{V}$ de $1$ a $3\\ \\text{s}$ e $\\varepsilon=0$ de $3$ a $6\\ \\text{s}$**.",
+    "b) No Gráfico B, a corrente cresce de $0$ a $2\\ \\text{A}$ entre $1$ e $3\\ \\text{s}$: a inclinação é o dobro da do Gráfico A, onde ela crescia de $0$ a $1\\ \\text{A}$ no mesmo intervalo. Logo a força eletromotriz também dobra: $\\varepsilon_B=2{,}0\\ \\text{V}$ em $t=2\\ \\text{s}$, e o gráfico $R_B$ é um pulso retangular de $+2{,}0\\ \\text{V}$ entre $1$ e $3\\ \\text{s}$, zero de $0$ a $1\\ \\text{s}$ e de $3$ a $6\\ \\text{s}$, quando a corrente não varia.",
+    "b) **b) $\\varepsilon_B(t=2\\ \\text{s})=2{,}0\\ \\text{V}$; $R_B$: pulso de $+2{,}0\\ \\text{V}$ de $1$ a $3\\ \\text{s}$ e $\\varepsilon=0$ nos demais intervalos**.",
+    "c) No Gráfico C, de $1$ a $3\\ \\text{s}$ a corrente sobe de $0$ a $2\\ \\text{A}$, com a mesma inclinação do Gráfico B: $\\varepsilon=+2{,}0\\ \\text{V}$. De $3$ a $6\\ \\text{s}$ ela desce de $2\\ \\text{A}$ até $-1\\ \\text{A}$, uma variação de $-3\\ \\text{A}$ em $3\\ \\text{s}$, inclinação de mesmo módulo e sinal oposto: $\\varepsilon=-2{,}0\\ \\text{V}$, inclusive em $t=5\\ \\text{s}$. De $0$ a $1\\ \\text{s}$ a corrente é constante e $\\varepsilon=0$. O gráfico $R_C$ é, assim, um pulso de $+2{,}0\\ \\text{V}$ de $1$ a $3\\ \\text{s}$ seguido de um pulso de $-2{,}0\\ \\text{V}$ de $3$ a $6\\ \\text{s}$.",
+    "c) **c) $\\varepsilon_C(t=5\\ \\text{s})=-2{,}0\\ \\text{V}$; $R_C$: $\\varepsilon=0$ de $0$ a $1\\ \\text{s}$, $+2{,}0\\ \\text{V}$ de $1$ a $3\\ \\text{s}$ e $-2{,}0\\ \\text{V}$ de $3$ a $6\\ \\text{s}$**.",
+  ],
+  // FUVEST 2007 — gravidade em Plutão (discursiva, id 800044925)
+  "800044925": [
+    "a) Dados do quadro da figura: a massa da Terra é $500$ vezes a de Plutão e o raio da Terra é $5$ vezes o de Plutão. A gravidade na superfície cresce com a massa e cai com o quadrado do raio, $g=\\dfrac{GM}{R^{2}}$. Comparando: $\\dfrac{g_P}{g_T}=\\dfrac{M_P}{M_T}\\left(\\dfrac{R_T}{R_P}\\right)^{2}=\\dfrac{1}{500}\\times5^{2}=\\dfrac{25}{500}=\\dfrac{1}{20}$. A massa que pesa $40\\ \\text{N}$ na Terra pesa, em Plutão, $P_P=40/20=2{,}0\\ \\text{N}$.",
+    "a) **a) $P_P=2{,}0\\ \\text{N}$**.",
+    "b) Lançada com a mesma velocidade, a bola sobe até a energia cinética inicial virar energia potencial: a altura é inversamente proporcional à gravidade. Como a gravidade em Plutão é $20$ vezes menor, a altura é $20$ vezes maior: $H=20\\times1{,}5=30\\ \\text{m}$.",
+    "b) **b) $H=30\\ \\text{m}$**.",
+  ],
+  // FUVEST 2005 · Q1 (discursiva)
+  "800050969": [
+    "a) Pela regra, a distância percorrida em $2\\ \\text{s}$ a velocidade constante, $D=2V_0$, deve ser igual à distância de frenagem. Freando com desaceleração constante, a velocidade média durante a parada é metade da inicial, $V_0/2$, e a distância de frenagem é essa média vezes o tempo de parada: $D=\\dfrac{V_0}{2}T_0$. Igualando, $2V_0=\\dfrac{V_0}{2}T_0$, donde $T_0=4\\ \\text{s}$, qualquer que seja a velocidade.",
+    "a) **a) $T_0=4\\ \\text{s}$**.",
+    "b) Para parar em $T_0=4\\ \\text{s}$ partindo de $V_0$, a desaceleração precisa ser $\\alpha=\\dfrac{V_0}{T_0}=\\dfrac{V_0}{4}$: é uma reta pela origem no gráfico de $\\alpha$ em função de $V_0$. Marque, por exemplo, os pontos $(10\\ \\text{m/s};\\ 2{,}5\\ \\text{m/s}^{2})$, $(20\\ \\text{m/s};\\ 5\\ \\text{m/s}^{2})$ e $(40\\ \\text{m/s};\\ 10\\ \\text{m/s}^{2})$ e trace a reta que passa por eles e pela origem.",
+    "b) **b) Reta pela origem $\\alpha=\\dfrac{V_0}{4}$, passando por $(40\\ \\text{m/s};\\ 10\\ \\text{m/s}^{2})$**.",
+    "c) A maior desaceleração que o atrito fornece é $\\alpha_{\\text{máx}}=\\mu g=0{,}6\\times10=6\\ \\text{m/s}^{2}$. No gráfico, esse valor encontra a reta $\\alpha=V_0/4$ em $V_0=4\\times6=24\\ \\text{m/s}$. Acima disso, a regra dos dois segundos não dá distância suficiente para parar.",
+    "c) **c) $V_M=24\\ \\text{m/s}$**.",
+  ],
+  // FUVEST 2005 · Q2 (discursiva)
+  "800050982": [
+    "a) Pela figura, o ponto mais alto $P$ está a $45\\ \\text{m}$ de altura e a $60\\ \\text{m}$ na horizontal do lançamento. Na vertical, subir $45\\ \\text{m}$ contra a gravidade leva o tempo de queda dessa altura: $45=\\dfrac{1}{2}gT_0^{2}$, com $g=10\\ \\text{m/s}^{2}$, dá $T_0^{2}=9$, ou seja, $T_0=3\\ \\text{s}$.",
+    "a) **a) $T_0=3\\ \\text{s}$**.",
+    "b) Na horizontal não há aceleração: em $3\\ \\text{s}$ o rojão avançou $60\\ \\text{m}$, logo sua velocidade horizontal era $60/3=20\\ \\text{m/s}$, e é essa a velocidade dele no ponto $P$, onde a componente vertical se anula. Na explosão, a quantidade de movimento horizontal se conserva: antes, $M_0\\times20$; depois, o fragmento $A$, de massa $M_0/2$, fica parado e só $B$, também de massa $M_0/2$, carrega o movimento: $\\dfrac{M_0}{2}V_B=M_0\\times20$, donde $V_B=40\\ \\text{m/s}$.",
+    "b) **b) $V_B=40\\ \\text{m/s}$**.",
+    "c) Compare a energia cinética logo antes e logo depois da explosão. Antes, só há o movimento horizontal de $20\\ \\text{m/s}$: $E_{\\text{antes}}=\\dfrac{1}{2}\\times0{,}5\\times20^{2}=100\\ \\text{J}$. Depois, $A$ está parado e $B$, com $0{,}25\\ \\text{kg}$ a $40\\ \\text{m/s}$, tem $E_{\\text{depois}}=\\dfrac{1}{2}\\times0{,}25\\times40^{2}=200\\ \\text{J}$. A diferença é a energia fornecida pelo explosivo: $E_0=200-100=100\\ \\text{J}$.",
+    "c) **c) $E_0=100\\ \\text{J}$**.",
+  ],
+  // FUVEST 2005 · Q3 (discursiva)
+  "800050983": [
+    "a) Numa volta completa do cilindro, o fio desenrola um comprimento igual ao perímetro, $2\\pi R_0$, e é essa a distância que a massa $M_0$ desce. O trabalho da gravidade é o peso vezes essa descida: $T_g=M_0g\\times2\\pi R_0=2\\pi M_0gR_0$.",
+    "a) **a) $T_g=2\\pi M_0gR_0$**.",
+    "b) A massa $m$ descreve um círculo de raio $R_0$ com velocidade $V_0$ (a mesma velocidade tangencial do cilindro que o fio desenrola). Quem a mantém no círculo é a força normal da parede, que faz o papel de força centrípeta: $N=\\dfrac{mV_0^{2}}{R_0}$. O atrito vale $\\mu N=\\dfrac{\\mu mV_0^{2}}{R_0}$ e, numa volta, ela percorre $2\\pi R_0$ contra esse atrito. A energia dissipada é força vezes distância: $T_A=\\dfrac{\\mu mV_0^{2}}{R_0}\\times2\\pi R_0=2\\pi\\mu mV_0^{2}$ (o trabalho da força de atrito, com sinal, é $-2\\pi\\mu mV_0^{2}$).",
+    "b) **b) $T_A=2\\pi\\mu mV_0^{2}$ dissipados por volta**.",
+    "c) Com velocidade constante, a energia que a gravidade fornece por volta é exatamente a que o atrito dissipa, como lembra o quadro da figura: $2\\pi M_0gR_0=2\\pi\\mu mV_0^{2}$. Cancelando $2\\pi$, vem $V_0^{2}=\\dfrac{M_0gR_0}{\\mu m}$, ou seja, $V_0=\\sqrt{\\dfrac{M_0gR_0}{\\mu m}}$: quanto mais pesada a massa que cai, mais rápido o sistema desce; quanto maior o atrito, mais devagar.",
+    "c) **c) $V_0=\\sqrt{\\dfrac{M_0gR_0}{\\mu m}}$**.",
+  ],
+  // FUVEST 2005 · Q4 (discursiva)
+  "800050984": [
+    "a) Dados do quadro da figura: $g=10\\ \\text{m/s}^{2}$, $R_T=6{,}4\\times10^{6}\\ \\text{m}$ e $\\pi\\approx3$. Raspando a superfície, a gravidade é quem faz a curva do satélite: a aceleração centrípeta vale $g$. Escrevendo $g=\\dfrac{v^{2}}{R_T}$ com $v=\\dfrac{2\\pi R_T}{T_0}$, obtém-se $T_0=2\\pi\\sqrt{\\dfrac{R_T}{g}}=6\\times\\sqrt{\\dfrac{6{,}4\\times10^{6}}{10}}=6\\times800=4800\\ \\text{s}=80\\ \\text{min}$. É o menor período possível para um satélite terrestre.",
+    "a) **a) $T_0=80\\ \\text{min}$**.",
+    "b) A uma distância $4R_T$ do centro, a gravidade cai com o quadrado da distância: vale $g/16$. Repetindo a conta, $T_4=2\\pi\\sqrt{\\dfrac{4R_T}{g/16}}=2\\pi\\sqrt{64\\,\\dfrac{R_T}{g}}=8T_0$. Portanto $T_4=8\\times80=640\\ \\text{min}$ — quadruplicar o raio da órbita multiplica o período por oito.",
+    "b) **b) $T_4=640\\ \\text{min}$**.",
+  ],
+  // FUVEST 2005 · Q5 (discursiva)
+  "800050985": [
+    "a) Dados do quadro da figura: $P_0=1{,}0\\times10^{5}\\ \\text{N/m}^{2}$, densidade da água $1{,}0\\times10^{3}\\ \\text{kg/m}^{3}$ e $g=10\\ \\text{m/s}^{2}$. Na situação II, o orifício está embaixo, sob uma coluna de água de $h_1=2{,}0\\ \\text{m}$, e por ele a pressão de dentro se equilibra com a atmosférica: $P_1+\\rho gh_1=P_0$. Logo $P_1=1{,}0\\times10^{5}-1{,}0\\times10^{3}\\times10\\times2{,}0=8{,}0\\times10^{4}\\ \\text{N/m}^{2}$.",
+    "a) **a) $P_1=8{,}0\\times10^{4}\\ \\text{N/m}^{2}$**.",
+    "b) A quantidade de ar preso é a mesma nas duas situações, então vale $\\dfrac{PV}{T}$ constante. Na situação I, o ar ocupa a altura $H_0-h_0=6{,}0-h_0$ do tanque, à pressão $P_0$ e a $300\\ \\text{K}$. Na situação II, restam $2{,}0\\ \\text{m}$ de água e o ar ocupa $6{,}0-2{,}0=4{,}0\\ \\text{m}$ de altura, à pressão $P_1=0{,}8P_0$ e a $360\\ \\text{K}$. Como a seção do tanque é a mesma, os volumes são proporcionais às alturas: $\\dfrac{P_0(6{,}0-h_0)}{300}=\\dfrac{0{,}8P_0\\times4{,}0}{360}$. Daí $6{,}0-h_0=\\dfrac{300\\times3{,}2}{360}\\approx2{,}67\\ \\text{m}$ e $h_0\\approx3{,}3\\ \\text{m}$.",
+    "b) **b) $h_0\\approx3{,}3\\ \\text{m}$**.",
+  ],
+  // FUVEST 2005 · Q6 (discursiva)
+  "800050986": [
+    "a) A fonte $L$ está a $60\\ \\text{cm}$ da lente, cuja distância focal é $20\\ \\text{cm}$. Pela equação das lentes, $\\dfrac{1}{20}=\\dfrac{1}{60}+\\dfrac{1}{p'}$, donde $\\dfrac{1}{p'}=\\dfrac{1}{20}-\\dfrac{1}{60}=\\dfrac{2}{60}$ e $p'=30\\ \\text{cm}$. A imagem $L'$ fica sobre o eixo, $30\\ \\text{cm}$ à direita da lente (três quadrados da grade, de $10\\ \\text{cm}$ cada), ou seja, $90\\ \\text{cm}$ da fonte e $60\\ \\text{cm}$ antes do telão.",
+    "a) **a) $L'$ sobre o eixo, a $30\\ \\text{cm}$ da lente, do lado do telão**.",
+    "b) Pela grade da Figura A, cada quadrado vale $10\\ \\text{cm}$ e a lente tem $60\\ \\text{cm}$ de diâmetro, ou seja, $30\\ \\text{cm}$ de raio; fora dela, o suporte é opaco. Sem o objeto, só passa a luz que atravessa a lente: os raios das bordas dela, $A_1$ pela borda superior e $A_2$ pela inferior, convergem para $L'$, sobre o eixo, e depois divergem até o telão. Como o telão está $60\\ \\text{cm}$ além de $L'$, o dobro dos $30\\ \\text{cm}$ da lente até $L'$, o cone chega ao telão com o dobro do raio da lente: um círculo iluminado de $60\\ \\text{cm}$ de raio, centrado em $O$. A região não iluminada é todo o restante do telão, fora desse círculo de $60\\ \\text{cm}$ de raio.",
+    "b) **b) Não iluminado: tudo fora do círculo de $60\\ \\text{cm}$ de raio centrado em $O$; os raios $A_1$ e $A_2$, pelas bordas da lente, passam por $L'$ e atingem o telão a $60\\ \\text{cm}$ do eixo, em lados opostos**.",
+    "c) Pela Figura B, o objeto é um disco de $20\\ \\text{cm}$ de diâmetro ($10\\ \\text{cm}$ de raio), opaco em três quadrantes — todo o lado esquerdo e o quadrante inferior direito — e transparente só no quadrante superior direito. Ele está a $40\\ \\text{cm}$ da fonte e a lente, a $60\\ \\text{cm}$: projetado a partir de $L$ sobre o plano da lente, o objeto aparece ampliado na razão $60/40=1{,}5$, bloqueando um disco de $15\\ \\text{cm}$ de raio no centro da lente, nos mesmos três quadrantes. Cada ponto da lente a uma distância $u$ do eixo manda seu raio por $L'$ e atinge o telão do lado oposto, a $2u$ do eixo. Assim, o anel da lente entre $15$ e $30\\ \\text{cm}$ de raio ilumina no telão o anel entre $30$ e $60\\ \\text{cm}$, por inteiro; já o disco central de $30\\ \\text{cm}$ de raio no telão só recebe luz pelo quadrante transparente do objeto, e invertida: só o quadrante inferior esquerdo dele fica iluminado. A região escura é, portanto, a parte de fora do círculo de $60\\ \\text{cm}$ mais três quadrantes do disco central de $30\\ \\text{cm}$ de raio — todos, exceto o inferior esquerdo.",
+    "c) **c) Não iluminado: fora do círculo de $60\\ \\text{cm}$ de raio e, dentro do disco central de $30\\ \\text{cm}$ de raio, os quadrantes superior esquerdo, superior direito e inferior direito (só o inferior esquerdo recebe luz)**.",
+  ],
+  // FUVEST 2005 · Q7 (discursiva)
+  "800050987": [
+    "a) Dados do quadro da figura: um dia tem cerca de $9\\times10^{4}\\ \\text{s}$, $1\\ \\text{MW}=10^{6}\\ \\text{W}$ e $c=3\\times10^{8}\\ \\text{m/s}$. O calor é gerado à taxa de $4000\\ \\text{MW}=4\\times10^{9}\\ \\text{W}$; em um dia, $Q=4\\times10^{9}\\times9\\times10^{4}=3{,}6\\times10^{14}\\ \\text{J}$.",
+    "a) **a) $Q=3{,}6\\times10^{14}\\ \\text{J}$ por dia**.",
+    "b) Pela relação $E=\\Delta mc^{2}$, a massa que se transforma em energia é $\\Delta m=\\dfrac{Q}{c^{2}}=\\dfrac{3{,}6\\times10^{14}}{(3\\times10^{8})^{2}}=\\dfrac{3{,}6\\times10^{14}}{9\\times10^{16}}=4\\times10^{-3}\\ \\text{kg}$, apenas $4\\ \\text{g}$ por dia.",
+    "b) **b) $\\Delta m=4\\times10^{-3}\\ \\text{kg}$ ($4\\ \\text{g}$) por dia**.",
+    "c) Se $\\Delta m$ é $8\\times10^{-4}$ da massa de urânio que sofre fissão, então $M_U=\\dfrac{\\Delta m}{8\\times10^{-4}}=\\dfrac{4\\times10^{-3}}{8\\times10^{-4}}=5\\ \\text{kg}$ de Urânio-235 fissionados por dia.",
+    "c) **c) $M_U=5\\ \\text{kg}$ por dia**.",
+  ],
+  // FUVEST 2005 · Q8 (discursiva)
+  "800050988": [
+    "a) Lendo o gráfico da pressão em função da posição: a componente $A$ (vermelha, amplitude $4$) tem máximos em $x=0$, $1{,}5$ e $3{,}0\\ \\text{m}$, logo $\\lambda_A=1{,}5\\ \\text{m}$. A componente $B$ (verde, amplitude $2$) repete o desenho a cada $0{,}5\\ \\text{m}$, logo $\\lambda_B=0{,}5\\ \\text{m}$. A componente $C$ (azul, amplitude $1$) repete a cada $0{,}25\\ \\text{m}$, logo $\\lambda_C=0{,}25\\ \\text{m}$.",
+    "a) **a) $\\lambda_A=1{,}5\\ \\text{m}$, $\\lambda_B=0{,}5\\ \\text{m}$ e $\\lambda_C=0{,}25\\ \\text{m}$**.",
+    "b) A onda complexa $S$ só se repete quando todas as componentes voltam juntas à mesma fase, o que acontece no período da componente mais longa, a fundamental $A$: $\\lambda_0=1{,}5\\ \\text{m}$. Conferindo no gráfico, o desenho de $S$ entre $0$ e $1{,}5\\ \\text{m}$ se repete entre $1{,}5$ e $3{,}0\\ \\text{m}$.",
+    "b) **b) $\\lambda_0=1{,}5\\ \\text{m}$**.",
+    "c) A frequência é inversamente proporcional ao comprimento de onda: se $A$ tem a frequência fundamental $f_0$, $B$, com um terço do comprimento de onda, tem $3f_0$ (como já está marcado no gráfico) e $C$, com um sexto, tem $6f_0$. A intensidade é proporcional ao quadrado da amplitude. A barra de $B$, de amplitude $2$, já está desenhada com intensidade $4$ unidades arbitrárias. Para $A$, de amplitude $4$, o dobro da de $B$, a intensidade é quatro vezes maior: $16$ unidades, em $1f_0$. Para $C$, de amplitude $1$, metade da de $B$, a intensidade é quatro vezes menor: $1$ unidade, em $6f_0$. Desenhe, portanto, uma barra de altura $16$ em $1f_0$ e uma de altura $1$ em $6f_0$, ao lado da barra de $B$ já dada.",
+    "c) **c) Barra de $A$ com intensidade $16$ u.a. em $1f_0$ e barra de $C$ com intensidade $1$ u.a. em $6f_0$**.",
+  ],
+  // FUVEST 2005 · Q9 (discursiva)
+  "800044351": [
+    "a) Com a resistência constante, a potência dissipada é $P=\\dfrac{V^{2}}{R}$: ela cresce com o quadrado da tensão. Dobrar a tensão, de $110$ para $220\\ \\text{V}$, quadruplica a potência: $Z_1=\\dfrac{P_{220}}{P_{110}}=\\left(\\dfrac{220}{110}\\right)^{2}=4$.",
+    "a) **a) $Z_1=4$**.",
+    "b) Em $220\\ \\text{V}$ o aparelho dissipa $4$ vezes mais potência enquanto está ligado, então, para a média ser a mesma, ele só pode ficar ligado um quarto do tempo. Ligado por $0{,}2\\ \\text{s}$ a cada ciclo, o ciclo inteiro deve durar $4\\times0{,}2=0{,}8\\ \\text{s}$, e o tempo desligado é $\\Delta t=0{,}8-0{,}2=0{,}6\\ \\text{s}$.",
+    "b) **b) $\\Delta t=0{,}6\\ \\text{s}$**.",
+    "c) Ligado em $220\\ \\text{V}$, a corrente é o dobro da de $110\\ \\text{V}$, pois $I=V/R$. Mas ele só conduz durante um quarto do ciclo; no restante, a corrente é zero. A corrente média em $220\\ \\text{V}$ é, portanto, $2\\times\\dfrac{1}{4}=\\dfrac{1}{2}$ da corrente constante em $110\\ \\text{V}$: $Z_2=\\dfrac{I_{220}}{I_{110}}=0{,}5$.",
+    "c) **c) $Z_2=0{,}5$**.",
+  ],
+  // FUVEST 2005 · Q10 (discursiva)
+  "800050989": [
+    "a) Dados das figuras: o resistor tem massa $1{,}5\\ \\text{g}$, resistência $0{,}40\\ \\Omega$ e calor específico $0{,}33\\ \\text{cal/g}\\cdot^{\\circ}\\text{C}$ (a figura omite o grau Celsius); o campo ocupa uma região de $2\\ \\text{m}$ por $1{,}25\\ \\text{m}$ e $1\\ \\text{cal}\\approx4\\ \\text{J}$. Para aquecer $1{,}5\\ \\text{g}$ de $40\\ ^{\\circ}\\text{C}$, a energia é $E=1{,}5\\times0{,}33\\times40=19{,}8\\ \\text{cal}\\approx80\\ \\text{J}$, dissipados em calor no resistor.",
+    "a) **a) $E\\approx80\\ \\text{J}$**.",
+    "b) Essa energia foi dissipada por efeito Joule durante os $0{,}5\\ \\text{s}$ de travessia: $E=RI^{2}\\Delta t$, ou seja, $80=0{,}40\\times I^{2}\\times0{,}5=0{,}2I^{2}$. Logo $I^{2}=400$ e $I=20\\ \\text{A}$.",
+    "b) **b) $I=20\\ \\text{A}$**.",
+    "c) A força eletromotriz induzida é a tensão sobre o resistor: $\\varepsilon=RI=0{,}40\\times20=8\\ \\text{V}$. Por outro lado, ela é a variação do fluxo magnético por tempo. Ao entrar na região do campo, a área da espira atravessada pelo campo cresce até cobrir a região inteira, de $2\\times1{,}25=2{,}5\\ \\text{m}^{2}$ (a região é mais estreita que o lado de $1{,}5\\ \\text{m}$ da espira, então é ela quem limita a área). O fluxo varia, portanto, de $B\\times2{,}5$ em $0{,}5\\ \\text{s}$: $\\varepsilon=\\dfrac{2{,}5B}{0{,}5}=5B$. Igualando, $5B=8$ e $B=1{,}6\\ \\text{T}$, um campo bem intenso, da ordem dos grandes eletroímãs.",
+    "c) **c) $B=1{,}6\\ \\text{T}$**.",
+  ],
+  // FUVEST 2004 · Q1 (discursiva)
+  "800050342": [
+    "a) Da figura, $A$ está a $5{,}0\\ \\text{m}$ do chão, $B$ a $4{,}2\\ \\text{m}$ e a distância horizontal entre eles é $6{,}0\\ \\text{m}$. De $A$ (altura máxima, velocidade vertical nula) até $B$ a bola cai $5{,}0-4{,}2=0{,}8\\ \\text{m}$ em queda livre: $0{,}8=\\dfrac{1}{2}gt_1^{2}$, com $g=10\\ \\text{m/s}^{2}$, donde $t_1^{2}=0{,}16$ e $t_1=0{,}40\\ \\text{s}$. Conferindo: a velocidade horizontal é $6{,}0/0{,}40=15\\ \\text{m/s}$.",
+    "a) **a) $t_1\\approx0{,}40\\ \\text{s}$**.",
+    "b) Do chute até $A$ a bola sobe $5{,}0\\ \\text{m}$: o tempo de subida é o de uma queda de $5{,}0\\ \\text{m}$, $t=\\sqrt{2\\times5{,}0/10}=1{,}0\\ \\text{s}$ (e a velocidade vertical inicial é $10\\ \\text{m/s}$). De $A$ até a parede são $0{,}40\\ \\text{s}$, chegando a $B$ com velocidade vertical de $gt_1=4{,}0\\ \\text{m/s}$ para baixo. O choque elástico só inverte a velocidade horizontal; a queda de $4{,}2\\ \\text{m}$ a partir de $B$ obedece a $4{,}2=4{,}0t+5t^{2}$, cuja raiz positiva é $t=0{,}60\\ \\text{s}$. Somando: $t_2=1{,}0+0{,}40+0{,}60=2{,}0\\ \\text{s}$.",
+    "b) **b) $t_2\\approx2{,}0\\ \\text{s}$**.",
+    "c) A velocidade horizontal não muda durante o voo: $V_X=+15\\ \\text{m/s}$ do chute ($t=0$) até o choque na parede ($t=1{,}4\\ \\text{s}$); o choque elástico a inverte para $V_X=-15\\ \\text{m/s}$, valor mantido até o chão ($t=2{,}0\\ \\text{s}$): no gráfico, dois patamares horizontais, $+15$ e depois $-15\\ \\text{m/s}$, com um salto vertical em $t=1{,}4\\ \\text{s}$. A velocidade vertical diminui uniformemente com a gravidade: $V_Y$ é uma reta de $+10\\ \\text{m/s}$ em $t=0$, passando por zero em $t=1{,}0\\ \\text{s}$ (ponto $A$) e chegando a $-10\\ \\text{m/s}$ em $t=2{,}0\\ \\text{s}$, sem qualquer salto no choque.",
+    "c) **c) $V_X$: patamar $+15\\ \\text{m/s}$ até $1{,}4\\ \\text{s}$ e patamar $-15\\ \\text{m/s}$ depois; $V_Y$: reta de $+10$ a $-10\\ \\text{m/s}$ entre $0$ e $2{,}0\\ \\text{s}$, nula em $1{,}0\\ \\text{s}$**.",
+  ],
+  // FUVEST 2004 · Q2 (discursiva)
+  "800050343": [
+    "a) Em $6$ minutos a torneira despejou $20\\times6=120$ litros $=120\\ \\text{kg}$ de água no balde. Como o balde desce com velocidade constante, a resultante sobre ele é nula e a tensão do fio continua igual ao peso do contrapeso, que equilibra o balde vazio: quem sustenta a água acrescentada é o empuxo da água do tanque sobre a parte submersa do balde. Logo, não há tensão adicional no fio.",
+    "a) **a) $\\Delta F=0\\ \\text{N}$ (o empuxo sustenta a água acrescentada)**.",
+    "b) O empuxo iguala o peso dos $120\\ \\text{kg}$ acrescentados, ou seja, o volume submerso do balde é $0{,}120\\ \\text{m}^{3}$; com fundo $S_2=0{,}2\\ \\text{m}^{2}$, a profundidade submersa é $x=0{,}120/0{,}2=0{,}60\\ \\text{m}$ — o nível da água dentro do balde coincide com o nível no tanque. A água do tanque ($0{,}600\\ \\text{m}^{3}$) ocupa o volume $S_1H_6-S_2x$: $0{,}6H_6-0{,}2\\times0{,}60=0{,}600$, donde $0{,}6H_6=0{,}720$ e $H_6=1{,}2\\ \\text{m}$ (subiu dos $1{,}0\\ \\text{m}$ iniciais).",
+    "b) **b) $H_6=1{,}2\\ \\text{m}$**.",
+    "c) Em geral, com volume $V$ acrescentado, a profundidade submersa é $x=V/S_2$ e a altura no tanque é $H=(0{,}600+S_2x)/S_1=1{,}0+x/3$. O fundo do balde está a $H-x=1{,}0-2x/3$ do fundo do tanque; ele encosta quando $x=1{,}5\\ \\text{m}$, isto é, quando o balde recebeu $V=S_2x=0{,}2\\times1{,}5=0{,}300\\ \\text{m}^{3}=300$ litros. A $20$ litros por minuto, $T=300/20=15$ minutos.",
+    "c) **c) $T=15\\ \\text{min}$**.",
+  ],
+  // FUVEST 2004 · Q3 (discursiva)
+  "800050344": [
+    "a) Na bolinha $B$, presa na extremidade do fio, só atuam o peso e a tensão $F$, inclinada de $\\theta$ acima da horizontal. Para $B$ não subir nem descer, a componente vertical da tensão equilibra o peso: $F\\operatorname{sen}\\theta=Mg$. Com $\\operatorname{sen}\\theta=0{,}4$, vem $F=Mg/0{,}4=2{,}5\\,Mg$.",
+    "a) **a) $F=2{,}5\\,Mg$**.",
+    "b) Na bolinha $A$, o fio passa livremente pelo orifício, com a mesma tensão $F$ dos dois lados: o trecho que vai ao operador puxa $A$ para cima, com componente vertical $F\\operatorname{sen}\\alpha$, enquanto o trecho $AB$ puxa $A$ para baixo, com componente $F\\operatorname{sen}\\theta$, somando-se ao peso. Equilíbrio vertical de $A$: $F\\operatorname{sen}\\alpha=F\\operatorname{sen}\\theta+Mg=Mg+Mg=2Mg$, logo $\\operatorname{sen}\\alpha=2Mg/F=0{,}8$. A razão pedida é $K=0{,}8/0{,}4=2$.",
+    "b) **b) $K=\\dfrac{\\operatorname{sen}\\alpha}{\\operatorname{sen}\\theta}=2$**.",
+    "c) Para $B$, a componente horizontal da tensão é a força centrípeta: $F\\cos\\theta=M\\omega^{2}R_1$. Com $F=2{,}5Mg$, $\\cos\\theta=0{,}9$, $g=10\\ \\text{m/s}^{2}$ e $R_1=0{,}10\\ \\text{m}$: $2{,}5\\times10\\times0{,}9=\\omega^{2}\\times0{,}10$, ou seja, $\\omega^{2}=225$ e $\\omega=15\\ \\text{rad/s}$. Como $\\omega=2\\pi N$ e $\\pi=3$, $N=15/6=2{,}5$ voltas por segundo.",
+    "c) **c) $N=2{,}5\\ \\text{voltas/s}$**.",
+  ],
+  // FUVEST 2004 · Q4 (discursiva)
+  "800050345": [
+    "a) Para o gás ideal, $PV=NRT$. No cilindro, $P=100\\ \\text{atm}$, $V=60$ litros, $T=300\\ \\text{K}$ e $R=8\\times10^{-2}$ litro$\\cdot$atm/(mol$\\cdot$K) (o enunciado importado omite o “por mol” na unidade de $R$). Assim, $N_0=\\dfrac{100\\times60}{8\\times10^{-2}\\times300}=\\dfrac{6000}{24}=250$ mols.",
+    "a) **a) $N_0=250\\ \\text{mol}$**.",
+    "b) Em $30$ minutos, a $5$ litros por minuto, saem $150$ litros de oxigênio medidos a $3\\ \\text{atm}$ e $300\\ \\text{K}$. O número de mols é $n=\\dfrac{3\\times150}{24}=\\dfrac{450}{24}\\approx18{,}8$ mols.",
+    "b) **b) $n\\approx18{,}8\\ \\text{mol}$**.",
+    "c) Para a pressão cair de $100$ para $40\\ \\text{atm}$ no volume fixo de $60$ litros, devem sair $\\Delta N=\\dfrac{(100-40)\\times60}{24}=150$ mols. O consumo é de $\\dfrac{3\\times5}{24}=0{,}625\\ \\text{mol/min}$, logo o tempo é $150/0{,}625=240$ minutos, ou seja, $4$ horas.",
+    "c) **c) $t=4\\ \\text{h}$**.",
+  ],
+  // FUVEST 2004 · Q5 (discursiva)
+  "800050347": [
+    "a) A potência dissipada num resistor alimentado por tensão fixa é $P_R=V^{2}/R$. Com $V=100\\ \\text{V}$ e $R=10-0{,}1T$ (ohms, $T$ em $^{\\circ}\\text{C}$): $P_R=\\dfrac{10000}{10-0{,}1T}\\ \\text{W}$. Como a resistência diminui quando $T$ aumenta, a potência cresce cada vez mais depressa: a $20\\ ^{\\circ}\\text{C}$, $R=8\\ \\Omega$ e $P_R=1250\\ \\text{W}$; a $30\\ ^{\\circ}\\text{C}$, $R=7\\ \\Omega$ e $P_R\\approx1430\\ \\text{W}$; a $40\\ ^{\\circ}\\text{C}$, $R=6\\ \\Omega$ e $P_R\\approx1670\\ \\text{W}$; a $50\\ ^{\\circ}\\text{C}$, $R=5\\ \\Omega$ e $P_R=2000\\ \\text{W}$. No gráfico, é uma curva crescente e encurvada para cima, passando por esses pontos.",
+    "a) **a) $P_R=\\dfrac{10000}{10-0{,}1T}\\ \\text{W}$ (curva crescente, de $1250\\ \\text{W}$ a $20\\ ^{\\circ}\\text{C}$ até $2000\\ \\text{W}$ a $50\\ ^{\\circ}\\text{C}$)**.",
+    "b) O fluxo é $1{,}5$ litro por minuto $=1{,}5\\ \\text{kg/min}=0{,}025\\ \\text{kg/s}$. Para elevar essa água de $20\\ ^{\\circ}\\text{C}$ até $T$, a potência necessária é massa por segundo vezes calor específico vezes variação de temperatura: $P_A=0{,}025\\times4000\\times(T-20)=100\\,(T-20)\\ \\text{W}$. É uma reta que parte de zero em $T=20\\ ^{\\circ}\\text{C}$ e sobe $100\\ \\text{W}$ por grau: $1000\\ \\text{W}$ a $30\\ ^{\\circ}\\text{C}$, $2000\\ \\text{W}$ a $40\\ ^{\\circ}\\text{C}$.",
+    "b) **b) $P_A=100\\,(T-20)\\ \\text{W}$ (reta nula a $20\\ ^{\\circ}\\text{C}$, com inclinação de $100\\ \\text{W/}^{\\circ}\\text{C}$)**.",
+    "c) O sistema estabiliza quando a potência fornecida iguala a necessária, isto é, no cruzamento das duas curvas. Do gráfico, o cruzamento fica entre $30$ e $40\\ ^{\\circ}\\text{C}$, perto de $35\\ ^{\\circ}\\text{C}$: a $35\\ ^{\\circ}\\text{C}$, $P_A=1500\\ \\text{W}$ e $P_R=10000/6{,}5\\approx1540\\ \\text{W}$, valores quase iguais. Resolvendo $100(T-20)=10000/(10-0{,}1T)$, obtém-se $T\\approx35{,}5\\ ^{\\circ}\\text{C}$.",
+    "c) **c) $T_f\\approx35$ a $36\\ ^{\\circ}\\text{C}$**.",
+  ],
+  // FUVEST 2004 · Q6 (discursiva)
+  "800050349": [
+    "a) Contando os quadrinhos da figura 1 (vista de cima): o filme está a $4$ quadrinhos da lente, logo a distância focal é $f=4$ quadrinhos, e o fio $P$ está a $8$ quadrinhos da lente, ou seja, a $2f$, deslocado de $1$ quadrinho para baixo do eixo. Pela equação da lente, $1/f=1/p+1/p'$ com $p=2f$ dá $p'=2f$: a imagem $P'$ se forma a $8$ quadrinhos atrás da lente — $4$ quadrinhos atrás do filme —, invertida em relação ao eixo, isto é, $1$ quadrinho acima do eixo, com o mesmo tamanho (aumento $-1$). É essa imagem desfocada em relação ao filme que deve ser marcada, com o raio pelo centro da lente ligando $P$ a $P'$.",
+    "a) **a) $P'$ a $2f$ atrás da lente ($4$ quadrinhos atrás do filme), $1$ quadrinho acima do eixo $OO'$, do lado oposto ao fio**.",
+    "b) A lente ocupa de $2$ quadrinhos acima a $2$ quadrinhos abaixo do eixo. Os raios extremos são os que passam pelas bordas da lente: ligando $P'$ às duas bordas e prolongando até o filme (que está no meio do caminho entre $P'$ e a lente), obtêm-se os extremos da região atingida: de $1{,}5$ quadrinho acima do eixo até $0{,}5$ quadrinho abaixo dele. Esse trecho $AB$, de $2$ quadrinhos de largura, é a mancha de luz do fio sobre o filme — não um ponto, porque a imagem está fora de foco.",
+    "b) **b) $AB$ é o trecho do filme entre $1{,}5$ quadrinho acima e $0{,}5$ quadrinho abaixo do eixo, delimitado pelos raios que passam pelas bordas da lente**.",
+    "c) O fio é vertical, então a mancha se estende ao longo de toda a altura do fotograma $K$, formando uma faixa vertical. Lateralmente, ela ocupa a largura correspondente ao trecho $AB$, deslocada para o lado oposto ao do fio em relação ao centro do fotograma (a imagem é invertida), cobrindo o centro e estendendo-se mais para esse lado. Hachure essa faixa vertical deslocada do centro.",
+    "c) **c) Faixa vertical hachurada ao longo de toda a altura de $K$, com a largura de $AB$ e deslocada para o lado oposto ao fio em relação ao centro**.",
+  ],
+  // FUVEST 2004 · Q7 (discursiva)
+  "800050487": [
+    "a) Com Ch1 fechada, a bateria $B_1$ (fem $12\\ \\text{V}$, resistência interna $2\\ \\Omega$) alimenta o resistor de $20\\ \\Omega$: a corrente é a fem dividida pela resistência total do circuito, $I_1=\\dfrac{12}{20+2}=\\dfrac{12}{22}\\approx0{,}55\\ \\text{A}$.",
+    "a) **a) $I_1\\approx0{,}55\\ \\text{A}$**.",
+    "b) Em $100\\ \\text{s}$, a carga que atravessa o circuito — e que a bateria $B_1$ fornece — é $Q=I_1t\\approx0{,}545\\times100\\approx55\\ \\text{C}$.",
+    "b) **b) $Q\\approx55\\ \\text{C}$**.",
+    "c) Com Ch2 fechada, $B_2$ (fem $36\\ \\text{V}$, $r_2=4\\ \\Omega$) é ligada positivo com positivo a $B_1$ para recarregá-la: a fem resultante é $36-12=24\\ \\text{V}$ sobre a resistência total $4+2=6\\ \\Omega$, dando corrente de carga $I_2=24/6=4\\ \\text{A}$ em sentido contrário ao da descarga. Repor a energia química perdida equivale a fazer passar de volta a mesma carga $Q\\approx55\\ \\text{C}$ (a energia química trocada é fem vezes carga): $T=Q/I_2\\approx55/4\\approx14\\ \\text{s}$.",
+    "c) **c) $T\\approx14\\ \\text{s}$**.",
+  ],
+  // FUVEST 2004 · Q8 (discursiva)
+  "800050490": [
+    "a) O campo elétrico é vertical e para baixo (figura) e a carga é positiva, então a força elétrica $QE$ soma-se ao peso. O peso vale $Mg=0{,}1\\times10=1\\ \\text{N}$ e a força elétrica, $QE=3\\times10^{-5}\\times1\\times10^{5}=3\\ \\text{N}$. A força efetiva, vertical para baixo, é $F_e=1+3=4\\ \\text{N}$.",
+    "a) **a) $F_e=4\\ \\text{N}$**.",
+    "b) Pela expressão dada, $T=2\\pi\\sqrt{M\\ell/F_e}$, o período é inversamente proporcional à raiz quadrada da força efetiva. Sem carga, $F_e=Mg=1\\ \\text{N}$; com carga, $F_e=4\\ \\text{N}$, quatro vezes maior. Logo $R=T_Q/T_0=\\sqrt{1/4}=0{,}5$: o pêndulo oscila duas vezes mais rápido.",
+    "b) **b) $R=0{,}5$**.",
+    "c) Como cada oscilação passa a durar metade do tempo, o relógio avança o dobro: em $3$ horas reais (do meio-dia às três da tarde), ele marca $6$ horas decorridas, indicando $18$ horas.",
+    "c) **c) O relógio indicará $18$ horas (6 da tarde)**.",
+  ],
+  // FUVEST 2004 · Q9 (discursiva)
+  "800050498": [
+    "a) A bolinha descreve um círculo de diâmetro $0{,}4\\ \\text{m}$ (amplitude $0{,}2\\ \\text{m}$). Nos registros, ela está: em $t=0$, no ponto mais à esquerda; em $t=3\\ \\text{s}$, no alto, à direita, a $45^{\\circ}$; em $t=6\\ \\text{s}$, embaixo; em $t=9\\ \\text{s}$, no alto, à esquerda. De um registro ao seguinte ela girou $135^{\\circ}$ no sentido horário, ou seja, $3/8$ de volta em $3\\ \\text{s}$. O período completo é $T=3\\times8/3=8\\ \\text{s}$.",
+    "a) **a) $T=8\\ \\text{s}$**.",
+    "b) Com velocidade de propagação $v=1{,}5\\ \\text{m/s}$ e período $8\\ \\text{s}$, o comprimento de onda é $\\lambda=vT=1{,}5\\times8=12\\ \\text{m}$.",
+    "b) **b) $\\lambda=12\\ \\text{m}$**.",
+    "c) Em $t=12\\ \\text{s}$ a bolinha completou uma volta e meia a partir de $t=0$, estando no ponto mais à direita do círculo; $2\\ \\text{s}$ depois, em $t=14\\ \\text{s}$, girou mais um quarto de volta e está embaixo: na posição média da bolinha ($x=0$) a superfície está no vale da onda, $y=-0{,}2\\ \\text{m}$. O perfil é uma senoide de amplitude $0{,}2\\ \\text{m}$ e comprimento de onda $12\\ \\text{m}$, com vale em $x=0$, cristas de $+0{,}2\\ \\text{m}$ em $x=\\pm6\\ \\text{m}$, zeros em $x=\\pm3\\ \\text{m}$ e $\\pm9\\ \\text{m}$, propagando-se no sentido $+x$ (a bolinha gira no sentido horário). Marque no eixo vertical $\\pm0{,}2\\ \\text{m}$ e no horizontal os valores de $3$ em $3$ metros.",
+    "c) **c) Senoide de amplitude $0{,}2\\ \\text{m}$ e $\\lambda=12\\ \\text{m}$, com vale ($y=-0{,}2\\ \\text{m}$) em $x=0$ e cristas em $x=\\pm6\\ \\text{m}$**.",
+  ],
+  // FUVEST 2004 · Q10 (discursiva)
+  "800050504": [
+    "a) Pressuposto declarado: o valor do campo magnético terrestre horizontal não veio no enunciado nem nas figuras importadas; adoto o valor usual do “note e adote” dessa prova, $B_T=0{,}20$ gauss, dirigido para o Norte. A agulha aponta na direção da resultante do campo terrestre (Norte) com o campo da bobina (Leste): $\\operatorname{tg}\\theta=B/B_T$. Na calibração, $\\theta_0=45^{\\circ}$ e $I_0=2\\ \\text{A}$, logo $B=B_T=0{,}20$ gauss para $2\\ \\text{A}$, e a constante é $k=B/I=0{,}20/2=0{,}10$ gauss por ampère.",
+    "a) **a) $k=0{,}10\\ \\text{gauss/A}$ (com $B_T=0{,}20$ gauss)**.",
+    "b) Na figura, a direção $\\theta_1$ da agulha, lida na grade, avança $3$ quadrinhos para Leste enquanto avança $4$ para o Norte: $\\operatorname{tg}\\theta_1=3/4=0{,}75$ ($\\theta_1\\approx37^{\\circ}$). Como $\\operatorname{tg}\\theta$ é proporcional à corrente e vale $1$ para $2\\ \\text{A}$, a corrente é $I_1=2\\times0{,}75=1{,}5\\ \\text{A}$.",
+    "b) **b) $I_1\\approx1{,}5\\ \\text{A}$**.",
+    "c) Dobrando o número de espiras, com o mesmo comprimento da bobina, o campo $B$ para a mesma corrente dobra: $\\operatorname{tg}\\theta_2=2\\times0{,}75=1{,}5$, ou seja, $\\theta_2\\approx56^{\\circ}$ a partir do Norte. No esquema, desenhe a agulha mais inclinada para Leste, avançando $3$ quadrinhos para Leste a cada $2$ para o Norte.",
+    "c) **c) $\\theta_2\\approx56^{\\circ}$ do Norte para Leste ($\\operatorname{tg}\\theta_2=1{,}5$)**.",
+  ],
+  // FUVEST 2003 · Q1 (discursiva)
+  "800052609": [
+    "a) Na figura, o objeto $O$ e sua imagem $I$ têm o mesmo tamanho e estão a distâncias iguais do centro $C$ da lente (cerca de $6$ quadrinhos de cada lado): é a situação $p=p'=2f$, com aumento $-1$. Logo, a distância focal é metade dessa distância, cerca de $3$ quadrinhos, e os focos $F$ ficam sobre o eixo $E$, um de cada lado de $C$, a $3$ quadrinhos do centro — na metade do caminho entre $C$ e o objeto, e entre $C$ e a imagem.",
+    "a) **a) Focos sobre o eixo $E$, a meia distância entre $C$ e o objeto (e entre $C$ e a imagem)**.",
+    "b) Com a lente girada de $\\alpha\\approx30^{\\circ}$ em torno de $C$, o novo eixo é a perpendicular a $L^{*}$ por $C$ (a reta inclinada da figura) e os novos focos ficam sobre ele, à mesma distância focal de $C$. Para cada extremo do objeto, trace o raio pelo centro $C$, que não se desvia, e o raio paralelo ao novo eixo, que refrata passando pelo foco do lado da imagem; o cruzamento dos dois dá o extremo da nova imagem. O extremo $B$, que está sobre o eixo antigo, tem imagem $B^{*}$ sobre o próprio eixo $E$, a cerca de $8$ quadrinhos à direita de $C$; o extremo $A$ tem imagem $A^{*}$ sobre o prolongamento da reta $AC$, bem mais longe e abaixo do eixo (cerca de $15$ quadrinhos à direita e $5$ abaixo de $C$, fora da grade importada). A nova imagem $I^{*}$ é o segmento $B^{*}A^{*}$, inclinado, maior que o objeto e invertido em relação ao novo eixo.",
+    "b) **b) $I^{*}$ inclinada e ampliada: $B^{*}$ sobre $E$, a cerca de $8$ quadrinhos de $C$; $A^{*}$ sobre o prolongamento de $AC$, muito mais afastado e abaixo do eixo**.",
+  ],
+  // FUVEST 2003 · Q2 (discursiva)
+  "800052610": [
+    "a) Dados do “note e adote” (figura): calor específico da água $4000\\ \\text{J/(kg}\\cdot^{\\circ}\\text{C)}$, massa específica $1{,}0\\ \\text{kg/L}$, calor de vaporização $40000\\ \\text{J/mol}$ e $1$ mol de vapor ocupando $30$ litros a $100\\ ^{\\circ}\\text{C}$ e $1{,}00\\times10^{5}\\ \\text{Pa}$. A massa de água é $1{,}5\\ \\text{kg}$; para aquecê-la de $40$ a $100\\ ^{\\circ}\\text{C}$ são necessários $Q=1{,}5\\times4000\\times60=360000\\ \\text{J}$. Com o aquecedor de $1800\\ \\text{W}$, $t_A=360000/1800=200\\ \\text{s}$.",
+    "a) **a) $t_A=200\\ \\text{s}$**.",
+    "b) Evaporar $0{,}27$ mol consome $Q=0{,}27\\times40000=10800\\ \\text{J}$. A $1800\\ \\text{W}$, o tempo é $t_B=10800/1800=6{,}0\\ \\text{s}$.",
+    "b) **b) $t_B=6{,}0\\ \\text{s}$**.",
+    "c) O vapor formado ocupa $0{,}27\\times30=8{,}1$ litros $=8{,}1\\times10^{-3}\\ \\text{m}^{3}$ (o volume do líquido evaporado, poucos mililitros, é desprezível), empurrando a tampa contra a pressão constante $P_0=1{,}00\\times10^{5}\\ \\text{Pa}$. O trabalho é $\\tau=P_0\\Delta V=1{,}00\\times10^{5}\\times8{,}1\\times10^{-3}=810\\ \\text{J}$.",
+    "c) **c) $\\tau=810\\ \\text{J}$**.",
+  ],
+  // FUVEST 2003 · Q3 (discursiva)
+  "800052611": [
+    "a) Solta do repouso, a bolinha acelera para baixo: a velocidade vai de $0$ a $-10\\ \\text{m/s}$ em $1{,}0\\ \\text{s}$ (reta inclinada para baixo), quando ocorre o primeiro choque. Ela volta com $+8\\ \\text{m/s}$ (salto vertical no gráfico), sobe e desce com aceleração $-g$, cruzando o zero no topo e chegando à placa com $-8\\ \\text{m/s}$ após $1{,}6\\ \\text{s}$, ou seja, em $t=2{,}6\\ \\text{s}$: segundo choque, salto para $+6{,}4\\ \\text{m/s}$. O terceiro voo dura $1{,}28\\ \\text{s}$ e o terceiro choque ocorre em $t\\approx3{,}9\\ \\text{s}$, com a velocidade saltando de $-6{,}4$ para $+5{,}1\\ \\text{m/s}$. Todas as rampas têm a mesma inclinação, $-g=-10\\ \\text{m/s}^{2}$, e os saltos diminuem a cada choque.",
+    "a) **a) Rampas paralelas de inclinação $-10\\ \\text{m/s}^{2}$ com saltos em $t=1{,}0\\ \\text{s}$ ($-10\\to+8$), $t=2{,}6\\ \\text{s}$ ($-8\\to+6{,}4$) e $t\\approx3{,}9\\ \\text{s}$ ($-6{,}4\\to+5{,}1\\ \\text{m/s}$)**.",
+    "b) A cada choque a velocidade é multiplicada por $0{,}80$. Após o primeiro choque, $8\\ \\text{m/s}$; após o segundo, $6{,}4\\ \\text{m/s}$; após o terceiro, $V_3=10\\times0{,}80^{3}=5{,}12\\ \\text{m/s}$.",
+    "b) **b) $V_3\\approx5{,}1\\ \\text{m/s}$**.",
+    "c) Os tempos de voo após cada choque formam uma progressão geométrica de razão $0{,}80$: $1{,}6\\ \\text{s}$, $1{,}28\\ \\text{s}$, e assim por diante, somando $1{,}6/(1-0{,}80)=8{,}0\\ \\text{s}$. Com o $1{,}0\\ \\text{s}$ da queda inicial, o movimento se extingue em $T\\approx1{,}0+8{,}0=9{,}0\\ \\text{s}$: infinitos choques cada vez menores num tempo total finito, e a partir de cerca de $9\\ \\text{s}$ a bolinha pode ser considerada em repouso sobre a placa.",
+    "c) **c) $T\\approx9\\ \\text{s}$**.",
+  ],
+  // FUVEST 2003 · Q4 (discursiva)
+  "800052612": [
+    "a) Chamando de $m$ a massa de cada nave, o conjunto tem massa $2m$ e energia mecânica total nula. No ponto $P$, a $R_0$ do centro da Terra, a energia potencial é $-GM(2m)/R_0$ (“note e adote” da figura); para a soma ser zero, a energia cinética deve compensá-la: $\\dfrac{1}{2}(2m)V_0^{2}=\\dfrac{2GMm}{R_0}$, donde $V_0=\\sqrt{\\dfrac{2GM}{R_0}}$ — é a velocidade de escape àquela distância.",
+    "a) **a) $V_0=\\sqrt{\\dfrac{2GM}{R_0}}$**.",
+    "b) Em órbita circular de raio $R_0$, a gravidade fornece a força centrípeta da nave $N$: $\\dfrac{GMm}{R_0^{2}}=\\dfrac{mV_n^{2}}{R_0}$, donde $V_n=\\sqrt{\\dfrac{GM}{R_0}}$, menor que $V_0$ por um fator $\\sqrt{2}$.",
+    "b) **b) $V_n=\\sqrt{\\dfrac{GM}{R_0}}$**.",
+    "c) A explosão é interna e instantânea, conservando a quantidade de movimento na direção tangencial: $2mV_0=mV_n+mV_a$. Logo, $V_a=2V_0-V_n=(2\\sqrt{2}-1)\\sqrt{\\dfrac{GM}{R_0}}\\approx1{,}83\\sqrt{\\dfrac{GM}{R_0}}$, na mesma direção e sentido de $V_0$: a nave auxiliar sai mais rápida que a velocidade de escape e se afasta da Terra.",
+    "c) **c) $V_a=(2\\sqrt{2}-1)\\sqrt{\\dfrac{GM}{R_0}}$**.",
+  ],
+  // FUVEST 2003 · Q5 (discursiva)
+  "800052613": [
+    "a) Na curva inclinada, a sustentação das asas é perpendicular ao plano delas, inclinada de $\\theta$ em relação à vertical. Sua componente vertical equilibra o peso, $L\\cos\\theta=mg$, e a componente horizontal fornece a força centrípeta, $L\\sin\\theta=mV^{2}/R$. Dividindo uma pela outra, $L$ e $m$ cancelam: $\\operatorname{tg}\\theta=\\dfrac{V^{2}}{Rg}$. É por isso que o suco permanece paralelo à bandeja: no referencial do avião, a resultante das forças de inércia e do peso é perpendicular ao piso.",
+    "a) **a) $\\operatorname{tg}\\theta=\\dfrac{V^{2}}{Rg}$, ou $V^{2}=Rg\\operatorname{tg}\\theta$**.",
+    "b) A semicircunferência de raio $R$ é percorrida em $90\\ \\text{s}$: $\\pi R=90V$, e com $\\pi=3$, $R=30V$. Substituindo na relação do item anterior, com $\\operatorname{tg}30^{\\circ}=0{,}6$ e $g=10\\ \\text{m/s}^{2}$: $V^{2}=30V\\times10\\times0{,}6=180V$, donde $V=180\\ \\text{m/s}$, cerca de $650\\ \\text{km/h}$ (e $R=5400\\ \\text{m}$).",
+    "b) **b) $V\\approx180\\ \\text{m/s}$ (aproximadamente $650\\ \\text{km/h}$)**.",
+    "c) Durante a curva, a ponta da asa esquerda aponta sempre para o rochedo: o rochedo está no centro da trajetória circular, a uma distância horizontal $R=5400\\ \\text{m}$ do avião. A linha da asa, inclinada de $\\theta=30^{\\circ}$ abaixo da horizontal, desce a altura $H$ do avião ao longo dessa distância horizontal: $\\operatorname{tg}\\theta=H/R$, logo $H=R\\operatorname{tg}\\theta=5400\\times0{,}6=3240\\ \\text{m}$, cerca de $3{,}2\\ \\text{km}$ acima do mar.",
+    "c) **c) $H\\approx3{,}2\\times10^{3}\\ \\text{m}$**.",
+  ],
+  // FUVEST 2003 · Q6 (discursiva)
+  "800052614": [
+    "a) A lâmpada dissipa $8{,}0\\ \\text{W}$ com resistência $2{,}0\\ \\Omega$: de $P=R_LI^{2}$, vem $I^{2}=8{,}0/2{,}0=4$, ou seja, $I=2{,}0\\ \\text{A}$. Como lâmpada e fios estão em série, essa é também a corrente no fio $F_1$.",
+    "a) **a) $I=2{,}0\\ \\text{A}$**.",
+    "b) Os fios têm mesmo material e comprimento, mas $F_2$ tem diâmetro $3d$, logo área $9$ vezes maior e resistência $9$ vezes menor: $R_2=R_1/9=1{,}8/9=0{,}20\\ \\Omega$. A potência dissipada em $F_2$ é $P_2=I^{2}R_2=4\\times0{,}20=0{,}80\\ \\text{W}$.",
+    "b) **b) $P_2=0{,}80\\ \\text{W}$**.",
+    "c) O voltímetro ideal, ligado aos terminais da bateria, mede a tensão entregue ao circuito externo, que é a soma das quedas na lâmpada e nos fios: $IR_L+IR_1+IR_2=2\\times2{,}0+2\\times1{,}8+2\\times0{,}20=4{,}0+3{,}6+0{,}4=8{,}0\\ \\text{V}$. É menos que a fem de $9{,}0\\ \\text{V}$ porque $1{,}0\\ \\text{V}$ se perde na resistência interna da bateria.",
+    "c) **c) $V_M=8{,}0\\ \\text{V}$**.",
+  ],
+  // FUVEST 2003 · Q7 (discursiva)
+  "800052615": [
+    "a) Cada partícula alfa deposita $4{,}5\\ \\text{MeV}=4{,}5\\times10^{6}\\ \\text{eV}$ na câmara, criando um par elétron-íon a cada $30\\ \\text{eV}$: são $4{,}5\\times10^{6}/30=1{,}5\\times10^{5}$ pares por partícula. Com $n=2\\times10^{4}$ partículas por segundo, o número de elétrons livres produzidos por segundo é $N=2\\times10^{4}\\times1{,}5\\times10^{5}=3\\times10^{9}$.",
+    "a) **a) $N=3\\times10^{9}\\ \\text{elétrons/s}$**.",
+    "b) Esses elétrons são recolhidos pelo fio $F$, formando uma corrente $I=Ne$ por segundo: com $e=1{,}6\\times10^{-19}\\ \\text{C}$ (“note e adote” da figura), $I=3\\times10^{9}\\times1{,}6\\times10^{-19}=4{,}8\\times10^{-10}\\ \\text{A}$. Essa corrente atravessa o resistor $R=5\\times10^{7}\\ \\Omega$, produzindo entre $A$ e $B$ a diferença de potencial $V=IR=4{,}8\\times10^{-10}\\times5\\times10^{7}=2{,}4\\times10^{-2}\\ \\text{V}$, ou seja, $24\\ \\text{mV}$.",
+    "b) **b) $V\\approx2{,}4\\times10^{-2}\\ \\text{V}$ ($24\\ \\text{mV}$)**.",
+  ],
+  // FUVEST 2003 · Q8 (discursiva)
+  "800052616": [
+    "a) Pelo “note e adote” da figura, um fio de comprimento $C$ percorrido por corrente $I$ num campo $B$ perpendicular sofre força de módulo $BIC$. O trecho do fio dentro do campo tem o comprimento da largura do ímã, $C=L=0{,}20\\ \\text{m}$: $F_0=1{,}5\\times50\\times0{,}20=15\\ \\text{N}$, vertical para cima.",
+    "a) **a) $F_0=15\\ \\text{N}$**.",
+    "b) A força atua ao longo do deslocamento $d=0{,}12\\ \\text{m}$ entre os polos, realizando o trabalho $\\tau=F_0d=15\\times0{,}12=1{,}8\\ \\text{J}$.",
+    "b) **b) $\\tau=1{,}8\\ \\text{J}$**.",
+    "c) O fio parte do repouso e para no ponto mais alto: todo o trabalho da força eletromagnética vira energia potencial gravitacional, $\\tau=mgH$. Com $m=6{,}0\\times10^{-3}\\ \\text{kg}$ e $g=10\\ \\text{m/s}^{2}$, $mg=0{,}060\\ \\text{N}$ e $H=1{,}8/0{,}060=30\\ \\text{m}$ acima da posição inicial — a força de $15\\ \\text{N}$ sobre um fio de apenas $6$ gramas é enorme comparada ao peso.",
+    "c) **c) $H=30\\ \\text{m}$**.",
+  ],
+  // FUVEST 2003 · Q9 (discursiva)
+  "800052617": [
+    "a) O potencial total é a soma dos potenciais das duas esferas, e ele se anula onde os módulos se igualam, $|V_A|=|V_B|$. Marque os cruzamentos de equipotenciais de mesmo módulo — $+500$ com $-500$, $+400$ com $-400$, $+300$ com $-300$, $+250$ com $-250$, $+200$ com $-200$, $+150$ com $-150$ — e ligue-os com uma curva suave: é um arco que cruza a linha dos centros em $x\\approx0{,}06\\ \\text{m}$ (entre $P$ e $S$ em altura), passa a cerca de $x\\approx0{,}054\\ \\text{m}$ em $y=0$ e em $y=0{,}06\\ \\text{m}$, e se curva para a esquerda ao subir, saindo pela borda esquerda do gráfico perto de $y\\approx0{,}11\\ \\text{m}$. À esquerda dela o potencial é positivo; à direita, negativo.",
+    "a) **a) Curva $V=0$ pelos cruzamentos de equipotenciais de mesmo módulo, cruzando a linha $AB$ em $x\\approx0{,}06\\ \\text{m}$ e curvando-se para a esquerda ao subir**.",
+    "b) Pelo “note e adote”, para cada esfera $E=V/r$, com $V$ o potencial que ela sozinha produz no ponto e $r$ a distância ao seu centro. O ponto $P$ está sobre a equipotencial de $+250\\ \\text{V}$ de $A$, a $r_A\\approx0{,}036\\ \\text{m}$ do centro de $A$: $E_{PA}=250/0{,}036\\approx6{,}9\\times10^{3}\\ \\text{V/m}$. E está sobre a equipotencial de $-200\\ \\text{V}$ de $B$, a $r_B\\approx0{,}080\\ \\text{m}$ do centro de $B$: $E_{PB}=200/0{,}080=2{,}5\\times10^{3}\\ \\text{V/m}$.",
+    "b) **b) $E_{PA}\\approx6{,}9\\times10^{3}\\ \\text{V/m}$ e $E_{PB}\\approx2{,}5\\times10^{3}\\ \\text{V/m}$**.",
+    "c) O vetor $E_{PA}$ aponta para longe de $A$, na direção de $A$ para $P$ (cerca de $53^{\\circ}$ acima da horizontal), e $E_{PB}$ aponta para $B$ (cerca de $21^{\\circ}$ abaixo da horizontal). Desenhando-os em escala a partir de $P$ — por exemplo, $1\\ \\text{cm}$ para cada $2\\times10^{3}\\ \\text{V/m}$ — e somando pelo paralelogramo, as componentes dão aproximadamente $6{,}6\\times10^{3}\\ \\text{V/m}$ na horizontal e $4{,}6\\times10^{3}\\ \\text{V/m}$ na vertical. O módulo da resultante é $\\sqrt{6{,}6^{2}+4{,}6^{2}}\\times10^{3}\\approx8{,}0\\times10^{3}\\ \\text{V/m}$, a cerca de $35^{\\circ}$ acima da horizontal.",
+    "c) **c) $E_P\\approx8{,}0\\times10^{3}\\ \\text{V/m}$, a cerca de $35^{\\circ}$ acima da horizontal, para a direita**.",
+    "d) Em $P$, o potencial total é $V_P=+250-200=+50\\ \\text{V}$. Em $S$, lendo as equipotenciais que passam pelo ponto, $A$ contribui com cerca de $+140\\ \\text{V}$ e $B$ com cerca de $-400\\ \\text{V}$, total $V_S\\approx-260\\ \\text{V}$. A variação é $\\Delta V=V_S-V_P\\approx-310\\ \\text{V}$, e o trabalho para levar a carga $q=2{,}0\\times10^{-9}\\ \\text{C}$ de $P$ a $S$ tem módulo $|\\tau|=q|\\Delta V|\\approx2{,}0\\times10^{-9}\\times310\\approx6\\times10^{-7}\\ \\text{J}$ (estimativa de leitura do gráfico).",
+    "d) **d) $|\\tau|\\approx6\\times10^{-7}\\ \\text{J}$**.",
+  ],
+  // FUVEST 2003 · Q10 (discursiva)
+  "800052618": [
+    "a) Na curva incidente $I$, os picos estão em $y\\approx0{,}25\\ \\text{m}$ e $y\\approx2{,}25\\ \\text{m}$: o comprimento de onda é $\\lambda=2{,}0\\ \\text{m}$. Com $V=340\\ \\text{m/s}$, a frequência é $f=V/\\lambda=340/2{,}0=170\\ \\text{Hz}$.",
+    "a) **a) $f=170\\ \\text{Hz}$**.",
+    "b) Some as duas curvas ponto a ponto em $t=0$: em $y=0$, $I$ e $R$ valem cerca de $+0{,}7\\ \\text{Pa}$ cada, somando $+1{,}4\\ \\text{Pa}$; em $y=0{,}5\\ \\text{m}$, valem $+0{,}7$ e $-0{,}7$, somando zero; em $y=1{,}0\\ \\text{m}$, ambas valem $-0{,}7\\ \\text{Pa}$, somando $-1{,}4\\ \\text{Pa}$; em $y=1{,}5\\ \\text{m}$, a soma volta a zero e em $y=2{,}0\\ \\text{m}$ retorna a $+1{,}4\\ \\text{Pa}$. A resultante em $t=0$ é uma senoide de amplitude $\\sqrt{2}\\approx1{,}4\\ \\text{Pa}$ e comprimento de onda $2{,}0\\ \\text{m}$, com máximo em $y=0$, zeros em $y=0{,}5$ e $1{,}5\\ \\text{m}$ e mínimo em $y=1{,}0\\ \\text{m}$ — é a onda estacionária formada pela superposição, fotografada nesse instante.",
+    "b) **b) Senoide de amplitude $\\approx1{,}4\\ \\text{Pa}$ e $\\lambda=2{,}0\\ \\text{m}$: máximo em $y=0$, zero em $y=0{,}5\\ \\text{m}$, mínimo em $y=1{,}0\\ \\text{m}$, zero em $y=1{,}5\\ \\text{m}$**.",
+    "c) Na onda estacionária, há pontos que nunca oscilam (nós, intensidade nula) e pontos que oscilam com amplitude máxima (ventres). Comparando as fases das duas curvas, os ventres ficam onde $I$ e $R$ estão sempre em fase — por exemplo em $y_m=0{,}25\\ \\text{m}$, onde a incidente tem pico — e os nós, onde estão sempre em oposição, por exemplo em $y_0=0{,}75\\ \\text{m}$, a um quarto de comprimento de onda do ventre. No ventre, as amplitudes de $1\\ \\text{Pa}$ de cada onda se somam: $A_m=2\\ \\text{Pa}$.",
+    "c) **c) Nó em $y_0=0{,}75\\ \\text{m}$ e ventre em $y_m=0{,}25\\ \\text{m}$, com $A_m=2\\ \\text{Pa}$**.",
+  ],
+  // FUVEST 2002 · bloco A e bloco B (discursiva, id 800051726)
+  "800051726": [
+    "a) Depois do choque, cada bloco cai como um projétil: na horizontal a velocidade não muda, então a velocidade horizontal de B é a distância dividida pelo tempo de queda, $v_B=\\dfrac{D_B}{0{,}40}=\\dfrac{2{,}0}{0{,}40}=5{,}0\\ \\text{m/s}$. No choque horizontal, quem se conserva é a quantidade de movimento (o atrito com a mesa é desprezível): antes, $M\\times6{,}0$; depois, $Mv_A+\\dfrac{M}{2}\\times5{,}0$. Igualando, $v_A=6{,}0-2{,}5=3{,}5\\ \\text{m/s}$. Como os dois iniciam a queda juntos, A também fica $0{,}40\\ \\text{s}$ no ar e avança $D_A=v_A\\times0{,}40=3{,}5\\times0{,}40=1{,}4\\ \\text{m}$. Repare que não usei conservação de energia cinética, que o enunciado diz não valer aqui.",
+    "a) **a) $D_A=1{,}4\\ \\text{m}$**.",
+    "b) Na vertical, os dois blocos partem do repouso no choque e caem só sob a gravidade, com $g=10\\ \\text{m/s}^{2}$: a velocidade vertical cresce linearmente, $V_V=gt$, igual para A e para B. Desenhe uma única reta saindo da origem $(0;0)$ e chegando a $(0{,}40\\ \\text{s};\\ 4{,}0\\ \\text{m/s})$, quando atingem o chão, e identifique essa mesma reta com as letras A e B, pois as duas curvas coincidem. A massa e a velocidade horizontal diferentes não interferem na queda vertical.",
+    "b) **b) Uma única reta de $(0;0)$ até $(0{,}40\\ \\text{s};\\ 4{,}0\\ \\text{m/s})$, válida para A e para B (curvas coincidentes)**.",
+  ],
+  // FUVEST 2002 · escada rolante (discursiva, id 800051727)
+  "800051727": [
+    "a) A senhora fica parada no mesmo degrau e desce $7{,}0\\ \\text{m}$ em $30\\ \\text{s}$, perdendo energia potencial gravitacional $M_sgh=60\\times10\\times7{,}0=4200\\ \\text{J}$. Sem perdas por atrito, essa energia é cedida ao sistema da escada (aliviando o motor). Potência é energia por tempo: $P=\\dfrac{4200}{30}=140\\ \\text{W}$.",
+    "a) **a) $P=140\\ \\text{W}$**.",
+    "b) Em $30\\ \\text{s}$ a escada transporta um degrau $7{,}0\\ \\text{m}$ para baixo, como mostra a descida da senhora. O jovem, mesmo assim, termina $7{,}0\\ \\text{m}$ acima de onde começou; logo, em relação aos degraus, ele subiu $7{,}0+7{,}0=14\\ \\text{m}$ de altura. Com degraus de $0{,}20\\ \\text{m}$ de altura, o número de degraus efetivamente subidos é $N=\\dfrac{14}{0{,}20}=70$.",
+    "b) **b) $N=70$ degraus**.",
+    "c) O trabalho do jovem é o trabalho contra a gravidade ao subir $14\\ \\text{m}$ em relação aos degraus: $T=M_jg\\times14=80\\times10\\times14=11200\\ \\text{J}$. Desses, metade vira energia potencial dele ao chegar ao segundo andar ($80\\times10\\times7{,}0=5600\\ \\text{J}$) e a outra metade é entregue ao sistema da escada ao descer degraus que sobem ao contrário — é o preço de subir na contramão.",
+    "c) **c) $T=11200\\ \\text{J}$**.",
+  ],
+  // FUVEST 2002 · estrela dupla (discursiva, id 800051731)
+  "800051731": [
+    "a) O período é $T=12$ dias, então em $15$ dias as estrelas completam uma volta inteira mais um quarto de volta ($15/12=1{,}25$). Pelo esquema, o giro é anti-horário: $E_2$, à direita de $P$, está subindo, e $E_1$, à esquerda, está descendo. Depois de um quarto de volta a mais, $E_2$ fica acima de $P$, a $R_2=3$ quadrados do esquema, e $E_1$ fica abaixo de $P$, a $R_1=1$ quadrado, os dois sobre a vertical que passa por $P$, em lados opostos.",
+    "a) **a) $E_2$ acima de $P$ (3 quadrados) e $E_1$ abaixo de $P$ (1 quadrado), sobre a mesma vertical**.",
+    "b) As duas completam a volta no mesmo período $T$, mas $E_2$ percorre uma circunferência de raio três vezes maior, $R_2=3R_1$. Como $V=\\dfrac{2\\pi R}{T}$, a velocidade também é três vezes maior: $\\dfrac{V_2}{V_1}=\\dfrac{R_2}{R_1}=3$.",
+    "b) **b) $R=\\dfrac{V_2}{V_1}=3$**.",
+    "c) A distância entre as estrelas é $D=R_1+R_2=4R_1$, ou seja, $R_1=D/4$. Para $E_1$, a força gravitacional da figura, $F_G=\\dfrac{GM_1M_2}{D^{2}}$, é a força centrípeta do seu movimento circular: $\\dfrac{GM_1M_2}{D^{2}}=M_1\\left(\\dfrac{2\\pi}{T}\\right)^{2}R_1$. Cancelando $M_1$ e usando $M_2=M_1/3$ e $R_1=D/4$: $\\dfrac{GM_1}{3D^{2}}=\\dfrac{4\\pi^{2}}{T^{2}}\\cdot\\dfrac{D}{4}=\\dfrac{\\pi^{2}D}{T^{2}}$, donde $M_1=\\dfrac{3\\pi^{2}D^{3}}{GT^{2}}$.",
+    "c) **c) $M_1=\\dfrac{3\\pi^{2}D^{3}}{GT^{2}}$**.",
+  ],
+  // FUVEST 2002 · holofote e lente convergente (discursiva, id 800051768)
+  "800051768": [
+    "a) Contando os quadrados do esquema: a fonte $P$ está a $6$ quadrados da lente, a distância focal é $2$ quadrados e o muro está a $12$ quadrados da lente. A imagem de $P$ se forma onde $\\dfrac{1}{p}+\\dfrac{1}{p_i}=\\dfrac{1}{f}$, isto é, $\\dfrac{1}{6}+\\dfrac{1}{p_i}=\\dfrac{1}{2}$, donde a imagem fica a $p_i=3$ quadrados além da lente, sobre o eixo. É para esse ponto que todos os raios refratados convergem. Assim, o raio $A_1$, que atinge a lente $1$ quadrado acima do eixo, sai como $B_1$ descendo em direção ao ponto imagem, cruza o eixo ali e continua até o muro, chegando $3$ quadrados abaixo do eixo. Simetricamente, $A_2$ sai como $B_2$ subindo, cruza o eixo no mesmo ponto e chega ao muro $3$ quadrados acima do eixo. Para construir a lápis, basta traçar o raio pelo centro da lente (que não desvia) e o raio paralelo ao eixo (que sai pelo foco) para localizar a imagem de $P$, e depois ligar os pontos de incidência na lente a essa imagem.",
+    "a) **a) $B_1$ e $B_2$ convergem para a imagem de $P$, a 3 quadrados da lente, cruzam o eixo e chegam ao muro invertidos: $B_1$ embaixo e $B_2$ em cima, a 3 quadrados do eixo**.",
+    "b) Como $B_1$ e $B_2$ chegam ao muro à mesma distância do eixo que $A_1$ e $A_2$ chegariam sem a lente ($3$ quadrados), a região iluminada continua sendo um círculo do mesmo tamanho do original, com o mesmo diâmetro de $6$ quadrados. A única mudança é a troca de posição dos raios extremos: na vista de frente, assinale $B_1$ no ponto mais baixo do círculo e $B_2$ no ponto mais alto, ao contrário de $A_1$ e $A_2$.",
+    "b) **b) Círculo do mesmo tamanho, com $B_1$ embaixo e $B_2$ em cima**.",
+  ],
+  // FUVEST 2002 · cilindro termômetro (discursiva, id 800051787)
+  "800051787": [
+    "a) Pela escala da figura, cada divisão vale $0{,}05\\ \\text{m}$. Na figura 1, com o cilindro aberto, a face superior do pistão está a $1{,}05\\ \\text{m}$ e a inferior a $0{,}75\\ \\text{m}$; ao fechar o cilindro de $1{,}5\\ \\text{m}$, a câmara superior $A$ fica com altura $1{,}5-1{,}05=0{,}45\\ \\text{m}$, à pressão atmosférica. Na figura 2, a face superior do pistão subiu para $1{,}20\\ \\text{m}$, e a câmara $A$ ficou com $1{,}5-1{,}20=0{,}30\\ \\text{m}$ de altura. Como a temperatura de $A$ permanece $27\\ ^\\circ\\text{C}$, vale a lei de Boyle, pressão vezes volume constante (o volume é proporcional à altura): $P_1\\times0{,}30=P_{\\text{atm}}\\times0{,}45$, logo $P_1=1{,}5P_{\\text{atm}}=1{,}5\\times1{,}0\\times10^{5}=1{,}5\\times10^{5}\\ \\text{Pa}$, usando o $P_{\\text{atm}}$ do quadro da figura.",
+    "a) **a) $P_1=1{,}5\\times10^{5}\\ \\text{Pa}$**.",
+    "b) A câmara inferior é a que sente o aquecimento do tanque pela base condutora. Inicialmente ela tem altura $0{,}75\\ \\text{m}$, pressão atmosférica (pistão de massa desprezível, com a parte de cima aberta) e temperatura $27\\ ^\\circ\\text{C}=300\\ \\text{K}$. No final, a altura é $0{,}90\\ \\text{m}$ (face inferior do pistão na figura 2) e a pressão é a mesma da câmara $A$, $1{,}5P_{\\text{atm}}$, pois o pistão não tem massa. Pela equação do gás ideal, $\\dfrac{PV}{T}$ é constante e o volume é proporcional à altura: $\\dfrac{1{,}0\\times0{,}75}{300}=\\dfrac{1{,}5\\times0{,}90}{T_f}$, donde $T_f=300\\times\\dfrac{1{,}35}{0{,}75}=540\\ \\text{K}$, ou seja, $267\\ ^\\circ\\text{C}$. É essa a temperatura do líquido, com o qual a câmara inferior está em contato térmico.",
+    "b) **b) $T_f=540\\ \\text{K}$ ($267\\ ^\\circ\\text{C}$)**.",
+  ],
+  // FUVEST 2002 · caixa dágua e aquecedor (discursiva, id 800051797)
+  "800051797": [
+    "a) Pressuposto declarado: o enunciado importado não traz o calor específico da água; adoto o valor usual $c=4{,}2\\ \\text{J/(g}\\cdot{}^\\circ\\text{C)}$ e densidade $1\\ \\text{kg/L}$. No início, passam pelo aquecedor $3\\ \\text{L/min}$, ou $3000\\ \\text{g/min}$, aquecidos de $15\\ ^\\circ\\text{C}$ para $25\\ ^\\circ\\text{C}$, uma elevação de $10\\ ^\\circ\\text{C}$. O calor por minuto é $Q=mc\\Delta T=3000\\times4{,}2\\times10=1{,}26\\times10^{5}\\ \\text{J}$ por minuto, e essa potência do aquecedor é constante daí em diante.",
+    "a) **a) $Q=1{,}26\\times10^{5}\\ \\text{J}$ por minuto**.",
+    "b) No regime estável, entra na caixa, pelo registro $R_1$, só a água fria necessária para repor o que sai para uso: $2\\ \\text{L/min}$ a $15\\ ^\\circ\\text{C}$, e saem $2\\ \\text{L/min}$ pelo $R_2$ à temperatura $T_2$. Todo o calor do aquecedor acaba, em balanço, aquecendo essa água que atravessa o sistema: $Q=2000\\times4{,}2\\times(T_2-15)$ por minuto. Com $Q=1{,}26\\times10^{5}\\ \\text{J}$, vem $T_2-15=\\dfrac{126000}{8400}=15$, ou seja, $T_2=30\\ ^\\circ\\text{C}$.",
+    "b) **b) $T_2=30\\ ^\\circ\\text{C}$**.",
+    "c) A água que sai pelo $R_2$ acabou de passar pelo aquecedor, onde $3\\ \\text{L/min}$ recebem sempre o mesmo calor por minuto, elevando sua temperatura dos mesmos $10\\ ^\\circ\\text{C}$ do início. Se ela sai a $30\\ ^\\circ\\text{C}$, entrou no aquecedor a $30-10=20\\ ^\\circ\\text{C}$ — e essa é a temperatura da água da caixa, de onde a bomba a retira. (No enunciado importado este item também aparece rotulado $T_2$; é a temperatura da caixa.)",
+    "c) **c) Temperatura da caixa: $20\\ ^\\circ\\text{C}$**.",
+  ],
+  // FUVEST 2002 · lâmpadas do salão (discursiva, id 800051807)
+  "800051807": [
+    "a) Lendo os gráficos da figura: a $127\\ \\text{V}$, cada lâmpada fornece $750\\ \\text{lúmen}$; a $110\\ \\text{V}$, fornece $500\\ \\text{lúmen}$. O projeto inicial teria luminosidade total de $80\\times750=60000\\ \\text{lúmen}$. Para manter a mesma luminosidade com lâmpadas de $500\\ \\text{lúmen}$, são necessárias $N=\\dfrac{60000}{500}=120$ lâmpadas.",
+    "a) **a) $N=120$ lâmpadas**.",
+    "b) Pelo gráfico de potência, a $127\\ \\text{V}$ cada lâmpada consome $75\\ \\text{W}$ e a $110\\ \\text{V}$ consome $60\\ \\text{W}$. Projeto inicial: $80\\times75=6000\\ \\text{W}$. Novo projeto: $120\\times60=7200\\ \\text{W}$. A potência adicional é $P_A=7200-6000=1200\\ \\text{W}$: trabalhando abaixo da tensão nominal, a lâmpada rende menos luz por watt, e manter a luminosidade custa mais energia.",
+    "b) **b) $P_A=1200\\ \\text{W}$**.",
+  ],
+  // FUVEST 2002 · selecionador de células (discursiva, id 800051817)
+  "800051817": [
+    "a) Entre as placas, a força sobre a gota é a força elétrica, de módulo $QE$ (carga vezes campo). Pela figura, a placa da direita é positiva e a da esquerda é negativa, de modo que o campo aponta para a esquerda; como a carga da gota é $-Q$, a força aponta para a direita, no sentido $+x$. A aceleração horizontal é força dividida pela massa: $A_x=\\dfrac{QE}{M}$, na direção $+x$.",
+    "a) **a) $A_x=\\dfrac{QE}{M}$, no sentido $+x$**.",
+    "b) Na vertical, a gota atravessa as placas de comprimento $L_0$ com velocidade constante $V_{0y}$ (gravidade desprezada), levando um tempo $\\Delta t=\\dfrac{L_0}{V_{0y}}$. Nesse tempo, a velocidade horizontal cresce a partir do zero com aceleração $A_x$: ao sair em $A$, $V_x=A_x\\Delta t=\\dfrac{QE}{M}\\cdot\\dfrac{L_0}{V_{0y}}=\\dfrac{QEL_0}{MV_{0y}}$.",
+    "b) **b) $V_x=\\dfrac{QEL_0}{MV_{0y}}$**.",
+    "c) O desvio horizontal total tem duas partes. Entre as placas, partindo sem velocidade horizontal, a gota avança $\\Delta x_1=\\dfrac{1}{2}A_x(\\Delta t)^{2}=\\dfrac{QEL_0^{2}}{2MV_{0y}^{2}}$. Depois de sair, não há mais força horizontal: ela mantém $V_x$ enquanto desce a altura $H$ com velocidade $V_{0y}$, levando $\\dfrac{H}{V_{0y}}$ e avançando $\\Delta x_2=V_x\\dfrac{H}{V_{0y}}=\\dfrac{QEL_0H}{MV_{0y}^{2}}$. Somando as duas partes, a distância do recipiente $P_K$ à vertical de entrada é $D_K=\\dfrac{QEL_0}{MV_{0y}^{2}}\\left(\\dfrac{L_0}{2}+H\\right)$.",
+    "c) **c) $D_K=\\dfrac{QEL_0}{MV_{0y}^{2}}\\left(\\dfrac{L_0}{2}+H\\right)$**.",
+  ],
+  // FUVEST 2002 · pilhas da lanterna (discursiva, id 800051833)
+  "800051833": [
+    "a) Pelo quadro da figura, cada pilha PX é um gerador de força eletromotriz $\\varepsilon=1{,}5\\ \\text{V}$ com resistência interna $r=2/3\\ \\Omega$. Com a pilha 2 invertida, as forças eletromotrizes se somam com sinal: $1{,}5-1{,}5+1{,}5=1{,}5\\ \\text{V}$. As resistências, porém, somam sempre: $R_L+3r=3{,}0+3\\times\\dfrac{2}{3}=5{,}0\\ \\Omega$. A corrente é $I=\\dfrac{1{,}5}{5{,}0}=0{,}30\\ \\text{A}$.",
+    "a) **a) $I=0{,}30\\ \\text{A}$**.",
+    "b) A potência dissipada na lâmpada é $P=R_LI^{2}=3{,}0\\times(0{,}30)^{2}=3{,}0\\times0{,}09=0{,}27\\ \\text{W}$.",
+    "b) **b) $P=0{,}27\\ \\text{W}$**.",
+    "c) Com as três pilhas corretas, a força eletromotriz total seria $4{,}5\\ \\text{V}$, a resistência total continuaria $5{,}0\\ \\Omega$ e a corrente seria $I_0=\\dfrac{4{,}5}{5{,}0}=0{,}90\\ \\text{A}$, três vezes maior. Como a potência na lâmpada vai com o quadrado da corrente, $P_0=3{,}0\\times(0{,}90)^{2}=2{,}43\\ \\text{W}$ e a razão é $F=\\dfrac{P}{P_0}=\\dfrac{0{,}27}{2{,}43}=\\dfrac{1}{9}\\approx0{,}11$: a lanterna fica com cerca de um nono do brilho.",
+    "c) **c) $F=\\dfrac{1}{9}\\approx0{,}11$**.",
+  ],
+  // FUVEST 2002 · espectrômetro de massa (discursiva, id 800051856)
+  "800051856": [
+    "a) Os íons partem do repouso e são acelerados pela mesma diferença de potencial $V_0$, ganhando a mesma energia cinética $QV_0=\\dfrac{1}{2}mV^{2}$ (mesma carga). Logo, a velocidade é inversamente proporcional à raiz quadrada da massa: $\\dfrac{V_1}{V_2}=\\sqrt{\\dfrac{m_2}{m_1}}=\\sqrt{1{,}44}=1{,}2$. O íon mais leve entra mais rápido. (No enunciado importado fala-se em penetrar no ponto $A$; na figura esse ponto é o $P$.)",
+    "a) **a) $\\dfrac{V_1}{V_2}=1{,}2$**.",
+    "b) Dentro da câmara, a força magnética $QVB$ (quadro da figura) é a força centrípeta do movimento circular: $\\dfrac{mV^{2}}{r}=QVB$, ou seja, $r=\\dfrac{mV}{QB}$. Como $V$ cai com $\\sqrt{m}$, o raio cresce com $\\sqrt{m}$: $\\dfrac{r_2}{r_1}=\\sqrt{\\dfrac{m_2}{m_1}}=1{,}2$. Os íons descrevem meia circunferência até o detector, de modo que a distância do ponto de entrada ao ponto de detecção é o diâmetro, $D=2r$. Assim, $D_2=1{,}2D_1=1{,}2\\times20=24\\ \\text{cm}$.",
+    "b) **b) $D_2=24\\ \\text{cm}$**.",
+  ],
+  // FUVEST 2001 · Q1 (discursiva)
+  "800051435": [
+    "a) Pressuposto declarado: adoto $c=3{,}0\\times10^{8}\\ \\text{m/s}$ para a velocidade dos sinais. A distância percorrida por cada sinal é velocidade vezes tempo: do satélite $A$ até o receptor, $d_A=c\\Delta t_A=3{,}0\\times10^{8}\\times68{,}5\\times10^{-3}=20550\\ \\text{km}$; do satélite $B$, $d_B=3{,}0\\times10^{8}\\times64{,}8\\times10^{-3}=19440\\ \\text{km}$. Como o receptor está sobre a reta entre os dois satélites, que estão a uma distância $D$ de $O$ cada um, a soma das duas distâncias é a distância entre os satélites: $d_A+d_B=2D$, donde $D=\\dfrac{20550+19440}{2}\\approx20000\\ \\text{km}$.",
+    "a) **a) $D\\approx20000\\ \\text{km}$**.",
+    "b) O sinal de $B$ chega mais rápido, então o avião está mais perto de $B$ do que de $A$. O deslocamento em relação ao ponto médio $O$ é metade da diferença das distâncias: $X=\\dfrac{d_A-d_B}{2}=\\dfrac{20550-19440}{2}=555\\ \\text{km}$, no sentido de $O$ para $B$.",
+    "b) **b) $X=555\\ \\text{km}$, deslocado de $O$ em direção a $B$**.",
+    "c) No esquema, marque o ponto $R$ sobre a reta $AB$, entre $O$ e $B$, bem mais perto de $O$ do que de $B$: são $555\\ \\text{km}$ a partir de $O$, contra os cerca de $20000\\ \\text{km}$ que separam $O$ de cada satélite — na escala do desenho, $R$ fica praticamente sobre $O$, levemente deslocado para o lado de $B$.",
+    "c) **c) $R$ entre $O$ e $B$, a $555\\ \\text{km}$ de $O$ (praticamente sobre $O$ na escala do esquema)**.",
+  ],
+  // FUVEST 2001 · Q2 (discursiva)
+  "800051436": [
+    "a) A aceleração logo após parar de pedalar é a inclinação da tangente ao gráfico $V\\times t$ em $t_0$. Traçando essa tangente, ela cai de $5{,}0\\ \\text{m/s}$ para cerca de $3{,}0\\ \\text{m/s}$ em $8\\ \\text{s}$ após $t_0$ (leitura do gráfico da figura): $A=\\dfrac{3{,}0-5{,}0}{8}=-0{,}25\\ \\text{m/s}^{2}$. O sinal negativo indica desaceleração; o módulo é $0{,}25\\ \\text{m/s}^{2}$.",
+    "a) **a) $A=-0{,}25\\ \\text{m/s}^{2}$ (módulo $0{,}25\\ \\text{m/s}^{2}$)**.",
+    "b) Ao parar de pedalar, a única força horizontal é a resistência total, e é ela que produz a desaceleração inicial: $F_R=M|A|=90\\times0{,}25=22{,}5\\ \\text{N}$, contrária ao movimento. É também a força que o ciclista precisava vencer pedalando a $V_0$ para manter a velocidade constante.",
+    "b) **b) $F_R=22{,}5\\ \\text{N}$**.",
+    "c) Pedalando a $5{,}0\\ \\text{m/s}$ contra uma resistência de $22{,}5\\ \\text{N}$, a potência mecânica é $P=F_RV_0=22{,}5\\times5{,}0=112{,}5\\ \\text{W}$. Em meia hora ($1800\\ \\text{s}$), o trabalho de pedalar é $112{,}5\\times1800=202500\\ \\text{J}$. Como só $22{,}5\\%$ da energia metabolizada vira trabalho, a energia queimada é $E=\\dfrac{202500}{0{,}225}=900000\\ \\text{J}=900\\ \\text{kJ}$.",
+    "c) **c) $E=900\\ \\text{kJ}$**.",
+  ],
+  // FUVEST 2001 · Q3 (discursiva)
+  "800051437": [
+    "a) Ao colidir a $25\\ \\text{m}$ de altura, $A$ já caiu $45-25=20\\ \\text{m}$ a partir do repouso, chegando com velocidade $V_A=\\sqrt{2g\\times20}=\\sqrt{400}=20\\ \\text{m/s}$ para baixo; $B$ sobe com os mesmos $20\\ \\text{m/s}$. Como as massas são iguais e as velocidades opostas, a quantidade de movimento total é zero: o corpo $AB$ sai da colisão parado. A energia cinética antes do impacto é $2\\times\\dfrac{1}{2}\\times4{,}0\\times20^{2}=1600\\ \\text{J}$ e depois é zero, na mesma altura; a energia mecânica dissipada na colisão é $Q=1600\\ \\text{J}$.",
+    "a) **a) $Q=1600\\ \\text{J}$**.",
+    "b) O corpo $AB$, de massa $8{,}0\\ \\text{kg}$, cai do repouso de $25\\ \\text{m}$ até o chão, transformando toda a energia potencial em cinética: $E_c=2Mg\\times25=8{,}0\\times10\\times25=2000\\ \\text{J}$ imediatamente antes do impacto.",
+    "b) **b) $E_c=2000\\ \\text{J}$**.",
+    "c) Tome $t=0$ no instante em que $A$ é largado. A curva de $A$ é uma reta da origem até $(2\\ \\text{s};\\ 20\\ \\text{m/s})$, pois $|V_A|=gt$ e a colisão ocorre com $20\\ \\text{m/s}$. $B$ é lançado a $30\\ \\text{m/s}$ e chega à colisão a $20\\ \\text{m/s}$, ou seja, $1\\ \\text{s}$ após o lançamento; logo ele parte em $t=1\\ \\text{s}$, e sua curva é um segmento de reta decrescente de $(1\\ \\text{s};\\ 30\\ \\text{m/s})$ até $(2\\ \\text{s};\\ 20\\ \\text{m/s})$. A partir da colisão, $AB$ parte do repouso em $t=2\\ \\text{s}$ e acelera com $g$: reta crescente de $(2\\ \\text{s};\\ 0)$ até atingir o chão após $\\sqrt{\\dfrac{2\\times25}{10}}=\\sqrt{5}\\approx2{,}2\\ \\text{s}$, isto é, em $t\\approx4{,}2\\ \\text{s}$, com velocidade $10\\sqrt{5}\\approx22\\ \\text{m/s}$. Identifique cada trecho com $A$, $B$ e $AB$, respectivamente.",
+    "c) **c) $A$: reta de $(0;0)$ a $(2\\ \\text{s};\\ 20\\ \\text{m/s})$; $B$: reta de $(1\\ \\text{s};\\ 30\\ \\text{m/s})$ a $(2\\ \\text{s};\\ 20\\ \\text{m/s})$; $AB$: reta de $(2\\ \\text{s};\\ 0)$ a $(4{,}2\\ \\text{s};\\ 22\\ \\text{m/s})$**.",
+  ],
+  // FUVEST 2001 · Q4 (discursiva)
+  "800051438": [
+    "a) Para o resistor ôhmico de $R=2{,}0\\ \\Omega$, vale $V=RI$, ou seja, $I=\\dfrac{V}{2}$: a curva característica é uma reta pela origem. Marque, por exemplo, os pontos $(2\\ \\text{V};\\ 1{,}0\\ \\text{A})$, $(4\\ \\text{V};\\ 2{,}0\\ \\text{A})$ e $(5\\ \\text{V};\\ 2{,}5\\ \\text{A})$ sobre o gráfico do fabricante e trace a reta por eles, identificando-a com a letra $R$. Ela é bem mais inclinada que a curva da lâmpada e a cruza num único ponto.",
+    "a) **a) Reta pela origem passando por $(2\\ \\text{V};\\ 1{,}0\\ \\text{A})$, $(4\\ \\text{V};\\ 2{,}0\\ \\text{A})$ e $(5\\ \\text{V};\\ 2{,}5\\ \\text{A})$, identificada com $R$**.",
+    "b) Em série, lâmpada e resistor são percorridos pela mesma corrente $I$. Potências iguais, $V_LI=V_RI$, significam tensões iguais nos dois elementos: $V_L=V_R=RI=2I$. No gráfico, isso é exatamente o cruzamento da curva da lâmpada com a reta do resistor, que ocorre em $V=5\\ \\text{V}$ e $I=2{,}5\\ \\text{A}$ (leitura do gráfico da figura).",
+    "b) **b) $I=2{,}5\\ \\text{A}$**.",
+    "c) A fonte alimenta os dois elementos em série: $V_0=V_L+V_R=5+5=10\\ \\text{V}$, pois cada um fica com $5\\ \\text{V}$ na condição de potências iguais.",
+    "c) **c) $V_0=10\\ \\text{V}$**.",
+    "d) A potência dissipada na lâmpada é tensão vezes corrente: $P=V_LI=5\\times2{,}5=12{,}5\\ \\text{W}$, igual à do resistor, como foi imposto.",
+    "d) **d) $P=12{,}5\\ \\text{W}$**.",
+  ],
+  // FUVEST 2001 · Q5 (discursiva)
+  "800051439": [
+    "a) O prego está no centro de uma pá de $0{,}50\\ \\text{m}$ encaixada na borda do rotor de raio $0{,}10\\ \\text{m}$ (figura), logo gira a $0{,}10+0{,}25=0{,}35\\ \\text{m}$ do eixo. A $60$ rotações por minuto, ou seja, $1$ volta por segundo, a velocidade angular é $\\omega=2\\pi\\approx6\\ \\text{rad/s}$, com $\\pi\\approx3$. Para manter o prego em movimento circular, o conjunto pá–rotor precisa exercer sobre ele uma força centrípeta $m_p\\omega^{2}r=0{,}020\\times6^{2}\\times0{,}35\\approx0{,}25\\ \\text{N}$, apontando para o eixo; pela ação e reação, o prego exerce sobre o rotor uma força radial de mesmo módulo, para fora, ao longo da pá.",
+    "a) **a) $F\\approx0{,}25\\ \\text{N}$, radial e para fora**.",
+    "b) As três pás iguais, a $120^\\circ$, já se equilibram entre si; falta compensar só o prego. Um contrapeso na borda do rotor, a $0{,}10\\ \\text{m}$ do eixo, exerce uma força radial $M_0\\omega^{2}\\times0{,}10$; para igualar os $0{,}25\\ \\text{N}$ do prego, $M_0=\\dfrac{0{,}25}{36\\times0{,}10}\\approx0{,}070\\ \\text{kg}$, ou seja, cerca de $70\\ \\text{g}$.",
+    "b) **b) $M_0\\approx0{,}070\\ \\text{kg}$**.",
+    "c) O contrapeso deve ficar diametralmente oposto ao prego: sobre a borda do rotor, no prolongamento da pá do prego para o lado contrário, entre as outras duas pás. Assim, a força radial que ele exerce aponta em sentido oposto à do prego e as duas se cancelam a cada instante, girando juntas.",
+    "c) **c) $D_0$ na borda do rotor, diametralmente oposto ao prego $P$**.",
+  ],
+  // FUVEST 2001 · Q6 (discursiva)
+  "800051440": [
+    "a) Dentro da esfera, o pulso incide na superfície interna sempre com $45^\\circ$ em relação à normal, pois cada trecho é uma corda e a geometria se repete. Uma corda com ângulo de incidência de $45^\\circ$ avança $90^\\circ$ em torno do centro: partindo de $A$, o pulso atinge pontos separados de um quarto de volta, reflete com o mesmo ângulo e, após quatro cordas, retorna a $A$. Desenhe, portanto, um quadrado inscrito na esfera, com um vértice em $A$ e os outros três a $90^\\circ$, $180^\\circ$ e $270^\\circ$ em torno do centro, percorrido no sentido do raio refratado $R_2$.",
+    "a) **a) Quatro cordas formando um quadrado inscrito, com um vértice em $A$ e reflexões a cada $90^\\circ$ em torno do centro**.",
+    "b) Pela lei de Snell na entrada em $A$, o índice de refração da esfera é $n=\\dfrac{\\text{sen}\\ 70^\\circ}{\\text{sen}\\ 45^\\circ}=\\dfrac{0{,}94}{0{,}70}\\approx1{,}34$. Como $n$ é a razão entre a velocidade da luz no vácuo e no material, com $c=3{,}0\\times10^{8}\\ \\text{m/s}$: $V=\\dfrac{c}{n}\\approx\\dfrac{3{,}0\\times10^{8}}{1{,}34}\\approx2{,}2\\times10^{8}\\ \\text{m/s}$.",
+    "b) **b) $V\\approx2{,}2\\times10^{8}\\ \\text{m/s}$**.",
+    "c) Cada corda do quadrado mede $2r\\cos45^\\circ$; usando $\\cos45^\\circ=\\text{sen}\\ 45^\\circ=0{,}70$ e $r=2{,}2\\ \\text{cm}$, são $2\\times2{,}2\\times0{,}70\\approx3{,}1\\ \\text{cm}$ por corda e $4\\times3{,}1\\approx12\\ \\text{cm}$ na volta completa até retornar a $A$, de onde sai o pulso seguinte. O intervalo entre pulsos é esse percurso dividido pela velocidade na esfera: $\\Delta t=\\dfrac{0{,}12}{2{,}2\\times10^{8}}\\approx5{,}5\\times10^{-10}\\ \\text{s}$, pouco mais de meio nanossegundo.",
+    "c) **c) $\\Delta t\\approx5{,}5\\times10^{-10}\\ \\text{s}$**.",
+  ],
+  // FUVEST 2001 · Q7 (discursiva)
+  "800051441": [
+    "a) Pela tabela da figura, o motor consome $15$ litros de combustível por hora, cada litro liberando $36\\times10^{6}\\ \\text{J}$: a potência total do combustível é $\\dfrac{15\\times36\\times10^{6}}{3600}=1{,}5\\times10^{5}\\ \\text{W}=150\\ \\text{kW}$. Desses, $25\\ \\text{kW}$ saem como energia elétrica; o restante, para manter a temperatura constante, é retirado pela água de resfriamento: $P=150-25=125\\ \\text{kW}$.",
+    "a) **a) $P=125\\ \\text{kW}$**.",
+    "b) Cada quilograma de água entra a $25\\ ^\\circ\\text{C}$, aquece até $100\\ ^\\circ\\text{C}$ e evapora. Com os dados da tabela, ele absorve $4000\\times75=3{,}0\\times10^{5}\\ \\text{J}$ no aquecimento mais $2{,}2\\times10^{6}\\ \\text{J}$ na vaporização, total $2{,}5\\times10^{6}\\ \\text{J/kg}$. Para retirar $125\\ \\text{kW}=1{,}25\\times10^{5}\\ \\text{J/s}$, a vazão necessária é $V=\\dfrac{1{,}25\\times10^{5}}{2{,}5\\times10^{6}}=0{,}050\\ \\text{kg/s}$.",
+    "b) **b) $V=0{,}050\\ \\text{kg/s}$**.",
+    "c) A eficiência é a potência elétrica dividida pela potência total do combustível: $R=\\dfrac{25}{150}\\approx0{,}17$, ou seja, cerca de $17\\%$ da energia do combustível vira eletricidade; o resto sai pelo resfriamento.",
+    "c) **c) $R\\approx0{,}17$ ($17\\%$)**.",
+  ],
+  // FUVEST 2001 · Q8 (discursiva)
+  "800051442": [
+    "a) Com a base a $40\\ \\text{m}$ de profundidade, a pressão da água sobre ela é a atmosférica mais a coluna de água: $P=P_{\\text{atm}}+\\rho gh=1{,}0\\times10^{5}+1000\\times10\\times40=5{,}0\\times10^{5}\\ \\text{Pa}$, usando densidade da água de $1000\\ \\text{kg/m}^{3}$ e $g=10\\ \\text{m/s}^{2}$. Como a base funciona como pistão de massa desprezível, essa é também a pressão do ar dentro do compartimento.",
+    "a) **a) $P=5{,}0\\times10^{5}\\ \\text{Pa}$**.",
+    "b) O ar é comprimido sem troca de calor, ou seja, segue a curva $C$ do gráfico da figura. Para a massa de ar que ocupava $1\\ \\text{m}^{3}$ à pressão atmosférica, a curva $C$ indica, a $P=5\\times10^{5}\\ \\text{Pa}$, um volume de aproximadamente $0{,}30\\ \\text{m}^{3}$: o volume cai para cerca de $30\\%$ do inicial. Como a área da base não muda, a altura acompanha o volume: $H\\approx0{,}30\\times H_0=0{,}30\\times2{,}0=0{,}60\\ \\text{m}$ de compartimento não inundado.",
+    "b) **b) $H\\approx0{,}60\\ \\text{m}$**.",
+    "c) Pela equação do gás ideal, $\\dfrac{PV}{T}$ é constante. Tomando os valores relativos do gráfico, a pressão multiplicou por $5$ e o volume por $0{,}30$, logo a temperatura absoluta multiplica por $5\\times0{,}30=1{,}5$: $T=1{,}5\\times300=450\\ \\text{K}$, ou seja, aproximadamente $177\\ ^\\circ\\text{C}$. A compressão sem troca de calor aquece bastante o ar — é por isso que a curva adiabática $C$ fica acima da isotérmica $B$ no gráfico.",
+    "c) **c) $T\\approx177\\ ^\\circ\\text{C}$ ($450\\ \\text{K}$)**.",
+  ],
+  // FUVEST 2001 · Q9 (discursiva)
+  "800051443": [
+    "a) O potencial é a soma das contribuições das duas cargas $Q$. Em $O$, ponto médio, a distância a cada carga é $a$ (figura): $V_O=2\\dfrac{KQ}{a}$. Em $P$, a distância a cada carga é $2a$: $V_P=2\\dfrac{KQ}{2a}=\\dfrac{KQ}{a}$. A diferença pedida é $V=V_O-V_P=\\dfrac{2KQ}{a}-\\dfrac{KQ}{a}=\\dfrac{KQ}{a}$.",
+    "a) **a) $V=\\dfrac{KQ}{a}$**.",
+    "b) A partícula parte do repouso em $P$ e chega a $O$; a energia cinética ganha é menos a variação da energia potencial elétrica, $-q(V_O-V_P)$. Como $q$ é negativa, escrevendo $|q|$ para o seu módulo, $\\dfrac{1}{2}mv^{2}=|q|\\dfrac{KQ}{a}$, donde $v=\\sqrt{\\dfrac{2KQ|q|}{ma}}$. Ela é atraída para a região de maior potencial justamente por ter carga negativa.",
+    "b) **b) $v=\\sqrt{\\dfrac{2KQ|q|}{ma}}$**.",
+    "c) Passando por $O$, a partícula segue pela mediatriz e desacelera até parar no ponto simétrico de $P$ em relação a $O$, onde o potencial é o mesmo de $P$ e a energia cinética volta a zero; daí ela retorna, oscilando entre esses dois pontos. A distância de $P$ a $O$ é $\\sqrt{(2a)^{2}-a^{2}}=a\\sqrt{3}$, pelo triângulo da figura, logo o afastamento máximo em relação a $P$ é o dobro: $D_{\\text{max}}=2\\sqrt{3}\\,a$, finito.",
+    "c) **c) $D_{\\text{max}}=2\\sqrt{3}\\,a$**.",
+  ],
+  // FUVEST 2001 · Q10 (discursiva)
+  "800051444": [
+    "a) O campo magnético é paralelo ao eixo $x$, então a força magnética só age sobre a componente da velocidade perpendicular a ele e não altera $V_{0x}$: ao longo de $x$, o próton avança com velocidade constante $4{,}0\\times10^{6}\\ \\text{m/s}$. Para percorrer $L_0=12\\ \\text{m}$ de $A$ até $P$, leva $\\Delta t=\\dfrac{12}{4{,}0\\times10^{6}}=3{,}0\\times10^{-6}\\ \\text{s}$. Nesse tempo, a componente perpendicular completa exatamente uma volta, pois ele cruza o eixo $x$ com a mesma velocidade inicial.",
+    "a) **a) $\\Delta t=3{,}0\\times10^{-6}\\ \\text{s}$**.",
+    "b) No plano perpendicular a $B$, o próton descreve uma circunferência com velocidade $V_{0y}=3{,}0\\times10^{6}\\ \\text{m/s}$, completando uma volta no mesmo $\\Delta t$. O comprimento da circunferência é $V_{0y}\\Delta t=3{,}0\\times10^{6}\\times3{,}0\\times10^{-6}=9{,}0\\ \\text{m}$; com $\\pi\\approx3$, $2\\pi R=9{,}0$ dá $R=\\dfrac{9{,}0}{6}=1{,}5\\ \\text{m}$, o raio do cilindro que contém a hélice.",
+    "b) **b) $R=1{,}5\\ \\text{m}$**.",
+    "c) No movimento circular perpendicular, a força magnética $QV_{0y}B$ (fórmula do enunciado) é a força centrípeta: $QV_{0y}B=\\dfrac{MV_{0y}^{2}}{R}$, donde $B=\\dfrac{MV_{0y}}{QR}=\\dfrac{1{,}6\\times10^{-27}\\times3{,}0\\times10^{6}}{1{,}6\\times10^{-19}\\times1{,}5}=\\dfrac{4{,}8\\times10^{-21}}{2{,}4\\times10^{-19}}=0{,}020\\ \\text{T}$.",
+    "c) **c) $B=0{,}020\\ \\text{T}$**.",
+  ],
+  // FUVEST 1998 · fontes sonoras F1 e F2 (discursiva, id 800015833)
+  "800015833": [
+    "a) O comprimento de onda do som é $\\lambda=\\dfrac{340}{170}=2{,}0\\ \\text{m}$. Pela figura, $A$ está sobre o eixo $x$, a $10\\ \\text{m}$ de $F_1$ do lado oposto a $F_2$; se a separação entre as fontes é $L$, as distâncias até $A$ são $10\\ \\text{m}$ e $10+L$, e a diferença de caminho é o próprio $L$. Inicialmente $L=2{,}5\\ \\text{m}$. Há mínimo quando a diferença é um múltiplo ímpar de meio comprimento de onda, $1\\ \\text{m}$, $3\\ \\text{m}$, $5\\ \\text{m}$... Como $F_2$ se afasta e $L$ cresce a partir de $2{,}5\\ \\text{m}$, o primeiro mínimo encontrado é em $L_a=3{,}0\\ \\text{m}$.",
+    "a) **a) $L_a=3{,}0\\ \\text{m}$**.",
+    "b) O observador $B$ está sobre o eixo $y$, a $10\\ \\text{m}$ de $F_1$; a distância até $F_2$, separada de $L$ ao longo do eixo $x$, é $\\sqrt{10^{2}+L^{2}}$. A diferença de caminho é $\\sqrt{100+L^{2}}-10$, que começa em $\\sqrt{100+2{,}5^{2}}-10\\approx0{,}31\\ \\text{m}$ e cresce com $L$. Há máximo quando a diferença é um múltiplo inteiro de $\\lambda=2{,}0\\ \\text{m}$; o primeiro alcançado é $2{,}0\\ \\text{m}$: $\\sqrt{100+L_b^{2}}=12$, donde $L_b^{2}=144-100=44$ e $L_b\\approx6{,}6\\ \\text{m}$.",
+    "b) **b) $L_b\\approx6{,}6\\ \\text{m}$**.",
   ],
 };
