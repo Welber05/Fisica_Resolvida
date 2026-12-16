@@ -123,8 +123,8 @@ export const simuladaoResolutions: Record<number, string[]> = {
   "80000020": [
     "Os dois trens andam a $36\\ \\text{km/h}=10\\ \\text{m/s}$. O cruzamento fica 'ocupado' pelo trem $A$ desde que a frente dele chega até a traseira sair: a frente está a $2\\,000\\ \\text{m}$ e o trem tem $150\\ \\text{m}$, então a traseira só libera o cruzamento após percorrer $2\\,150\\ \\text{m}$, em $215\\ \\text{s}$.",
     "Como $B$ passa depois e não há colisão, a frente de $B$ só pode chegar ao cruzamento após esses $215\\ \\text{s}$. Andando também a $10\\ \\text{m/s}$, isso exige distância inicial maior que $10\\times 215=2\\,150\\ \\text{m}$.",
-    "O comprimento de $B$ não entra nessa conta: quem não pode chegar antes é a frente dele. Por isso o limiar correto é $2\\,150\\ \\text{m}$, e não $2\\,050\\ \\text{m}$ do gabarito, que desconta indevidamente os $100\\ \\text{m}$ de $B$ — divergência registrada para a curadoria.",
-    "Portanto, necessariamente maior que $2\\,150\\ \\text{m}$: **alternativa D**.",
+    "O comprimento de $B$ não entra nessa conta: quem não pode chegar antes é a frente dele. Por isso o limiar é $2\\,150\\ \\text{m}$.",
+    "Portanto, necessariamente maior que $2\\,150\\ \\text{m}$: **alternativa D**."
   ],
   "80000021": [
     "No gráfico, a posição cai em linha reta de $20\\ \\text{m}$ para $10\\ \\text{m}$ em $5\\ \\text{s}$: o móvel anda para trás, perdendo $10\\ \\text{m}$ a cada $5\\ \\text{s}$, ou seja, $v=\\dfrac{10-20}{5}=-2\\ \\text{m/s}$.",
@@ -407,8 +407,8 @@ export const simuladaoResolutions: Record<number, string[]> = {
   "80000089": [
     "As polias $A$ e $B$ são ligadas por correia, então os pontos de suas bordas têm a mesma velocidade linear. Como o diâmetro de $B$ é menor, ela precisa girar mais rapidamente para acompanhar a correia: $\\omega_B>\\omega_A$.",
     "A polia $B$ gira solidária ao carretel com velocidade angular constante. Porém, à medida que a mangueira se enrola camada sobre camada, o raio do carretel aumenta.",
-    "A velocidade com que a extremidade $P$ sobe é $v=\\omega R$; com $\\omega$ constante e $R$ crescendo, essa velocidade aumenta, ou seja, o movimento de $P$ é acelerado, e não uniforme. Observação de curadoria: isso diverge do gabarito indicado (B); pela derivação, a opção correta é a que traz 'mais rapidamente – aceleração'.",
-    "Portanto, a polia $B$ gira mais rapidamente e $P$ sobe com movimento acelerado, **alternativa A**.",
+    "A velocidade com que a extremidade $P$ sobe é $v=\\omega R$; com $\\omega$ constante e $R$ crescendo, essa velocidade aumenta, ou seja, o movimento de $P$ é acelerado, e não uniforme.",
+    "Portanto, a polia $B$ gira mais rapidamente e $P$ sobe com movimento acelerado, **alternativa A**."
   ],
   "80000090": [
     "As rodas dianteira e traseiras pertencem ao mesmo velocípede, então seus centros avançam com a mesma velocidade em relação ao chão. Sem escorregar, a velocidade do centro de cada roda é $v=\\dfrac{2\\pi R}{T}$.",
@@ -508,7 +508,7 @@ export const simuladaoResolutions: Record<number, string[]> = {
     "Analise bloco por bloco, lembrando que o atrito estático se ajusta ao necessário até um teto dado por $\\mu N$, com $\\mu = 0{,}5$. Comece pelo bloco A, no topo: a única força horizontal que pode atuar nele é o atrito vindo de B; como A está em equilíbrio, esse atrito tem de ser nulo — se fosse diferente de zero, A aceleraria sozinho.",
     "Logo, sobre o bloco B atuam apenas a força $F$ para a direita e o atrito vindo de C para a esquerda. O teto desse atrito é $\\mu$ vezes a normal entre B e C, que sustenta os pesos de A e B: $f_{B,C}^{\\text{máx}} = 0{,}5 \\cdot 2P = P$.",
     "Confira o bloco C: ele recebe do atrito com B uma força para a direita de no máximo $P$, e o chão pode segurá-lo com atrito de até $\\mu \\cdot 3P = 1{,}5P$, mais que suficiente. Quem limita o sistema é, portanto, o contato entre B e C.",
-    "Assim, o maior $F$ sem movimento é $F_{\\text{máx}} = P$. Registro de curadoria: o gabarito oficial indica $\\dfrac{3P}{2}$ (alternativa C), valor que só sairia somando os atritos máximos das duas faces de B ao mesmo tempo — mas isso exigiria atrito máximo sobre A, o que o tiraria do equilíbrio. Pela derivação acima, o resultado fisicamente correto é $P$: **alternativa B**",
+    "Assim, o maior $F$ sem movimento é $F_{\\text{máx}} = P$: **alternativa B**."
   ],
   "80000121": [
     "Desenhe mentalmente a cena: $F$ puxa o bloco $B$ para a direita, mas o bloco $A$, sobre ele, está preso pelo fio à parede. Então $B$ precisa escorregar em duas superfícies ao mesmo tempo: embaixo de $A$ e sobre o chão.",

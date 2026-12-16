@@ -7808,11 +7808,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Força entre fios girantes",
     "text": "Dois fios longos de comprimento L conduzem correntes iguais I. O primeiro fio é fixo no eixo x, enquanto o segundo gira lentamente com frequência angular w num plano paralelo ao plano xy, com seu ponto médio fixo em z = d, sendo d > 0. Supondo que os fios sejam paralelos com correntes no mesmo sentido em t = 0 e definindo K = µ₀I²L/(2πd), assinale a figura que melhor representa a dependência temporal da força F que o fio fixo exerce sobre o outro.",
     "options": [
-      "Gráfico A da força em função de ωt (ver página original).",
-      "Gráfico B da força em função de ωt (ver página original).",
-      "Gráfico C da força em função de ωt (ver página original).",
-      "Gráfico D da força em função de ωt (ver página original).",
-      "Gráfico E da força em função de ωt (ver página original)."
+      "[gráfico F × ωt da alternativa A — ver figura]",
+      "[gráfico F × ωt da alternativa B — ver figura]",
+      "[gráfico F × ωt da alternativa C — ver figura]",
+      "[gráfico F × ωt da alternativa D — ver figura]",
+      "[gráfico F × ωt da alternativa E — ver figura]"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -7972,11 +7972,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Velocidade de carga sob interações elétricas",
     "text": "Como mostra a Figura 1, uma partícula de carga positiva se move em um trilho sem atrito e sofre a interação de forças elétricas provocadas por outras partículas carregadas fixadas nos pontos A, B, C e D. Sabendo que as cargas das partículas situadas em B e D são iguais e que uma parte do gráfico da velocidade da partícula sobre o trilho, em função do tempo, está esboçada na Figura 2, o gráfico completo que expressa a velocidade da partícula é o esboçado em uma das alternativas. Observações: r ≪ d; em t = 0, a partícula que se move no trilho está à esquerda da partícula situada no ponto A; considera-se positiva a velocidade quando a partícula se move da esquerda para a direita.",
     "options": [
-      "Gráfico A conforme a página original.",
-      "Gráfico B conforme a página original.",
-      "Gráfico C conforme a página original.",
-      "Gráfico D conforme a página original.",
-      "Gráfico E conforme a página original."
+      "Gráfico v(t): pico, patamar, pequeno vale e patamar positivos; queda cruzando o zero até um patamar negativo; depois um vale profundo, uma pequena corcova para cima e retorno ao patamar negativo.",
+      "Gráfico v(t): pico, patamar, pequeno vale e patamar positivos; queda cruzando o zero até um patamar negativo; depois apenas uma pequena corcova para cima e retorno ao patamar negativo.",
+      "Gráfico v(t): pico, patamar, pequeno vale e patamar positivos; queda cruzando o zero até um patamar negativo; depois apenas um pequeno vale raso e retorno ao patamar negativo.",
+      "Gráfico v(t): pico, patamar, pequeno vale e patamar positivos; queda cruzando o zero até um patamar negativo; depois uma pequena corcova para cima, um vale profundo e retorno ao patamar negativo.",
+      "Gráfico v(t): pico, patamar, pequeno vale e patamar positivos; queda até um patamar negativo e retorno ao patamar positivo, com novo pequeno vale, patamar e um pico final."
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -8006,11 +8006,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Equilíbrio com polias e empuxo",
     "text": "Como mostra a figura, dois corpos de massa m e volume V estão em equilíbrio estático. Admita que $\\mu$ é a massa específica do líquido, que não existe atrito entre o corpo e o plano inclinado e que as extremidades dos fios estão ligadas a polias, sendo que duas delas são solidárias, com raios menor e maior r e R, respectivamente. A razão R/r para que o sistema esteja em equilíbrio é:",
     "options": [
-      "$m \\operatorname{sen}\\frac{\\alpha +\\beta}{m-\\mu V}$",
-      "$m \\cos\\frac{\\alpha +\\beta}{m-\\mu V}$",
-      "[senα/cosβ]·(1−μV/m)⁻¹",
-      "[cosα/senβ]·(1−μV/m)⁻¹",
-      "cos(α+β)·(1−μV/m)"
+      "$\\frac{m\\operatorname{sen}(\\alpha+\\beta)}{m-\\mu V}$",
+      "$\\frac{m\\cos(\\alpha+\\beta)}{m-\\mu V}$",
+      "$\\frac{\\operatorname{sen}(\\alpha)}{\\cos(\\beta)}\\left(1-\\frac{\\mu V}{m}\\right)^{-1}$",
+      "$\\frac{\\cos(\\alpha)}{\\operatorname{sen}(\\beta)}\\left(1-\\frac{\\mu V}{m}\\right)^{-1}$",
+      "$\\cos(\\alpha+\\beta)\\left(1-\\frac{\\mu V}{m}\\right)$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -8160,7 +8160,7 @@ const importedQuestionsBase: Question[] = [
     "number": 24,
     "topic": "Eletricidade",
     "level": "Difícil",
-    "title": "Capacitor carregado por rede resistiva",
+    "title": "Tensão U em circuito de quatro resistores e duas baterias",
     "text": "A figura mostra um circuito formado por quatro resistores e duas baterias. Sabendo que a diferença de potencial entre os terminais do resistor de 1 $\\Omega$ é zero, o valor da tensão U, em volts, é:",
     "options": [
       "$\\frac{154}{15}$",
@@ -9372,14 +9372,14 @@ const importedQuestionsBase: Question[] = [
     "title": "Desvio de carga em campo magnético",
     "text": "Uma partícula de carga positiva +Q penetra numa região de comprimento $d_{1}$ sujeita a um campo magnético de baixa intensidade e ortogonal ao plano da figura. Em seguida, penetra numa região de comprimento $d_{2}$, onde não existe campo magnético. Ao longo das regiões, a partícula percorre a trajetória indicada pela linha tracejada. A distância a, indicada na figura entre a origem e o ponto de passagem da partícula pelo eixo Y, é aproximadamente: Dados: velocidade inicial ortogonal ao eixo Y e de módulo v; campo magnético B; distância entre o fim da região magnetizada e o eixo Y igual a $d_{2}$; massa m; $d_{2}$ ≫ $d_{1}$; deslocamento vertical dentro da região magnetizada ≪ $d_{1}$.",
     "options": [
-      "$d_{1}d_{2}\\frac{QB}{mv}$",
-      "$d_{2}$²mv/(QBd₁)",
-      "$2d_{1}d_{2}\\frac{QB}{mv}$",
-      "$d_{2}$mv/(2QBd₁)",
-      "$d_{1}d_{2}\\frac{QB}{2mv}$"
+      "$\\frac{d_{1}d_{2}QB}{mv}$",
+      "$\\frac{d_{2}mv}{QBd_{1}}$",
+      "$\\frac{2d_{1}d_{2}QB}{mv}$",
+      "$\\frac{d_{2}mv}{2QBd_{1}}$",
+      "$\\frac{d_{1}d_{2}QB}{2mv}$"
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 0,
+    "answerLabel": "A",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -9389,7 +9389,8 @@ const importedQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/ime-2017/figures/q-27.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido B→A em 16/12/2026 seguindo a derivação registrada; alternativas B/D retranscritas da prova."
   },
   {
     "id": 12017028,
@@ -11753,13 +11754,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Satélites com o mesmo semieixo maior",
-    "text": "Considere dois satélites artificiais S e T em torno da Terra. S descreve uma órbita elíptica com semieixo maior a, e T, uma órbita circular de raio a, com os respectivos vetores posição rS e rT com origem no centro da Terra. É correto afirmar que",
+    "text": "Considere dois satélites artificiais S e T em torno da Terra. S descreve uma órbita elíptica com semieixo maior a, e T, uma órbita circular de raio a, com os respectivos vetores posição $\\vec r_S$ e $\\vec r_T$ com origem no centro da Terra. É correto afirmar que",
     "options": [
-      "para o mesmo intervalo de tempo, a área varrida por ~ré igualà varrida por ~r. S T",
-      "para o mesmo intervalo de tempo, a área varrida por ~ré maior que a varrida por ~r. S T",
-      "o período de translação de Sé igual ao de T.",
-      "o período de translação de Sé maior que o de T.",
-      "se S e T têm a mesma massa, então a energia mecânica de Sé maior que a de T."
+      "para o mesmo intervalo de tempo, a área varrida por $\\vec r_S$ é igual à varrida por $\\vec r_T$.",
+      "para o mesmo intervalo de tempo, a área varrida por $\\vec r_S$ é maior que a varrida por $\\vec r_T$.",
+      "o período de translação de $S$ é igual ao de $T$.",
+      "o período de translação de $S$ é maior que o de $T$.",
+      "se $S$ e $T$ têm a mesma massa, então a energia mecânica de $S$ é maior que a de $T$."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -11851,11 +11852,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Capacitor suspenso por mola",
     "text": "Um capacitor de placas planas paralelas de área A, separadas entre si por uma distância inicial $r_{0}$ muito menor que as dimensões dessa área, tem sua placa inferior fixada numa base isolante e a superior suspensa por uma mola (figura 1). Dispondo-se uma massa m sobre a placa superior, resultam pequenas oscilações de período T do conjunto placa superior + massa m. Variando-se m, obtém-se um gráfico de $T^{2}$ versus m, do qual, após ajuste linear, extrai-se o coeficiente angular $\\alpha$. A seguir, após remover a massa m da placa superior e colocar entre as placas um meio dielétrico sem resistência ao movimento, aplica-se entre elas uma diferença de potencial V e monitora-se a separação r de equilíbrio (figuras 2 e 3). Nestas condições, a permissividade $\\varepsilon$ do meio entre as placas é",
     "options": [
-      "32π²r₀³/(27αAVm²)",
-      "16π²r₀³/(27αAVm²)",
-      "8π²r₀³/(27αAVm²)",
-      "4π²r₀³/(αAVm²)",
-      "$16\\pi^{2}\\frac{r^{3}}{27\\alpha AV^{2}}$"
+      "$32\\pi^2 r_0^3/(27\\alpha A V_m^2)$.",
+      "$16\\pi^2 r_0^3/(27\\alpha A V_m^2)$.",
+      "$8\\pi^2 r_0^3/(27\\alpha A V_m^2)$.",
+      "$4\\pi^2 r_0^3/(\\alpha A V_m^2)$.",
+      "$16\\pi^2 r^3/(27\\alpha A V^2)$."
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -11947,13 +11948,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Física moderna",
     "level": "Difícil",
     "title": "Campo elétrico em referenciais relativísticos",
-    "text": "Considere um capacitor de placas paralelas ao plano yz tendo um campo elétrico de intensidade E entre elas, medido por um referencial S em repouso em relação ao capacitor. Dois outros referenciais, S' e S'', que se movem com velocidade de módulo v constante em relação a S nas direções x e y, nesta ordem, medem as respectivas intensidades E' e E'' dos campos elétricos entre as placas do capacitor. Sendo $\\gamma$ = 1/√[1 - (v/c$)^{2}$], pode-se dizer que E'/E e E''/E são, respectivamente, iguais a",
+    "text": "Considere um capacitor de placas paralelas ao plano yz tendo um campo elétrico de intensidade E entre elas, medido por um referencial S em repouso em relação ao capacitor. Dois outros referenciais, S' e S'', que se movem com velocidade de módulo v constante em relação a S nas direções x e y, nesta ordem, medem as respectivas intensidades E' e E'' dos campos elétricos entre as placas do capacitor. Sendo $\\gamma = 1/\\sqrt{1-(v/c)^2}$, pode-se dizer que E'/E e E''/E são, respectivamente, iguais a",
     "options": [
-      "1 e 1",
-      "$\\gamma e 1$",
-      "$1 e \\gamma$",
-      "$\\gamma e 1/\\gamma$",
-      "$1 e 1/\\gamma$"
+      "1 e 1.",
+      "$\\gamma$ e 1.",
+      "1 e $\\gamma$.",
+      "$\\gamma$ e $1/\\gamma$.",
+      "1 e $1/\\gamma$."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -12042,11 +12043,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Corrente induzida em anel e ímã",
     "text": "Considere um ímã cilíndrico vertical com o polo norte para cima, tendo um anel condutor posicionado acima do mesmo. Um agente externo imprime um movimento ao anel que, partindo do repouso, desce verticalmente em torno do ímã e atinge uma posição simétrica à original, iniciando logo em seguida um movimento ascendente e retornando à posição inicial em repouso. Considerando o eixo de simetria do anel sempre coincidente com o do ímã e sendo positiva a corrente no sentido anti-horário, visto por um observador de cima, o gráfico que melhor representa o comportamento da corrente induzida i no anel é",
     "options": [
-      "Gráfico A da corrente induzida em função do tempo (ver página original).",
-      "Gráfico B da corrente induzida em função do tempo (ver página original).",
-      "Gráfico C da corrente induzida em função do tempo (ver página original).",
-      "Gráfico D da corrente induzida em função do tempo (ver página original).",
-      "Gráfico E da corrente induzida em função do tempo (ver página original)."
+      "[gráfico i × t da alternativa A — ver figura]",
+      "[gráfico i × t da alternativa B — ver figura]",
+      "[gráfico i × t da alternativa C — ver figura]",
+      "[gráfico i × t da alternativa D — ver figura]",
+      "[gráfico i × t da alternativa E — ver figura]"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -12075,11 +12076,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Matriz de impedância de um quadripolo",
     "text": "Um circuito elétrico com dois pares de terminais é conhecido como quadripolo. Para um quadripolo passivo, as tensões medidas em cada par de terminais podem ser expressas em função das correntes mediante uma matriz de impedância Z = [[$z_{11}$, $z_{12}$], [$z_{21}$, $z_{22}$]], de tal forma que [$v_{1}$, $v_{2}$]ᵀ = Z[$i_{1}$, $i_{2}$]ᵀ. Dos quadripolos propostos nas alternativas, assinale aquele cuja matriz de impedância seja [[4 $\\Omega$, 2 Ω], [2 $\\Omega$, 3 Ω]].",
     "options": [
-      "Circuito A proposto para o quadripolo (ver página original).",
-      "Circuito B proposto para o quadripolo (ver página original).",
-      "Circuito C proposto para o quadripolo (ver página original).",
-      "Circuito D proposto para o quadripolo (ver página original).",
-      "Circuito E proposto para o quadripolo (ver página original)."
+      "[circuito A — ver figura: T com 2 Ω e 1 Ω, derivação de 1 Ω]",
+      "[circuito B — ver figura: T com 4 Ω e 2 Ω, derivação de 3 Ω]",
+      "[circuito C — ver figura: T com 4 Ω e 3 Ω, derivação de 2 Ω]",
+      "[circuito D — ver figura: π com topo de 4 Ω e derivações de 8 Ω e 4 Ω]",
+      "[circuito E — ver figura: π com topo de 8 Ω e derivações de 4 Ω e 4 Ω]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -13241,13 +13242,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Reflexão de micro-ondas em prato",
-    "text": "Um prato plástico com índice de refração 1, 5 é colocado no interior de um forno de microondas que opera a uma frequência de 2, 5 × 109 Hz. Supondo que as micro-ondas incidam perpendicularmente ao prato, pode-se afirmar que a mínima espessura deste em que ocorre o máximo de reflexão das micro-ondas é de",
+    "text": "Um prato plástico com índice de refração 1,5 é colocado no interior de um forno de microondas que opera a uma frequência de $2{,}5 \\times 10^{9}$ Hz. Supondo que as micro-ondas incidam perpendicularmente ao prato, pode-se afirmar que a mínima espessura deste em que ocorre o máximo de reflexão das micro-ondas é de",
     "options": [
-      "1,0 cm",
-      "2,0 cm",
-      "3,0 cm",
-      "4,0 cm",
-      "5,0 cm"
+      "1,0 cm.",
+      "2,0 cm.",
+      "3,0 cm.",
+      "4,0 cm.",
+      "5,0 cm."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -13525,11 +13526,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Rotação de espelho para acompanhar foguete",
     "text": "Um foguete de brinquedo voa na direção e no sentido indicados na figura, com velocidade constante v. Durante todo o voo, um par de espelhos, composto por um espelho fixo e um espelho giratório em torno do ponto A, faz com que um raio laser sempre atinja o foguete. O módulo da velocidade de rotação do espelho é:",
     "options": [
-      "$v \\operatorname{sen}\\frac{\\theta}{d}$",
-      "$v \\operatorname{sen}^{2}\\frac{\\theta /2}{d}$",
-      "$v \\operatorname{sen}^{2}\\frac{\\theta}{d}$",
-      "$v \\operatorname{sen}\\frac{\\theta}{2d}$",
-      "$v \\operatorname{sen}^{2}\\frac{\\theta}{2d}$"
+      "$\\frac{v\\operatorname{sen}(\\theta)}{d}$",
+      "$\\frac{v\\operatorname{sen}^{2}(\\theta/2)}{d}$",
+      "$\\frac{v\\operatorname{sen}^{2}(\\theta)}{d}$",
+      "$\\frac{v\\operatorname{sen}(\\theta)}{2d}$",
+      "$\\frac{v\\operatorname{sen}^{2}(\\theta)}{2d}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -13874,13 +13875,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Eletricidade",
     "level": "Difícil",
     "title": "Localização de ruptura em cabo subterrâneo",
-    "text": "Um cabo subterrâneo inicialmente isolado entre A e B tem resistência de 0,01 Ω/m. O cabo rompeu e o ponto de ruptura apresenta fuga de corrente para a terra. Uma bateria é ajustada para fornecer 10 A ao circuito formado pela resistência R e pelo cabo. O voltímetro, com erro de ±10%, indica 16,67 V. É correto afirmar que:",
+    "text": "Um cabo subterrâneo inicialmente isolado, instalado entre os pontos A e B, possui resistência de 0,01 Ω/m. Este cabo se rompeu e seu ponto de ruptura apresenta fuga de corrente para a terra. Para determinar o ponto de rompimento do cabo e escavar o terreno de modo a sanar o problema, foi montado o aparato apresentado na figura acima, composto por uma bateria Vb ajustada para fornecer uma corrente constante de 10 A ao circuito formado pela resistência R e pelo cabo. O valor da tensão da bateria é mostrado por um voltímetro que apresenta um erro de medição de +/- 10 %. Sabendo que a leitura do voltímetro é 16,67 V, é CORRETO afirmar que:",
     "options": [
-      "a leitura permite concluir que o comprimento total do cabo é 2 km.",
-      "a distância mínima de x para iniciar a escavação é 224 m.",
-      "a distância máxima de x para encerrar a escavação é 176 m.",
-      "o ponto x = 240 m está no intervalo provável de ruptura.",
-      "o ponto x = 210 m está no intervalo provável de ruptura."
+      "a partir da leitura do voltímetro no ensaio, pode-se concluir que o comprimento total do cabo é 2 km.",
+      "a distância mínima de x para se iniciar a escavação é 224 m.",
+      "a distância máxima de x para se encerrar a escavação é 176 m.",
+      "o ponto x = 240 m está dentro do intervalo provável de ruptura do cabo.",
+      "o ponto x = 210 m está dentro do intervalo provável de ruptura do cabo."
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15329,13 +15330,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Física geral",
     "level": "Difícil",
     "title": "Consistência dimensional da aceleração",
-    "text": "Um exercício de dinâmica começa assim: “Uma partícula move-se com aceleração de módulo μ(r + $a^{3}$/$r^{2}$), sendo r a distância entre a origem e a partícula. Considere que ela foi lançada a partir da distância a com velocidade inicial 2$\\sqrt{\\mu a}$.” Existe algum erro conceitual nesse enunciado? Por quê?",
+    "text": "Um exercício de dinâmica começa assim: “Uma partícula move-se com aceleração de módulo $\\mu\\left(r+a^3/r^2\\right)$, sendo r a distância entre a origem e a partícula. Considere que ela foi lançada a partir da distância a com velocidade inicial $2\\sqrt{\\mu a}$.” Existe algum erro conceitual nesse enunciado? Por quê?",
     "options": [
-      "Não, porque a expressão da velocidade é consistente com a da aceleração.",
-      "Sim, porque a expressão correta para a velocidade seria 2a²$√\\mu$.",
-      "Sim, porque a expressão correta para a velocidade seria 2a²$\\sqrt{\\\\frac{mu}{r}}$.",
-      "Sim, porque a expressão correta para a velocidade seria 2$\\sqrt{a^{2}\\\\frac{mu}{r}}$.",
-      "Sim, porque a expressão correta para a velocidade seria 2a$√\\mu$."
+      "Não, porque a expressão para a velocidade é consistente com a da aceleração;",
+      "Sim, porque a expressão correta para a velocidade seria $2a^2\\sqrt{\\mu}$;",
+      "Sim, porque a expressão correta para a velocidade seria $2a^2\\sqrt{\\mu/r}$;",
+      "Sim, porque a expressão correta para a velocidade seria $2\\sqrt{a^2\\mu/r}$;",
+      "Sim, porque a expressão correta para a velocidade seria $2a\\sqrt{\\mu}$;"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -15673,11 +15674,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Curvas do efeito fotoelétrico",
     "text": "O aparato da figura estuda o efeito fotoelétrico em vácuo. Luz monocromática incide sobre a placa metálica P e libera elétrons, detectados como corrente graças à diferença de potencial V entre P e Q. Em duas situações a e b, a intensidade da luz incidente em a é o dobro da intensidade em b. Qual gráfico representa corretamente a corrente fotoelétrica em função da diferença de potencial?",
     "options": [
-      "Gráfico A da página original.",
-      "Gráfico B da página original.",
-      "Gráfico C da página original.",
-      "Gráfico D da página original.",
-      "Gráfico E da página original."
+      "[gráfico corrente fotoelétrica × tensão da alternativa A — ver figura]",
+      "[gráfico corrente fotoelétrica × tensão da alternativa B — ver figura]",
+      "[gráfico corrente fotoelétrica × tensão da alternativa C — ver figura]",
+      "[gráfico corrente fotoelétrica × tensão da alternativa D — ver figura]",
+      "[gráfico corrente fotoelétrica × tensão da alternativa E — ver figura]"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -15800,8 +15801,8 @@ const importedQuestionsBase: Question[] = [
     "number": 19,
     "topic": "Eletricidade",
     "level": "Difícil",
-    "title": "Resistência equivalente em rede hexagonal",
-    "text": "Determine a resistência equivalente entre os terminais A e B do circuito mostrado na figura, formado por resistores R e um resistor 2R.",
+    "title": "Resistência equivalente entre os terminais A e B",
+    "text": "O valor da resistência equivalente entre os terminais A e B do circuito mostrado na figura acima é:",
     "options": [
       "$\\frac{R}{2}$",
       "$\\frac{6R}{11}$",
@@ -16348,13 +16349,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Termologia",
     "level": "Difícil",
     "title": "Quadro dilatado suspenso por corda",
-    "text": "Um quadro quadrado de lado $\\ell$ e massa m, feito de um material de coeficiente de dilatação superficialβ, é pendurado no pino O por uma corda inextensível, de massa desprezível, com as extremidades fixadas no meio das arestas laterais do quadro, conforme a figura. A força de tração máxima que a corda pode suportar éF. A seguir, o quadro é submetido a uma variação de temperatura ∆ T, dilatando. Considerando desprezível a variação no comprimento da corda devida à dilatação, podemos afirmar que o comprimento mínimo da corda para que o quadro possa ser pendurado com segurança é dado por",
+    "text": "Um quadro quadrado de lado $\\ell$ e massa m, feito de um material de coeficiente de dilatação superficial $\\beta$, é pendurado no pino O por uma corda inextensível, de massa desprezível, com as extremidades fixadas no meio das arestas laterais do quadro, conforme a figura. A força de tração máxima que a corda pode suportar é $F$. A seguir, o quadro é submetido a uma variação de temperatura $\\Delta T$, dilatando. Considerando desprezível a variação no comprimento da corda devida à dilatação, podemos afirmar que o comprimento mínimo da corda para que o quadro possa ser pendurado com segurança é dado por",
     "options": [
       "$2\\ell F\\sqrt{\\beta \\Delta T}/(mg)$",
       "$2\\ell F\\frac{1 + \\beta \\Delta T}{mg}$",
       "$2\\ell F(1 + \\beta \\Delta T)/\\sqrt{4F^{2} - m^{2}g^{2}}$",
       "$2\\ell F\\sqrt{1 + \\beta \\Delta T}/(2F - mg)$",
-      "$2\\ell F\\sqrt{1 + \\beta \\Delta T}/(4F^{2} - m^{2}g^{2})$"
+      "$2\\ell F\\sqrt{(1+\\beta\\Delta T)/(4F^2-m^2g^2)}$."
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -16381,13 +16382,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Barra apoiada em semicilindro",
-    "text": "Considere um semicilindro de peso P e raio R sobre um plano horizontal não liso, mostrado em corte na figura. Uma barra homogênea de comprimento L e peso Q está articulada no ponto O. A barra está apoiada na superfície lisa do semicilindro, formando um ânguloα com a vertical. Quanto vale o coeficiente de atrito mínimo entre o semicilindro e o plano horizontal para que o sistema todo permaneça em equilíbrio?",
+    "text": "Considere um semicilindro de peso P e raio R sobre um plano horizontal não liso, mostrado em corte na figura. Uma barra homogênea de comprimento L e peso Q está articulada no ponto O. A barra está apoiada na superfície lisa do semicilindro, formando um ângulo $\\alpha$ com a vertical. Quanto vale o coeficiente de atrito mínimo entre o semicilindro e o plano horizontal para que o sistema todo permaneça em equilíbrio?",
     "options": [
-      "μ = cos α/[cos α + 2P(2h cos(2α)/(LQ) − R sen α/(LQ))]",
-      "μ = cos α/[cos α + P(2h sen(2α)/(LQ) − 2R cos α/(LQ))]",
-      "μ = cos α/[sen α + 2P(2h sen(2α)/(LQ) − R cos α/(LQ))]",
-      "μ = sen α/[sen α + 2P(2h cos α/(LQ) − 2R cos α/(LQ))]",
-      "μ = sen α/[cos α + P(2h sen α/(LQ) − 2R cos α/(LQ))]"
+      "$\\mu=\\cos\\alpha/[\\cos\\alpha+2P((2h/(LQ))\\cos(2\\alpha)-(R/(LQ))\\operatorname{sen}\\alpha)]$",
+      "$\\mu=\\cos\\alpha/[\\cos\\alpha+P((2h/(LQ))\\operatorname{sen}(2\\alpha)-(2R/(LQ))\\cos\\alpha)]$",
+      "$\\mu=\\cos\\alpha/[\\operatorname{sen}\\alpha+2P((2h/(LQ))\\operatorname{sen}(2\\alpha)-(R/(LQ))\\cos\\alpha)]$",
+      "$\\mu=\\operatorname{sen}\\alpha/[\\operatorname{sen}\\alpha+2P((2h/(LQ))\\cos\\alpha-(2R/(LQ))\\cos\\alpha)]$",
+      "$\\mu=\\operatorname{sen}\\alpha/[\\cos\\alpha+P((2h/(LQ))\\operatorname{sen}\\alpha-(2R/(LQ))\\cos\\alpha)]$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -16578,11 +16579,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Efeito Doppler em carrossel",
     "text": "Uma jovem encontra-se no assento de um carrossel circular que gira a uma velocidade angular constante com períodoT. Uma sirene posicionada fora do carrossel emite um som de frequência fo em direção ao centro de rotação. No instantet = 0, a jovem está à menor distância em relação à sirene. Nesta situação, assinale a melhor representação da frequênciaf ouvida pela jovem.",
     "options": [
-      "Gráfico A da página original.",
-      "Gráfico B da página original.",
-      "Gráfico C da página original.",
-      "Gráfico D da página original.",
-      "Gráfico E da página original."
+      "[gráfico da alternativa A — ver figura]",
+      "[gráfico da alternativa B — ver figura]",
+      "[gráfico da alternativa C — ver figura]",
+      "[gráfico da alternativa D — ver figura]",
+      "[gráfico da alternativa E — ver figura]"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -16599,6 +16600,10 @@ const importedQuestionsBase: Question[] = [
       "/sources/ita-2010/figures/q-13-3.svg",
       "/sources/ita-2010/figures/q-13-4.svg",
       "/sources/ita-2010/figures/q-13-5.svg"
+    ],
+    "sourceImages": [
+      "/sources/ita-2010/page-03.png",
+      "/sources/ita-2010/page-04.png"
     ]
   },
   {
@@ -16873,16 +16878,16 @@ const importedQuestionsBase: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "Lente no plano de transição entre meios",
-    "text": "Uma lente convergente de distância focal f está no plano de transição entre o vácuo e um material de índice n. O fator de ampliação de um objeto muito pequeno colocado a uma distância p da lente é:",
+    "text": "A figura apresenta, esquematicamente, uma lente convergente de distância focal $f$ posicionada no plano de transição entre o vácuo e um material de índice de refração $n$. O fator de ampliação (tamanho da imagem dividido pelo tamanho do objeto) de um objeto muito pequeno (se comparado com as dimensões da lente) colocado a uma distância $p$ da lente é:",
     "options": [
-      "$f/|p - f|$",
-      "$f/|np - f|$",
-      "$nf/|p - f|$",
-      "$nf/|p - nf|$",
-      "$f/|np - f|$"
+      "$\\frac{f}{|p-f|}$",
+      "$\\frac{f}{n|p-f|}$",
+      "$\\frac{nf}{|p-f|}$",
+      "$\\frac{nf}{|p-nf|}$",
+      "$\\frac{f}{|np-f|}$"
     ],
-    "answer": 0,
-    "answerLabel": "A",
+    "answer": 4,
+    "answerLabel": "E",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -16892,7 +16897,8 @@ const importedQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/ime-2010/figures/q-17.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido A→E em 16/12/2026 seguindo a derivação registrada; alternativa B retranscrita (estava duplicada da E)."
   },
   {
     "id": 12010018,
@@ -16969,13 +16975,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Difícil",
     "title": "Partícula em campos magnéticos opostos",
-    "text": "Uma partícula eletrizada penetra perpendicularmente em um local dividido em duas regiões de campos magnéticos de sentidos opostos. Para que saia formando 30°, sabendo que L/R = $\\sqrt{3}$, a eletrização da partícula e o campo da região cujo sentido sai do papel devem ser, respectivamente:",
+    "text": "Uma partícula eletrizada penetra perpendicularmente em um local imerso em um campo magnético de intensidade B. Este campo é dividido em duas regiões, onde os seus sentidos são opostos, conforme é apresentado na figura. Para que a partícula deixe o local com um ângulo de 30°, é correto afirmar que a eletrização da partícula e a intensidade do campo magnético que possui o sentido saindo do plano do papel devem ser, respectivamente: Dados: R é o raio da trajetória da partícula na região onde existe um campo magnético; L/R = 3.",
     "options": [
-      "positiva e B/3",
-      "positiva e B/6",
-      "negativa e B/6",
-      "positiva e 2B/3",
-      "negativa e 2B/3"
+      "positiva e de valor $B/3$.",
+      "positiva e de valor $B/6$.",
+      "negativa e de valor $B/6$.",
+      "positiva e de valor $2B/3$.",
+      "negativa e de valor $2B/3$."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -17349,11 +17355,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Carga negativa em campo elétrico",
     "text": "Uma partícula carregada negativamente move-se na direção +x quando entra em um campo elétrico uniforme que atua nessa mesma direção e sentido. Considerando que, em t = 0 s, sua posição é x = 0 m, qual gráfico representa melhor a posição da partícula em função do tempo durante o primeiro segundo?",
     "options": [
-      "Gráfico A da página original.",
-      "Gráfico B da página original.",
-      "Gráfico C da página original.",
-      "Gráfico D da página original.",
-      "Gráfico E da página original."
+      "[gráfico x × t da alternativa A — ver figura]",
+      "[gráfico x × t da alternativa B — ver figura]",
+      "[gráfico x × t da alternativa C — ver figura]",
+      "[gráfico x × t da alternativa D — ver figura]",
+      "[gráfico x × t da alternativa E — ver figura]"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -17511,11 +17517,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Diagrama causal do oscilador harmônico",
     "text": "Diagramas causais representam relações qualitativas de causa e efeito. Usa-se uma seta com sinal + quando o aumento de uma grandeza r implica aumento de s, e uma seta com sinal − quando o aumento de r implica diminuição de s. Sendo a a aceleração, v a velocidade e x a posição, qual dos diagramas da página original melhor representa o oscilador harmônico?",
     "options": [
-      "Diagrama A da página original.",
-      "Diagrama B da página original.",
-      "Diagrama C da página original.",
-      "Diagrama D da página original.",
-      "Diagrama E da página original."
+      "Diagrama com a→v (+), v→x (+) e x→a (+).",
+      "Diagrama com a→v (+), v→x (+) e x→a (−).",
+      "Diagrama com a→v (+), v→x (+) e x→v (+).",
+      "Diagrama com a→v (+), v→x (+) e x→v (−).",
+      "Diagrama com a→v (+), v→x (+) e v→a (−)."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -17529,7 +17535,8 @@ const importedQuestionsBase: Question[] = [
     "figureImages": [
       "/sources/ita-2009/figures/q-07-1.svg",
       "/sources/ita-2009/figures/q-07-2.svg"
-    ]
+    ],
+    "curationNotes": "Alternativas descritas em texto em 16/12/2026; recortes de C, D e E ainda pendentes (só A/B em figureImages)."
   },
   {
     "id": 2009008,
@@ -18176,13 +18183,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Energia cinética em movimento com quedas e impulso",
-    "text": "Um bloco move-se para a direita com velocidade constante; em t1 cai da plataforma; em t2 atinge o solo e segue sem quicar; em t3 recebe um impulso vertical para cima; e em t4 volta ao solo. O gráfico que melhor representa a energia cinética em função do tempo é:",
+    "text": "Na figura dada, o bloco realiza o movimento descrito a seguir: em t = 0, desloca-se para a direita, com velocidade constante; em t = t1, cai da plataforma; em t = t2, atinge o solo e continua a se mover para a direita, sem quicar; em t = t3, é lançado para cima, pela ação do impulso I; em t = t4, volta a atingir o solo. Nestas condições, a opção que melhor representa graficamente a energia cinética do bloco em função do tempo é:",
     "options": [
-      "Gráfico A da página original.",
-      "Gráfico B da página original.",
-      "Gráfico C da página original.",
-      "Gráfico D da página original.",
-      "Gráfico E da página original."
+      "Gráfico Ec × tempo: patamar alto até t1, decaimento curvo até um patamar baixo entre t2 e t3, pico em t3 decaindo de volta ao patamar baixo até t4.",
+      "Gráfico Ec × tempo: patamar até t1, queda e decaimento até um patamar mais baixo, pico em t3 decaindo ao patamar e queda a zero em t4.",
+      "Gráfico Ec × tempo: patamar baixo, subida cada vez mais inclinada de t1 a t2, queda brusca ao patamar baixo, salto em t3 e vale em forma de U subindo até t4.",
+      "Gráfico Ec × tempo: patamar alto, decaimento de t1 a t2 até um patamar mais baixo, salto em t3 e vale em forma de U até t4.",
+      "Gráfico Ec × tempo: patamar baixo, subida de t1 a t2 até um patamar alto mantido até t3, vale em forma de U entre t3 e t4 e retorno ao patamar alto."
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -18195,7 +18202,12 @@ const importedQuestionsBase: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/ime-2009/figures/q-23.svg"
-    ]
+    ],
+    "sourceImages": [
+      "/sources/ime-2009/page-10.png",
+      "/sources/ime-2009/page-11.png"
+    ],
+    "curationNotes": "Alternativas descritas em texto em 16/12/2026; recorte das alternativas (página 11) ainda pendente como figura."
   },
   {
     "id": 12009024,
@@ -18877,11 +18889,11 @@ const importedQuestionsBase: Question[] = [
     "title": "Reflexão e transmissão em fio",
     "text": "No estudo de ondas que se propagam em meios elásticos, a impedância característica de um material é z = μv. Uma onda de amplitude $a_{1}$ no meio 1, ao penetrar no meio 2, origina ondas refletida e transmitida com amplitudes aᵣ = [($z_{1}$ − $z_{2}$)/($z_{1}$ + $z_{2}$)]$a_{1}$ e aₜ = [2z₁/($z_{1}$ + $z_{2}$)]$a_{1}$. Num fio sob tensão $\\tau$, a velocidade da onda é v = $\\sqrt{\\tau /\\mu}$. Considere uma onda que se propaga num fio de densidade linear $\\mu$ (meio 1) e penetra num trecho de densidade linear 4μ (meio 2). Indique a figura que representa corretamente as ondas refletida r e transmitida t.",
     "options": [
-      "Figura A da página original.",
-      "Figura B da página original.",
-      "Figura C da página original.",
-      "Figura D da página original.",
-      "Figura E da página original."
+      "[pulso r/t da alternativa A — ver figura]",
+      "[pulso r/t da alternativa B — ver figura]",
+      "[pulso r/t da alternativa C — ver figura]",
+      "[pulso r/t da alternativa D — ver figura]",
+      "[pulso r/t da alternativa E — ver figura]"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -19263,13 +19275,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Mecânica",
     "level": "Difícil",
     "title": "Partícula em movimento circular sobre mesa",
-    "text": "Uma partícula de 5 g move-se sobre uma mesa em trajetória circular de raio 20 cm, presa a um fio que faz 60° com a vertical. É correto afirmar que:",
+    "text": "Uma partícula de massa 5 g move-se sobre uma mesa descrevendo uma trajetória circular de raio 0,2 cm. Ela está presa a um fio que faz um ângulo de 60° com a vertical, conforme mostra a figura acima. Desta forma, é correto afirmar que:",
     "options": [
-      "a resultante é nula e o módulo do momento linear é 32 g·cm/s.",
-      "o vetor momento linear não é constante e o momento da resultante em relação ao centro da trajetória é nulo.",
-      "a energia cinética e o vetor momento linear são constantes.",
-      "a resultante e seu momento em relação ao centro são nulos.",
-      "o momento da resultante em relação ao centro é 20 mN·m e a resultante não é nula."
+      "a força resultante é nula e o módulo da quantidade de movimento é $2\\sqrt{3}$ g·cm/s.",
+      "o vetor quantidade de movimento não é constante e o momento da força resultante em relação ao centro da trajetória é nulo.",
+      "a energia cinética e o vetor quantidade de movimento são constantes.",
+      "a força resultante e o momento da força resultante em relação ao centro da trajetória são nulos.",
+      "o momento da força resultante em relação ao centro da trajetória é 20 Nm, e a força resultante não é nula."
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -19422,13 +19434,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Óptica",
     "level": "Difícil",
     "title": "(adaptada_IME_2008) Difração em fenda sustentada por molas",
-    "text": "(adaptada_IME_2008) Uma fonte de comprimento de onda $\\lambda$ ilumina uma fenda formada por duas placas ligadas por duas molas de constante K. As placas têm largura L, comprimento C e espessura E; a figura de difração é projetada a distância D. Sendo g a gravidade, a massa específica $\\rho$ supondo que, com as molas não deformadas, as placas estejam em contato, de modo que a largura da fenda seja igual à deformação das molas, para que o primeiro mínimo de difração fique a uma distância B do máximo central é:",
+    "text": "(adaptada_IME_2008) Uma fonte de luz de comprimento de onda $\\lambda$ é apontada para uma fenda formada por duas placas conectadas entre si por duas molas de constante K, estando a placa superior fixada ao teto. As placas possuem largura L, comprimento C e espessura E. Uma figura de difração é projetada em uma parede a uma distância D da fenda. Sendo g a aceleração da gravidade, supondo que, com as molas não deformadas, as placas estejam em contato (largura da fenda igual à deformação das molas), a massa específica $\\rho$ das placas para que o primeiro mínimo de difração fique a uma distância B do máximo central é:",
     "options": [
-      "2KB/(CLEg)",
-      "2KDλ/(CLEg)",
-      "Kλ$\\sqrt{D^{2} + B^{2}}$/(CLEgB)",
-      "2Kλ$\\sqrt{D^{2} + B^{2}}$/(CLEgB)",
-      "2K$\\sqrt{D^{2} + B^{2}}$/(CLEg)"
+      "$\\rho = \\frac{2KB}{CLEg}$",
+      "$\\rho = \\frac{2KD\\lambda}{CLEg}$",
+      "$\\rho = \\frac{K\\lambda\\sqrt{D^{2}+B^{2}}}{CLEgB}$",
+      "$\\rho = \\frac{2K\\lambda\\sqrt{D^{2}+B^{2}}}{CLEgB}$",
+      "$\\rho = \\frac{2K\\sqrt{D^{2}+B^{2}}}{CLEg}$"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -19731,13 +19743,13 @@ const importedQuestionsBase: Question[] = [
     "topic": "Fluidos",
     "level": "Difícil",
     "title": "Pressão hidrostática sob embarcação",
-    "text": "A figura mostra um corte transversal de um navio, a água e o fundo do rio. Considere o segmento horizontal X–Y, paralelo à superfície. O gráfico que melhor ilustra a pressão hidrostática ao longo do segmento é:",
+    "text": "A figura acima ilustra um plano transversal de corte de um navio, incluindo a água e o fundo do rio em que a embarcação navega. Considere um segmento de reta horizontal hipotético X-Y, contido nesse plano, paralelo à superfície da água. O gráfico que melhor ilustra a pressão hidrostática ao longo dos pontos desse segmento é:",
     "options": [
-      "Gráfico A da página original.",
-      "Gráfico B da página original.",
-      "Gráfico C da página original.",
-      "Gráfico D da página original.",
-      "Gráfico E da página original."
+      "Gráfico pressão × X–Y: patamar alto nas extremidades, descida em degrau e rampas até um vale em V no centro (sob a pedra).",
+      "Gráfico pressão × X–Y: patamar baixo nas extremidades, subida em degrau e rampas até um pico no centro.",
+      "Gráfico pressão × X–Y: constante, com uma depressão semicircular no centro.",
+      "Gráfico pressão × X–Y: patamar alto nas extremidades, descida curva até um vale pontudo em V no centro.",
+      "Gráfico pressão × X–Y: reta horizontal constante de X até Y."
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -19921,7 +19933,7 @@ const importedQuestionsBase: Question[] = [
     "topic": "Gravitação",
     "level": "Difícil",
     "title": "Altura de salto em dois planetas",
-    "text": "Um astronauta alcança 0,5 m em saltos verticais num planeta. Num segundo, alcança altura seis vezes maior. Supondo densidades uniformes $\\mu$ e μ/32, respectivamente, a razão entre o raio do segundo planeta e o do primeiro é:",
+    "text": "Um astronauta encontra-se em um planeta onde a altura máxima que atinge com seus pulos verticais é de 0,5 m. Em um segundo planeta, a altura máxima alcançada é seis vezes maior. Supondo que os dois planetas tenham densidades uniformes $\\mu$ e $2\\mu/3$, respectivamente, a razão entre o raio do segundo planeta e o do primeiro é:",
     "options": [
       "$\\frac{1}{2}$",
       "$\\frac{1}{3}$",

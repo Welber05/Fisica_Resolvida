@@ -608,15 +608,16 @@ export const simuladaoQuestions: Question[] = [
       "2 150 m",
       "2 250 m"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 3,
+    "answerLabel": "D",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
     "sourcePage": 4,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-004.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Gabarito corrigido C→D em 16/12/2026 seguindo a derivação registrada (o livro desconta indevidamente o comprimento de B)."
   },
   {
     "id": 80000021,
@@ -825,7 +826,7 @@ export const simuladaoQuestions: Question[] = [
       "o movimento do carro é uniforme;",
       "a aceleração média do carro é de 6 km/h, por minuto;",
       "o movimento do carro é retardado;",
-      "a aceleração do carro é 6 km/h2;",
+      "a aceleração do carro é $6\\ \\text{km/h}^2$;",
       "a aceleração do carro é 0,1 km/h, por segundo"
     ],
     "answer": 1,
@@ -836,7 +837,8 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 5,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-005.jpg",
-    "essentialFigure": false
+    "essentialFigure": false,
+    "curationNotes": "Questão ambígua: B e E dizem o mesmo em unidades diferentes; mantido gabarito B, adaptação da E é decisão do curador."
   },
   {
     "id": 80000028,
@@ -1781,10 +1783,10 @@ export const simuladaoQuestions: Question[] = [
     "text": "Considere o conjunto de vetores representados na figura. Sendo igual a 1 o módulo\nde cada vetor, as operações A + B, A + B + C e\nA + B + C + D terão módulos, respectivamente,\niguais a:",
     "options": [
       "2; 1; 0",
-      "1; 2 ; 4",
-      "2 ; 1; 0 D",
-      "2 ; 2 ; 1",
-      "2; 2 ; 0"
+      "$1;\\ \\sqrt{2};\\ 4$",
+      "$\\sqrt{2};\\ 1;\\ 0$",
+      "$\\sqrt{2};\\ \\sqrt{2};\\ 1$",
+      "$2;\\ \\sqrt{2};\\ 0$"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -2198,7 +2200,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "Unisinos-RS - problema 74",
-    "text": "Suponha três setas A, B e C lançadas, com iguais velocidades, obliquamente acima\nde um terreno plano e horizontal, segundo os ângulos de 30°, 45° e 60°, respectivamente. Desconsiderando a resistência do ar, afirma-se que:\nIII – A permanecerá menos tempo no ar.\nIII – B terá maior alcance horizontal.\nIII – C alcançará maior altura acima da horizontal.\nDas afirmativas acima:",
+    "text": "Suponha três setas A, B e C lançadas, com iguais velocidades, obliquamente acima\nde um terreno plano e horizontal, segundo os ângulos de 30°, 45° e 60°, respectivamente. Desconsiderando a resistência do ar, afirma-se que:\nI – A permanecerá menos tempo no ar.\nII – B terá maior alcance horizontal.\nIII – C alcançará maior altura acima da horizontal.\nDas afirmativas acima:",
     "options": [
       "somente I é correta",
       "somente II é correta",
@@ -2531,13 +2533,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "Unimep-SP - problema 85",
-    "text": "Uma partícula percorre uma trajetória circular de raio 10 m com velocidade constante em módulo, gastando 4,0 s num percurso de\n80 m. Assim sendo, o período e a aceleração desse\nmovimento serão, respectivamente, iguais a:\npi pi",
+    "text": "Uma partícula percorre uma trajetória circular de raio 10 m com velocidade constante em módulo, gastando 4,0 s num percurso de\n80 m. Assim sendo, o período e a aceleração desse\nmovimento serão, respectivamente, iguais a:",
     "options": [
-      "s e zero",
-      "$s e 40 \\frac{m}{s2}$",
-      "$pi s e 20 \\frac{m}{s2}$",
-      "s e zero 2 3 pi",
-      "$pi s e 40 \\frac{m}{s2} 3$"
+      "$\\frac{\\pi}{2}$ s e zero",
+      "$\\frac{\\pi}{3}$ s e $40\\ \\frac{m}{s^2}$",
+      "$\\pi$ s e $20\\ \\frac{m}{s^2}$",
+      "$\\frac{\\pi}{3}$ s e zero",
+      "$\\pi$ s e $40\\ \\frac{m}{s^2}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -2547,7 +2549,7 @@ export const simuladaoQuestions: Question[] = [
     "sourcePage": 14,
     "sourceFile": "Simuladão: Quase 2000 Problemas Resolvidos de Física e Química - Física, José Carlos Alvarenga e Benigno Barreto Filho, Editora FTD",
     "sourceImage": "/sources/simuladao-fisica/page-014.jpg",
-    "essentialFigure": true,
+    "essentialFigure": false,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-085.svg"
     ]
@@ -2612,13 +2614,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Cinemática",
     "level": "Médio",
     "title": "Fuvest-SP - problema 88",
-    "text": "Um disco de raio r gira com velocidade angular lambda constante. Na borda do disco, está\npresa uma placa fina de material facilmente\nperfurável. Um projétil é disparado com velocidade\nv em direção ao eixo do disco, conforme mostra a\nfigura, e fura a placa no ponto A. Enquanto o projétil prossegue sua trajetória sobre o disco, a placa\ngira meia circunferência, de forma que o projétil\natravessa mais uma vez o mesmo orifício que havia\nperfurado. Considere a velocidade do projétil constante e sua trajetória retilínea. O módulo da velocidade v do projétil é:\nlambdar",
+    "text": "Um disco de raio r gira com velocidade angular $\\omega$ constante. Na borda do disco, está\npresa uma placa fina de material facilmente\nperfurável. Um projétil é disparado com velocidade\nv em direção ao eixo do disco, conforme mostra a\nfigura, e fura a placa no ponto A. Enquanto o projétil prossegue sua trajetória sobre o disco, a placa\ngira meia circunferência, de forma que o projétil\natravessa mais uma vez o mesmo orifício que havia\nperfurado. Considere a velocidade do projétil constante e sua trajetória retilínea. O módulo da velocidade v do projétil é:",
     "options": [
-      "pi",
-      "2lambdar → v pi lambdar",
-      "r 2pi",
-      "lambdar w pilambda",
-      "r"
+      "$\\frac{\\omega r}{\\pi}$",
+      "$\\frac{2\\omega r}{\\pi}$",
+      "$\\frac{\\omega r}{2\\pi}$",
+      "$\\omega r$",
+      "$\\frac{\\pi\\omega}{r}$"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -2644,8 +2646,8 @@ export const simuladaoQuestions: Question[] = [
     "number": 89,
     "topic": "Cinemática",
     "level": "Médio",
-    "title": "Problema 89 de Cinemática",
-    "text": "89(Unirio-RJ) O mecanismo apresentado na figura\né utilizado para enrolar mangueiras após terem sido\nusadas no combate a incêndios. A mangueira é\nenrolada sobre si mesma, camada sobre camada,\nformando um carretel cada vez mais espesso. Considerando ser o diâmetro da polia A maior que o\ndiâmetro da polia B, quando giramos a manivela\nM com velocidade constante, verificamos que a polia B gira que a polia A, enquanto a\nextremidade P da mangueira sobe com movimento\n.\nPreenche corretamente as lacunas acima a opção:\nM\nB A\nP",
+    "title": "Unirio-RJ - problema 89",
+    "text": "O mecanismo apresentado na figura é utilizado para enrolar mangueiras após terem sido usadas no combate a incêndios. A mangueira é enrolada sobre si mesma, camada sobre camada, formando um carretel cada vez mais espesso. Considerando ser o diâmetro da polia A maior que o diâmetro da polia B, quando giramos a manivela M com velocidade constante, verificamos que a polia B gira ______ que a polia A, enquanto a extremidade P da mangueira sobe com movimento ______.\nPreenche corretamente as lacunas acima a opção:",
     "options": [
       "mais rapidamente – aceleração",
       "mais rapidamente – uniforme",
@@ -2653,8 +2655,8 @@ export const simuladaoQuestions: Question[] = [
       "mais lentamente – uniforme",
       "mais lentamente – acelerado"
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 0,
+    "answerLabel": "A",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -2664,7 +2666,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-089.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido B→A em 16/12/2026 seguindo a derivação registrada."
   },
   {
     "id": 80000090,
@@ -2799,7 +2802,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Unipa-MG - problema 94",
-    "text": "Um objeto de massa m = 3,0 kg é\ncolocado sobre uma superfície sem atrito, no plano\nxy. Sobre esse objeto atuam 3 forças, conforme o\ndesenho abaixo.\nF\n2\nSabendo-se que = F →\n3\n= = 4,0 N e que o objeto adquire\n→\numa aceleração de 2,0 m/s2 no sentido oposto a F ,\n3\nforam feitas as seguintes afirmações:\nIII – a força resultante sobre o objeto tem o mesmo\nsentido e direção da aceleração do objeto;\nIII – o módulo da força resultante sobre o objeto é\nde 6,0 N;\n→ →\nIII – a resultante das forças F e F vale 10,0 N e tem\n→ 1 2\nsentido oposto a F .\n3\nPode-se afirmar que:",
+    "text": "Um objeto de massa m = 3,0 kg é\ncolocado sobre uma superfície sem atrito, no plano\nxy. Sobre esse objeto atuam 3 forças, conforme o\ndesenho abaixo.\nSabendo-se que $|\\vec{F}_3| = 4,0\\ \\text{N}$ e que o objeto adquire uma aceleração de $2,0\\ \\text{m/s}^2$ no sentido oposto a $\\vec{F}_3$, foram feitas as seguintes afirmações:\nI – a força resultante sobre o objeto tem o mesmo sentido e direção da aceleração do objeto;\nII – o módulo da força resultante sobre o objeto é de 6,0 N;\nIII – a resultante das forças $\\vec{F}_1$ e $\\vec{F}_2$ vale 10,0 N e tem sentido oposto a $\\vec{F}_3$.\nPode-se afirmar que:",
     "options": [
       "Somente I e II são verdadeiras",
       "Somente I e III são verdadeiras",
@@ -2836,7 +2839,7 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "0,4",
       "0,8",
-      "$1,0 ← F 1 ← F 3 ← y x t (s) 0 1 2 3 4 v (\\frac{m}{s}) 10 12 14 16 18$",
+      "1,0",
       "2,0",
       "5,0"
     ],
@@ -3036,7 +3039,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 102",
-    "text": "O conjunto abaixo, constituído de\nfio e polia ideais, é abandonado do repouso no instante t = 0 e a velocidade do corpo A varia em função do tempo segundo o\ndiagrama dado. Desprezando o atrito e admitindo g = 10 m/s2, a relação\nentre as massas de A (m )\nA\ne de B (m ) é:\nB",
+    "text": "O conjunto abaixo, constituído de fio e polia ideais, é abandonado do repouso no instante t = 0 e a velocidade do corpo A varia em função do tempo segundo o diagrama dado (diagrama $v\\times t$ de A: reta da origem até $24\\ \\text{m/s}$ em $6\\ \\text{s}$). Desprezando o atrito e admitindo $g = 10\\ \\text{m/s}^2$, a relação entre as massas de A ($m_A$) e de B ($m_B$) é:",
     "options": [
       "$m_B=1,5\\,m_A$",
       "$m_A=1,5\\,m_B$",
@@ -3055,7 +3058,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-102.svg"
-    ]
+    ],
+    "curationNotes": "Diagrama v×t ausente no livro; dados inseridos no enunciado em 16/12/2026 para a questão ser solúvel."
   },
   {
     "id": 80000103,
@@ -3270,7 +3274,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 110",
-    "text": "Uma partícula de massa m desliza\ncom movimento progressivo ao longo do trilho ilustrado abaixo, desde o ponto A até o ponto E, sem\nperder contato com o mesmo. Desprezam-se as forças de atrito. Em relação ao trilho, o gráfico que\nmelhor representa a aceleração escalar da partícula\nem função da distância percorrida é:\nA\ng\nD 0,9 m E\n12 m\n0,6 m\nB C\n0,9 m 1,0 m 0,45 m\na)\nb)",
+    "text": "Uma partícula de massa m desliza\ncom movimento progressivo ao longo do trilho ilustrado abaixo, desde o ponto A até o ponto E, sem\nperder contato com o mesmo. Desprezam-se as forças de atrito. Em relação ao trilho, o gráfico que\nmelhor representa a aceleração escalar da partícula\nem função da distância percorrida é: (Dimensões do trilho: altura de A igual a $1,2\\ \\text{m}$ — impressa como “12 m” na figura — com projeção horizontal de $0,9\\ \\text{m}$; trecho horizontal BC de $1,0\\ \\text{m}$; subida CD de altura $0,6\\ \\text{m}$ e projeção $0,45\\ \\text{m}$; trecho final DE de $0,9\\ \\text{m}$.)",
     "options": [
       "Alternativa A conforme a figura/página original.",
       "Alternativa B conforme a figura/página original.",
@@ -3385,7 +3389,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 114",
-    "text": "Num local onde a aceleração gravitacional tem módulo\n10 m/s2, dispõe-se o\nconjunto abaixo, no\nqual o atrito é desprezível, a polia e o fio são\nideais. Nestas condi- A B C\nções, a intensidade da\ntheta\nforça que o bloco A\nexerce no bloco B é:\nDados\nm (",
+    "text": "Num local onde a aceleração gravitacional tem módulo $10\\ \\text{m/s}^2$, dispõe-se o conjunto abaixo, no qual o atrito é desprezível, a polia e o fio são ideais. Nestas condições, a intensidade da força que o bloco A exerce no bloco B é:\nDados: $m(A) = 6,0\\ \\text{kg}$; $m(B) = 4,0\\ \\text{kg}$; $m(C) = 10\\ \\text{kg}$; $\\cos\\alpha = 0,8$; $\\text{sen}\\,\\alpha = 0,6$.",
     "options": [
       "20 N",
       "32 N",
@@ -3503,7 +3507,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "PUCC-SP - problema 118",
-    "text": "Dois corpos A e B, de massas\nM = 3,0 kg e M = 2,0 kg, estão ligados por uma\nA B\ncorda de peso desprezível que passa sem atrito pela\npolia C, como mostra a figura abaixo.\nB\nA\nEntre A e o apoio existe atrito de coeficiente µ = 0,5,\na aceleração da gravidade vale g = 10 m/s2 e o sistema é mantido inicialmente em repouso. Liberado\no sistema após 2,0 s de movimento a distância percorrida por A, em metros, é:",
+    "text": "Dois corpos A e B, de massas $M_A = 3,0\\ \\text{kg}$ e $M_B = 2,0\\ \\text{kg}$, estão ligados por uma corda de peso desprezível que passa sem atrito pela polia C, como mostra a figura abaixo. Entre A e o apoio existe atrito de coeficiente $\\mu = 0,5$, a aceleração da gravidade vale $g = 10\\ \\text{m/s}^2$ e o sistema é mantido inicialmente em repouso. Liberado o sistema, após $2,0\\ \\text{s}$ de movimento, a distância percorrida por A, em metros, é: (Observação: na figura, os rótulos A e B aparecem trocados em relação ao enunciado.)",
     "options": [
       "5,0",
       "2,5",
@@ -3563,7 +3567,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Cesgranrio-RJ - problema 120",
-    "text": "Três blocos, A, B e C, de mesmo\npeso P, estão empilhados\nsobre um plano horizontal. A\nF\nO coeficiente de atrito en- B\ntre esses blocos e entre o C\nbloco C e o plano vale 0,5.\nUma força horizontal F é aplicada ao bloco B, conforme indica a figura. O maior valor que F pode adquirir, sem que o sistema ou parte dele se mova, é:\nP 3P\na) c)",
+    "text": "Três blocos, A, B e C, de mesmo peso P, estão empilhados sobre um plano horizontal. O coeficiente de atrito entre esses blocos e entre o bloco C e o plano vale 0,5. Uma força horizontal F é aplicada ao bloco B, conforme indica a figura. O maior valor que F pode adquirir, sem que o sistema ou parte dele se mova, é:",
     "options": [
       "$\\frac{P}{2}$",
       "$P$",
@@ -3571,8 +3575,8 @@ export const simuladaoQuestions: Question[] = [
       "$2P$",
       "$3P$"
     ],
-    "answer": 2,
-    "answerLabel": "C",
+    "answer": 1,
+    "answerLabel": "B",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -3582,7 +3586,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-120.svg"
-    ]
+    ],
+    "curationNotes": "Gabarito corrigido C→B em 16/12/2026 seguindo a derivação registrada."
   },
   {
     "id": 80000121,
@@ -3629,13 +3634,13 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "MACK-SP - problema 122",
-    "text": "Na figura, o carrinho A tem 10 kg e\no bloco B, 0,5 kg. O conjunto está em movimento e\no bloco B, simplesmente encostado, não cai devido\nao atrito com A (µ = 0,4). O menor módulo da aceleração do conjunto, necessário para que isso ocorra, é: Adote g = 10 m/s2.\nmovimento\nA B",
+    "text": "Na figura, o carrinho A tem 10 kg e\no bloco B, 0,5 kg. O conjunto está em movimento e\no bloco B, simplesmente encostado, não cai devido\nao atrito com A (µ = 0,4). O menor módulo da aceleração do conjunto, necessário para que isso ocorra, é: Adote g = 10 m/s2.",
     "options": [
-      "$25 \\frac{m}{s2}$",
-      "$20 \\frac{m}{s2}$",
-      "$15 \\frac{m}{s2}$",
-      "$10 \\frac{m}{2}$",
-      "$5 \\frac{m}{s2}$"
+      "$25\\ \\frac{m}{s^2}$",
+      "$20\\ \\frac{m}{s^2}$",
+      "$15\\ \\frac{m}{s^2}$",
+      "$10\\ \\frac{m}{s^2}$",
+      "$5\\ \\frac{m}{s^2}$"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -3967,7 +3972,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "UFPel-RS - problema 133",
-    "text": "Em um parque de diversões, existe\num carrossel que gira com velocidade angular constante, como mostra a figura. Analisando o movimento de um dos cavalinhos, visto de cima e de fora do\ncarrossel, um estudante tenta fazer uma figura onde\napareçam a velocidade →v , a aceleração →a e a resul→\ntante das forças que atuam sobre o cavalinho, R .\nCertamente a figura correta é:\na) d)\nb) e)",
+    "text": "Em um parque de diversões, existe um carrossel que gira com velocidade angular constante, como mostra a figura. Analisando o movimento de um dos cavalinhos, visto de cima e de fora do carrossel, um estudante tenta fazer uma figura onde apareçam a velocidade $\\vec{v}$, a aceleração $\\vec{a}$ e a resultante das forças que atuam sobre o cavalinho, $\\vec{R}$. Certamente a figura correta é:",
     "options": [
       "Alternativa A conforme a figura/página original.",
       "Alternativa B conforme a figura/página original.",
@@ -3986,7 +3991,8 @@ export const simuladaoQuestions: Question[] = [
     "essentialFigure": true,
     "figureImages": [
       "/sources/simuladao-fisica/figures/q-133.svg"
-    ]
+    ],
+    "curationNotes": "Nenhuma alternativa correta no livro (a e b idênticas); mantido B pretendido, redesenho da letra b é decisão do curador."
   },
   {
     "id": 80000134,
@@ -4116,11 +4122,11 @@ export const simuladaoQuestions: Question[] = [
     "title": "Unitau-SP - problema 138",
     "text": "Um corpo de massa 1,0 kg, acoplado a uma mola, descreve uma trajetória circular de\nraio 1,0 m em um plano horizontal, sem atrito, à\nrazão de 30 voltas por segundo. Estando a mola\ndeformada de 2,0 cm, pode-se afirmar que sua constante elástica vale:",
     "options": [
-      "$pi2 \\frac{N}{m}$",
-      "$pi x 10 \\frac{N}{m}$",
-      "ppi$2 \\times 10^{2}$ N/m",
-      "$pi2 \\times 10^{3} \\frac{N}{m}$",
-      "$1,8pi2 \\times 10^{5} \\frac{N}{m}$"
+      "$\\pi^2\\ \\frac{N}{m}$",
+      "$\\pi\\cdot 10\\ \\frac{N}{m}$",
+      "$\\pi^2\\cdot 10^{2}\\ \\frac{N}{m}$",
+      "$\\pi^2\\cdot 10^{3}\\ \\frac{N}{m}$",
+      "$1,8\\pi^2\\cdot 10^{5}\\ \\frac{N}{m}$"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -4171,7 +4177,7 @@ export const simuladaoQuestions: Question[] = [
     "topic": "Dinâmica",
     "level": "Médio",
     "title": "Fuvest-SP - problema 140",
-    "text": "Um carrinho é largado do alto de\numa montanha russa, conforme a figura. Ele se\nmovimenta, sem atrito e sem soltar-se dos trilhos,\naté atingir o plano horizontal. Sabe-se que os raios\nde curvatura da pista em A e B são iguais. Considere\nas seguintes afirmações:\nIII – No ponto A, a resultante das forças que agem\nsobre o carrinho é dirigida para baixo.\nIII – A intensidade da força centrípeta que age sobre\no carrinho é maior em A do que em B.\nIII – No ponto B, o peso do carrinho é maior do que\na intensidade da força normal que o trilho exerce\nsobre ele.\nB\ng\nA\nEstá correto apenas o que se afirma em:",
+    "text": "Um carrinho é largado do alto de\numa montanha russa, conforme a figura. Ele se\nmovimenta, sem atrito e sem soltar-se dos trilhos,\naté atingir o plano horizontal. Sabe-se que os raios\nde curvatura da pista em A e B são iguais. Considere\nas seguintes afirmações:\nI – No ponto A, a resultante das forças que agem\nsobre o carrinho é dirigida para baixo.\nII – A intensidade da força centrípeta que age sobre\no carrinho é maior em A do que em B.\nIII – No ponto B, o peso do carrinho é maior do que\na intensidade da força normal que o trilho exerce\nsobre ele.\nEstá correto apenas o que se afirma em:",
     "options": [
       "I",
       "II",
@@ -4385,7 +4391,7 @@ export const simuladaoQuestions: Question[] = [
     "options": [
       "$1,2 \\times 10^{2} J$",
       "$6,0 \\times 10^{2} J$",
-      "$1,2 \\times 10^{3} J ← N ← P ← d ← a ← F ← f c ← N ← P ← F ← M M$",
+      "$1,2 \\times 10^{3} J$",
       "$6,0 \\times 10^{3} J$",
       "$6,0 \\times 10^{4} J$"
     ],

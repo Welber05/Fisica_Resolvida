@@ -902,7 +902,7 @@ export const imeResolutions: Record<number, string[]> = {
     "Dentro da região magnetizada, a força magnética curva a trajetória com raio $R=\\dfrac{mv}{QB}$: é o raio de quem tem momento $mv$ e sofre força $QvB$.",
     "Como o campo é fraco e o deslocamento vertical ali dentro é desprezível, a partícula atravessa os $d_1$ quase em linha reta, saindo desviada de um ângulo pequeno $\\theta\\approx\\dfrac{d_1}{R}=\\dfrac{d_1QB}{mv}$ (arco dividido pelo raio).",
     "Depois disso não há campo: ela segue em linha reta com essa inclinação ao longo dos $d_2$ até o eixo $Y$, subindo $a\\approx d_2\\theta$, a menos do deslocamento vertical desprezível dentro do campo.",
-    "Portanto $a\\approx d_1d_2\\dfrac{QB}{mv}$: **alternativa A** (divergência: o gabarito registrado marca B, que inverte a dependência em $QB/mv$).",
+    "Portanto $a\\approx d_1d_2\\dfrac{QB}{mv}$: **alternativa A**."
   ],
   "12017026": [
     "Pela figura, três condutores ideais ligam todos os nós $A$ entre si, todos os $B$ e todos os $C$: os $N$ módulos ficam em paralelo, todos enxergando os mesmos três potenciais.",
@@ -1545,10 +1545,10 @@ export const imeResolutions: Record<number, string[]> = {
   ],
   "12010017": [
     "Desenhe dois raios do topo do objeto, de altura $y$ pequena. O raio paralelo ao eixo chega à lente à altura $y$ e, pela definição do foco marcado na figura dentro do meio $n$, sai em direção ao ponto focal a uma distância $f$: sua inclinação no meio é $-y/f$.",
-    "O raio que passa pelo centro da lente chega com inclinação $-y/p$ no vácuo, mas ao atravessar o plano de transição ele refrata: pela lei de Snell em ângulos pequenos, $\\\\operatorname{sen}\\\\theta$ cai por um fator $n$, e a inclinação no meio passa a ser $-y/(np)$.",
-    "Se a imagem se forma a uma distância $q$ da lente, os dois raios têm de se encontrar na mesma altura: $y\\\\left(1-\\\\dfrac{q}{f}\\\\right)=-\\\\dfrac{yq}{np}$. Cancelando $y$ e isolando, $\\\\dfrac{1}{q}=\\\\dfrac{1}{f}-\\\\dfrac{1}{np}$, isto é, $q=\\\\dfrac{npf}{np-f}$.",
-    "A altura da imagem vem do raio central: $|y'|=\\\\dfrac{yq}{np}$. O fator de ampliação é, portanto, $\\\\dfrac{|y'|}{y}=\\\\dfrac{q}{np}=\\\\dfrac{f}{|np-f|}$.",
-    "Isso diverge do gabarito, que marca a letra A: com o foco $f$ marcado dentro do meio $n$ (foco imagem), a refração do raio central no plano de transição não pode ser ignorada. A letra A só sairia se $f$ fosse a distância focal frontal (do lado do vácuo) ou se a potência da lente fosse suposta inalterada e a refração plana não alterasse o tamanho transversal — leitura incompatível com o foco desenhado a $f$ dentro do meio. Divergência registrada para a curadoria; pela derivação, fecha na **alternativa E**.",
+    "O raio que passa pelo centro da lente chega com inclinação $-y/p$ no vácuo, mas ao atravessar o plano de transição ele refrata: pela lei de Snell em ângulos pequenos, $\\operatorname{sen}\\theta$ cai por um fator $n$, e a inclinação no meio passa a ser $-y/(np)$.",
+    "Se a imagem se forma a uma distância $q$ da lente, os dois raios têm de se encontrar na mesma altura: $y\\left(1-\\dfrac{q}{f}\\right)=-\\dfrac{yq}{np}$. Cancelando $y$ e isolando, $\\dfrac{1}{q}=\\dfrac{1}{f}-\\dfrac{1}{np}$, isto é, $q=\\dfrac{npf}{np-f}$.",
+    "A altura da imagem vem do raio central: $|y'|=\\dfrac{yq}{np}$. O fator de ampliação é, portanto, $\\dfrac{|y'|}{y}=\\dfrac{q}{np}=\\dfrac{f}{|np-f|}$.",
+    "Portanto o fator de ampliação é $\\dfrac{f}{|np-f|}$: **alternativa E**."
   ],
   "12010018": [
     "Olhe só para o nó $C$: as duas barras e a força $\\\\vec F$ têm de se equilibrar ali. A barra $BC$ está tracionada com $160\\\\ \\\\text{N}$, ou seja, puxa o nó em direção a $B$: para a esquerda e para cima, fazendo $30^\\circ$ com a horizontal.",
@@ -1563,11 +1563,10 @@ export const imeResolutions: Record<number, string[]> = {
     "Logo $\\\\mu=0{,}25$: **alternativa C**.",
   ],
   "12010020": [
-    "A partícula entra descendo na região da direita, onde o campo $B$ entra no papel. Para ela curvar para a esquerda, em direção à outra região (e não fugir para a direita), a força magnética inicial tem de apontar para a esquerda: com $\\\\vec v$ para baixo e $\\\\vec B$ entrando, $\\\\vec v\\\\times\\\\vec B$ aponta para a direita, logo a carga é negativa.",
+    "A partícula entra descendo na região da direita, onde o campo $B$ entra no papel. Para ela curvar para a esquerda, em direção à outra região (e não fugir para a direita), a força magnética inicial tem de apontar para a esquerda: com $\\vec v$ para baixo e $\\vec B$ entrando, $\\vec v\\times\\vec B$ aponta para a direita, logo a carga é negativa.",
     "Na região da direita o raio da trajetória é $R$ e a partícula entra a uma distância $R$ da fronteira entre as regiões: o centro do arco fica exatamente sobre a fronteira, e ela a atravessa após um quarto de volta, já se movendo horizontalmente para a esquerda.",
-    "Na região da esquerda o campo sai do papel e, para a carga negativa, a força aponta para baixo: a partícula gira no sentido de descer e depois voltar para a direita, saindo a $30^\\circ$ abaixo da horizontal — ou seja, girou $150^\\circ$ nessa região. O deslocamento horizontal nesse arco de raio $R'$ é $R'\\\\operatorname{sen}150^\\circ=R'/2$, e ele vale $L$ pela figura.",
-    "Portanto $R'=2L$. Com o dado da prova, $L/R=3$, vem $R'=6R$: o raio ficou $6$ vezes maior, e como o raio é inversamente proporcional ao campo, o campo da região que sai do papel é $B/6$.",
-    "Atenção na curadoria: o texto importado traz $L/R=\\\\sqrt{3}$, mas a prova original traz $L/R=3$, que é o valor que fecha a conta. Carga negativa e campo $B/6$: **alternativa C**.",
+    "Na região da esquerda o campo sai do papel e, para a carga negativa, a força aponta para baixo: a partícula gira no sentido de descer e depois voltar para a direita, saindo a $30^\\circ$ abaixo da horizontal — ou seja, girou $150^\\circ$ nessa região. O deslocamento horizontal nesse arco de raio $R'$ é $R'\\operatorname{sen}150^\\circ=R'/2$, e ele vale $L$ pela figura.",
+    "Portanto $R'=2L$. Com o dado da prova, $L/R=3$, vem $R'=6R$: o raio ficou $6$ vezes maior, e como o raio é inversamente proporcional ao campo, o campo da região que sai do papel é $B/6$. Carga negativa e campo $B/6$: **alternativa C**."
   ],
   "12010021": [
     "O truque da malha infinita é a autossemelhança: depois do primeiro resistor, o restante da malha, visto de um nó qualquer da escada até $B$, é sempre a mesma estrutura. Chame de $S$ a resistência equivalente de um desses nós até $B$.",

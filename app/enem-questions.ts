@@ -275,11 +275,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Força resultante na queda de Calvin",
     "text": "Na tirinha, Calvin se divertia em um balanço antes de soltar-se dele e cair ao chão. Em sua fala, ele demonstra ter imaginado que permaneceria em movimento circular. Porém, a força gravitacional, que permanece atuando no garoto, modifica a direção de sua velocidade, fazendo com que ele chegue ao chão da maneira ilustrada no último quadrinho. WATTERSON, B. Disponível em: https://tiras-do-calvin.tumblr.com. Acesso em: 19 nov. 2021 (adaptado). Qual vetor representa a força resultante exercida pelo chão sobre Calvin no exato momento em que ele toca o chão?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[vetor da alternativa A — ver figura]",
+      "[vetor da alternativa B — ver figura]",
+      "[vetor da alternativa C — ver figura]",
+      "[vetor da alternativa D — ver figura]",
+      "[vetor da alternativa E — ver figura]"
     ],
     "answer": 0,
     "answerLabel": "A",
@@ -343,11 +343,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Campo elétrico e cilindro condutor",
     "text": "Em um experimento de laboratório, duas barras metálicas, A e B, são carregadas com cargas opostas e imersas em óleo. Farelo de milho é jogado sobre o óleo e, após um certo tempo, o farelo assume o formato das linhas de campo elétrico entre as barras. A figura representa a vista superior desse experimento. ALMEIDA, M. A. T. Introdução às ciências físicas 2 — volume 4: módulo 4. Rio de Janeiro: Fundação CECIERJ, 2007 (adaptado). Ao repetir o experimento colocando um cilindro metálico oco entre as placas, o esquema que representa o formato das linhas de campo assumido pelo farelo é:",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[esquema de linhas de campo da alternativa A — ver figura]",
+      "[esquema de linhas de campo da alternativa B — ver figura]",
+      "[esquema de linhas de campo da alternativa C — ver figura]",
+      "[esquema de linhas de campo da alternativa D — ver figura]",
+      "[esquema de linhas de campo da alternativa E — ver figura]"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -443,11 +443,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Circuito com dois LEDs",
     "text": "O LED é um dispositivo eletrônico que conduz corrente elétrica em um único sentido, sendo caracterizado por uma tensão e uma corrente máxima de funcionamento, Imáx. Um LED acende apenas se a corrente que o percorre está no sentido permitido e se a diferença de potencial à qual está submetido é igual ou superior à sua tensão de funcionamento. A figura ilustra o símbolo do LED usado na representação de circuitos. Um estudante de física analisa as propriedades do LED em um circuito simples de corrente contínua. Ele dispõe dos seguintes materiais: uma bateria ideal de 4,5 V; dois LEDs de tensão 3,0 V e Imáx = 1,0 mA cada; e dois resistores de 1,5 kΩ cada. O circuito que o estudante pode montar, para que ambos os LEDs fiquem acesos e cada um seja percorrido por Imáx, é",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[circuito com LEDs da alternativa A — ver figura]",
+      "[circuito com LEDs da alternativa B — ver figura]",
+      "[circuito com LEDs da alternativa C — ver figura]",
+      "[circuito com LEDs da alternativa D — ver figura]",
+      "[circuito com LEDs da alternativa E — ver figura]"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -474,9 +474,9 @@ const enemQuestionsBase: Question[] = [
     "topic": "Eletricidade",
     "level": "Médio",
     "title": "Lâmpadas e fio resistivo",
-    "text": "Uma caixa decorativa utiliza duas pequenas lâmpadas, L1 (6 V – 9 W) e L 2 (12 V – 18 W), ligadas em série a uma bateria de tensão V QR. Um fio resistivo QR, de 48 centímetros, está ligado em paralelo à bateria. Cinco pontos, A, B, C, D e E, dividem o fio QR em seis segmentos de comprimentos iguais. O circuito também tem um amperímetro com dois terminais. Um dos terminais (P) está ligado ao fio entre as duas lâmpadas. O outro terminal (S) está livre e será ligado ao fio QR. Dependendo do ponto em que esse terminal livre for conectado, ocorrerá a mudança na tensão à qual as lâmpadas são submetidas. Os demais fios do circuito têm resistências elétricas desprezíveis. A figura ilustra esse circuito. Em qual desses pontos o amperímetro deve ser conectado para que as lâmpadas acendam exatamente segundo as especificações de tensão e potência elétricas fornecidas? A",
+    "text": "Uma caixa decorativa utiliza duas pequenas lâmpadas, L1 (6 V – 9 W) e L 2 (12 V – 18 W), ligadas em série a uma bateria de tensão V QR. Um fio resistivo QR, de 48 centímetros, está ligado em paralelo à bateria. Cinco pontos, A, B, C, D e E, dividem o fio QR em seis segmentos de comprimentos iguais. O circuito também tem um amperímetro com dois terminais. Um dos terminais (P) está ligado ao fio entre as duas lâmpadas. O outro terminal (S) está livre e será ligado ao fio QR. Dependendo do ponto em que esse terminal livre for conectado, ocorrerá a mudança na tensão à qual as lâmpadas são submetidas. Os demais fios do circuito têm resistências elétricas desprezíveis. A figura ilustra esse circuito. Em qual desses pontos o amperímetro deve ser conectado para que as lâmpadas acendam exatamente segundo as especificações de tensão e potência elétricas fornecidas?",
     "options": [
-      "Alternativa A — consulte a página original.",
+      "A",
       "B",
       "C",
       "D",
@@ -1204,13 +1204,13 @@ const enemQuestionsBase: Question[] = [
     "topic": "Eletromagnetismo",
     "level": "Médio",
     "title": "Campo magnético de fio retilíneo",
-    "text": "O físico Hans C. Oersted observou que um fio transportando corrente elétrica produz um campo magnético. A presença do campo magnético foi verificada ao aproximar uma bússola de um fio conduzindo corrente elétrica. A figura ilustra um fio percorrido por uma corrente elétrica i, constante e com sentido para cima. Os pontos A, B e C estão num plano transversal e equidistantes do fio. Em cada ponto foi colocada uma bússola. A B C i S N Bússola Considerando apenas o campo magnético por causa da corrente i, as respectivas configurações das bússolas nos pontos A, B e C serão A i D i B i E i C i 12 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022 ENEM 2022",
+    "text": "O físico Hans C. Oersted observou que um fio transportando corrente elétrica produz um campo magnético. A presença do campo magnético foi verificada ao aproximar uma bússola de um fio conduzindo corrente elétrica. A figura ilustra um fio percorrido por uma corrente elétrica i, constante e com sentido para cima. Os pontos A, B e C estão num plano transversal e equidistantes do fio. Em cada ponto foi colocada uma bússola. A B C i S N Bússola Considerando apenas o campo magnético por causa da corrente i, as respectivas configurações das bússolas nos pontos A, B e C serão A i D i B i E i C i 12",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[configuração de bússolas da alternativa A — ver figura]",
+      "[configuração de bússolas da alternativa B — ver figura]",
+      "[configuração de bússolas da alternativa C — ver figura]",
+      "[configuração de bússolas da alternativa D — ver figura]",
+      "[configuração de bússolas da alternativa E — ver figura]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -2083,11 +2083,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Corrente de fuga na bateria",
     "text": "Uma pessoa percebe que a bateria de seu veículo fica descarregada após cinco dias sem uso. No início desse período, a bateria funcionava normalmente e estava com o total de sua carga nominal, de 60 Ah. Pensando na possibilidade de haver uma corrente de fuga, que se estabelece mesmo com os dispositivos elétricos do veículo desligados, ele associa um amperímetro digital ao circuito do veículo. Qual dos esquemas indica a maneira com que o amperímetro deve ser ligado e a leitura por ele realizada?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[esquema de ligação do amperímetro da alternativa A — ver figura]",
+      "[esquema de ligação do amperímetro da alternativa B — ver figura]",
+      "[esquema de ligação do amperímetro da alternativa C — ver figura]",
+      "[esquema de ligação do amperímetro da alternativa D — ver figura]",
+      "[esquema de ligação do amperímetro da alternativa E — ver figura]"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -3904,11 +3904,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Efeito Doppler da ambulância",
     "text": "Uma ambulância A em movimento retílineo e uniforme aproxima-se de um observador O, em repouso. A sirene emite um som de frequência constante f A. O desenho ilustra as frentes de onda do som emitido pela ambulância. O observador possui um detector que consegue registrar, no esboço de um gráfico, a frequência da onda sonora detectada em função do tempo fO(t), antes e depois da passagem da ambulância por ele. A O Qual esboço gráfico representa a frequência fO(t) detectada pelo observador?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[gráfico f_O(t) da alternativa A — ver figura]",
+      "[gráfico f_O(t) da alternativa B — ver figura]",
+      "[gráfico f_O(t) da alternativa C — ver figura]",
+      "[gráfico f_O(t) da alternativa D — ver figura]",
+      "[gráfico f_O(t) da alternativa E — ver figura]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -4619,11 +4619,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Circuito de tomadas e lâmpada",
     "text": "Um estudante, precisando instalar um computador, um monitor e uma lâmpada em seu quarto, verificou que precisaria fazer a instalação de duas tomadas e um interruptor na rede elétrica. Decidiu esboçar com antecedência o esquema elétrico. “O circuito deve ser tal que as tomadas e a lâmpada devem estar submetidas à tensão nominal da rede elétrica e a lâmpada deve poder ser ligada ou desligada por um interruptor sem afetar os outros dispositivos” — pensou. Símbolos adotados: Lâmpada: Tomada: Interruptor: Qual dos circuitos esboçados atende às exigências?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[circuito da alternativa A — ver figura]",
+      "[circuito da alternativa B — ver figura]",
+      "[circuito da alternativa C — ver figura]",
+      "[circuito da alternativa D — ver figura]",
+      "[circuito da alternativa E — ver figura]"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -5075,7 +5075,8 @@ const enemQuestionsBase: Question[] = [
     "sourcePage": 22,
     "sourceFile": "ENEM 2014 · aplicação regular · Caderno 1 Azul",
     "sourceImage": "/sources/enem-2014/page-22.png",
-    "essentialFigure": false
+    "essentialFigure": true,
+    "curationNotes": "Alternativas gráficas ainda sem recorte em figureImages (pendente); ver página original."
   },
   {
     "id": 92014066,
@@ -5592,11 +5593,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Ligação de voltímetro e amperímetros",
     "text": "Um eletricista analisa o diagrama de uma instalação elétrica residencial para planejar medições de tensão e corrente em uma cozinha. Nesse ambiente existem uma geladeira (G), uma tomada (T) e uma lâmpada (L), conforme a figura. O eletricista deseja medir a tensão elétrica aplicada à geladeira, a corrente total e a corrente na lâmpada. Para isso, ele dispõe de um voltímetro (V) e dois amperímetros (A). G Fase Neutro Voltímetro Amperímetro T L V A Para realizar essas medidas, o esquema da ligação desses instrumentos está representado em:",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[esquema de instalação residencial da alternativa A — ver figura]",
+      "[esquema de instalação residencial da alternativa B — ver figura]",
+      "[esquema de instalação residencial da alternativa C — ver figura]",
+      "[esquema de instalação residencial da alternativa D — ver figura]",
+      "[esquema de instalação residencial da alternativa E — ver figura]"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -5811,11 +5812,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Força resultante durante queda com paraquedas",
     "text": "Em um dia sem vento, ao saltar de um avião, um paraquedista cai verticalmente até atingir a velocidade limite. No instante em que o paraquedas é aberto (instante TA), ocorre a diminuição de sua velocidade de queda. Algum tempo após a abertura do paraquedas, ele passa a ter velocidade de queda constante, que possibilita sua aterrissagem em segurança. Que gráfico representa a força resultante sobre o paraquedista, durante o seu movimento de queda?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[gráfico força resultante × tempo da alternativa A — ver figura]",
+      "[gráfico força resultante × tempo da alternativa B — ver figura]",
+      "[gráfico força resultante × tempo da alternativa C — ver figura]",
+      "[gráfico força resultante × tempo da alternativa D — ver figura]",
+      "[gráfico força resultante × tempo da alternativa E — ver figura]"
     ],
     "answer": 1,
     "answerLabel": "B",
@@ -5966,11 +5967,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Equilíbrio de forças nas dobradiças",
     "text": "O mecanismo que permite articular uma porta (de um móvel ou de acesso) é a dobradiça. Normalmente, são necessárias duas ou mais dobradiças para que a porta seja fixada no móvel ou no portal, permanecendo em equilíbrio e podendo ser articulada com facilidade. No plano, o diagrama vetorial das forças que as dobradiças exercem na porta está representado em",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[diagrama vetorial da alternativa A — ver figura]",
+      "[diagrama vetorial da alternativa B — ver figura]",
+      "[diagrama vetorial da alternativa C — ver figura]",
+      "[diagrama vetorial da alternativa D — ver figura]",
+      "[diagrama vetorial da alternativa E — ver figura]"
     ],
     "answer": 3,
     "answerLabel": "D",
@@ -6003,11 +6004,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Gráfico do movimento de um trem",
     "text": "Para melhorar a mobilidade urbana na rede metroviária é necessário minimizar o tempo entre estações. Para isso a administração do metrô de uma grande cidade adotou o seguinte procedimento entre duas estações: a locomotiva parte do repouso com aceleração constante por um terço do tempo de percurso, mantém a velocidade constante por outro terço e reduz sua velocidade com desaceleração constante no trecho final, até parar. Qual é o gráfico de posição (eixo vertical) em função do tempo (eixo horizontal) que representa o movimento desse trem?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[gráfico posição × tempo da alternativa A — ver figura]",
+      "[gráfico posição × tempo da alternativa B — ver figura]",
+      "[gráfico posição × tempo da alternativa C — ver figura]",
+      "[gráfico posição × tempo da alternativa D — ver figura]",
+      "[gráfico posição × tempo da alternativa E — ver figura]"
     ],
     "answer": 2,
     "answerLabel": "C",
@@ -6193,11 +6194,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Circuito com interruptores paralelos",
     "text": "Para ligar ou desligar uma mesma lâmpada a partir de dois interruptores, conectam-se os interruptores para que a mudança de posição de um deles faça ligar ou desligar a lâmpada, não importando qual a posição do outro. Esta ligação é conhecida como interruptores paralelos. Este interruptor é uma chave de duas posições constituída por um polo e dois terminais, conforme mostrado nas figuras de um mesmo interruptor. Na Posição I a chave conecta o polo ao terminal superior, e na Posição II a chave o conecta ao terminal inferior. O circuito que cumpre a finalidade de funcionamento descrita no texto é:",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[circuito de interruptores paralelos da alternativa A — ver figura]",
+      "[circuito de interruptores paralelos da alternativa B — ver figura]",
+      "[circuito de interruptores paralelos da alternativa C — ver figura]",
+      "[circuito de interruptores paralelos da alternativa D — ver figura]",
+      "[circuito de interruptores paralelos da alternativa E — ver figura]"
     ],
     "answer": 4,
     "answerLabel": "E",
@@ -7294,11 +7295,11 @@ const enemQuestionsBase: Question[] = [
     "title": "Refração negativa em metamaterial",
     "text": "Um grupo de cientistas liderado por pesquisadores do Instituto de Tecnologia da Califórnia (Caltech), nos Estados Unidos, construiu o primeiro metamaterial que apresenta valor negativo do índice de refração relativo para a luz visível. Denomina-se metamaterial um material óptico artificial, tridimensional, formado por pequenas estruturas menores do que o comprimento de onda da luz, o que lhe dá propriedades e comportamentos que não são encontrados em materiais naturais. Esse material tem sido chamado de “canhoto”. Disponível em: http://www.inovacaotecnologica.com.br. Acesso em: 28 abr. 2010 (adaptado). Considerando o comportamento atípico desse metamaterial, qual é a figura que representa a refração da luz ao passar do ar para esse meio?",
     "options": [
-      "Alternativa A — consulte a página original.",
-      "Alternativa B — consulte a página original.",
-      "Alternativa C — consulte a página original.",
-      "Alternativa D — consulte a página original.",
-      "Alternativa E — consulte a página original."
+      "[diagrama de refração da alternativa A — ver figura]",
+      "[diagrama de refração da alternativa B — ver figura]",
+      "[diagrama de refração da alternativa C — ver figura]",
+      "[diagrama de refração da alternativa D — ver figura]",
+      "[diagrama de refração da alternativa E — ver figura]"
     ],
     "answer": 3,
     "answerLabel": "D",
