@@ -48872,8 +48872,8 @@ export const kuadroPhysicsQuestions: Question[] = [
       "Apenas II e III.",
       "I, II e III."
     ],
-    "answer": 1,
-    "answerLabel": "B",
+    "answer": 2,
+    "answerLabel": "C",
     "status": "Importada",
     "video": "",
     "scriptStatus": "Pendente",
@@ -48888,7 +48888,8 @@ export const kuadroPhysicsQuestions: Question[] = [
     "enemDescriptorCodes": [
       "CN-H17"
     ],
-    "paebesDescriptorCodes": []
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Gabarito corrigido B→C em 16/12/2026 seguindo a derivação registrada: A e B estão na equipotencial de 1 V e D na de 0 V, logo o trabalho de D até A é -1 J (I correta) e o campo em C é maior que em B (II correta); III é falsa."
   },
   {
     "id": 800015826,

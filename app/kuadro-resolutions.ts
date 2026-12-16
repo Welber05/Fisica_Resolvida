@@ -1,6 +1,6 @@
-// Resoluções textuais do Kuadro: 1.113 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 1.221 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
-// ESPCEX, UNICAMP, UFPR...), anos recentes para trás dentro de cada uma.
+// ESPCEX, UNICAMP, UFPR, UFRGS...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
 // FUVEST 2015-2009 (69 questões), FUVEST 2008-2001 (83 questões; sem 2006
 // no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
@@ -8,7 +8,8 @@
 // UNESP: 2024 a 2000 completas no acervo — UNESP fechada: 227 de 227.
 // ESPCEX: 2023 a 2008 e avulsa 2005 completas no acervo — ESPCEX fechada: 192 de 192.
 // UNICAMP: 2024 a 1994 completas no acervo (sem 2020) — UNICAMP fechada: 120 de 120.
-// UFPR: 2023 (9 de 91).
+// UFPR: 2023 a 2006 completas no acervo — UFPR fechada: 91 de 91.
+// UFRGS: 2020 a 2014 (26 de 75).
 // AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final. ESPCEX 2023 Q26: coeficiente impresso
@@ -19,6 +20,9 @@
 // UFPR 2023 Q31: enunciado transcreve a massa como "m = 10 cm"; o valor
 // compatível com o gabarito é m = 0,50 kg — candidata a correção de
 // enunciado ao final (resolução explicita a correção e fecha na C).
+// UFRGS 2014 equipotenciais (id 800015569): gabarito corrigido B→C em
+// 16/12/2026 seguindo a derivação (I e II corretas); nota de curadoria
+// registrada na questão.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
 // (KaTeX + Modo quadro) e cálculos construídos/explicados de forma
 // intuitiva — a ideia vem antes da fórmula, como no quadro da sala.
@@ -7640,5 +7644,716 @@ export const kuadroResolutions: Record<number, string[]> = {
     "O índice de refração compara a velocidade da luz no vácuo com a velocidade no meio: $n=\\dfrac{c}{v}$ — quanto mais o meio 'freia' a luz, maior o índice.",
     "Com $c=3\\times10^{8}\\ \\text{m/s}$ e $v=5\\times10^{6}\\ \\text{m/s}$: $n=\\dfrac{3\\times10^{8}}{5\\times10^{6}}=\\dfrac{300}{5}=60$.",
     "O índice de refração do material é $n=60$: **alternativa E**",
+  ],
+  // UFPR 2022 · Q23
+  "800077597": [
+    "A ideia é ler o gráfico como um filme das posições: a linha de B é horizontal em $x=30\\ \\text{m}$, logo B fica parado nessa posição (afirmativa 3 verdadeira).",
+    "A linha de A é uma reta que parte da origem, $x_0=0\\ \\text{m}$ (afirmativa 4 verdadeira), e sobe sempre do mesmo jeito: velocidade constante.",
+    "Em $15\\ \\text{s}$, A chega a $x=30\\ \\text{m}$; então $v=\\dfrac{30\\ \\text{m}}{15\\ \\text{s}}=2\\ \\text{m/s}$ (afirmativa 1 verdadeira).",
+    "É justamente em $t=15\\ \\text{s}$ que as duas linhas se cruzam em $x=30\\ \\text{m}$: encontro (afirmativa 2 verdadeira). Todas verdadeiras: **alternativa E**",
+  ],
+  // UFPR 2022 · Q24
+  "800077598": [
+    "Pense no celular na mão: a espessura dele é da ordem de $1\\ \\text{cm}$, um pouco menos ou um pouco mais, mas nunca metros nem micrômetros.",
+    "Convertendo, $1\\ \\text{cm}=10^{-2}\\ \\text{m}$.",
+    "Portanto a ordem de grandeza pedida é $10^{-2}\\ \\text{m}$: **alternativa C**",
+  ],
+  // UFPR 2022 · Q25
+  "800077599": [
+    "No gráfico, o campo cai em linha reta de $15\\ \\text{MV/m}$ em $x=0$ até zero em $x=5\\ \\text{cm}$: são $3\\ \\text{MV/m}$ a menos a cada centímetro.",
+    "Em $x=4\\ \\text{cm}$, restou só um centímetro de queda até o zero, ou seja, $E=3\\ \\text{MV/m}=3\\cdot 10^{6}\\ \\text{V/m}$.",
+    "A força sobre a carga é o campo vezes a carga: $F=Q\\cdot E=(1{,}6\\cdot 10^{-6}\\ \\text{C})\\cdot(3\\cdot 10^{6}\\ \\text{V/m})=4{,}8\\ \\text{N}$: **alternativa C**",
+  ],
+  // UFPR 2022 · Q26
+  "800077600": [
+    "Imagine o peso decomposto no plano inclinado: uma parte puxa o bloco plano abaixo, $mg\\operatorname{sen}\\theta$, e outra aperta o bloco contra o plano, $mg\\cos\\theta$.",
+    "Perpendicular ao plano, a normal equilibra o aperto: $N=mg\\cos\\theta$. Ao longo do plano, no equilíbrio, o atrito segura a descida: $f_{at}=mg\\operatorname{sen}\\theta$.",
+    "Na iminência de deslizar, o atrito é o máximo, $f_{at}=\\mu_e N=\\mu_e mg\\cos\\theta$. Igualando: $\\mu_e mg\\cos\\theta=mg\\operatorname{sen}\\theta$.",
+    "Cancelando $mg\\cos\\theta$, sobra $\\mu_e=\\dfrac{\\operatorname{sen}\\theta}{\\cos\\theta}=\\operatorname{tg}\\theta$: **alternativa A**",
+  ],
+  // UFPR 2022 · Q27
+  "800077601": [
+    "Num ciclo fechado no diagrama $P\\times V$, o trabalho é a área cercada pelo ciclo; como o sentido é horário, o gás realiza trabalho positivo.",
+    "A figura $ABCDA$ é um paralelogramo: a base horizontal mede $20-10=10\\ \\text{m}^3$ (trecho $BC$) e a altura é a diferença de pressão, $40-20=20\\ \\text{kPa}$.",
+    "Área $=10\\ \\text{m}^3\\cdot 20\\ \\text{kPa}=200\\ \\text{kJ}$, pois $1\\ \\text{kPa}\\cdot\\text{m}^3=1\\ \\text{kJ}$.",
+    "Logo $W=+200\\ \\text{kJ}$: **alternativa D**",
+  ],
+  // UFPR 2022 · Q28
+  "800077602": [
+    "Primeiro passe o calor para calorias, que é a unidade do calor específico dado: $48\\ \\text{kJ}=48000\\ \\text{J}$ e, com $1\\ \\text{cal}=4\\ \\text{J}$, são $12000\\ \\text{cal}$.",
+    "Cada grama de água precisa de $1\\ \\text{cal}$ por grau; com $200\\ \\text{g}$, cada grau custa $200\\ \\text{cal}$. Então $\\Delta T=\\dfrac{12000}{200}=60\\ ^\\circ\\text{C}$.",
+    "Partindo de $20\\ ^\\circ\\text{C}$, a temperatura final é $T=20+60=80\\ ^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // UFPR 2021 · Q23
+  "800074170": [
+    "Olhe as duas linhas: a de B é horizontal em $x=30\\ \\text{m}$, ou seja, a posição de B não muda com o tempo — B está parado.",
+    "A linha de A é reta e sai da origem ($x_0=0\\ \\text{m}$), sinal de velocidade constante; ela atinge $30\\ \\text{m}$ em $15\\ \\text{s}$, logo $v=\\dfrac{30}{15}=2\\ \\text{m/s}$.",
+    "O cruzamento das linhas ocorre em $t=15\\ \\text{s}$, que é o encontro dos dois objetos.",
+    "Assim, as afirmativas 1, 2, 3 e 4 são todas verdadeiras: **alternativa E**",
+  ],
+  // UFPR 2021 · Q24
+  "800074171": [
+    "A espessura de um celular é comparável à largura de um dedo: cerca de $1\\ \\text{cm}$.",
+    "Em metros, $1\\ \\text{cm}=0{,}01\\ \\text{m}=10^{-2}\\ \\text{m}$.",
+    "Essa é a ordem de grandeza procurada: **alternativa C**",
+  ],
+  // UFPR 2021 · Q25
+  "800074172": [
+    "O gráfico mostra $E$ diminuindo linearmente de $15\\ \\text{MV/m}$ (em $x=0$) até $0$ em $x=5\\ \\text{cm}$; a queda é de $3\\ \\text{MV/m}$ por centímetro.",
+    "Em $x=4\\ \\text{cm}$, o campo vale $E=15-4\\cdot 3=3\\ \\text{MV/m}=3\\cdot 10^{6}\\ \\text{V/m}$.",
+    "Multiplicando pela carga, $F=Q\\cdot E=1{,}6\\cdot 10^{-6}\\cdot 3\\cdot 10^{6}=4{,}8\\ \\text{N}$: **alternativa C**",
+  ],
+  // UFPR 2021 · Q26
+  "800074173": [
+    "Decomponha o peso: ao longo do plano age $mg\\operatorname{sen}\\theta$, tentando fazer o bloco descer; contra o plano age $mg\\cos\\theta$, equilibrada pela normal $N=mg\\cos\\theta$.",
+    "Estático, o atrito equilibra a componente de descida: $f_{at}=mg\\operatorname{sen}\\theta$.",
+    "Na iminência de deslizar, $f_{at}$ é máximo: $f_{at}=\\mu_e N$. Daí $\\mu_e mg\\cos\\theta=mg\\operatorname{sen}\\theta$.",
+    "Portanto $\\mu_e=\\operatorname{tg}\\theta$: **alternativa A**",
+  ],
+  // UFPR 2021 · Q27
+  "800074174": [
+    "O trabalho num ciclo é a área interna no diagrama $P\\times V$, positiva quando o ciclo é percorrido no sentido horário, como aqui.",
+    "O ciclo $ABCDA$ forma um paralelogramo de base $10\\ \\text{m}^3$ (de $10$ a $20\\ \\text{m}^3$ no topo) e altura $40-20=20\\ \\text{kPa}$.",
+    "A área vale $10\\cdot 20=200\\ \\text{kJ}$, logo $W=200\\ \\text{kJ}$: **alternativa D**",
+  ],
+  // UFPR 2021 · Q28
+  "800074175": [
+    "Converta o calor: $48\\ \\text{kJ}=48000\\ \\text{J}=\\dfrac{48000}{4}=12000\\ \\text{cal}$, usando $1\\ \\text{cal}=4\\ \\text{J}$.",
+    "Com $Q=mc\\Delta T$, vem $12000=200\\cdot 1\\cdot\\Delta T$, ou seja, $\\Delta T=60\\ ^\\circ\\text{C}$.",
+    "Somando à temperatura inicial, $T=20\\ ^\\circ\\text{C}+60\\ ^\\circ\\text{C}=80\\ ^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // UFPR 2020 · Q35
+  "800074093": [
+    "Milha, pé, polegada e jarda são unidades do sistema imperial, usadas em países de língua inglesa.",
+    "No SI, a unidade básica de comprimento é o metro, símbolo $\\text{m}$.",
+    "Portanto, a unidade pedida é o metro: **alternativa B**",
+  ],
+  // UFPR 2020 · Q36
+  "800074094": [
+    "Pressão é força dividida pela área; aqui a força é o peso do objeto. Assumindo $g=10\\ \\text{m/s}^2$, o peso vale $0{,}400\\ \\text{kg}\\cdot 10\\ \\text{m/s}^2=4{,}0\\ \\text{N}$.",
+    "A área precisa estar em metros quadrados: $A=5\\ \\text{cm}^2=5\\cdot 10^{-4}\\ \\text{m}^2$.",
+    "Então $P=\\dfrac{4{,}0\\ \\text{N}}{5\\cdot 10^{-4}\\ \\text{m}^2}=8000\\ \\text{Pa}=8{,}0\\ \\text{kPa}$: **alternativa D**",
+  ],
+  // UFPR 2020 · Q37
+  "800074095": [
+    "Ao cair de $H$ até $H/2$, o objeto desce uma altura $H/2$ e a energia potencial perdida vira energia cinética.",
+    "Assim, $\\dfrac{1}{2}mv^2=mg\\dfrac{H}{2}$; cancelando $m$, fica $v^2=gH$.",
+    "Logo $v=\\sqrt{gH}$: **alternativa D**",
+  ],
+  // UFPR 2020 · Q38
+  "800074096": [
+    "Entre dois nós sucessivos de uma onda estacionária cabe meia onda: $\\dfrac{\\lambda}{2}=5\\ \\text{mm}$, logo $\\lambda=10\\ \\text{mm}=0{,}010\\ \\text{m}$.",
+    "O período é o tempo para a onda avançar um comprimento de onda: $T=\\dfrac{\\lambda}{v}=\\dfrac{0{,}010\\ \\text{m}}{5\\ \\text{m/s}}=0{,}002\\ \\text{s}$.",
+    "Ou seja, $T=2\\ \\text{ms}$: **alternativa B**",
+  ],
+  // UFPR 2020 · Q39
+  "800074097": [
+    "Para um gás ideal, $\\dfrac{PV}{T}$ é constante. No gráfico, o ponto A tem $P_A=20\\ \\text{MPa}$ e $V_A=50\\ \\text{m}^3$; o ponto B tem $P_B=60\\ \\text{MPa}$ e $V_B=150\\ \\text{m}^3$.",
+    "De A para B, a pressão triplicou e o volume também triplicou; o produto $PV$ ficou $9$ vezes maior, então a temperatura absoluta também multiplica por $9$.",
+    "Conferindo: $T_B=T_A\\cdot\\dfrac{P_BV_B}{P_AV_A}=50\\cdot\\dfrac{60\\cdot 150}{20\\cdot 50}=50\\cdot 9=450\\ \\text{K}$: **alternativa C**",
+  ],
+  // UFPR 2020 · Q40
+  "800074098": [
+    "Leia o gráfico no ponto pedido: quando $\\Delta V=2\\ \\text{V}$, a corrente correspondente é $i=6\\ \\text{mA}$.",
+    "A potência dissipada é tensão vezes corrente: $P_R=\\Delta V\\cdot i=2\\ \\text{V}\\cdot 6\\cdot 10^{-3}\\ \\text{A}=12\\cdot 10^{-3}\\ \\text{W}$.",
+    "Logo $P_R=12\\ \\text{mW}$: **alternativa D**",
+  ],
+  // UFPR 2019 · Q28
+  "800053341": [
+    "Sem atrito, a energia mecânica se conserva: a energia potencial $mgH$ no topo vira energia cinética na base, qualquer que seja o ângulo do plano.",
+    "Então $\\dfrac{1}{2}mv^2=mgH$, donde $v=\\sqrt{2gH}$.",
+    "A quantidade de movimento é massa vezes velocidade: $Q=mv=m\\sqrt{2gH}$: **alternativa A**",
+  ],
+  // UFPR 2019 · Q29
+  "800053342": [
+    "Confira uma a uma: capacitância no SI é medida em farad (1 verdadeira) e campo magnético em tesla (3 verdadeira).",
+    "Pressão no SI é pascal (4 verdadeira); já o erg é unidade de energia do sistema CGS, não do SI — no SI é o joule (2 falsa).",
+    "São verdadeiras apenas 1, 3 e 4: **alternativa C**",
+  ],
+  // UFPR 2019 · Q30
+  "800053343": [
+    "Num gráfico $v\\times t$, o deslocamento é a área sob a curva. De $0$ a $5\\ \\text{s}$, a velocidade cai em linha reta de $2{,}0\\ \\text{m/s}$ até $1{,}0\\ \\text{m/s}$.",
+    "A área é a de um trapézio: $\\Delta x=\\dfrac{(2{,}0+1{,}0)\\cdot 5}{2}=7{,}5\\ \\text{m}$.",
+    "Portanto $\\Delta x=7{,}5\\ \\text{m}$: **alternativa B**",
+  ],
+  // UFPR 2019 · Q31
+  "800053344": [
+    "A Terra se comporta como um grande ímã e tem campo magnético (1 verdadeira); correntes elétricas também geram campo magnético ao seu redor (2 verdadeira).",
+    "Polos de mesmo nome se repelem (3 verdadeira). E a força magnética sobre uma carga depende da velocidade dela, $F=qvB\\operatorname{sen}\\theta$: com $v=0$, a força é nula (4 verdadeira).",
+    "As quatro afirmativas são verdadeiras: **alternativa A**",
+  ],
+  // UFPR 2019 · Q32
+  "800053345": [
+    "A curva de B é uma reta pela origem, ou seja, $V$ é proporcional a $i$: B é ôhmico (1 verdadeira). Em $V=10\\ \\text{V}$, as curvas se cruzam com $i=20\\ \\text{mA}$ para os dois, logo as resistências são iguais nessa tensão (2 verdadeira).",
+    "Para A em $20\\ \\text{V}$, o gráfico dá $i=30\\ \\text{mA}$; a potência é $P=20\\cdot 0{,}030=0{,}6\\ \\text{W}$ (3 verdadeira).",
+    "Já B em $5\\ \\text{V}$ tem $i=10\\ \\text{mA}$, de modo que $R=\\dfrac{5}{0{,}010}=500\\ \\Omega$, e não $50\\ \\Omega$ (4 falsa).",
+    "São verdadeiras 1, 2 e 3: **alternativa D**",
+  ],
+  // UFPR 2019 · Q33
+  "800053346": [
+    "Em um período, a onda avança exatamente um comprimento de onda: $\\lambda=v\\cdot T$.",
+    "Substituindo, $\\lambda=500\\ \\text{m/s}\\cdot 20\\cdot 10^{-6}\\ \\text{s}=0{,}010\\ \\text{m}$.",
+    "Convertendo, $\\lambda=10\\ \\text{mm}$: **alternativa D**",
+  ],
+  // UFPR 2019 · Q34
+  "800053347": [
+    "Do gráfico, leia um ponto fácil: com $Q=80\\ \\text{kJ}=80000\\ \\text{J}$, a variação de temperatura é $\\Delta T=40\\ ^\\circ\\text{C}$.",
+    "Como $Q=mc\\Delta T$, temos $c=\\dfrac{Q}{m\\Delta T}=\\dfrac{80000}{500\\cdot 40}=4\\ \\text{J/(g}\\cdot^\\circ\\text{C)}$.",
+    "Logo o calor específico vale $4\\ \\text{J/(g}\\cdot^\\circ\\text{C)}$: **alternativa B**",
+  ],
+  // UFPR 2019 · Q35
+  "800053348": [
+    "Por simetria, as componentes horizontais das duas trações se cancelam; quem segura o peso são as componentes verticais, cada uma igual a $T\\operatorname{sen}30^\\circ$.",
+    "O peso vale $mg=10\\cdot 10=100\\ \\text{N}$. No equilíbrio, $2T\\operatorname{sen}30^\\circ=100$, isto é, $2T\\cdot\\dfrac{1}{2}=100$.",
+    "Portanto $T=100\\ \\text{N}$ em cada cabo: **alternativa C**",
+  ],
+  // UFPR 2019 · Q36
+  "800053349": [
+    "Pressão é $P=\\dfrac{F}{A}$: força maior sobre área menor concentra o efeito.",
+    "Se a força quadruplica, a pressão quadruplica; se a área cai pela metade, a pressão dobra — os dois efeitos se multiplicam.",
+    "Logo $P_2=\\dfrac{4F}{A/2}=8\\dfrac{F}{A}=8P_1$: **alternativa E**",
+  ],
+  // UFPR 2018 · Q55
+  "800054154": [
+    "A ideia é lembrar de onde o newton nasce: força é massa vezes aceleração.",
+    "Na fórmula $F = m \\cdot a$, a massa entra em $\\text{kg}$ e a aceleração em $\\text{m/s}^2$.",
+    "Juntando as unidades: $1\\ \\text{N} = 1\\ \\text{kg} \\cdot \\dfrac{\\text{m}}{\\text{s}^2}$.",
+    "É a única opção com massa, comprimento e tempo ao quadrado no denominador: **alternativa A**",
+  ],
+  // UFPR 2018 · Q56
+  "800054155": [
+    "Compare com o modelo do MRUV, $x(t) = x_0 + v_0 t + \\dfrac{a}{2}t^2$: lendo os coeficientes, $x_0 = 5\\ \\text{m}$, $v_0 = -6\\ \\text{m/s}$ e $\\dfrac{a}{2} = 3$, ou seja, $a = 6\\ \\text{m/s}^2$. Logo, a afirmativa 1 é verdadeira.",
+    "A força é massa vezes aceleração; com $m = 600\\ \\text{g} = 0{,}6\\ \\text{kg}$, vem $F = 0{,}6 \\cdot 6 = 3{,}6\\ \\text{N}$: afirmativa 2 verdadeira.",
+    "A velocidade segue $v(t) = -6 + 6t$; em $t = 1\\ \\text{s}$, $v = -6 + 6 = 0$: afirmativa 3 verdadeira.",
+    "Já o deslocamento até $t = 3\\ \\text{s}$ não é nulo: $x(3) = 5 - 18 + 27 = 14\\ \\text{m}$, e $14 - 5 = 9\\ \\text{m} \\neq 0$, então a afirmativa 4 é falsa.",
+    "São verdadeiras 1, 2 e 3: **alternativa D**",
+  ],
+  // UFPR 2018 · Q57
+  "800054156": [
+    "No gráfico, carga e tensão crescem juntas em linha reta: a inclinação dessa reta é a capacitância.",
+    "Lendo um ponto do gráfico, $Q = 64\\ \\mu\\text{C}$ quando $V = 4\\ \\text{V}$, logo $C = \\dfrac{Q}{V} = \\dfrac{64}{4} = 16\\ \\mu\\text{F}$.",
+    "A energia guardada é a área do triângulo sob a reta, $U = \\dfrac{1}{2} C V^2$; para $V = 3\\ \\text{V}$, $U = \\dfrac{1}{2} \\cdot 16 \\cdot 3^2 = 72\\ \\mu\\text{J}$.",
+    "Portanto, $U = 72\\ \\mu\\text{J}$: **alternativa C**",
+  ],
+  // UFPR 2018 · Q58
+  "800054157": [
+    "Vamos uma a uma: 1 atm é, por definição, a pressão atmosférica padrão ao nível do mar (a $0\\ ^\\circ\\text{C}$), então a afirmativa 1 é verdadeira.",
+    "Processo a pressão constante chama-se isobárico (iso = igual, baro = pressão): afirmativa 2 verdadeira.",
+    "Quanto mais fundo no líquido, maior a coluna de líquido acima empurrando, $p = p_0 + \\rho g h$: afirmativa 3 verdadeira.",
+    "E a unidade de pressão no SI é mesmo o pascal, $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$: afirmativa 4 verdadeira.",
+    "Todas as quatro são verdadeiras: **alternativa E**",
+  ],
+  // UFPR 2018 · Q59
+  "800054159": [
+    "O índice de refração mede quanto o meio 'freia' a luz: quanto maior o índice, menor a velocidade.",
+    "A relação é $n = \\dfrac{c}{v}$, ou seja, $v = \\dfrac{c}{n}$: velocidade e índice são inversamente proporcionais.",
+    "Se $n_2 = 2n_1$, o denominador dobra e a velocidade cai pela metade: $v_2 = \\dfrac{c}{2n_1} = \\dfrac{v_1}{2}$.",
+    "Logo, $v_2 = \\dfrac{v_1}{2}$: **alternativa D**",
+  ],
+  // UFPR 2018 · Q60
+  "800054160": [
+    "Numa curva, é preciso uma força apontando para o centro para 'puxar' a moto para dentro da trajetória.",
+    "Essa força centrípeta vale $F_{cp} = \\dfrac{m v^2}{R}$; substituindo, $F_{cp} = \\dfrac{250 \\cdot 10^2}{5} = \\dfrac{25000}{5} = 5000\\ \\text{N}$.",
+    "Convertendo, $5000\\ \\text{N} = 5\\ \\text{kN}$: **alternativa B**",
+  ],
+  // UFPR 2018 · Q61
+  "800054161": [
+    "Primeiro descubra a resistência usando a potência dissipada, que cresce com o quadrado da corrente.",
+    "De $P = R i^2$, vem $R = \\dfrac{P}{i^2} = \\dfrac{1}{(0{,}100)^2} = 100\\ \\Omega$.",
+    "Com metade da corrente, a tensão também cai pela metade: $V = R i = 100 \\cdot 0{,}050 = 5\\ \\text{V}$.",
+    "Portanto, $V = 5\\ \\text{V}$: **alternativa B**",
+  ],
+  // UFPR 2018 · Q62
+  "800054162": [
+    "Leia o diagrama: $A = (V_0, P_0)$, $B = (V_0, 3P_0)$, $C = (2V_0, 3P_0)$ e $D = (3V_0, 2P_0)$.",
+    "De A para B o volume não muda ($V_0$ o tempo todo), só a pressão sobe: processo isométrico (isovolumétrico), afirmativa 1 verdadeira.",
+    "A temperatura acompanha o produto $P \\cdot V$: em C, $3P_0 \\cdot 2V_0 = 6P_0V_0$; em D, $2P_0 \\cdot 3V_0 = 6P_0V_0$. Produtos iguais, mesma temperatura: afirmativa 2 verdadeira.",
+    "De B para C o gás expande a pressão constante, então realiza trabalho diferente de zero, e de C para D a pressão cai de $3P_0$ para $2P_0$, logo não é isobárico: afirmativas 3 e 4 falsas.",
+    "São verdadeiras somente 1 e 2: **alternativa A**",
+  ],
+  // UFPR 2018 · Q63
+  "800054163": [
+    "A velocidade de uma onda é quantos comprimentos de onda passam por segundo: $v = \\lambda f$.",
+    "No gráfico, quando $f = 25\\ \\text{Hz}$, o comprimento de onda correspondente é $\\lambda = 30\\ \\text{m}$.",
+    "Multiplicando, $v = 30 \\cdot 25 = 750\\ \\text{m/s}$.",
+    "Portanto, $v = 750\\ \\text{m/s}$: **alternativa C**",
+  ],
+  // UFPR 2017 · Q37
+  "800054016": [
+    "Em série, as resistências simplesmente se somam, $R_{eq} = R_1 + R_2 + \\dots$, então o equivalente é maior que cada resistor sozinho: afirmativa 1 verdadeira.",
+    "Capacitores em paralelo ficam todos ligados entre os mesmos dois pontos, logo todos têm a mesma tensão do equivalente — não é soma de tensões: afirmativa 2 falsa.",
+    "Em série, a placa de um capacitor induz a mesma carga no vizinho, então todos têm a mesma carga $Q$, e o equivalente também fica com essa carga $Q$: afirmativa 3 verdadeira.",
+    "São verdadeiras 1 e 3: **alternativa E**",
+  ],
+  // UFPR 2017 · Q38
+  "800054017": [
+    "Mesma massa dos dois materiais: quem ocupa o mesmo volume tem a mesma densidade. Em $T = 0\\ ^\\circ\\text{C}$ as curvas se cruzam (mesmo $V$), logo as densidades são iguais: primeira afirmativa verdadeira (V).",
+    "O material Y (pontilhado) desce até o mínimo em $T = 5\\ ^\\circ\\text{C}$ e só depois volta a subir; ele se contrai até $5\\ ^\\circ\\text{C}$, não até $10\\ ^\\circ\\text{C}$: segunda afirmativa falsa (F).",
+    "Em $T = 5\\ ^\\circ\\text{C}$, Y está no seu volume mínimo $V_A$, menor que o volume de X nessa temperatura; com a mesma massa em volume menor, Y é mais denso que o líquido X e afunda: terceira afirmativa verdadeira (V).",
+    "A sequência é V – F – V: **alternativa A**",
+  ],
+  // UFPR 2017 · Q39
+  "800054018": [
+    "Pense área por área: em Eletromagnetismo, carga elétrica se mede em coulomb.",
+    "Em Termodinâmica, temperatura absoluta se mede em kelvin; em Mecânica, força se mede em newton.",
+    "E em Ondulatória, frequência se mede em hertz.",
+    "A ordem coulomb – kelvin – newton – hertz corresponde à: **alternativa B**",
+  ],
+  // UFPR 2017 · Q40
+  "800054019": [
+    "Sem variação de volume, o gás não empurra nada: em processo isovolumétrico (isocórico) o trabalho é nulo. Primeira afirmativa verdadeira (V).",
+    "Adiabático significa sem troca de calor ($Q = 0$), mas o trabalho pode mudar a energia interna, $\\Delta U = -W$: segunda afirmativa falsa (F).",
+    "Isobárico é pressão constante; calor pode sim entrar ou sair, por exemplo para o gás expandir: terceira afirmativa falsa (F).",
+    "Isotérmico é temperatura constante por definição, mesmo havendo trabalho (o calor compensa): quarta afirmativa falsa (F).",
+    "A sequência é V – F – F – F: **alternativa E**",
+  ],
+  // UFPR 2017 · Q41
+  "800054038": [
+    "Num gráfico $x \\times t$, a inclinação é a velocidade: reta inclinada com inclinação constante significa velocidade constante.",
+    "Entre $t = 20\\ \\text{s}$ e $t = 30\\ \\text{s}$ o gráfico é uma reta subindo com inclinação fixa, logo a velocidade (e a energia cinética) é constante: afirmativa 1 verdadeira.",
+    "Em $t = 15\\ \\text{s}$ o gráfico está horizontal ($x = -20\\ \\text{m}$ parado entre 10 s e 20 s): velocidade nula e sem aceleração, força resultante nula: afirmativa 2 verdadeira.",
+    "O deslocamento total é posição final menos inicial: $x(40) - x(0) = 20 - 0 = 20\\ \\text{m} \\neq 0$: afirmativa 3 falsa.",
+    "São verdadeiras 1 e 2: **alternativa B**",
+  ],
+  // UFPR 2017 · Q42
+  "800054040": [
+    "Com a tensão da casa fixa, a potência acompanha a corrente: maior corrente, maior potência, pois $P = V \\cdot i$.",
+    "No gráfico, o pico de corrente do dia é $i = 60\\ \\text{A}$, por volta das 20 h.",
+    "Então $P_{máx} = 110 \\cdot 60 = 6600\\ \\text{W} = 6{,}6\\ \\text{kW}$.",
+    "A maior potência consumida é $6{,}6\\ \\text{kW}$: **alternativa D**",
+  ],
+  // UFPR 2017 · Q43
+  "800054041": [
+    "Num tubo aberto nas duas pontas, o som fundamental encaixa meia onda dentro do tubo: $L = \\dfrac{\\lambda}{2}$.",
+    "Com $L = 34\\ \\text{cm} = 0{,}34\\ \\text{m}$, o comprimento de onda é $\\lambda = 2L = 0{,}68\\ \\text{m}$.",
+    "A frequência vem de $v = \\lambda f$: $f = \\dfrac{340}{0{,}68} = 500\\ \\text{Hz}$.",
+    "A frequência fundamental é $500\\ \\text{Hz}$: **alternativa C**",
+  ],
+  // UFPR 2017 · Q44
+  "800054042": [
+    "Energia cinética e momento juntos revelam a velocidade: $K = \\dfrac{1}{2}mv^2$ e $p = mv$, e dividindo uma pela outra sobra $\\dfrac{K}{p} = \\dfrac{v}{2}$.",
+    "Logo $v = \\dfrac{2K}{p} = \\dfrac{2 \\cdot 10 \\times 10^6}{1 \\times 10^6} = 20\\ \\text{m/s}$.",
+    "Em 10 minutos ($600\\ \\text{s}$) a velocidade constante, o deslocamento é $\\Delta x = v \\cdot t = 20 \\cdot 600 = 12000\\ \\text{m} = 12\\ \\text{km}$.",
+    "O deslocamento é de $12\\ \\text{km}$: **alternativa C**",
+  ],
+  // UFPR 2017 · Q45
+  "800054044": [
+    "No ponto mais alto a velocidade zera por um instante, mas a gravidade continua puxando: a aceleração continua sendo $g$, não zero. Afirmativa 1 falsa.",
+    "Deslocamento é posição final menos inicial; o projétil volta ao mesmo lugar, então o deslocamento total é zero, e não $2H$ (isso seria a distância percorrida). Afirmativa 2 falsa.",
+    "Sem resistência do ar, a subida e a descida são espelhadas: mesmo tempo para subir até $H$ e para cair de $H$. Afirmativa 3 verdadeira.",
+    "Somente a afirmativa 3 é verdadeira: **alternativa C**",
+  ],
+  // UFPR 2016
+  "800061459": [
+    "O sistema mede distância e tempo, então é só velocidade média: $v = \\dfrac{\\Delta x}{\\Delta t}$.",
+    "Com $\\Delta x = 3{,}0\\ \\text{m}$ e $\\Delta t = 200\\ \\text{ms} = 0{,}200\\ \\text{s}$, vem $v = \\dfrac{3{,}0}{0{,}200} = 15\\ \\text{m/s}$.",
+    "Convertendo para km/h (multiplicar por $3{,}6$): $v = 15 \\cdot 3{,}6 = 54\\ \\text{km/h}$, abaixo do limite de $60\\ \\text{km/h}$.",
+    "A velocidade determinada é $54\\ \\text{km/h}$: **alternativa C**",
+  ],
+  // UFPR 2016 · Q46
+  "800033258": [
+    "Na figura, a corda $a$ é perpendicular à direção da mola (corda $d$), que faz $30^\\circ$ com a horizontal; o nó está em equilíbrio com o peso pendurado pela corda $c$.",
+    "Olhando só ao longo da direção da mola, a tração da corda $a$ não ajuda nem atrapalha (é perpendicular); quem equilibra é a componente do peso nessa direção, $P \\operatorname{sen} 30^\\circ$.",
+    "O peso vale $P = mg = 2 \\cdot 10 = 20\\ \\text{N}$, logo a força na mola é $F = 20 \\cdot 0{,}5 = 10\\ \\text{N}$.",
+    "Pela lei de Hooke, $F = k x$, com $k = 20\\ \\text{N/cm}$: $x = \\dfrac{10}{20} = 0{,}5\\ \\text{cm}$.",
+    "A deformação da mola é $0{,}5\\ \\text{cm}$: **alternativa A**",
+  ],
+  // UFPR 2016 · Q47
+  "800053933": [
+    "Sinal viajando em linha reta: tempo é distância dividida pela velocidade, $\\Delta t = \\dfrac{\\Delta x}{v}$.",
+    "Substituindo, $\\Delta t = \\dfrac{30000\\ \\text{km}}{300000\\ \\text{km/s}} = 0{,}1\\ \\text{s}$.",
+    "O tempo de propagação é $0{,}1\\ \\text{s}$: **alternativa C**",
+  ],
+  // UFPR 2016 · Q48
+  "800053946": [
+    "Pela figura, o ramo de cima tem $R + R = 2R$ e o de baixo tem $2R + 2R = 4R$, em paralelo: $R_{eq} = \\dfrac{2R \\cdot 4R}{2R + 4R} = \\dfrac{4R}{3}$ na situação 1.",
+    "Os pontos A e B são os pontos médios dos dois ramos (resistores iguais de cada lado), então estão no mesmo potencial: $V_{AB} = 0$ na situação 1.",
+    "Ligando A a B (situação 2), ficam $R$ em paralelo com $2R$ de cada lado, $\\dfrac{2R}{3} + \\dfrac{2R}{3} = \\dfrac{4R}{3}$: a resistência equivalente não muda, e a corrente no gerador também não.",
+    "Assim: corrente igual (V), resistência diminui (F), corrente aumenta (F), $V_{AB} > 0$ (F) — sequência V – F – F – F: **alternativa D**",
+  ],
+  // UFPR 2016 · Q49
+  "800037340": [
+    "Subindo, a bolha sente menos pressão e expande; sem mudança de temperatura, vale $pV = \\text{constante}$ (lei de Boyle).",
+    "Na superfície o volume é $50\\%$ maior, $V_f = 1{,}5 V_i$, e a pressão é a atmosférica, $p_f = 10^5\\ \\text{Pa}$; logo, no início, $p_i = 1{,}5 \\cdot 10^5\\ \\text{Pa}$.",
+    "O excesso de pressão no fundo vem da coluna de água: $p_i - p_f = \\rho g h$, ou seja, $0{,}5 \\times 10^5 = 1000 \\cdot 10 \\cdot h$.",
+    "Resolvendo, $h = \\dfrac{50000}{10000} = 5\\ \\text{m}$: **alternativa C**",
+  ],
+  // UFPR 2016 · Q50
+  "800053934": [
+    "O comportamento da lente depende de comparar o índice dela ($1{,}54$) com o do meio: no gás ($1{,}02$), o índice da lente é maior, e ela age como convergente, com distância focal positiva. Primeira afirmativa verdadeira (V).",
+    "No líquido ($1{,}67$), o meio passa a ter índice maior que o da lente, e o comportamento se inverte: a lente vira divergente, com distância focal negativa. Segunda afirmativa verdadeira (V).",
+    "Como a distância focal muda (até de sinal) ao trocar de meio, ela não é a mesma em qualquer meio: terceira afirmativa falsa (F).",
+    "O raio vai do gás ($1{,}02$) para o líquido ($1{,}67$), meio mais refringente, então ele se aproxima da normal, e não se afasta: quarta afirmativa falsa (F).",
+    "A sequência é V – V – F – F: **alternativa E**",
+  ],
+  // UFPR 2016 · Q51
+  "800053935": [
+    "Entre gelo e vapor, Celsius varia $100$ graus enquanto Fahrenheit varia $212 - 32 = 180$ graus: cada grau Celsius vale $1{,}8$ grau Fahrenheit.",
+    "A relação é $T_F = 1{,}8 \\, T_C + 32$; isolando, $T_C = \\dfrac{T_F - 32}{1{,}8}$.",
+    "Para $T_F = 74{,}3$: $T_C = \\dfrac{74{,}3 - 32}{1{,}8} = \\dfrac{42{,}3}{1{,}8} = 23{,}5\\ ^\\circ\\text{C}$.",
+    "A temperatura é $23{,}5\\ ^\\circ\\text{C}$: **alternativa C**",
+  ],
+  // UFPR 2016 · Q52
+  "800035651": [
+    "O gráfico é o diagrama de fases da água: cada região (sólido, líquido, gasoso) é separada por curvas de equilíbrio entre fases.",
+    "Num diagrama de fases, o que decide o estado é o par temperatura e pressão: aquecer ou comprimir muda a fase.",
+    "Na figura, a região do líquido fica no alto e a do gasoso embaixo, o que combina com pressão no eixo vertical (ordenadas) e temperatura no eixo horizontal (abscissas).",
+    "Abscissas = temperatura e ordenadas = pressão: **alternativa D**",
+  ],
+  // UFPR 2016 · Q53
+  "800027996": [
+    "Flutuando em equilíbrio, o empuxo sustenta exatamente o peso: o líquido deslocado pesa o mesmo que o objeto.",
+    "O volume submerso é $80\\%$ de $1$ litro, ou seja, $0{,}8\\ \\text{L} = 800\\ \\text{cm}^3$ de líquido deslocado.",
+    "Esse líquido tem massa igual à do objeto, $600\\ \\text{g}$, logo a massa específica é $\\rho = \\dfrac{600}{800} = 0{,}75\\ \\text{g/cm}^3$.",
+    "A massa específica do líquido é $0{,}75\\ \\text{g/cm}^3$: **alternativa B**",
+  ],
+  // UFPR 2016 · Q54
+  "800053936": [
+    "No efeito fotoelétrico, a luz arranca elétrons do metal — mas só se cada fóton tiver energia suficiente, e a energia do fóton depende da frequência, $E = hf$.",
+    "Por isso existe uma frequência mínima (de corte), própria de cada metal: abaixo dela, nenhuma intensidade de luz produz emissão.",
+    "Isso descarta as opções que falam em intensidade limite, em carga do fóton (o fóton é neutro), em lâmpada incandescente e em faísca entre fios.",
+    "Resta a descrição com frequência maior que um valor limite dependente do metal: **alternativa E**",
+  ],
+  // UFPR 2015
+  "800005797": [
+    "A ideia é olhar se o fluxo magnético pelo anel muda: sem variação de fluxo, não há força eletromotriz induzida, como em $\\varepsilon = \\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.",
+    "Com $d$ constante, o fluxo não varia e não surge corrente: a primeira afirmativa é falsa. Na aproximação do polo norte, o fluxo para a direita aumenta; para se opor a isso, o campo induzido aponta para a esquerda e, visto pelo observador à esquerda, o sentido é anti-horário: a segunda também é falsa.",
+    "No afastamento, o fluxo para a direita diminui; o campo induzido passa a apontar para a direita, o que, visto pelo observador, corresponde ao sentido horário: a terceira é verdadeira.",
+    "Girando o anel em torno do eixo $z$, a área atravessada pelo campo muda e o fluxo varia, surgindo corrente induzida: a quarta é verdadeira. A sequência é F–F–V–V: **alternativa A**",
+  ],
+  // UFPR 2015
+  "800023227": [
+    "No equilíbrio, o fio inclinado mostra a disputa entre o peso, para baixo, e a atração elétrica horizontal: a tangente do ângulo compara essas duas forças, $\\operatorname{tg}\\theta = \\dfrac{F_e}{mg}$.",
+    "O peso da esfera 1 é $mg = 0{,}020 \\cdot 10 = 0{,}20\\ \\text{N}$; com $\\operatorname{tg}27^\\circ = 0{,}5$, a força elétrica vale $F_e = 0{,}5 \\cdot 0{,}20 = 0{,}10\\ \\text{N}$.",
+    "Pela lei de Coulomb, $F_e = \\dfrac{kQq}{d^2}$, com $d = 0{,}10\\ \\text{m}$: $0{,}10 = \\dfrac{9 \\times 10^9 \\cdot 3 \\times 10^{-6} \\cdot q}{(0{,}10)^2}$, o que dá $q = \\dfrac{1}{27} \\times 10^{-6}\\ \\text{C}$ em módulo.",
+    "Como a carga da esfera 1 é negativa, $-q = -\\dfrac{1}{27} \\times 10^{-6}\\ \\text{C}$: **alternativa C**",
+  ],
+  // UFPR 2015 · Q28
+  "800031374": [
+    "O sistema mede, na prática, quanto tempo o carro leva para percorrer a distância entre os laços: velocidade é distância dividida pelo tempo, $v = \\dfrac{\\Delta s}{\\Delta t}$.",
+    "Substituindo, $v = \\dfrac{3{,}0\\ \\text{m}}{0{,}200\\ \\text{s}} = 15\\ \\text{m/s}$.",
+    "Para passar a km/h, multiplica-se por $3{,}6$: $v = 15 \\cdot 3{,}6 = 54\\ \\text{km/h}$, abaixo do limite da via: **alternativa C**",
+  ],
+  // UFPR 2015 · Q29
+  "800053199": [
+    "A esfera é leve e quer subir: o empuxo vence o peso, e a mola esticada para baixo segura a esfera. No equilíbrio, a força elástica iguala essa diferença, $kx = E - P$.",
+    "O empuxo é o peso da água deslocada: são $5{,}0\\ \\text{g} = 0{,}0050\\ \\text{kg}$ de água, logo $E = 0{,}0050 \\cdot 10 = 0{,}050\\ \\text{N}$. O peso da esfera, de $0{,}5\\ \\text{g}$, é $P = 0{,}0005 \\cdot 10 = 0{,}005\\ \\text{N}$.",
+    "A diferença é $0{,}050 - 0{,}005 = 0{,}045\\ \\text{N}$ para uma deformação de $0{,}1\\ \\text{cm}$: $k = \\dfrac{0{,}045\\ \\text{N}}{0{,}1\\ \\text{cm}} = 0{,}45\\ \\text{N/cm}$: **alternativa A**",
+  ],
+  // UFPR 2015 · Q30
+  "800053202": [
+    "A figura traz correntes e tensões parciais; a ferramenta é a lei dos nós: a corrente que chega a um nó é igual à que sai dele.",
+    "Em $R_2$, $i_2 = \\dfrac{U_2}{R_2} = \\dfrac{2}{4} = 0{,}5\\ \\text{A}$. No nó inferior, $i_1 + i_2 = i_3$, logo $i_1 = 1{,}3 - 0{,}5 = 0{,}8\\ \\text{A}$ e $U_1 = R_1 i_1 = 3 \\cdot 0{,}8 = 2{,}4\\ \\text{V}$: a segunda afirmativa é falsa.",
+    "No nó superior, $i_4 = i_0 + i_3 = 0{,}2 + 1{,}3 = 1{,}5\\ \\text{A}$; a potência em $R_4$ é $P_4 = R_4 i_4^2 = 4 \\cdot (1{,}5)^2 = 9\\ \\text{W}$: a terceira é verdadeira.",
+    "À direita, $i_5 = i_4 - i_6 = 1{,}5 - 1 = 0{,}5\\ \\text{A}$, donde $R_5 = \\dfrac{U_5}{i_5} = \\dfrac{6}{0{,}5} = 12\\ \\Omega$ (primeira falsa) e, como $R_6$ está em paralelo sob os mesmos $6\\ \\text{V}$, $R_6 = \\dfrac{6}{1} = 6\\ \\Omega$ (quarta verdadeira). A sequência é F–F–V–V: **alternativa C**",
+  ],
+  // UFPR 2015 · Q31
+  "800053204": [
+    "A energia cinética depende do quadrado da velocidade, $E_c = \\dfrac{1}{2}mv^2$: dobrar a velocidade multiplica a energia por quatro, e não por dois. A primeira afirmativa é falsa.",
+    "A energia potencial gravitacional é medida em relação a um nível de referência escolhido: acima dele é positiva, abaixo é negativa e sobre ele é zero. A segunda é verdadeira.",
+    "Num sistema oscilatório real há atrito e outras perdas, que transformam energia mecânica em calor; a soma $E_c + E_p$ nem sempre se conserva. A terceira é falsa.",
+    "Como a velocidade entra ao quadrado, o sinal dela não importa e a energia cinética nunca é negativa. A quarta é falsa e a sequência é F–V–F–F: **alternativa E**",
+  ],
+  // UFPR 2015 · Q32
+  "800053206": [
+    "A ideia é somar as forças ao longo do movimento: a componente de $F$ puxa o sistema, enquanto peso do corpo 2 no plano e os atritos seguram; a tensão é interna e se cancela na soma.",
+    "Para o corpo 1, $N_1 = 20 \\cdot 10 - 200 \\cdot \\operatorname{sen}30^\\circ = 100\\ \\text{N}$, logo o atrito vale $0{,}1 \\cdot 100 = 10\\ \\text{N}$. Para o corpo 2, usando $\\operatorname{sen}60^\\circ = \\cos30^\\circ = 0{,}87$, a componente do peso é $60 \\cdot 0{,}87 = 52{,}2\\ \\text{N}$ e o atrito é $0{,}1 \\cdot 60 \\cdot 0{,}5 = 3\\ \\text{N}$.",
+    "Somando os dois corpos: $200 \\cdot 0{,}87 - 10 - 52{,}2 - 3 = (20 + 6)a$, ou seja, $108{,}8 = 26a$ e $a \\approx 4{,}18\\ \\text{m/s}^2$.",
+    "Olhando só o corpo 2, a tensão precisa vencer peso e atrito e ainda acelerá-lo: $T = 6 \\cdot 4{,}18 + 52{,}2 + 3 \\approx 80{,}3\\ \\text{N}$: **alternativa D**",
+  ],
+  // UFPR 2015 · Q33
+  "800053208": [
+    "Pense em quantas moléculas havia e quantas ficaram: a quantidade de gás é proporcional a $\\dfrac{PV}{T}$, e o que escapou é a diferença, medida depois a $1\\ \\text{atm}$ e $27^\\circ\\text{C}$.",
+    "Convertendo as temperaturas, $227^\\circ\\text{C} = 500\\ \\text{K}$ e $27^\\circ\\text{C} = 300\\ \\text{K}$. No início, $\\dfrac{PV}{T} = \\dfrac{4 \\cdot 25}{500} = 0{,}20$; no fim, dentro do cilindro, $\\dfrac{1 \\cdot 25}{300} \\approx 0{,}083$.",
+    "Escapou o equivalente a $0{,}20 - 0{,}083 = 0{,}117$ nessa proporção. A $1\\ \\text{atm}$ e $300\\ \\text{K}$, o volume é $V = 0{,}117 \\cdot 300 \\approx 35\\ \\text{litros}$: **alternativa B**",
+  ],
+  // UFPR 2015 · Q34
+  "800053210": [
+    "No gráfico $V \\times r$, o campo elétrico é a inclinação da curva em módulo, $E = \\left|\\dfrac{\\Delta V}{\\Delta r}\\right|$: trecho horizontal significa campo nulo e trecho reto significa campo uniforme.",
+    "Em $r = 8\\ \\text{cm}$ o gráfico é horizontal, logo $E = 0$ e a força sobre a carga é nula: a afirmativa 1 é falsa. Em $r = 2{,}5\\ \\text{cm}$, $E = \\dfrac{5{,}0\\ \\text{mV}}{5\\ \\text{cm}} = 0{,}1\\ \\text{N/C}$: a afirmativa 2 é verdadeira.",
+    "Entre $10\\ \\text{cm}$ e $20\\ \\text{cm}$ a curva é uma reta, com inclinação constante: o campo é uniforme e a afirmativa 3 é verdadeira.",
+    "Levando o elétron de $10\\ \\text{cm}$ ($V = 5{,}0\\ \\text{mV}$) a $20\\ \\text{cm}$ ($V = 0$), $\\Delta U = q\\Delta V = (-1{,}6 \\times 10^{-19}) \\cdot (-5{,}0 \\times 10^{-3}) = 8{,}0 \\times 10^{-22}\\ \\text{J}$ de aumento: a afirmativa 4 é verdadeira. Valem 2, 3 e 4: **alternativa D**",
+  ],
+  // UFPR 2015 · Q35
+  "800053212": [
+    "A imagem é 20 vezes menor que o objeto, ou seja, o aumento tem módulo $\\dfrac{1}{20}$: pela relação dada, $\\dfrac{p'}{p} = \\dfrac{1}{20}$, logo $p = 20p'$.",
+    "Na equação da lente, $\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'} = \\dfrac{1}{20p'} + \\dfrac{1}{p'} = \\dfrac{21}{20p'}$, com $f = 30\\ \\text{mm}$.",
+    "Daí $p' = \\dfrac{21 \\cdot 30}{20} = 31{,}5\\ \\text{mm}$ e a distância do objeto é $p = 20 \\cdot 31{,}5 = 630\\ \\text{mm}$: **alternativa A**",
+  ],
+  // UFPR 2015 · Q36
+  "800053214": [
+    "A frequência de batimento é a diferença entre as duas frequências: $|f_1 - f_2| = 4\\ \\text{Hz}$, com $f_2 = 88\\ \\text{Hz}$, restando $f_1 = 84\\ \\text{Hz}$ ou $f_1 = 92\\ \\text{Hz}$.",
+    "Quem decide é o comprimento de onda: como $\\lambda_2 > \\lambda_1$ e, no mesmo meio, maior comprimento de onda significa menor frequência, tem-se $f_2 < f_1$.",
+    "Portanto $f_1 = 88 + 4 = 92\\ \\text{Hz}$: **alternativa D**",
+  ],
+  // UFPR 2014
+  "800005162": [
+    "Para uma lente convergente formar imagem real, maior e invertida, o objeto precisa estar entre o foco e o dobro da distância focal: aqui, entre $1\\ \\text{cm}$ e $2\\ \\text{cm}$ da objetiva. A primeira afirmativa, que pede mais de $2\\ \\text{cm}$, é falsa.",
+    "Com o objeto a $1{,}5\\ \\text{cm}$, $\\dfrac{1}{p'} = \\dfrac{1}{f} - \\dfrac{1}{p} = 1 - \\dfrac{1}{1{,}5} = \\dfrac{1}{3}$, logo a imagem da objetiva fica a $p' = 3\\ \\text{cm}$ dela: a segunda é verdadeira.",
+    "A ocular funciona como lupa sobre essa imagem intermediária, formando imagem virtual e direita em relação a ela; como a intermediária já estava invertida, a final é virtual, invertida e maior que o objeto: a terceira é verdadeira.",
+    "Para a ocular agir como lupa, a imagem intermediária deve estar a menos de $4\\ \\text{cm}$ dela (dentro da distância focal), e não a mais: a quarta é falsa. A sequência é F–V–V–F: **alternativa B**",
+  ],
+  // UFPR 2014
+  "800005496": [
+    "Na figura, $B$ sai da página e $v$ aponta para cima; pela regra da mão direita, uma carga positiva é empurrada para a direita e descreve as trajetórias I, II e III, enquanto a negativa vai para a esquerda, na trajetória IV. A primeira afirmativa é verdadeira.",
+    "O raio da trajetória é $r = \\dfrac{mv}{|q|B}$: com cargas iguais, raio maior significa massa maior. Como $r_2 > r_1$, a partícula II tem massa maior que a I: a segunda é verdadeira.",
+    "Com massas iguais, raio maior significa carga menor; como $r_3 > r_2$, a carga de III é menor que a de II: a terceira é falsa.",
+    "Aumentar $B$ aperta as curvas, diminuindo todos os raios: a quarta é falsa. A sequência é V–V–F–F: **alternativa D**",
+  ],
+  // UFPR 2014
+  "800035647": [
+    "Com andares de $2{,}5\\ \\text{m}$, o piso do décimo andar está a $25\\ \\text{m}$ do chão. Em queda livre, a velocidade após cair uma altura $h$ é $v = \\sqrt{2gh}$, sem depender da massa.",
+    "O teto do 1º andar está a $5\\ \\text{m}$ do chão, então o martelo já caiu $20\\ \\text{m}$: $v = \\sqrt{2 \\cdot 10 \\cdot 20} = 20\\ \\text{m/s}$. A afirmativa 1 é verdadeira.",
+    "O piso do 5º andar está a $12{,}5\\ \\text{m}$, ou seja, queda de $12{,}5\\ \\text{m}$; a energia cinética é $E_c = mgh = 0{,}5 \\cdot 10 \\cdot 12{,}5 = 62{,}5\\ \\text{J}$, menor que $100\\ \\text{J}$: a afirmativa 2 é falsa.",
+    "O tempo de queda não depende da massa, pois todos os corpos caem com a mesma aceleração $g$: dobrar a massa não muda o tempo. A afirmativa 3 é falsa e só vale a 1: **alternativa A**",
+  ],
+  // UFPR 2014
+  "800037342": [
+    "A pressão no fundo é a pressão do ar na superfície mais a pressão da coluna de água: $P = P_{atm} + \\rho g h$.",
+    "A parcela da água vale $\\rho g h = 1{,}0 \\times 10^3 \\cdot 10 \\cdot 3600 = 3{,}6 \\times 10^7\\ \\text{N/m}^2$, ou seja, $360$ vezes a pressão atmosférica de $1{,}0 \\times 10^5\\ \\text{N/m}^2$.",
+    "Somando a parcela do ar, a pressão externa é $360 + 1 = 361$ vezes a pressão interna: **alternativa C**",
+  ],
+  // UFPR 2013
+  "800004944": [
+    "Dispositivo ôhmico é aquele cujo gráfico $i \\times V$ é uma reta passando pela origem, pois só assim a resistência $R = \\dfrac{V}{i}$ fica constante.",
+    "Na figura, apenas $D_1$ é uma reta; $D_2$ e $D_3$ são curvas, portanto não ôhmicos nas faixas indicadas.",
+    "Lendo um ponto de $D_1$, a $30\\ \\text{V}$ a corrente é $5{,}0\\ \\text{mA}$: $R = \\dfrac{30}{5{,}0 \\times 10^{-3}} = 6000\\ \\Omega = 6\\ \\text{k}\\Omega$, valendo também em $-30\\ \\text{V}$ pela simetria da reta.",
+    "Logo, $D_1$ é ôhmico de $-30\\ \\text{V}$ a $+30\\ \\text{V}$ com resistência de $6\\ \\text{k}\\Omega$: **alternativa D**",
+  ],
+  // UFPR 2013
+  "800033469": [
+    "A chave é a distância ao planeta: na órbita circular de $S_B$ ela é constante, mas na elipse de $S_A$ ela muda ao longo do caminho, e a força gravitacional depende dessa distância.",
+    "Assim, a força sobre $S_A$ varia e a afirmativa 1, que diz que os dois módulos são constantes, é falsa.",
+    "Como $S_A$ e $S_B$ se aproximam e se afastam um do outro, a distância entre eles varia e a energia potencial gravitacional entre os dois também: a afirmativa 2 é verdadeira.",
+    "Na elipse, $S_A$ acelera ao se aproximar do planeta e freia ao se afastar, variando energia cinética e velocidade angular: a afirmativa 3 é falsa. Só vale a 2: **alternativa B**",
+  ],
+  // UFPR 2013
+  "800035652": [
+    "Numa curva de aquecimento, trechos inclinados são aquecimento de uma fase e trechos horizontais são mudança de fase, com temperatura constante absorvendo calor latente.",
+    "Na figura, $BC$ é o patamar a $0^\\circ\\text{C}$, a fusão; depois o líquido aquece em $CD$ até $100^\\circ\\text{C}$.",
+    "O patamar seguinte, $DE$, a $100^\\circ\\text{C}$, é a vaporização, e é dele que se obtém o calor latente de vaporização; $EF$ já é aquecimento do vapor. O intervalo é $DE$: **alternativa C**",
+  ],
+  // UFPR 2012
+  "800004470": [
+    "Primeiro, quantas voltas a roda traseira dá: a $18\\ \\text{km/h} = 5\\ \\text{m/s}$, com circunferência $\\pi D = 3 \\cdot 0{,}70 = 2{,}1\\ \\text{m}$, ela gira $\\dfrac{5}{2{,}1}$ voltas por segundo.",
+    "A corrente impõe a mesma velocidade tangencial nas duas rodas dentadas: a do pedal, com diâmetro $20\\ \\text{cm}$, gira mais devagar que a traseira, de $7{,}0\\ \\text{cm}$, na razão $\\dfrac{7{,}0}{20} = 0{,}35$.",
+    "A frequência do pedal é $\\dfrac{5}{2{,}1} \\cdot 0{,}35 \\approx 0{,}83$ volta por segundo, ou seja, $0{,}83 \\cdot 60 = 50$ voltas por minuto: **alternativa E**",
+  ],
+  // UFPR 2011
+  "800004565": [
+    "No gráfico, $n$ diminui quando $\\lambda$ aumenta e fica constante em $1{,}2$ a partir de $650\\ \\text{nm}$; a velocidade no vidro é $v = \\dfrac{c}{n}$, então $n$ maior significa luz mais lenta.",
+    "Entre $450\\ \\text{nm}$ e $550\\ \\text{nm}$, $n$ varia, logo as velocidades não são iguais. A frequência de $600\\ \\text{nm}$ é $f = \\dfrac{c}{\\lambda} = \\dfrac{3{,}0 \\times 10^8}{600 \\times 10^{-9}} = 5{,}0 \\times 10^{14}\\ \\text{Hz}$, e o maior $n$ corresponde ao menor $\\lambda$, isto é, à maior frequência.",
+    "Para $700\\ \\text{nm}$, o gráfico dá $n = 1{,}2$: $v = \\dfrac{3{,}0 \\times 10^8}{1{,}2} = 2{,}5 \\times 10^8\\ \\text{m/s}$. E o menor $n$ dá a maior velocidade, não a menor: **alternativa D**",
+  ],
+  // UFPR 2011
+  "800004946": [
+    "Comportamento ôhmico aparece onde o gráfico $i \\times \\Delta V$ é uma reta pela origem: isso só acontece de $0\\ \\text{V}$ a $1\\ \\text{V}$, onde a corrente sobe proporcionalmente até $100\\ \\text{mA}$. A afirmativa 1 é verdadeira.",
+    "A $4\\ \\text{V}$, a corrente é $200\\ \\text{mA}$: $R = \\dfrac{\\Delta V}{i} = \\dfrac{4}{0{,}200} = 20\\ \\Omega$. A afirmativa 2 é verdadeira.",
+    "Entre $1\\ \\text{V}$ e $3\\ \\text{V}$ a corrente fica constante em $100\\ \\text{mA}$, então $R = \\dfrac{\\Delta V}{i}$ cresce com $\\Delta V$: a afirmativa 3 é falsa.",
+    "A $2\\ \\text{V}$, a potência é $P = \\Delta V \\cdot i = 2 \\cdot 0{,}100 = 0{,}2\\ \\text{W}$, e não $1\\ \\text{W}$: a afirmativa 4 é falsa. Valem 1 e 2: **alternativa C**",
+  ],
+  // UFPR 2011
+  "800032712": [
+    "Se as galáxias se afastam com velocidade constante, o tempo desde que estavam juntas é distância dividida pela velocidade; pela lei de Hubble, esse tempo é simplesmente $\\dfrac{1}{H_0}$, igual para todas.",
+    "Com $H_0 = 75\\ \\text{km/s}$ por Mpc e $1\\ \\text{Mpc} = 10^6 \\cdot 3 \\times 10^{16}\\ \\text{m} = 3 \\times 10^{19}\\ \\text{km}$, o tempo é $t = \\dfrac{3 \\times 10^{19}\\ \\text{km}}{75\\ \\text{km/s}} = 4 \\times 10^{17}\\ \\text{s}$.",
+    "Passando para horas, $t = \\dfrac{4 \\times 10^{17}}{3600} \\approx 1{,}11 \\times 10^{14}\\ \\text{h}$: **alternativa E**",
+  ],
+  // UFPR 2010
+  "800033471": [
+    "Para comparar as forças, olhe $F \\propto \\dfrac{m}{r^2}$: Io dá $\\dfrac{9}{4^2} = 0{,}56$ e Ganimedes dá $\\dfrac{15}{10^2} = 0{,}15$, nas unidades da tabela; a força sobre Io é maior, e a primeira afirmativa é falsa.",
+    "O período orbital depende do raio da órbita, não da massa do satélite, então a segunda é falsa. A circunferência de Calisto é $\\dfrac{20}{6} \\approx 3{,}3$ vezes a de Europa, e não quatro: a terceira também é falsa.",
+    "Quem tem maior período gira mais devagar: Calisto tem a menor velocidade angular, e não a maior, de modo que a quarta é falsa.",
+    "Pela terceira lei de Kepler, $\\dfrac{T_{Europa}}{T_{Io}} = \\left(\\dfrac{6}{4}\\right)^{3/2} \\approx 1{,}8$, aproximadamente o dobro: **alternativa E**",
+  ],
+  // UFPR 2010
+  "800035650": [
+    "A moeda parte do repouso e acelera com $g$: a distância de queda cresce com o quadrado do tempo, $h = \\dfrac{1}{2}gt^2$.",
+    "Com $t = 6\\ \\text{s}$ e $g = 10\\ \\text{m/s}^2$, $h = \\dfrac{1}{2} \\cdot 10 \\cdot 6^2 = 5 \\cdot 36$.",
+    "Portanto, a altura do mirante é de aproximadamente $180\\ \\text{m}$: **alternativa A**",
+  ],
+  // UFPR 2007
+  "800037456": [
+    "Cargas elétricas são fontes e sumidouros das linhas de campo elétrico: as linhas nascem nas cargas positivas e terminam nas negativas. A afirmativa 1 é verdadeira.",
+    "Aproximar cargas de mesmo sinal exige trabalho contra a repulsão, e esse trabalho fica guardado como energia potencial elétrica, que aumenta, e não diminui: a afirmativa 2 é falsa.",
+    "Uma espira com corrente gera campo magnético como um ímã, com polos norte e sul definidos pelo sentido da corrente, pela regra da mão direita: a afirmativa 3 é verdadeira. Valem 1 e 3: **alternativa D**",
+  ],
+  // UFPR 2006
+  "800005839": [
+    "O transformador funciona por indução: só há tensão no secundário se o fluxo magnético no núcleo variar, por isso ele serve para corrente alternada, e não para contínua.",
+    "A relação entre tensões segue o número de espiras, $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$; num transformador ideal, a potência do primário é igual à do secundário, de modo que tensão maior vem com corrente menor.",
+    "Se $N_1 < N_2$, então $U_2 > U_1$: o aparelho eleva a tensão e a corrente no secundário é menor que no primário: **alternativa E**",
+  ],
+  // UFPR 2006
+  "800036507": [
+    "Sem resistência do ar, a única força sobre cada bola é o peso; como as massas são iguais, as forças são iguais, estejam elas subindo, descendo ou paradas. A afirmativa I é falsa.",
+    "Na mesma altura, quem tem maior velocidade para cima ainda sobe mais: $b_4$ tem o maior vetor velocidade para cima da figura, logo atingirá a maior altura. A afirmativa II é verdadeira.",
+    "Todas estão só sob a gravidade, aceleradas para baixo com a mesma aceleração $g$, inclusive $b_3$, momentaneamente parada no topo. A afirmativa III é verdadeira e valem II e III: **alternativa D**",
+  ],
+  // UFRGS 2020
+  "800054519": [
+    "A ideia é somar três etapas por quilograma: aquecer o gelo de $-2\\ ^\\circ\\text{C}$ até $0\\ ^\\circ\\text{C}$, derreter e aquecer a água até $10\\ ^\\circ\\text{C}$.",
+    "Aquecer o gelo: $q_1 = 2{,}1 \\cdot 2 = 4{,}2\\ \\text{kJ/kg}$. Derreter: $q_2 = 330\\ \\text{kJ/kg}$, que é a etapa que mais consome calor.",
+    "O calor específico da água é o dobro do do gelo, $4{,}2\\ \\text{kJ/(kg}\\cdot^\\circ\\text{C)}$, logo aquecer a água pede $q_3 = 4{,}2 \\cdot 10 = 42\\ \\text{kJ/kg}$.",
+    "Somando: $q = 4{,}2 + 330 + 42 = 376{,}2\\ \\text{kJ/kg}$: **alternativa C**",
+  ],
+  // UFRGS 2019
+  "800059778": [
+    "A condição diz que a circunferência da órbita acomoda um número inteiro de comprimentos de onda de de Broglie, $2\\pi r = N\\lambda$: o elétron é tratado como partícula em órbita e como onda ao mesmo tempo, então I é verdadeira.",
+    "Nada nessa condição obriga a órbita a ser circunferencial em geral; ela apenas quantiza as órbitas permitidas no modelo, então II é falsa.",
+    "O inteiro $N = 1, 2, 3, \\ldots$ é justamente o número quântico principal que rotula a órbita ocupada, então III é verdadeira.",
+    "Estão corretas I e III: **alternativa C**",
+  ],
+  // UFRGS 2018
+  "800032698": [
+    "Pense na velocidade em relação ao solo: é a soma da velocidade da esteira com a da pessoa sobre ela, pois os sentidos coincidem.",
+    "Para percorrer $48\\ \\text{m}$ em $30\\ \\text{s}$, a velocidade em relação ao solo é $v = \\dfrac{48}{30} = 1{,}6\\ \\text{m/s}$.",
+    "Descontando a ajuda da esteira: $v_{\\text{pessoa}} = 1{,}6 - 1{,}0 = 0{,}6\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // UFRGS 2018
+  "800032830": [
+    "Do gráfico, leio um ponto fácil da reta: para $\\Delta T = 40\\ ^\\circ\\text{C}$, a barra alonga $\\Delta l = 0{,}8\\ \\text{mm}$.",
+    "A ideia da dilatação linear é $\\Delta l = l_0 \\alpha \\Delta T$; com $l_0 = 1\\ \\text{m} = 1000\\ \\text{mm}$, isolo o coeficiente: $\\alpha = \\dfrac{\\Delta l}{l_0 \\Delta T}$.",
+    "Substituindo: $\\alpha = \\dfrac{0{,}8}{1000 \\cdot 40} = 2{,}0 \\times 10^{-5}\\ /^\\circ\\text{C} = 20 \\times 10^{-6}\\ /^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // UFRGS 2018
+  "800035681": [
+    "Para o gás ideal com quantidade fixa, vale $\\dfrac{p_i V_i}{T_i} = \\dfrac{p_f V_f}{T_f}$; a pressão cai muito, então o volume deve crescer muito.",
+    "Primeiro converto as temperaturas para kelvin: $T_i = 27 + 273 = 300\\ \\text{K}$ e $T_f = -23 + 273 = 250\\ \\text{K}$.",
+    "Isolando a razão: $\\dfrac{V_f}{V_i} = \\dfrac{p_i}{p_f} \\cdot \\dfrac{T_f}{T_i} = \\dfrac{1}{0{,}005} \\cdot \\dfrac{250}{300} = 200 \\cdot \\dfrac{5}{6} \\approx 167$: **alternativa D**",
+  ],
+  // UFRGS 2017
+  "800030434": [
+    "Na figura, o polo norte do ímã aponta para o observador e o ímã se aproxima da espira 1, afastando-se da espira 2.",
+    "Na espira 1, o fluxo magnético em direção ao observador aumenta; pela lei de Lenz, a corrente induzida cria campo em sentido oposto, o que, visto pelo observador, é o sentido horário.",
+    "Na espira 2, o ímã se afasta e o fluxo em direção ao observador diminui; a corrente induzida tenta manter esse fluxo, circulando no sentido anti-horário visto pelo observador.",
+    "Logo, horário na espira 1 e anti-horário na espira 2: **alternativa C**",
+  ],
+  // UFRGS 2017
+  "800037439": [
+    "Por simetria, cada carga tem uma oposta do outro lado do centro, à mesma distância $R$; os campos dessas duplas se cancelam, e o campo resultante no centro é nulo. I é falsa.",
+    "O potencial, ao contrário do campo, é escalar e soma: cada carga contribui com $kQ/R$ no centro, totalizando $V = 6kQ/R$.",
+    "Trazer a carga $q$ do infinito (potencial zero) até o centro exige trabalho externo de módulo $|W| = qV = 6kQq/R$: II é verdadeira.",
+    "Como o campo no centro é nulo, a força sobre $q$ ali também é nula, $\\vec{F} = q\\vec{E} = 0$: III é verdadeira. Corretas II e III: **alternativa D**",
+  ],
+  // UFRGS 2017
+  "800050720": [
+    "O fluido é incompressível, então o volume que passa por segundo é o mesmo nas duas seções: $A_1 V_1 = A_2 V_2$.",
+    "Como o trecho estrangulado tem área quatro vezes menor, $A_2 = A_1/4$, a velocidade ali precisa ser quatro vezes maior para dar conta da mesma vazão.",
+    "Logo, $\\dfrac{V_2}{V_1} = \\dfrac{A_1}{A_2} = 4$: **alternativa A**",
+  ],
+  // UFRGS 2017
+  "800055170": [
+    "Por simetria, cada carga tem uma oposta do outro lado do centro, à mesma distância $R$; os campos dessas duplas se cancelam, e o campo resultante no centro é nulo. I é falsa.",
+    "O potencial, ao contrário do campo, é escalar e soma: cada carga contribui com $kQ/R$ no centro, totalizando $V = 6kQ/R$.",
+    "Trazer a carga $q$ do infinito (potencial zero) até o centro exige trabalho externo $W = qV = 6kQq/R$: II é verdadeira.",
+    "Como o campo no centro é nulo, a força sobre $q$ ali também é nula, $\\vec{F} = q\\vec{E} = 0$: III é verdadeira. Corretas II e III: **alternativa D**",
+  ],
+  // UFRGS 2016
+  "800004939": [
+    "O gráfico $i \\times V$ é curvo, e não uma reta pela origem; a resistência muda com a tensão, então o filamento não é ôhmico e I é falsa.",
+    "Em $V = 6\\ \\text{V}$, leio no gráfico $i = 1{,}0\\ \\text{A}$; a resistência nesse ponto é $R = \\dfrac{V}{i} = \\dfrac{6}{1{,}0} = 6\\ \\Omega$: II é verdadeira.",
+    "Em $V = 8\\ \\text{V}$, a corrente é $i \\approx 1{,}2\\ \\text{A}$, e a potência dissipada é $P = Vi \\approx 8 \\cdot 1{,}2 = 9{,}6\\ \\text{W}$, bem diferente de $0{,}15\\ \\text{W}$: III é falsa.",
+    "Apenas II está correta: **alternativa B**",
+  ],
+  // UFRGS 2016
+  "800015660": [
+    "O objeto está a $60\\ \\text{cm}$ do vértice, além do centro de curvatura ($2f = 40\\ \\text{cm}$); a imagem de um espelho côncavo nessa situação é real e invertida, entre o foco e o centro.",
+    "Pela equação de Gauss: $\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}$, ou seja, $\\dfrac{1}{20} = \\dfrac{1}{60} + \\dfrac{1}{p'}$.",
+    "Resolvendo, $\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{60} = \\dfrac{2}{60}$, donde $p' = 30\\ \\text{cm}$.",
+    "Imagem real, invertida, a $30\\ \\text{cm}$ do vértice: **alternativa B**",
+  ],
+  // UFRGS 2016
+  "800015891": [
+    "O impulso sobre a partícula é a variação da sua quantidade de movimento; o detalhe é que ela volta, então a velocidade final tem sinal contrário ao da inicial.",
+    "Tomando o sentido inicial como positivo: $I = m v_f - m v_i = m\\left(-\\dfrac{v_i}{2}\\right) - m v_i = -\\dfrac{3}{2} m v_i$.",
+    "O sinal só indica o sentido contrário ao movimento inicial; em módulo, $|I| = 1{,}5\\, m v_i$: **alternativa E**",
+  ],
+  // UFRGS 2016
+  "800015920": [
+    "Na figura, a corda forma três fusos (três meios comprimentos de onda) entre as extremidades fixas: $L = \\dfrac{3\\lambda}{2}$.",
+    "Com $L = 50\\ \\text{cm} = 0{,}50\\ \\text{m}$, o comprimento de onda é $\\lambda = \\dfrac{2L}{3} = \\dfrac{1{,}0}{3}\\ \\text{m}$.",
+    "A frequência sai de $v = \\lambda f$: $f = \\dfrac{v}{\\lambda} = \\dfrac{40}{1/3} = 120\\ \\text{Hz}$: **alternativa E**",
+  ],
+  // UFRGS 2015
+  "800004500": [
+    "O trabalho da gravidade depende só da queda de altura, não do caminho: $W = mgh$.",
+    "Convertendo a massa, $m = 100\\ \\text{g} = 0{,}1\\ \\text{kg}$, e usando $g = 10\\ \\text{m/s}^2$ e $h = 0{,}2\\ \\text{m}$.",
+    "Então $W = 0{,}1 \\cdot 10 \\cdot 0{,}2 = 0{,}20\\ \\text{J}$: **alternativa B**",
+  ],
+  // UFRGS 2015
+  "800004510": [
+    "A energia guardada na mola comprimida é toda gasta pelo atrito até o bloco parar; o bloco parte de $-x$ e para em $4x$, deslizando $5x$ no total.",
+    "Energia da mola: $\\dfrac{1}{2} k x^2$. Trabalho do atrito cinético em módulo: $\\mu_C m g \\cdot 5x$.",
+    "Igualando: $\\dfrac{1}{2} k x^2 = 5 \\mu_C m g x$, e cancelando um $x$ dos dois lados, $x = \\dfrac{10 \\mu_C m g}{k}$: **alternativa E**",
+  ],
+  // UFRGS 2015
+  "800005758": [
+    "A partícula parte do repouso, então quem a põe em movimento é só o campo elétrico, acelerando-a ao longo da direção do próprio campo.",
+    "Como os campos são antiparalelos, a velocidade fica sempre paralela ou antiparalela ao campo magnético; assim, a força magnética $q\\vec{v} \\times \\vec{B}$ é sempre nula e nunca curva a trajetória.",
+    "Sem força transversal, o movimento segue em linha reta na direção dos campos: **alternativa E**",
+  ],
+  // UFRGS 2015
+  "800015867": [
+    "O impulso é a área sob o gráfico $F \\times t$: um retângulo de $0$ a $1\\ \\text{s}$ mais um triângulo de $1$ a $2\\ \\text{s}$.",
+    "Área $= 4 \\cdot 1 + \\dfrac{4 \\cdot 1}{2} = 4 + 2 = 6\\ \\text{N}\\cdot\\text{s}$, no mesmo sentido do movimento.",
+    "Com $m = 1\\ \\text{kg}$, a variação de velocidade é $\\Delta v = \\dfrac{I}{m} = 6\\ \\text{m/s}$, e a velocidade final fica $v = 3 + 6 = 9\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // UFRGS 2015
+  "800036521": [
+    "Separe o movimento em duas componentes: na horizontal não há força (sem resistência do ar), então $v_x$ fica constante durante todo o voo.",
+    "Na vertical, a gravidade freia a subida e acelera a descida: $v_y$ diminui linearmente com o tempo, zera no ponto mais alto e fica negativa na queda.",
+    "Na figura da prova, o gráfico de $v_x$ constante é o II e o da reta decrescente de $v_y$ é o V, ou seja, II e V: **alternativa B**",
+  ],
+  // UFRGS 2014
+  "800004504": [
+    "O trabalho mínimo precisa pagar duas contas: elevar a caixa de $1{,}5\\ \\text{m}$ contra a gravidade e vencer o atrito ao longo dos $5\\ \\text{m}$ de rampa.",
+    "Contra a gravidade: $W_g = mgh = 120 \\cdot 9{,}8 \\cdot 1{,}5 = 1764\\ \\text{J}$. Contra o atrito: $W_{at} = 564 \\cdot 5 = 2820\\ \\text{J}$.",
+    "Somando as duas parcelas: $W = 1764 + 2820 = 4584\\ \\text{J}$: **alternativa E**",
+  ],
+  // UFRGS 2014
+  "800004546": [
+    "Potência é energia por tempo: aqui, o trabalho de elevar o carvão dividido por um minuto. Uso $g = 9{,}8\\ \\text{m/s}^2$.",
+    "A massa elevada é $3{,}30 \\times 10^{4} \\cdot 0{,}454 \\approx 1{,}50 \\times 10^{4}\\ \\text{kg}$, erguida de $0{,}305\\ \\text{m}$ em $60\\ \\text{s}$.",
+    "Então $P = \\dfrac{mgh}{\\Delta t} = \\dfrac{1{,}50 \\times 10^{4} \\cdot 9{,}8 \\cdot 0{,}305}{60} \\approx 746\\ \\text{W}$, ou seja, $1\\ \\text{hp} \\approx 746\\ \\text{W}$: **alternativa E**",
+  ],
+  // UFRGS 2014
+  "800005096": [
+    "Antes da colisão, a força de $2\\ \\text{N}$ por $6\\ \\text{s}$ dá impulso de $12\\ \\text{N}\\cdot\\text{s}$; com $m = 2\\ \\text{kg}$, a velocidade sobe de $4$ para $4 + \\dfrac{12}{2} = 10\\ \\text{m/s}$.",
+    "Na colisão, a velocidade vai de $+10\\ \\text{m/s}$ para $-3\\ \\text{m/s}$; o impulso do obstáculo, em módulo, é $|I| = m|\\Delta v| = 2 \\cdot 13 = 26\\ \\text{N}\\cdot\\text{s}$.",
+    "A variação da energia cinética na colisão é $\\Delta E_c = \\dfrac{1}{2} \\cdot 2 \\cdot (3^2 - 10^2) = 9 - 100 = -91\\ \\text{J}$.",
+    "Portanto, $26\\ \\text{N}\\cdot\\text{s}$ e $-91\\ \\text{J}$: **alternativa A**",
+  ],
+  // UFRGS 2014
+  "800005651": [
+    "Da figura, $v^2 = 0{,}998\\,c^2$; o fator relativístico é $\\gamma = \\dfrac{1}{\\sqrt{1 - v^2/c^2}} = \\dfrac{1}{\\sqrt{0{,}002}} \\approx 22{,}4$.",
+    "No referencial da Terra, o tempo de vida do múon é dilatado: $t = \\gamma t_0 \\approx 22{,}4 \\cdot 2 \\times 10^{-6} \\approx 4{,}5 \\times 10^{-5}\\ \\text{s}$.",
+    "Viajando praticamente a $c \\approx 3{,}0 \\times 10^{8}\\ \\text{m/s}$, ele percorre $d \\approx c\\,t \\approx 3{,}0 \\times 10^{8} \\cdot 4{,}5 \\times 10^{-5} \\approx 13{,}5 \\times 10^{3}\\ \\text{m}$: **alternativa C**",
+  ],
+  // UFRGS 2014
+  "800005770": [
+    "Ao subir, a esquadria se aproxima do fio e o campo magnético do fio através dela fica mais intenso: o fluxo magnético aumenta e surge corrente induzida na esquadria.",
+    "Pela lei de Lenz, a corrente induzida se opõe a esse aumento; no lado superior da esquadria, ela circula em sentido contrário ao da corrente do fio.",
+    "Correntes contrárias se repelem: o fio empurra a esquadria para baixo, e o trabalhador a sente mais pesada.",
+    "É a repulsão entre a corrente do fio e a corrente induzida, pela lei de Faraday-Lenz: **alternativa D**",
+  ],
+  // UFRGS 2014
+  "800015569": [
+    "Na figura, A e B estão sobre a equipotencial de $1\\ \\text{V}$ e D sobre a de $0\\ \\text{V}$; o trabalho da força elétrica de D até A é $W = q(V_D - V_A) = 1 \\cdot (0 - 1) = -1\\ \\text{J}$: I é verdadeira.",
+    "O campo é mais intenso onde as equipotenciais estão mais juntas; perto de C as linhas estão bem mais próximas entre si do que perto de B, logo $|E_C| > |E_B|$: II é verdadeira.",
+    "Em D as equipotenciais vizinhas têm potenciais diferentes, então o campo ali não é nulo: III é falsa.",
+    "Estão corretas I e II: **alternativa C**",
+  ],
+  // UFRGS 2014
+  "800015826": [
+    "As partículas de luz são os fótons (V), e a energia de cada fóton é dada pela frequência da onda, $E = h\\nu$ (V).",
+    "O efeito fotoelétrico é justamente a evidência do comportamento corpuscular da luz, e não do ondulatório (F).",
+    "Interferência e difração, ao contrário, evidenciam o caráter ondulatório, e não o corpuscular (F).",
+    "A sequência é V – V – F – F: **alternativa E**",
+  ],
+  // UFRGS 2014
+  "800036605": [
+    "Na câmara escura, os raios que saem do topo do objeto e passam pelo orifício chegam à parte de baixo do papel, e os da base chegam à parte de cima: a imagem sai invertida.",
+    "Isso acontece porque cada raio segue em trajetória retilínea em meio homogêneo, sem se curvar ao passar pelo orifício.",
+    "O fenômeno ilustrado é a propagação retilínea da luz: **alternativa D**",
   ],
 };
