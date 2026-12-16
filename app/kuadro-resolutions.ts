@@ -2316,10 +2316,10 @@ export const kuadroResolutions: Record<number, string[]> = {
   ],
   // AFA 2022 · Q21
   "800064003": [
-    "Equilíbrio de torques em torno da articulação A (o peso da viga não é dado, então é desprezado): a mola 1, horizontal e a $2\\ \\text{m}$ de A, tem braço vertical $2\\cos\\theta$; a carga em C, a $3\\ \\text{m}$ de A, tem braço horizontal $3\\sin\\theta$. Assim, $kx\\cdot2\\cos\\theta=P\\cdot3\\sin\\theta$, ou seja, $kx\\cdot1{,}6=P\\cdot1{,}8$ e $kx=\\dfrac{9}{8}P$.",
+    "Equilíbrio de torques em torno da articulação A (a massa da viga é desprezível): a mola 1, horizontal e a $2\\ \\text{m}$ de A, tem braço vertical $2\\cos\\theta$; a carga em C, a $3\\ \\text{m}$ de A, tem braço horizontal $3\\sin\\theta$. Assim, $kx\\cdot2\\cos\\theta=P\\cdot3\\sin\\theta$, ou seja, $kx\\cdot1{,}6=P\\cdot1{,}8$ e $kx=\\dfrac{9}{8}P$.",
     "Na queda, a carga desce $2\\ \\text{m}$ até o aparador e mais $0{,}40\\ \\text{m}$ comprimindo a mola 2 até parar: $P(2+0{,}40)=\\dfrac{1}{2}k(0{,}40)^2$, donde $k=30P$ (com $P$ em newtons, $k$ em N/m).",
     "Juntando as duas: $x=\\dfrac{9P/8}{30P}=0{,}0375\\ \\text{m}=3{,}75\\ \\text{cm}$.",
-    "Esse valor não aparece entre as alternativas ($7{,}5$ é o dobro dele): a questão, como está, não tem alternativa válida — foi anulada na prova original — e o resultado correto, desprezando a massa da viga, é $x=3{,}75\\ \\text{cm}$",
+    "Logo, antes do corte do fio, a deformação da mola 1 era $x=3{,}75\\ \\text{cm}$: **alternativa A**"
   ],
   // AFA 2022 · Q22
   "800064008": [
@@ -2702,11 +2702,11 @@ export const kuadroResolutions: Record<number, string[]> = {
   ],
   // AFA 2018 (adaptada_AFA_2018)
   "800022101": [
-    "Pela figura, o campo resultante em M é vertical e para baixo, ou seja, sua componente horizontal é nula (geometricamente, o ângulo com o lado do triângulo equilátero é $30^\\circ$). É essa condição que amarra as cargas desconhecidas.",
+    "O campo resultante em M forma $30^\\circ$ com o lado $q_2q_3$ e está apontado para baixo, ou seja, é vertical: sua componente horizontal é nula. É essa condição que amarra as cargas desconhecidas.",
     "Com lado $L$, M dista $L/2$ de $q_2=+Q$ e de $q_3$, e $\\dfrac{\\sqrt{3}L}{2}$ de $q_1$. Anulando a componente horizontal dos três campos, obtém-se $q_3-\\dfrac{q_1}{\\sqrt{3}}=Q$.",
     "Substituindo essa relação na componente vertical, ela fica proporcional a $\\dfrac{8}{3}q_1$; como o campo aponta para baixo, $q_1<0$.",
     "A condição sobre as forças, $|q_1|Q<Q|q_3|$, dá $|q_1|<|q_3|$. Se $q_3$ fosse negativa, teríamos $|q_3|=\\dfrac{|q_1|}{\\sqrt{3}}-Q<|q_1|$, contradição. Logo $q_3>0$.",
-    "O potencial em M é $V_M=\\dfrac{2k}{L}\\left(\\dfrac{q_1}{\\sqrt{3}}+Q+q_3\\right)=\\dfrac{4k}{L}q_3>0$: o potencial em M é positivo — **alternativa B**",
+    "O potencial em M é $V_M=\\dfrac{2k}{L}\\left(\\dfrac{q_1}{\\sqrt{3}}+Q+q_3\\right)=\\dfrac{4k}{L}q_3>0$: o potencial em M é positivo — **alternativa B**"
   ],
   // AFA 2018
   "800023736": [
@@ -2876,10 +2876,10 @@ export const kuadroResolutions: Record<number, string[]> = {
   ],
   // AFA 2015 · Q52
   "800004808": [
-    "Como as rampas estão livres sobre o piso sem atrito, cada conjunto esfera–rampa conserva a quantidade de movimento horizontal e também a energia mecânica: a esfera não chega à base com $\\sqrt{2gR}$, porque parte da energia $mgR$ vira energia cinética da rampa que recua.",
-    "Para uma esfera de massa $m$ numa rampa de massa $M$ que sai com velocidade $V$, as duas conservações dão $mv=MV$ e $mgR=\\dfrac{mv^2}{2}+\\dfrac{MV^2}{2}$, de onde $V^2=\\dfrac{2mgR}{M(M+m)}$: a razão $m_1/m_2$ depende dos valores das velocidades das rampas lidas nos gráficos $x\\times t$, e não apenas de elas serem iguais ou não.",
-    "Mesmo supondo, como sugere a leitura usual dos gráficos, que as duas rampas saiam com a mesma velocidade $V$, a relação acima daria $\\dfrac{m_1}{m_2}=\\dfrac{200-2V^2}{4(200-V^2)}\\leq\\dfrac{1}{4}$, valor que não aparece entre as opções $\\dfrac{1}{2}$, $1$, $2$ e $\\dfrac{3}{2}$.",
-    "Portanto, do jeito que está enunciada (e sem os gráficos $x\\times t$ na figura), a questão não tem alternativa fisicamente válida e precisa ser adaptada antes de entrar no acervo.",
+    "As rampas estão livres sobre o piso sem atrito, então cada conjunto esfera–rampa conserva a quantidade de movimento horizontal e a energia mecânica: a esfera não chega à base com $\\sqrt{2gR}$, porque parte da energia $mgR$ vira energia cinética da rampa que recua.",
+    "Para uma esfera de massa $m$ numa rampa de massa $M$ que sai com velocidade $V$, as duas conservações dão $mv=MV$ e $mgR=\\dfrac{mv^2}{2}+\\dfrac{MV^2}{2}$. Eliminando $v$, obtém-se $m=\\dfrac{M^2V^2}{2gR-MV^2}$.",
+    "As duas rampas saem com a mesma velocidade $V$, com $M_A=1\\ \\text{kg}$ e $M_B=2\\ \\text{kg}$: $m_1=\\dfrac{V^2}{2gR-V^2}$ e $m_2=\\dfrac{4V^2}{2gR-2V^2}$, logo $\\dfrac{m_1}{m_2}=\\dfrac{gR-V^2}{2(2gR-V^2)}$.",
+    "Como $V>0$, tem-se $gR-V^2<2gR-V^2$ e a razão fica abaixo de $\\dfrac{1}{4}$: $\\dfrac{m_1}{m_2}<\\dfrac{1}{4}$ — **alternativa A**"
   ],
   // AFA 2015 · Q53
   "800004499": [
@@ -5655,8 +5655,8 @@ export const kuadroResolutions: Record<number, string[]> = {
   "800082196": [
     "Quem segura a moeda na plataforma girando é o atrito estático, fazendo o papel de força centrípeta: no limite, $\\mu mg=m\\omega^2 R$, e a massa cancela.",
     "A plataforma faz $30$ rotações por minuto, ou seja, $0{,}5\\ \\text{Hz}$; com $\\pi=3$, $\\omega=2\\pi\\cdot 0{,}5=3\\ \\text{rad/s}$.",
-    "Com os dados como impressos ($\\mu=0{,}78$ e $g=10\\ \\text{m/s}^2$): $R=\\dfrac{\\mu g}{\\omega^2}=\\dfrac{0{,}78\\cdot 10}{9}\\approx 0{,}87\\ \\text{m}$.",
-    "Esse valor não aparece em nenhuma alternativa (a maior é $0{,}54\\ \\text{m}$), então, como está impressa, a questão não tem alternativa válida — o valor $0{,}20\\ \\text{m}$ da primeira alternativa só sairia se o coeficiente fosse $\\mu=0{,}18$, o que indica erro de transcrição do enunciado a corrigir na curadoria.",
+    "Com $\\mu=0{,}18$ e $g=10\\ \\text{m/s}^2$: $R=\\dfrac{\\mu g}{\\omega^2}=\\dfrac{0{,}18\\cdot 10}{9}=0{,}20\\ \\text{m}$.",
+    "A máxima distância do centro sem deslizar é $0{,}20\\ \\text{m}$: **alternativa A**"
   ],
   // ESPCEX 2023 · Q27
   "800082197": [
@@ -6773,12 +6773,11 @@ export const kuadroResolutions: Record<number, string[]> = {
   "Portanto: **alternativa A**",
 ],
 // ESPCEX 2009 · Q11
-"800071101": [
-  "Pressão é força repartida pela área, $p=\\dfrac{F}{A}$, logo a força num pedacinho de pele é $F=pA$.",
-  "Uma atmosfera vale cerca de $10^5\\ \\text{Pa}$ e a área é $1\\ \\text{cm}^2=10^{-4}\\ \\text{m}^2$, então $F=10^5\\cdot 10^{-4}=10\\ \\text{N}$.",
-  "Esse valor, $10\\ \\text{N}$, não aparece em nenhuma alternativa; o gabarito D só sai usando literalmente os '$10\\ \\text{Pa}$' impressos no enunciado, que não correspondem a uma atmosfera.",
-  "Questão sem alternativa válida como está: fica registrada como candidata a adaptação/correção, sem forçar letra",
-],
+  "800071101": [
+    "Pressão é força repartida pela área, $p=\\dfrac{F}{A}$, logo a força num pedacinho de pele é $F=pA$.",
+    "Uma atmosfera vale cerca de $10^5\\ \\text{Pa}$ e a área é $1\\ \\text{cm}^2=10^{-4}\\ \\text{m}^2$, então $F=10^5\\cdot 10^{-4}=10\\ \\text{N}=10^1\\ \\text{N}$.",
+    "A força em cada $1\\ \\text{cm}^2$ de pele é $10^1\\ \\text{N}$: **alternativa D**"
+  ],
 // ESPCEX 2009 · Q12
 "800071102": [
   "Sem atrito, a energia mecânica se conserva: a altura perdida pelo trenó vira velocidade.",
@@ -7677,10 +7676,10 @@ export const kuadroResolutions: Record<number, string[]> = {
   ],
   // UFPR 2023 · Q31
   "800080840": [
-    "A força constante empurrando o objeto ao longo do deslocamento realiza trabalho, e esse trabalho vira energia cinética: $Fd=\\dfrac{1}{2}mv^2$. Atenção: no acervo a massa aparece transcrita como '10 cm', que é unidade de comprimento; o valor compatível com a questão é $m=0{,}50\\ \\text{kg}$, e é com ele que a conta fecha.",
+    "A força constante empurrando o objeto ao longo do deslocamento realiza trabalho, e esse trabalho vira energia cinética: $Fd=\\dfrac{1}{2}mv^2$, com $m=0{,}50\\ \\text{kg}$.",
     "O trabalho da força é $Fd=160\\cdot 0{,}10=16\\ \\text{J}$, com o deslocamento $d=10\\ \\text{cm}=0{,}10\\ \\text{m}$.",
     "Igualando à energia cinética: $16=\\dfrac{1}{2}\\cdot 0{,}50\\cdot v^2$, donde $v^2=64$ e $v=8\\ \\text{m/s}$.",
-    "O módulo da velocidade após o deslocamento é $v=8\\ \\text{m/s}$: **alternativa C**",
+    "O módulo da velocidade após o deslocamento é $v=8\\ \\text{m/s}$: **alternativa C**"
   ],
   // UFPR 2023 · Q32
   "800080841": [
@@ -10342,9 +10341,9 @@ export const kuadroResolutions: Record<number, string[]> = {
   ],
   // EEAR 2016 · 800022108
   "800022108": [
-    "O marcador saiu do nível máximo sem vazamento: o volume do diesel passou a ocupar uma fração menor da capacidade do tanque.",
-    "Isso acontece quando, ao aquecer de $10^\\circ\\text{C}$ para $30^\\circ\\text{C}$, a capacidade do tanque cresce proporcionalmente mais do que o volume do combustível.",
-    "Entre as afirmações, a que descreve essa situação é a de que o tanque tem coeficiente de dilatação maior que o do combustível: **alternativa C**",
+    "O tanque foi enchido até o nível máximo a $30^\\circ\\text{C}$ e, no dia seguinte, a $10^\\circ\\text{C}$, o marcador já não estava no máximo, sem vazamento: ao esfriar, o volume do diesel passou a ocupar uma fração menor da capacidade do tanque.",
+    "Isso acontece porque o diesel se contrai proporcionalmente mais do que o tanque metálico: o coeficiente de dilatação do combustível é maior que o do tanque.",
+    "Entre as afirmações, a que descreve essa situação é a de que o óleo diesel tem coeficiente de dilatação maior que o próprio tanque de combustível: **alternativa C**"
   ],
   // EEAR 2016 · 800022270
   "800022270": [
