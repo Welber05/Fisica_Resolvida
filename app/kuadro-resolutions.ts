@@ -1,11 +1,11 @@
-// Resoluções textuais do Kuadro: 584 de 1.729 objetivas e 0 de 573 discursivas.
+// Resoluções textuais do Kuadro: 665 de 1.729 objetivas e 0 de 573 discursivas.
 // Ordem: objetivas por instituição, das maiores primeiro (FUVEST, AFA, UNESP,
 // ESPCEX, UNICAMP...), anos recentes para trás dentro de cada uma.
 // Levas: FUVEST 2024-2016 (81 questões; sem FUVEST 2023 no acervo) e
 // FUVEST 2015-2009 (69 questões), FUVEST 2008-2001 (83 questões; sem 2006
 // no acervo) e FUVEST 2000-1987 (68 questões) — FUVEST fechada: 301 de 301.
 // AFA: 2023 a 2007 completas no acervo — AFA fechada: 264 de 264.
-// UNESP: 2024 e 2023 (19 de 227). AFA 2022 Q21 anulada
+// UNESP: 2024 a 2017 (100 de 227). AFA 2022 Q21 anulada
 // na prova original e AFA 2015 Q52 sem alternativa válida: candidatas a
 // adaptação ao final.
 // Formato confirmado pelo Welber: passo a passo, com fórmulas desenhadas
@@ -4065,5 +4065,591 @@ export const kuadroResolutions: Record<number, string[]> = {
     "Lendo o gráfico ao longo do ramo, o potencial cai $50\\ \\text{V}$ ao atravessar $R_1$ (de $80\\ \\text{V}$ para $30\\ \\text{V}$) e cai $30\\ \\text{V}$ ao atravessar $R_2$ (de $30\\ \\text{V}$ para $0$): trechos sem resistor não têm queda.",
     "Pela primeira lei de Ohm, $U=Ri$, ou seja, $R=\\dfrac{U}{i}$: $R_1=\\dfrac{50}{2}=25\\ \\Omega$ e $R_2=\\dfrac{30}{2}=15\\ \\Omega$.",
     "Conferindo: a queda total é $50+30=80\\ \\text{V}$ sobre $25+15=40\\ \\Omega$, o que dá os $2\\ \\text{A}$ do amperímetro. Logo, $R_1=25\\ \\Omega$ e $R_2=15\\ \\Omega$: **alternativa D**",
+  ],
+  // UNESP 2022 · Q51
+  "800073975": [
+    "Depois que perde contato com a trave, a atleta vira um projétil: na horizontal, sem força atuando, ela mantém a velocidade $v_0$; na vertical, cai acelerada pela gravidade.",
+    "Pela figura, o centro de massa desce de $1{,}8\\ \\text{m}$ para $1{,}0\\ \\text{m}$, ou seja, cai $\\Delta h=0{,}8\\ \\text{m}$ partindo sem velocidade vertical: $\\Delta h=\\dfrac{1}{2}gt^2$.",
+    "Com $g=10\\ \\text{m/s}^2$: $0{,}8=5t^2$, logo $t^2=0{,}16$ e $t=0{,}4\\ \\text{s}$ de voo.",
+    "Nesse tempo, ela avança $2{,}0\\ \\text{m}$ na horizontal: $v_0=\\dfrac{2{,}0}{0{,}4}=5{,}0\\ \\text{m/s}$.",
+    "Portanto, a velocidade horizontal de saída é $5{,}0\\ \\text{m/s}$: **alternativa C**",
+  ],
+  // UNESP 2022 · Q52
+  "800073976": [
+    "Leia o diagrama: o volume fica fixo em $V=20\\times10^{-3}\\ \\text{m}^3$ e a pressão sobe de $2\\times10^5$ para $6\\times10^5\\ \\text{Pa}$ — é o aquecimento a volume constante, sem trabalho realizado.",
+    "Sem trabalho, todo o calor absorvido vira energia interna: $Q=\\Delta U=n\\,c_V\\,\\Delta T$. Falta achar quanto a temperatura subiu.",
+    "Da equação dos gases, a volume constante: $\\Delta P\\cdot V=nR\\,\\Delta T$, ou seja, $\\Delta T=\\dfrac{(4\\times10^5)(20\\times10^{-3})}{4\\cdot 8}=\\dfrac{8000}{32}=250\\ \\text{K}$.",
+    "Então $Q=4\\cdot 12\\cdot 250=12000\\ \\text{J}$.",
+    "Portanto, o calor absorvido foi de $12000\\ \\text{J}$: **alternativa D**",
+  ],
+  // UNESP 2022 · Q53
+  "800073977": [
+    "O ângulo limite conta o índice do bloco: quando a luz sai do bloco para o ar raspando a superfície (refração a $90^\\circ$), a incidência interna é $30^\\circ$.",
+    "Pela lei de Snell nesse caso-limite: $n_{\\text{bloco}}\\,\\text{sen}\\,30^\\circ=1\\cdot\\text{sen}\\,90^\\circ$, logo $n_{\\text{bloco}}=\\dfrac{1}{0{,}5}=2$.",
+    "Agora no sentido contrário, do ar para o bloco com incidência de $60^\\circ$: $1\\cdot\\text{sen}\\,60^\\circ=2\\cdot\\text{sen}\\,r$, donde $\\text{sen}\\,r=\\dfrac{\\sqrt{3}/2}{2}=\\dfrac{\\sqrt{3}}{4}$.",
+    "Na tabela, $\\text{sen}\\,r=\\dfrac{\\sqrt{3}}{4}$ corresponde a $r=25{,}6^\\circ$: **alternativa A**",
+  ],
+  // UNESP 2022 · Q54
+  "800073978": [
+    "Repare no que as duas figuras têm em comum: as pessoas estão à mesma distância $L$ da parede, começaram juntas e o intervalo de tempo é o mesmo.",
+    "Nas duas configurações, a perturbação já percorreu toda a corda e chegou à parede. Ou seja, cada onda andou a mesma distância $L$ no mesmo tempo $\\Delta t$.",
+    "Logo as velocidades são iguais: $v_1=v_2=\\dfrac{L}{\\Delta t}$. O que muda de uma figura para outra é a frequência com que cada pessoa balança a corda (e, com ela, o comprimento de onda), não a velocidade de propagação.",
+    "Portanto, $v_2=1{,}0\\cdot v_1$: **alternativa A**",
+  ],
+  // UNESP 2022 · Q55
+  "800073979": [
+    "Pense no microfone como um gerador em miniatura: a bobina se move dentro do campo magnético do ímã, ora se aproximando, ora se afastando.",
+    "Esse vaivém faz variar a quantidade de campo magnético que atravessa a bobina, isto é, o fluxo magnético através dela.",
+    "Pela lei de Faraday, fluxo variando induz uma tensão elétrica na bobina — e, com o circuito fechado, uma corrente induzida que oscila junto com o som.",
+    "Portanto, a corrente nasce da variação do fluxo magnético através da bobina: **alternativa B**",
+  ],
+  // UNESP 2022 · Q76
+  "800067887": [
+    "No gráfico velocidade × tempo, a distância percorrida é a área sob a curva — aqui, um triângulo de base $(T_1+T_2)$ e altura $V_{\\text{máx}}$.",
+    "A velocidade máxima é atingida ao fim da aceleração: partindo do repouso, $V_{\\text{máx}}=a_1 T_1$.",
+    "A distância entre os semáforos é $\\Delta s=\\dfrac{V_{\\text{máx}}(T_1+T_2)}{2}$, e o tempo total é $(T_1+T_2)$.",
+    "Dividindo, o tempo total cancela: $v_{\\text{média}}=\\dfrac{\\Delta s}{T_1+T_2}=\\dfrac{V_{\\text{máx}}}{2}=\\dfrac{a_1 T_1}{2}$ — metade da velocidade máxima, como em qualquer gráfico triangular.",
+    "Portanto, a velocidade escalar média foi $\\dfrac{a_1 T_1}{2}$: **alternativa D**",
+  ],
+  // UNESP 2022 · Q76
+  "800067970": [
+    "Os pontos A e B giram juntos, varrendo o mesmo ângulo de $30^\\circ$ no mesmo tempo — mas A está mais longe do centro, então descreve um arco maior e anda mais rápido.",
+    "A diferença entre os arcos é proporcional à diferença entre os raios, que a figura dá: A está $18\\ \\text{cm}$ mais longe que B.",
+    "Com $\\pi=3$, o ângulo vale $30^\\circ=\\dfrac{\\pi}{6}=0{,}5\\ \\text{rad}$, e a diferença de arco é $\\Delta s=18\\cdot 0{,}5=9\\ \\text{cm}$.",
+    "Isso em $3\\ \\text{s}$: $v_A-v_B=\\dfrac{9}{3}=3{,}0\\ \\text{cm/s}$.",
+    "Portanto, $v_A-v_B=3{,}0\\ \\text{cm/s}$: **alternativa C**",
+  ],
+  // UNESP 2022 · Q77
+  "800067895": [
+    "Desenhe o triângulo do fio: comprimento $65\\ \\text{cm}$, raio da trajetória $60\\ \\text{cm}$ — é o triângulo $5$-$12$-$13$ ampliado, então a altura vertical vale $25\\ \\text{cm}$.",
+    "A tração é inclinada; sua componente vertical é quem segura o peso da esfera, pois ela não sobe nem desce.",
+    "O cosseno do ângulo com a vertical é $\\dfrac{25}{65}=\\dfrac{5}{13}$, logo $T\\cdot\\dfrac{5}{13}=mg=0{,}5\\cdot 10=5\\ \\text{N}$.",
+    "Donde $T=5\\cdot\\dfrac{13}{5}=13\\ \\text{N}$ (a componente horizontal, sozinha, faz o papel de força centrípeta).",
+    "Portanto, a tração no fio é de $13\\ \\text{N}$: **alternativa C**",
+  ],
+  // UNESP 2022 · Q77
+  "800067975": [
+    "É a lei da gravitação de Newton aplicada a dois corpos bem pesados e bem distantes: $F=\\dfrac{G\\,M\\,m}{d^2}$.",
+    "Monte as massas: a estrela tem $0{,}025\\cdot 2\\times10^{30}=5\\times10^{28}\\ \\text{kg}$ e o exoplaneta, $5\\cdot 2\\times10^{27}=1\\times10^{28}\\ \\text{kg}$; a distância é $40\\ \\text{UA}=40\\cdot 1{,}5\\times10^{11}=6\\times10^{12}\\ \\text{m}$.",
+    "Substituindo: $F=\\dfrac{6\\times10^{-11}\\cdot 5\\times10^{28}\\cdot 1\\times10^{28}}{(6\\times10^{12})^2}=\\dfrac{3\\times10^{46}}{3{,}6\\times10^{25}}\\approx 8{,}3\\times10^{20}\\ \\text{N}$.",
+    "Portanto, a atração gravitacional é de aproximadamente $8{,}3\\times10^{20}\\ \\text{N}$: **alternativa A**",
+  ],
+  // UNESP 2022 · Q78
+  "800067901": [
+    "Sem atrito, a energia mecânica se conserva do ponto 1 ao ponto 3 — e no ponto 3, o mais alto do voo, a velocidade vertical é zero: sobra só a componente horizontal, que é o que se pede.",
+    "Do ponto 1 ($1{,}8\\ \\text{m}$) ao ponto 3 ($1{,}6\\ \\text{m}$), a esfera desce $0{,}2\\ \\text{m}$: a energia potencial perdida vira energia cinética.",
+    "Logo $mg\\cdot 0{,}2=\\dfrac{1}{2}mv^2$, a massa cancela e $v=\\sqrt{2\\cdot 10\\cdot 0{,}2}=\\sqrt{4}=2{,}0\\ \\text{m/s}$.",
+    "Portanto, no ponto 3 a componente horizontal vale $2{,}0\\ \\text{m/s}$: **alternativa C**",
+  ],
+  // UNESP 2022 · Q78
+  "800067978": [
+    "Força aplicada durante um tempo entrega impulso, e impulso é variação da quantidade de movimento: no gráfico força × tempo, ele é a área sob a curva.",
+    "Leia o gráfico em dois retângulos: força $F$ durante $T_1$ e força $2F$ durante $T_2$. O impulso total é $I=F T_1+2F T_2=F(T_1+2T_2)$.",
+    "O veículo parte do repouso, então $I=Mv-0$, donde $v=\\dfrac{F(T_1+2T_2)}{M}$.",
+    "Portanto, a velocidade final é $\\dfrac{F(T_1+2T_2)}{M}$: **alternativa B**",
+  ],
+  // UNESP 2022 · Q79
+  "800067906": [
+    "Primeiro, quanta energia a peça precisa receber para ir de $20$ a $80\\ ^\\circ\\text{C}$: $Q=m\\,c\\,\\Delta T$.",
+    "Com $m=200\\ \\text{g}$, $c=0{,}03\\ \\text{cal/(g}\\cdot^\\circ\\text{C)}$ e $\\Delta T=60\\ ^\\circ\\text{C}$: $Q=200\\cdot 0{,}03\\cdot 60=360\\ \\text{cal}=1440\\ \\text{J}$.",
+    "O gráfico mostra potência constante de $2\\ \\text{W}$, ou seja, $2$ joules por segundo entrando na peça.",
+    "O tempo até juntar os $1440\\ \\text{J}$ é $t=\\dfrac{1440}{2}=720\\ \\text{s}=12\\ \\text{min}$.",
+    "Portanto, o alarme dispara pela primeira vez em $t=12\\ \\text{min}$: **alternativa E**",
+  ],
+  // UNESP 2022 · Q79
+  "800067982": [
+    "A pergunta escondida é: a água tem calor suficiente para aquecer e derreter todo o gelo? Faça as contas dos dois lados, tomando $0\\ ^\\circ\\text{C}$ como referência.",
+    "Para o gelo sair de $-40\\ ^\\circ\\text{C}$ e derreter por completo: aquecer custa $100\\cdot 0{,}5\\cdot 40=2000\\ \\text{cal}$ e fundir custa $100\\cdot 80=8000\\ \\text{cal}$, total $10000\\ \\text{cal}$.",
+    "A água, esfriando até $0\\ ^\\circ\\text{C}$, pode ceder $600\\cdot 1\\cdot 10+800\\cdot 1\\cdot 5=6000+4000=10000\\ \\text{cal}$.",
+    "Os valores batem exatamente: o gelo derrete inteiro e tudo para em $0\\ ^\\circ\\text{C}$, sem sobrar calor para aquecer a mistura.",
+    "Portanto, restam $1500\\ \\text{g}$ de água líquida a $0\\ ^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // UNESP 2022 · Q80
+  "800067915": [
+    "Traduza a figura para a linguagem da equação de Gauss: a imagem A' está a uma distância $x$ do vértice, atrás do espelho (imagem virtual, $d'=-x$), e o centro de curvatura está a $y$, logo o raio é $R=y$ e o foco, num espelho convexo, é $f=-\\dfrac{y}{2}$.",
+    "Aplique $\\dfrac{1}{f}=\\dfrac{1}{d}+\\dfrac{1}{d'}$: $-\\dfrac{2}{y}=\\dfrac{1}{d}-\\dfrac{1}{x}$.",
+    "Isolando: $\\dfrac{1}{d}=\\dfrac{1}{x}-\\dfrac{2}{y}=\\dfrac{y-2x}{x\\,y}$.",
+    "Invertendo, $d=\\dfrac{x\\,y}{y-2x}$: **alternativa D**",
+  ],
+  // UNESP 2022 · Q80
+  "800067986": [
+    "O Sol está tão longe que seus raios chegam paralelos: a imagem se forma no foco do espelho. Se ela apareceu a $40\\ \\text{cm}$, a distância focal é $f=40\\ \\text{cm}$.",
+    "Imagem direita e ampliada em espelho côncavo só acontece com o rosto entre o vértice e o foco, formando imagem virtual atrás do espelho.",
+    "Ampliação de $2$ vezes significa $A=-\\dfrac{d'}{d}=2$, ou seja, $d'=-2d$ (o sinal negativo marca a imagem virtual).",
+    "Na equação de Gauss: $\\dfrac{1}{40}=\\dfrac{1}{d}-\\dfrac{1}{2d}=\\dfrac{1}{2d}$, donde $d=20\\ \\text{cm}$.",
+    "Portanto, ela deve se posicionar a $20\\ \\text{cm}$ do espelho: **alternativa D**",
+  ],
+  // UNESP 2022 · Q81
+  "800067923": [
+    "Ao passar de uma região para outra, a onda muda de velocidade, mas a frequência é quem manda no ritmo e não muda — quem se ajusta é o comprimento de onda: $v=\\lambda f$.",
+    "A velocidade em águas rasas é $v=\\sqrt{g h}$, proporcional à raiz da profundidade. A razão entre as velocidades é $\\dfrac{v_2}{v_1}=\\sqrt{\\dfrac{h_2}{h_1}}=\\sqrt{\\dfrac{0{,}9}{3{,}6}}=\\sqrt{\\dfrac{1}{4}}=\\dfrac{1}{2}$.",
+    "Com a mesma frequência, o comprimento de onda cai na mesma proporção: $\\lambda_2=\\dfrac{12}{2}=6\\ \\text{m}$.",
+    "Portanto, $\\lambda_2=6\\ \\text{m}$: **alternativa A**",
+  ],
+  // UNESP 2022 · Q81
+  "800067987": [
+    "Luz visível e raios gama são a mesma coisa em faixas diferentes: ondas eletromagnéticas. O que muda entre elas é a frequência (e, com ela, o comprimento de onda).",
+    "No vácuo, toda onda eletromagnética se propaga com a mesma velocidade, a da luz — é por isso que as duas imagens da Lua, visível e gama, chegam juntas à Terra.",
+    "Os raios gama têm frequência maior e comprimento de onda menor que a luz visível, o que os torna mais energéticos, e não inofensivos.",
+    "Portanto, frequências e comprimentos de onda diferentes, mas mesma velocidade no vácuo: **alternativa E**",
+  ],
+  // UNESP 2022 · Q82
+  "800067929": [
+    "Energia consumida é potência vezes tempo. Leia as embalagens: chuveiro de $7500\\ \\text{W}$ e lâmpada de $20\\ \\text{W}$.",
+    "No banho de $12$ minutos ($0{,}2\\ \\text{h}$), o chuveiro gasta $E=7500\\cdot 0{,}2=1500\\ \\text{Wh}$.",
+    "Para a lâmpada gastar o mesmo: $t=\\dfrac{1500\\ \\text{Wh}}{20\\ \\text{W}}=75\\ \\text{h}$ — repare que o chuveiro tem $375$ vezes a potência da lâmpada, então o tempo dela é $375$ vezes os $12$ minutos.",
+    "Portanto, a lâmpada precisa ficar acesa por $75$ horas: **alternativa B**",
+  ],
+  // UNESP 2022 · Q82
+  "800068000": [
+    "O manual informa potência de $7000\\ \\text{W}$ ($7\\ \\text{kW}$) e consumo mensal de $42\\ \\text{kWh}$: dividindo um pelo outro, sai o tempo total de banho no mês.",
+    "Tempo mensal de uso: $t=\\dfrac{42\\ \\text{kWh}}{7\\ \\text{kW}}=6\\ \\text{h}$ por mês.",
+    "Repartindo pelos $30$ dias: $\\dfrac{6\\ \\text{h}}{30}=0{,}2\\ \\text{h}$ por dia, ou seja, $12$ minutos diários de banho.",
+    "Portanto, o manual supõe banhos médios de $12\\ \\text{min}$ por dia: **alternativa C**",
+  ],
+  // UNESP 2022 · Q83
+  "800067877": [
+    "Monte o custo do carro por quilômetro rodado, somando combustível e manutenção.",
+    "Combustível: o litro custa R$ 5,60 e rende $14\\ \\text{km}$, logo são $\\dfrac{5{,}60}{14}=0{,}40$ real por quilômetro. Somando os $0{,}20$ de manutenção, cada quilômetro de carro custa R$ 0,60.",
+    "Para o custo do carro igualar a passagem de R$ 108,00: $d=\\dfrac{108}{0{,}60}=180\\ \\text{km}$.",
+    "Portanto, a distância considerada é de $180\\ \\text{km}$: **alternativa B**",
+  ],
+  // UNESP 2021 · Q41
+  "800066221": [
+    "Pense no grão de milho como uma 'panelinha de pressão' natural: dentro há água e amido, e por fora uma casca dura e bem fechada segura tudo.",
+    "Botanicamente, o grão do milho é o fruto, e a casca rígida que precisa romper é a parede desse fruto (o pericarpo), não a casca de uma semente isolada.",
+    "Quando o vapor vence essa casca, o que se expande e vira a parte branca e fofa da pipoca é o endosperma da semente, rico em amido, que estava guardado dentro do grão.",
+    "Portanto, rompe-se a casca do fruto para a expansão do endosperma da semente: **alternativa C**",
+  ],
+  // UNESP 2021 · Q53
+  "800066226": [
+    "Na face plana o raio entra perpendicularmente, então não desvia: ele atravessa o semicilindro em linha reta até o ponto $B$ da superfície curva.",
+    "Em $B$, a normal à superfície é o raio $CB$ que liga o centro $C$ ao ponto $B$. O triângulo mostra que a distância de $C$ à reta do raio interno é $\\dfrac{R}{2}$, logo o seno do ângulo de incidência vale $\\sin i=\\dfrac{R/2}{R}=0{,}5$.",
+    "Na saída, o ângulo de refração com a normal é $37^\\circ$, com $\\sin 37^\\circ=0{,}6$. A lei de Snell fica $n\\cdot\\sin i=n_{Ar}\\cdot\\sin 37^\\circ$, ou seja, $n\\cdot 0{,}5=1\\cdot 0{,}6$.",
+    "Logo $n=\\dfrac{0{,}6}{0{,}5}=1{,}2$: **alternativa A**",
+  ],
+  // UNESP 2021 · Q54
+  "800066224": [
+    "Primeiro descubra a resistência de cada lâmpada pelos valores nominais: se ela foi feita para $60\\ \\text{V}$ e $100\\ \\text{W}$, então $R=\\dfrac{U^2}{P}=\\dfrac{60^2}{100}=36\\ \\Omega$.",
+    "No circuito montado, as duas lâmpadas iguais estão em paralelo, então o conjunto vale metade: $R_{par}=\\dfrac{36}{2}=18\\ \\Omega$.",
+    "Somando a resistência interna do gerador, o circuito inteiro oferece $18+2=20\\ \\Omega$ para a força eletromotriz de $50\\ \\text{V}$.",
+    "A corrente total, que é a que passa pelo amperímetro ideal no ramo principal, é $i=\\dfrac{E}{R_{total}}=\\dfrac{50}{20}=2{,}5\\ \\text{A}$: **alternativa C**",
+  ],
+  // UNESP 2021 · Q55
+  "800066222": [
+    "Cada fóton é um 'pacotinho' de energia: primeiro ache a frequência da radiação, $f=\\dfrac{c}{\\lambda}=\\dfrac{3\\times10^8}{4\\times10^{-7}}=7{,}5\\times10^{14}\\ \\text{Hz}$.",
+    "A energia de cada fóton é $\\varepsilon=hf=6{,}4\\times10^{-34}\\cdot 7{,}5\\times10^{14}=4{,}8\\times10^{-19}\\ \\text{J}$.",
+    "Compare com a tabela: a função trabalho do sódio é $3{,}7\\times10^{-19}\\ \\text{J}$ e a do alumínio é $6{,}5\\times10^{-19}\\ \\text{J}$. O fóton só consegue arrancar elétron se trouxer pelo menos esse mínimo — sobra energia no sódio, falta no alumínio.",
+    "No sódio, o que sobra vira energia cinética: $E_{cin}=\\varepsilon-\\phi=(4{,}8-3{,}7)\\times10^{-19}=1{,}1\\times10^{-19}\\ \\text{J}$.",
+    "Portanto, só a placa de sódio emite fotoelétrons, com $1{,}1\\times10^{-19}\\ \\text{J}$ cada um: **alternativa D**",
+  ],
+  // UNESP 2021 · Q66
+  "800074510": [
+    "A água esquentou de $20\\ ^\\circ\\text{C}$ para $38\\ ^\\circ\\text{C}$, ou seja, $\\Delta T=18\\ ^\\circ\\text{C}$. O calor que ela recebeu é $Q=mc\\Delta T=500\\cdot 1\\cdot 18=9000\\ \\text{cal}$.",
+    "Repare no detalhe importante: o animal começou a $38\\ ^\\circ\\text{C}$, cedeu todo esse calor e mesmo assim terminou a $38\\ ^\\circ\\text{C}$, com a mesma taxa metabólica. Isso só acontece com quem produz calor próprio e regula a temperatura do corpo, um animal endotérmico.",
+    "Peixe e sapo são ectotérmicos: ao ceder calor, esfriariam junto com a água até um equilíbrio intermediário. A galinha, ave endotérmica, mantém os $38\\ ^\\circ\\text{C}$.",
+    "Logo, o animal era uma galinha e transferiu $9000$ calorias para a água: **alternativa B**",
+  ],
+  // UNESP 2021 · Q75
+  "800074519": [
+    "No diagrama de fases, o ponto triplo da água fica em $0{,}01\\ ^\\circ\\text{C}$ e $0{,}61\\ \\text{kPa}$: é o encontro das regiões do sólido, do líquido e do vapor.",
+    "A sublimação é a passagem direta do sólido para o vapor, sem derreter. No diagrama, isso só é possível abaixo do ponto triplo, onde a fronteira entre sólido e vapor existe e a região do líquido nem aparece.",
+    "Ou seja, é preciso pressão inferior a $0{,}61\\ \\text{kPa}$ e temperatura baixa, inferior a $0{,}0025\\ ^\\circ\\text{C}$ na leitura do diagrama — é assim que a liofilização retira a água congelada dos alimentos.",
+    "Portanto, temperatura inferior a $0{,}0025\\ ^\\circ\\text{C}$ e pressão inferior a $0{,}61\\ \\text{kPa}$: **alternativa E**",
+  ],
+  // UNESP 2021 · Q76
+  "800066080": [
+    "A volta pedida não é o triângulo inteiro: é o trecho $BCDB$, formado pelos lados $BC$, $CD$ e $DB$, onde $D$ é o pé da perpendicular baixada de $B$ sobre $AC$.",
+    "O triângulo tem lados $60$, $80$ e $100\\ \\text{m}$, um triângulo retângulo clássico ($60^2+80^2=100^2$). A altura relativa à hipotenusa vale $BD=\\dfrac{AB\\cdot BC}{AC}=\\dfrac{60\\cdot 80}{100}=48\\ \\text{m}$.",
+    "Pela relação métrica da projeção, $CD=\\dfrac{BC^2}{AC}=\\dfrac{80^2}{100}=64\\ \\text{m}$. A distância da volta é $BC+CD+DB=80+64+48=192\\ \\text{m}$.",
+    "Em $40\\ \\text{s}$, a velocidade escalar média é $v_m=\\dfrac{192}{40}=4{,}8\\ \\text{m/s}$: **alternativa D**",
+  ],
+  // UNESP 2021 · Q76
+  "800074520": [
+    "Num gráfico velocidade × tempo, a distância percorrida é a área sob a curva. As velocidades se igualam em $t=30\\ \\text{s}$, quando os dois passam a andar a $10\\ \\text{m/s}$.",
+    "O veículo I parte do repouso e chega a $10\\ \\text{m/s}$ em $30\\ \\text{s}$: a área é um triângulo, $\\Delta s_I=\\dfrac{30\\cdot 10}{2}=150\\ \\text{m}$.",
+    "O veículo II anda a $30\\ \\text{m/s}$ até $20\\ \\text{s}$ e depois freia até $10\\ \\text{m/s}$ em $30\\ \\text{s}$: $\\Delta s_{II}=20\\cdot 30+\\dfrac{(30+10)\\cdot 10}{2}=600+200=800\\ \\text{m}$.",
+    "Como partiram do mesmo ponto, a separação é $800-150=650\\ \\text{m}$: **alternativa B**",
+  ],
+  // UNESP 2021 · Q77
+  "800074521": [
+    "Com a escada em equilíbrio, os momentos em relação ao ponto $B$ se cancelam — e escolher $B$ como eixo elimina a força de contato com o solo, que passa por ele e não produz momento.",
+    "A tração $T$ é horizontal e atua a $6{,}4\\ \\text{m}$ de altura, então seu momento em relação a $B$ vale $T\\cdot 6{,}4$, tentando girar a escada num sentido.",
+    "No sentido contrário atuam os pesos: a força do homem, $560\\ \\text{N}$, a $3{,}0\\ \\text{m}$ horizontais de $B$, e o peso da escada, $300\\ \\text{N}$, a $2{,}4\\ \\text{m}$ de $B$.",
+    "Igualando os momentos: $T\\cdot 6{,}4=560\\cdot 3{,}0+300\\cdot 2{,}4=1680+720=2400$, logo $T=\\dfrac{2400}{6{,}4}=375\\ \\text{N}$: **alternativa A**",
+  ],
+  // UNESP 2021 · Q79
+  "800066083": [
+    "Sem resistência do ar, a única força é o peso, e a aceleração de queda é $g$ para qualquer massa: as duas esferas caem juntas e chegam ao solo ao mesmo tempo, com a mesma velocidade.",
+    "O que muda com a massa é a energia: caindo da mesma altura $h$, cada esfera transforma $mgh$ de energia potencial em energia cinética.",
+    "Como a esfera de aço tem massa maior, o produto $mgh$ dela é maior, mesmo com a mesma velocidade final.",
+    "Portanto, a esfera de aço chega ao solo com mais energia cinética do que a de madeira: **alternativa D**",
+  ],
+  // UNESP 2021 · Q80
+  "800066084": [
+    "Espelho plano forma imagem simétrica: a mesma distância atrás do espelho que o objeto está na frente dele. O cliente está a $1\\ \\text{m}$ do espelho da frente, então a primeira imagem fica $1\\ \\text{m}$ atrás dele.",
+    "Com dois espelhos frente a frente, a imagem de um vira objeto para o outro, e as imagens se repetem como um corredor infinito. A imagem indicada pela seta vermelha é a repetição seguinte nesse corredor.",
+    "Cada repetição completa avança o dobro da distância entre os espelhos: $2\\cdot 3\\ \\text{m}=6\\ \\text{m}$ em relação ao cliente.",
+    "Logo, a distância entre a cabeça do cliente e essa imagem é de $6\\ \\text{m}$: **alternativa E**",
+  ],
+  // UNESP 2021 · Q81
+  "800074538": [
+    "Num gráfico força × distância, o trabalho da força é a área sob a curva. A resultante cresce até $30\\ \\text{N}$ em $2\\ \\text{m}$ e depois cai a zero.",
+    "Até $3{,}5\\ \\text{m}$, a área é só o triângulo inicial: $W=\\dfrac{2\\cdot 30}{2}=30\\ \\text{J}$; depois dos $2\\ \\text{m}$ a força é nula e não realiza mais trabalho.",
+    "Esse trabalho vira energia cinética da garota, que partiu do repouso: $30=\\dfrac{1}{2}\\cdot 60\\cdot v^2$, ou seja, $v^2=1$.",
+    "Portanto, $v=1{,}0\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // UNESP 2021 · Q82
+  "800066087": [
+    "A troca economiza $100-60=40\\ \\text{W}$ sempre que o televisor está ligado. Em $5$ horas por dia, são $40\\cdot 5=200\\ \\text{Wh}=0{,}2\\ \\text{kWh}$ economizados por dia.",
+    "Como cada kWh custa R$ 0,50, a economia diária é $0{,}2\\cdot 0{,}50=$ R$ 0,10 por dia.",
+    "Num mês de $30$ dias, economizam-se R$ 3,00. Para juntar os R$ 1.200,00 do televisor novo, são $\\dfrac{1200}{3}=400$ meses.",
+    "Portanto, o valor pago corresponde a aproximadamente $400$ meses de economia: **alternativa B**",
+  ],
+  // UNESP 2021 · Q82
+  "800074537": [
+    "O medidor marcava $320251\\ \\text{kWh}$ no dia 01.07 e $320287\\ \\text{kWh}$ no dia 30.07. Mesmo com a casa vazia, consumiram-se $320287-320251=36\\ \\text{kWh}$ em stand-by.",
+    "O período foi de $30$ dias, ou seja, $30\\cdot 24=720\\ \\text{h}$ de aparelhos ligados em modo de espera, sem desligar um minuto sequer.",
+    "A potência total é a energia dividida pelo tempo: $P=\\dfrac{36\\ \\text{kWh}}{720\\ \\text{h}}=0{,}05\\ \\text{kW}=50\\ \\text{W}$.",
+    "Logo, os aparelhos em stand-by somavam $50\\ \\text{W}$: **alternativa B**",
+  ],
+  // UNESP 2021 · Q84
+  "800066089": [
+    "O quadro mostra que o VANT 14-X pode atingir $12000\\ \\text{km/h}$. Para comparar com a velocidade do som, passe para metros por segundo, dividindo por $3{,}6$: $v=\\dfrac{12000}{3{,}6}\\approx 3333\\ \\text{m/s}$.",
+    "O número de Mach é quantas vezes essa velocidade contém a velocidade do som no ar, $340\\ \\text{m/s}$.",
+    "Então $\\text{Mach}=\\dfrac{3333}{340}\\approx 9{,}8$, ou seja, aproximadamente $10$ vezes a velocidade do som.",
+    "Portanto, o VANT atingirá cerca de Mach $10$: **alternativa E**",
+  ],
+  // UNESP 2020 · Q70
+  "800048708": [
+    "Operando na capacidade máxima por $1$ hora, o parque eólico entrega $150\\ \\text{MW}\\cdot 1\\ \\text{h}=150\\ \\text{MWh}$ de energia, que em joules é $150\\times10^6\\cdot 3600=5{,}4\\times10^{11}\\ \\text{J}=5{,}4\\times10^8\\ \\text{kJ}$.",
+    "Cada mol de metano queimado libera cerca de $9\\times10^2\\ \\text{kJ}$. Com eficiência ideal, o número de mols necessário é $n=\\dfrac{5{,}4\\times10^8}{9\\times10^2}=6\\times10^5\\ \\text{mol}$.",
+    "O metano, $CH_4$, tem massa molar de $16\\ \\text{g/mol}$, então a massa queimada é $6\\times10^5\\cdot 16=9{,}6\\times10^6\\ \\text{g}$, quase $10$ toneladas.",
+    "Logo, a massa mínima de metano é da ordem de $10\\ \\text{t}$: **alternativa A**",
+  ],
+  // UNESP 2020 · Q76
+  "800048764": [
+    "Num gráfico velocidade × tempo, a distância de cada ciclo de braçadas é a área sob a curva. O ciclo dura $1{,}0\\ \\text{s}$ e a velocidade fica perto de $1{,}8\\ \\text{m/s}$, com um mergulho até quase zero entre $0{,}4\\ \\text{s}$ e $0{,}8\\ \\text{s}$.",
+    "Estime a área como um retângulo de $1{,}8\\ \\text{m/s}$ por $1{,}0\\ \\text{s}$ menos o triângulo que falta no mergulho, de base $0{,}4\\ \\text{s}$ e altura $1{,}8\\ \\text{m/s}$: $\\Delta s\\approx 1{,}8\\cdot 1{,}0-\\dfrac{0{,}4\\cdot 1{,}8}{2}=1{,}8-0{,}36=1{,}44\\ \\text{m}$ por braçada.",
+    "Para percorrer $36\\ \\text{m}$ nesse ritmo, o número de braçadas é $\\dfrac{36}{1{,}44}=25$.",
+    "Portanto, foram em torno de $25$ braçadas completas: **alternativa E**",
+  ],
+  // UNESP 2020 · Q78
+  "800048771": [
+    "O perfil da pista é $y=\\cos x$, com $x$ e $y$ em metros. No trecho horizontal $A$, o carrinho está no topo, em $y=\\cos 0=1\\ \\text{m}$, andando a $4\\ \\text{m/s}$.",
+    "Na posição $x=\\dfrac{5\\pi}{4}$, a altura é $y=\\cos\\dfrac{5\\pi}{4}=-\\dfrac{\\sqrt{2}}{2}\\approx -0{,}7\\ \\text{m}$. Ou seja, o carrinho desceu $1-(-0{,}7)=1{,}7\\ \\text{m}$ em relação ao ponto $A$.",
+    "Sem atrito, a energia potencial dessa descida vira energia cinética: $\\dfrac{1}{2}mv^2=\\dfrac{1}{2}m\\cdot 4^2+mg\\cdot 1{,}7$, e a massa cancela.",
+    "Logo $v^2=16+2\\cdot 10\\cdot 1{,}7=50$, donde $v\\approx 7\\ \\text{m/s}$: **alternativa E**",
+  ],
+  // UNESP 2020 · Q80
+  "800048773": [
+    "Numa lente, o tamanho da imagem comparado ao do objeto acompanha as distâncias: imagem $5000$ vezes menor significa que a distância da lente ao objeto é $5000$ vezes a distância da lente à imagem.",
+    "A imagem se forma a $20\\ \\text{cm}=0{,}20\\ \\text{m}$ da lente, então o objeto — a superfície da Terra — está a $p=5000\\cdot 0{,}20=1000\\ \\text{m}$ da câmera.",
+    "Como o balão está parado verticalmente sobre a região fotografada, essa distância é a própria altura $h$.",
+    "Portanto, o balão se posicionou a $1000\\ \\text{m}$ de altura: **alternativa A**",
+  ],
+  // UNESP 2020 · Q81
+  "800048805": [
+    "A energia do fóton e o comprimento de onda estão ligados por $E=hf$ e $f=\\dfrac{c}{\\lambda}$, ou seja, $E=\\dfrac{hc}{\\lambda}$: fóton mais energético tem comprimento de onda menor.",
+    "Isolando o comprimento de onda: $\\lambda=\\dfrac{hc}{E}=\\dfrac{6{,}6\\times10^{-34}\\cdot 3\\times10^8}{3{,}96\\times10^{-19}}=5{,}0\\times10^{-7}\\ \\text{m}=500\\ \\text{nm}$.",
+    "Na tabela, $500\\ \\text{nm}$ cai na faixa de $495$ a $570\\ \\text{nm}$, que corresponde à cor verde.",
+    "Logo, são fótons de luz verde: **alternativa B**",
+  ],
+  // UNESP 2020 · Q82
+  "800048806": [
+    "No poraquê, $5000$ eletroplacas em série somam suas tensões para dar $600\\ \\text{V}$. Cada eletroplaca, portanto, fornece $\\dfrac{600}{5000}=0{,}12\\ \\text{V}$.",
+    "Na raia-torpedo, cada coluna tem $750$ eletroplacas em série, gerando $750\\cdot 0{,}12=90\\ \\text{V}$. Como as colunas estão em paralelo, a tensão total continua sendo $90\\ \\text{V}$ — o paralelo aumenta a corrente disponível, não a tensão.",
+    "Com corrente total de $50\\ \\text{A}$, a potência gerada é $P=U\\cdot i=90\\cdot 50=4500\\ \\text{W}$.",
+    "Portanto, a raia gera $4500\\ \\text{W}$ na descarga: **alternativa D**",
+  ],
+  // UNESP 2020 · Q85
+  "800048810": [
+    "Tempo de deslocamento menor significa velocidade média maior. Procure no gráfico a única série cuja velocidade aumenta ano após ano, sem nunca recuar: é o sentido bairro-centro pela manhã (BC–Manhã), que sobe de $18{,}4$ para $20{,}7$, $22{,}1$, $23{,}4$ e $23{,}5\\ \\text{km/h}$.",
+    "Para um mesmo percurso, o tempo é inversamente proporcional à velocidade. Comparando 2017 com 2013, a razão entre os tempos é $\\dfrac{t_{2017}}{t_{2013}}=\\dfrac{v_{2013}}{v_{2017}}=\\dfrac{18{,}4}{23{,}5}\\approx 0{,}783$.",
+    "Ou seja, o tempo de 2017 é cerca de $78{,}3\\%$ do tempo de 2013, uma redução de $100\\%-78{,}3\\%=21{,}7\\%$.",
+    "Logo, a redução do tempo de deslocamento foi de aproximadamente $21{,}7\\%$: **alternativa C**",
+  ],
+  // UNESP 2020 · Q87
+  "800048812": [
+    "Primeiro o volume da taça, aproximada por um cilindro de raio $5\\ \\text{cm}$ e altura $36\\ \\text{cm}$: $V=\\pi r^2 h=3\\cdot 5^2\\cdot 36=2700\\ \\text{cm}^3$.",
+    "O ouro $18$ quilates tem $\\dfrac{3}{4}$ de ouro e $\\dfrac{1}{4}$ de liga em massa. Como as frações são de massa, não dá para tirar a média simples das densidades: o volume de cada parte é a massa dividida pela sua densidade.",
+    "Para uma massa total $m$, o volume é $V=\\dfrac{0{,}75m}{19{,}3}+\\dfrac{0{,}25m}{6{,}1}\\approx 0{,}0798m$, com $V$ em $\\text{cm}^3$ e $m$ em gramas. Isso dá uma densidade efetiva de cerca de $12{,}5\\ \\text{g/cm}^3$.",
+    "A massa da taça maciça seria $m\\approx 12{,}5\\cdot 2700\\approx 33800\\ \\text{g}\\approx 34\\ \\text{kg}$, bem mais que os pouco mais de $6\\ \\text{kg}$ declarados.",
+    "Portanto, a massa ficaria entre $30\\ \\text{kg}$ e $35\\ \\text{kg}$: **alternativa A**",
+  ],
+  // UNESP 2019 · Q74
+  "800034728": [
+    "Olhe primeiro o balanço de massa: entram 657 milhões de toneladas de hidrogênio por segundo e saem 653 milhões de toneladas de hélio; a diferença, 4 milhões de toneladas, não some — vira a energia que o Sol irradia.",
+    "É exatamente a equivalência massa-energia de Einstein, $E=mc^2$, aplicada a essa massa que falta: a afirmação I está correta.",
+    "Nas equações da figura, cada reação termina com '+ energia' do lado dos produtos, ou seja, a fusão libera energia em vez de absorvê-la: são reações exotérmicas, e a afirmação II está errada.",
+    "Contando os símbolos: aparecem $^1\\text{H}$, $^2\\text{H}$ e $^3\\text{H}$ (três isótopos do hidrogênio) e $^3\\text{He}$ e $^4\\text{He}$ (dois isótopos do hélio), como diz a afirmação III.",
+    "Portanto, estão corretas somente I e III: **alternativa E**",
+  ],
+  // UNESP 2019 · Q76
+  "800034750": [
+    "Imagine a superfície da água como uma película elástica segurando a agulha deitada: o contato acontece ao longo dos dois lados da agulha, e em cada lado a tensão superficial puxa com força $F=\\sigma L$.",
+    "Com $\\sigma=0{,}073\\ \\text{N/m}$ e $L=5{,}0\\ \\text{cm}=0{,}050\\ \\text{m}$: $F=0{,}073\\cdot 0{,}050=0{,}00365\\ \\text{N}$ de cada lado.",
+    "Na iminência de afundar, as duas forças ficam verticais, aproveitando o máximo para sustentar o peso: $P=2F=0{,}0073\\ \\text{N}$.",
+    "Com $g=10\\ \\text{m/s}^2$, a massa máxima é $m=\\dfrac{P}{g}=\\dfrac{0{,}0073}{10}=0{,}00073\\ \\text{kg}=0{,}730\\ \\text{g}$.",
+    "Portanto, a maior massa sem afundar é $0{,}730\\ \\text{g}$: **alternativa D**",
+  ],
+  // UNESP 2019 · Q77
+  "800034754": [
+    "Pense na barra como uma gangorra equilibrada: para não girar, o torque de um lado tem de cancelar o do outro, isto é, $N_A\\cdot x=N_B\\cdot y$ (a normal de cada caixa, que em equilíbrio iguala o peso dela, vezes sua distância ao ponto O).",
+    "Agora calcule o determinante da matriz dada: $\\det M=N_A\\cdot x-N_B\\cdot y$, exatamente a diferença entre os dois torques.",
+    "Equilíbrio de rotação significa essa diferença nula, $\\det M=0$; e como o determinante da transposta é igual ao da matriz original, $\\det(M^t)=\\det M=0$.",
+    "Portanto, a condição de equilíbrio é $\\det(M^t)=0$: **alternativa A**",
+  ],
+  // UNESP 2019 · Q79
+  "800034714": [
+    "No modelo 1, o elétron em espiral irradia sem parar e despenca no núcleo: é o que a física clássica preveria para uma carga acelerada, mas assim o átomo não seria estável nem emitiria só certas cores.",
+    "No modelo 2, de Bohr (1913), o elétron ocupa órbitas circulares estáveis sem irradiar, mesmo com aceleração centrípeta; a emissão só acontece no salto de uma órbita mais externa para uma mais interna, em pacotes de energia bem definidos.",
+    "Isso explica por que o hidrogênio não emite radiação o tempo todo e por que seu espectro tem linhas discretas. As demais alternativas trocam os autores (Thomson não propôs núcleo com órbitas) ou negam o núcleo de Rutherford, que já existia no modelo de 1911.",
+    "Portanto, o modelo 2 é o de Bohr e explica a ausência de emissão contínua: **alternativa E**",
+  ],
+  // UNESP 2019 · Q80
+  "800034733": [
+    "A 'meia-vida térmica' corta pela metade a diferença para o ambiente, não a temperatura em si: a panela começa $110-30=80\\ ^\\circ\\text{C}$ acima do ambiente.",
+    "Após três meias-vidas, essa diferença cai para $80\\to 40\\to 20\\to 10\\ ^\\circ\\text{C}$, ou seja, a panela termina a $30+10=40\\ ^\\circ\\text{C}$.",
+    "Ela esfriou, portanto, $\\Delta T=110-40=70\\ ^\\circ\\text{C}$. O calor cedido é $Q=mc\\Delta T=2000\\cdot 0{,}1\\cdot 70=14\\ 000\\ \\text{cal}$.",
+    "Portanto, a panela cede $14\\ 000\\ \\text{cal}$ ao ambiente: **alternativa B**",
+  ],
+  // UNESP 2019 · Q81
+  "800034694": [
+    "Na miragem, o raio vai descendo por camadas de ar cada vez mais quentes (índice de refração menor) e se afasta cada vez mais da normal, até sofrer refração rasante e 'dobrar' de volta para cima, como num espelho.",
+    "Como as interfaces são paralelas, a lei de Snell se encadeia de camada em camada sem mudar o produto $n\\cdot\\text{sen}(\\text{ângulo})$: $n_A\\,\\text{sen}\\,\\alpha=n_B\\,\\text{sen}\\,\\theta_B=n_C\\,\\text{sen}\\,\\theta_C$.",
+    "Na refração rasante entre B e C, o raio refratado sai tangente à interface, com $\\theta_C=90^\\circ$ e $\\text{sen}\\,\\theta_C=1$.",
+    "Logo $n_A\\,\\text{sen}\\,\\alpha=n_C$, ou seja, $\\text{sen}\\,\\alpha=\\dfrac{n_C}{n_A}$: **alternativa E**",
+  ],
+  // UNESP 2019 · Q82
+  "800034697": [
+    "A agulha da bússola é um pequeno ímã livre: ela se alinha tangente às linhas de indução do campo magnético da Terra, e não paralela ao eixo de rotação nem ao eixo magnético.",
+    "Como essas linhas 'entram' e 'saem' da superfície inclinadas fora do equador, a agulha também inclina: em São Paulo, o polo norte da agulha aponta para cima; em Londres, para baixo.",
+    "Isso acontece porque o polo norte magnético terrestre (o de polaridade norte) fica próximo ao polo sul geográfico, e o de polaridade sul, próximo ao polo norte geográfico — é por isso que o polo norte da bússola aponta, em geral, para o norte geográfico.",
+    "Portanto, a agulha se alinha tangente às linhas de indução, com o polo norte magnético terrestre próximo ao polo sul geográfico: **alternativa D**",
+  ],
+  // UNESP 2019 · Q85
+  "800034718": [
+    "Como o triângulo está inscrito num semicírculo de diâmetro $AC$, o ângulo em $B$ é reto: $AB$ e $BC$ são os catetos e $AC=4\\ \\text{m}$ é a hipotenusa.",
+    "Por Pitágoras, $BC=\\sqrt{4^2-2^2}=\\sqrt{12}=2\\sqrt{3}\\ \\text{m}$. A altura do ponto $B$ sobre o solo $AC$ sai da área do triângulo: $h=\\dfrac{AB\\cdot BC}{AC}=\\dfrac{2\\cdot 2\\sqrt{3}}{4}=\\sqrt{3}\\ \\text{m}$.",
+    "A energia potencial é $E_p=mgh$, com o $g$ dado no enunciado: $342=m\\cdot 5{,}7\\sqrt{3}\\cdot\\sqrt{3}=m\\cdot 5{,}7\\cdot 3=17{,}1\\,m$.",
+    "Logo $m=\\dfrac{342}{17{,}1}=20\\ \\text{kg}$: **alternativa C**",
+  ],
+  // UNESP 2018/2
+  "800030431": [
+    "Primeiro desfaça o logaritmo do nível sonoro: $60=10\\log\\dfrac{I}{10^{-12}}$ implica $\\log\\dfrac{I}{10^{-12}}=6$, ou seja, $I=10^6\\cdot 10^{-12}=10^{-6}\\ \\text{W/m}^2$.",
+    "A potência que atinge o tímpano é a intensidade vezes a área dele: $P=I\\cdot A=10^{-6}\\cdot 6{,}0\\times10^{-5}=6{,}0\\times10^{-11}\\ \\text{W}$.",
+    "Em $5{,}0\\ \\text{s}$, a energia recebida é $E=P\\cdot\\Delta t=6{,}0\\times10^{-11}\\cdot 5{,}0=3{,}0\\times10^{-10}\\ \\text{J}$.",
+    "Portanto, atingiram o tímpano $3{,}0\\times10^{-10}\\ \\text{J}$: **alternativa C**",
+  ],
+  // UNESP 2018
+  "800032382": [
+    "A velocidade média habitual de Juliana é $v=\\dfrac{5{,}0\\ \\text{km}}{0{,}5\\ \\text{h}}=10\\ \\text{km/h}$.",
+    "Diminuir $40\\%$ significa correr com $60\\%$ dessa velocidade: $v'=0{,}60\\cdot 10=6{,}0\\ \\text{km/h}$ na São Silvestre.",
+    "O tempo para os $15\\ \\text{km}$ é $\\Delta t=\\dfrac{15}{6{,}0}=2{,}5\\ \\text{h}$, isto é, 2 h 30 min.",
+    "Portanto, seguindo o instrutor, ela completa a prova em 2h 30min: **alternativa D**",
+  ],
+  // UNESP 2018/2 · Q61
+  "800036852": [
+    "Na analogia com o circuito, a membrana funciona como um capacitor carregado: existe uma diferença de potencial mantida entre o interior e o exterior da célula, apesar da tendência natural de os íons vazarem pelos canais (o 'resistor' do modelo).",
+    "Quem mantém essa 'carga' é um trabalho contínuo contra o gradiente: proteínas específicas da membrana bombeiam íons ativamente, gastando energia (como a bomba de sódio e potássio).",
+    "Difusão simples ou facilitada só deixaria os íons escoarem a favor do gradiente, descarregando a membrana, e endocitose/exocitose e fluxo de água não geram o potencial.",
+    "Portanto, o potencial de membrana é mantido pelo bombeamento ativo de íons: **alternativa A**",
+  ],
+  // UNESP 2018/2 · Q76
+  "800032729": [
+    "Primeiro coloque a velocidade no SI: $5\\ 400\\ \\text{km/h}=\\dfrac{5400}{3{,}6}=1\\ 500\\ \\text{m/s}$ (dividir por $3{,}6$ é o atalho de km/h para m/s).",
+    "Partindo do repouso, a variação de velocidade é a própria velocidade final, e a aceleração média é $a=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{1500}{50}=30\\ \\text{m/s}^2$.",
+    "Portanto, a aceleração escalar média do foguete é $30\\ \\text{m/s}^2$: **alternativa A**",
+  ],
+  // UNESP 2018 · Q77
+  "800034562": [
+    "Das $160\\ \\text{J}$ transferidos, as molas ficam com $45\\%$: $0{,}45\\cdot 160=72\\ \\text{J}$, divididos igualmente entre as 32 molas.",
+    "Cada mola guarda $\\dfrac{72}{32}=2{,}25\\ \\text{J}$ de energia potencial elástica, com distensão $x=3{,}0\\ \\text{mm}=3{,}0\\times10^{-3}\\ \\text{m}$.",
+    "De $E=\\dfrac{1}{2}kx^2$ vem $k=\\dfrac{2E}{x^2}=\\dfrac{2\\cdot 2{,}25}{(3{,}0\\times10^{-3})^2}=\\dfrac{4{,}5}{9{,}0\\times10^{-6}}=5{,}0\\times10^{5}\\ \\text{N/m}$.",
+    "Portanto, a constante elástica de cada mola vale $5{,}0\\times10^{5}\\ \\text{N/m}$: **alternativa A**",
+  ],
+  // UNESP 2018/2 · Q77
+  "800047864": [
+    "Na tirolesa, a pessoa está presa ao cabo e só pode se mover ao longo dele: a trajetória é a reta inclinada do cabo.",
+    "Se ela desce acelerando, a aceleração aponta no sentido do movimento, ao longo do cabo, para baixo e para a direita na figura.",
+    "Pela segunda lei de Newton, a força resultante tem a mesma direção e o mesmo sentido da aceleração — é a seta 2, paralela ao cabo e apontando para baixo. As setas 1 e 3 seriam forças individuais (tração e peso), não a resultante.",
+    "Portanto, a força resultante tem direção e sentido da seta 2: **alternativa E**",
+  ],
+  // UNESP 2018 · Q78
+  "800034563": [
+    "Na figura, o projétil parte do ponto II e explode no topo da trajetória, sobre o ponto IV: até ali ele avançou $2d$ na horizontal, com velocidade horizontal $V_H$.",
+    "A explosão é interna, então a quantidade de movimento horizontal se conserva: $(M_A+M_B)V_H=M_A v_A+M_B v_B$. Com $M_A=2M_B$ e $v_B=5V_H$: $3M_B V_H=2M_B v_A+5M_B V_H$, donde $v_A=-V_H$ — o fragmento A sai para trás com a mesma rapidez que o projétil tinha para a frente.",
+    "O tempo de queda do topo até o solo é igual ao tempo de subida, no qual o projétil avançou $2d$; logo, caindo com velocidade horizontal $-V_H$, o fragmento A recua $2d$ a partir da vertical do ponto IV.",
+    "Recuar $2d$ a partir de IV leva exatamente ao ponto II: **alternativa E**",
+  ],
+  // UNESP 2018/2 · Q78
+  "800037339": [
+    "Uma coluna de líquido exerce pressão pelo seu peso: $\\Delta p=\\rho g h$, com a altura da coluna de água $h=2{,}0\\ \\text{cm}=0{,}020\\ \\text{m}$.",
+    "Substituindo $\\rho=1{,}0\\times10^{3}\\ \\text{kg/m}^3$ e $g=10\\ \\text{m/s}^2$: $\\Delta p=1{,}0\\times10^{3}\\cdot 10\\cdot 0{,}020=2{,}0\\times10^{2}\\ \\text{Pa}$.",
+    "É essa pequena diferença de pressão, de apenas $200\\ \\text{Pa}$ frente aos cerca de $10^{5}\\ \\text{Pa}$ da atmosfera, que faz o ar entrar nos pulmões na inspiração.",
+    "Portanto, a variação de pressão é $2{,}0\\times10^{2}\\ \\text{Pa}$: **alternativa D**",
+  ],
+  // UNESP 2018 · Q79
+  "800034564": [
+    "Leia o gráfico lembrando que o eixo da temperatura está invertido (40 ºC à esquerda, 16 ºC à direita) e que valores negativos são calor perdido pelo corpo.",
+    "A linha azul (evaporação, E) fica perto de zero nas temperaturas baixas: abaixo de $20\\ ^\\circ\\text{C}$ ela vale só cerca de $-10\\ \\text{kcal/m}^2$, ou seja, a perda por evaporação quase some — faz sentido, pois sem calor não há suor para evaporar.",
+    "As outras falham na leitura: a $20\\ ^\\circ\\text{C}$ quem domina a perda é a linha vermelha (radiação e convecção, cerca de $-130$); entre 36 e 40 ºC a evaporação perde muito mais do que a radiação ganha; e a $36\\ ^\\circ\\text{C}$ os fluxos não se anulam.",
+    "Portanto, a perda por evaporação se aproxima de zero abaixo de $20\\ ^\\circ\\text{C}$: **alternativa D**",
+  ],
+  // UNESP 2018/2 · Q79
+  "800047866": [
+    "Use os gráficos em cadeia: no gráfico 1, a cerca de $3\\ \\text{km}$ de altitude (topo do Pico da Neblina), a pressão atmosférica cai para aproximadamente $0{,}7\\ \\text{atm}$.",
+    "No gráfico 2, a pressão de $0{,}7\\ \\text{atm}$ corresponde a uma temperatura de ebulição de cerca de $90\\ ^\\circ\\text{C}$ — no alto da montanha a água ferve antes dos $100\\ ^\\circ\\text{C}$.",
+    "Aquecer $200\\ \\text{g}$ de água de $20$ até $90\\ ^\\circ\\text{C}$ ($\\Delta T=70\\ ^\\circ\\text{C}$) pede $Q=mc\\Delta T=200\\cdot 1{,}0\\cdot 70=1{,}4\\times10^{4}\\ \\text{cal}$.",
+    "Portanto, são necessárias aproximadamente $1{,}4\\times10^{4}\\ \\text{cal}$: **alternativa E**",
+  ],
+  // UNESP 2018 · Q80
+  "800034565": [
+    "O elemento óptico precisa separar a luz nas suas cores, espalhando cada comprimento de onda numa direção diferente — é isso que transforma o feixe estreito num espectro sobre o detector.",
+    "Espelhos e lentes apenas refletem ou focalizam a luz, sem dispersá-la por cor dessa maneira. Quem faz a dispersão, porque o índice de refração depende da cor, é o prisma.",
+    "Portanto, o elemento óptico do espectroscópio pode ser um prisma: **alternativa B**",
+  ],
+  // UNESP 2018/2 · Q80
+  "800047867": [
+    "Compare o painel com o que se vê através da lente: as cores dentro do círculo estão invertidas em relação ao painel (o vermelho foi para baixo, o amarelo e o verde trocaram de lado), mas ocupam exatamente o mesmo tamanho.",
+    "Imagem real, invertida e do mesmo tamanho do objeto é a assinatura de um caso bem específico da lente convergente: objeto a $2F$ do centro óptico, com a imagem também a $2F$, do outro lado.",
+    "Mais perto que $2F$ a imagem seria maior; mais longe, menor; dentro da distância focal, seria virtual e direita, sem inversão.",
+    "Portanto, a distância entre o centro óptico e o painel é igual a $2F$: **alternativa C**",
+  ],
+  // UNESP 2018/2 · Q81
+  "800047869": [
+    "Primeiro descubra a carga líquida da esfera: são 11 prótons e 10 elétrons, sobra um próton, ou seja, a esfera tem carga $+e$, como se fosse uma única carga elementar positiva.",
+    "A força sobre o elétron que gira ao redor é a atração coulombiana entre $+e$ e $-e$ à distância $r=1{,}6\\times10^{-10}\\ \\text{m}$: $F=\\dfrac{k_0 e^2}{r^2}$.",
+    "Repare no atalho numérico: $\\dfrac{e}{r}=\\dfrac{1{,}6\\times10^{-19}}{1{,}6\\times10^{-10}}=10^{-9}$, logo $F=9\\times10^{9}\\cdot(10^{-9})^2=9{,}0\\times10^{-9}\\ \\text{N}$.",
+    "Portanto, a intensidade da força elétrica é $9{,}0\\times10^{-9}\\ \\text{N}$: **alternativa B**",
+  ],
+  // UNESP 2018 · Q82
+  "800034566": [
+    "Leia o circuito da figura: bateria, lâmpada e o resistor entre A e B estão todos em série, formando um único caminho para a corrente; um medidor mede a corrente do circuito e o outro, a tensão só da lâmpada.",
+    "Numa série, as tensões se somam até a da bateria: sobram para o resistor $U_R=9{,}0-5{,}70=3{,}30\\ \\text{V}$.",
+    "A corrente que atravessa o resistor é a mesma da lâmpada, $i=0{,}15\\ \\text{A}$, logo $R=\\dfrac{U_R}{i}=\\dfrac{3{,}30}{0{,}15}=22\\ \\Omega$.",
+    "Portanto, a resistência entre A e B era de $22\\ \\Omega$: **alternativa E**",
+  ],
+  // UNESP 2018/2 · Q82
+  "800047870": [
+    "Siga o caminho da corrente com as lanternas apagadas (interruptor das lanternas aberto) e o freio acionado: a corrente sai da bateria, passa pelo interruptor do freio e pela lâmpada de freio — mas encontra a interrupção no ponto P, sem chegar direto ao outro polo.",
+    "O desvio possível é pelo fio que liga a parte inferior da lâmpada de freio à lanterna traseira: a corrente atravessa a lanterna traseira, chega ao nó da lanterna dianteira e desce por ela até o outro polo da bateria.",
+    "Assim, as três lâmpadas idênticas ficam em série no mesmo caminho: cada uma recebe só um terço da tensão da bateria e acende com brilho menor que o normal.",
+    "Portanto, todas as lâmpadas se acenderão, mas com brilho menor: **alternativa C**",
+  ],
+  // UNESP 2017 · Q64
+  "800025441": [
+    "Pense em quem faz o quê no corpo: tendão liga músculo a osso, enquanto ligamento liga osso a osso, mantendo as articulações unidas.",
+    "Para ficarmos na ponta dos pés, os músculos gêmeos da panturrilha precisam se contrair — músculo relaxado não puxa nada.",
+    "Essa contração é transmitida ao calcâneo (o osso do calcanhar) pelo tendão, que funciona como a 'corda' que puxa o osso para cima.",
+    "Os demais ossos do pé, conectados entre si por ligamentos, acompanham o movimento como uma alavanca, com apoio na ponta dos dedos.",
+    "Portanto: gêmeos contraídos, força ao calcâneo por tendões e ossos ligados por ligamentos: **alternativa B**",
+  ],
+  // UNESP 2017 · Q68
+  "800025445": [
+    "A moeda é um cilindro bem baixinho: densidade é massa dividida pelo volume, e o volume é área da base vezes a espessura.",
+    "Convertendo para centímetros: diâmetro $20{,}0\\ \\text{mm}=2{,}0\\ \\text{cm}$, logo raio $r=1{,}0\\ \\text{cm}$, e espessura $2{,}2\\ \\text{mm}=0{,}22\\ \\text{cm}$.",
+    "O volume é $V=\\pi r^2 h\\approx 3{,}14\\cdot(1{,}0)^2\\cdot 0{,}22\\approx 0{,}69\\ \\text{cm}^3$.",
+    "Então $\\rho=\\dfrac{m}{V}=\\dfrac{4{,}8\\ \\text{g}}{0{,}69\\ \\text{cm}^3}\\approx 7{,}0\\ \\text{g/cm}^3$, valor típico de uma liga metálica.",
+    "A densidade do material é de aproximadamente $7\\ \\text{g/cm}^3$: **alternativa D**",
+  ],
+  // UNESP 2017 · Q73
+  "800025450": [
+    "Rendimento é a fração da energia que entra (combustão) que sai como energia útil (eletricidade). Calculemos as duas na mesma unidade, o kJ.",
+    "Energia liberada pelo tanque cheio: $E_{\\text{entra}}=5{,}0\\ \\text{L}\\cdot 3{,}2\\times10^{4}\\ \\text{kJ/L}=1{,}6\\times10^{5}\\ \\text{kJ}$.",
+    "Energia elétrica entregue: $8{,}6\\ \\text{kWh}=8{,}6\\cdot 3{,}6\\times10^{3}\\ \\text{kJ}\\approx 3{,}1\\times10^{4}\\ \\text{kJ}$.",
+    "A fração convertida é $\\dfrac{3{,}1\\times10^{4}}{1{,}6\\times10^{5}}\\approx 0{,}19$, ou seja, cerca de um quinto da energia da gasolina vira eletricidade — o resto escapa como calor e ruído.",
+    "A porcentagem convertida é próxima de $20\\%$: **alternativa C**",
+  ],
+  // UNESP 2017 · Q76
+  "800025453": [
+    "Pedra abandonada do repouso cai com aceleração $g$: a altura percorrida em um tempo $t$ é $h=\\dfrac{1}{2}gt^2$ — repare que ela cresce com o quadrado do tempo.",
+    "Na estiagem, $t=2{,}0\\ \\text{s}$: $h_1=\\dfrac{1}{2}\\cdot 10\\cdot(2{,}0)^2=20\\ \\text{m}$ da ponte até a água.",
+    "Depois das chuvas, $t=1{,}6\\ \\text{s}$: $h_2=\\dfrac{1}{2}\\cdot 10\\cdot(1{,}6)^2=12{,}8\\ \\text{m}$.",
+    "A pedra cai menos porque a água subiu: a elevação do nível é $20-12{,}8=7{,}2\\ \\text{m}$.",
+    "O nível da represa elevou-se $7{,}2\\ \\text{m}$: **alternativa B**",
+  ],
+  // UNESP 2017 · Q77
+  "800025454": [
+    "Desenhe a caixa na rampa: o peso se decompõe em $P\\sin\\theta$ morro abaixo e $P\\cos\\theta$ apertando a caixa contra a rampa. Quem segura a caixa é a força $F$ do homem mais o atrito, que aqui ajuda, apontando morro acima.",
+    "No primeiro ângulo, a componente morro abaixo é $1000\\cdot 0{,}60=600\\ \\text{N}$ e a normal vale $1000\\cdot 0{,}80=800\\ \\text{N}$. Como o $F$ mínimo é $200\\ \\text{N}$, o atrito máximo está segurando os outros $600-200=400\\ \\text{N}$.",
+    "Logo o coeficiente de atrito é $\\mu=\\dfrac{400}{800}=0{,}50$ — esse é o dado escondido que a primeira situação revela.",
+    "No segundo ângulo, mais inclinado: componente morro abaixo $1000\\cdot 0{,}80=800\\ \\text{N}$, normal $1000\\cdot 0{,}60=600\\ \\text{N}$ e atrito máximo $0{,}50\\cdot 600=300\\ \\text{N}$.",
+    "O homem precisa cobrir o restante: $F_{\\text{mín}}=800-300=500\\ \\text{N}$: **alternativa E**",
+  ],
+  // UNESP 2017 · Q77
+  "800027993": [
+    "O objeto descreve um círculo horizontal suspenso pela corda, como um pêndulo cônico: a tração é inclinada, e é a componente horizontal dela que faz o papel de força centrípeta.",
+    "Na vertical, nada acelera: $T\\cos\\theta=mg$. Na horizontal, rumo ao centro do círculo: $T\\sin\\theta=m\\omega^2 R$, com raio $R=\\dfrac{15}{2}=7{,}5\\ \\text{m}$ (metade do diâmetro do arco).",
+    "Dividindo uma equação pela outra, $T$ e $m$ cancelam: $\\tan\\theta=\\dfrac{\\omega^2 R}{g}$, com $\\tan\\theta=\\dfrac{0{,}6}{0{,}8}=0{,}75$.",
+    "Então $\\omega^2=\\dfrac{g\\tan\\theta}{R}=\\dfrac{10\\cdot 0{,}75}{7{,}5}=1{,}0$, donde $\\omega=1{,}0\\ \\text{rad/s}$.",
+    "A velocidade angular do objeto é $1{,}0\\ \\text{rad/s}$: **alternativa A**",
+  ],
+  // UNESP 2017 · Q78
+  "800025455": [
+    "Na linha da palavra pêndulo, as letras desenham o arco da oscilação: P está no ponto mais baixo e as letras vão subindo até O, no extremo mais alto.",
+    "Descendo o arco, a energia potencial gravitacional se converte em cinética; subindo, acontece o contrário. No ponto mais baixo, P, a altura é mínima — é a referência de potencial — e a velocidade é a maior de todas.",
+    "Isso derruba as outras: a potencial em Ê é menor que em D (Ê está mais baixo), a cinética em L é menor que em N (L está mais alto) e em O, extremo do movimento, a cinética é mínima, não máxima.",
+    "Portanto, a energia cinética do pêndulo é máxima em P: **alternativa A**",
+  ],
+  // UNESP 2017 · Q79
+  "800025456": [
+    "Pressão é força dividida pela área: $p=\\dfrac{F}{A}$. O ouvido ganha pressão por dois caminhos ao mesmo tempo — força maior e área menor.",
+    "A força sobre a janela oval é $1{,}5$ vez a força sobre a membrana timpânica: $F_{\\text{oval}}=1{,}5\\,F_{\\text{timp}}$.",
+    "E a área onde ela atua é bem menor: $\\dfrac{42{,}0\\ \\text{mm}^2}{3{,}0\\ \\text{mm}^2}=14$ vezes menor, o que por si só multiplicaria a pressão por $14$.",
+    "Juntando os dois efeitos: $p_{\\text{oval}}=\\dfrac{1{,}5\\,F_{\\text{timp}}}{A_{\\text{timp}}/14}=1{,}5\\cdot 14\\cdot p_T=21\\,p_T$.",
+    "A pressão sobre a janela oval vale $21\\,p_T$: **alternativa D**",
+  ],
+  // UNESP 2017 · Q79
+  "800032352": [
+    "No lançamento oblíquo, só a gravidade atua, e ela só mexe na componente vertical da velocidade: a componente horizontal fica intacta durante todo o voo.",
+    "A velocidade inicial se decompõe em $v_{0x}=v_0\\cos\\alpha$ (horizontal) e $v_{0y}=v_0\\sin\\alpha$ (vertical). No ponto mais alto, a componente vertical se anula e sobra só $v_{0x}$.",
+    "A energia cinética inicial é $E_0=\\dfrac{1}{2}mv_0^2$; no topo, $E_{\\text{topo}}=\\dfrac{1}{2}m(v_0\\cos\\alpha)^2=\\dfrac{1}{2}mv_0^2\\cos^2\\alpha$.",
+    "Ou seja, resta a fração $\\cos^2\\alpha$ da energia inicial: $E_{\\text{topo}}=E_0\\cos^2\\alpha$: **alternativa C**",
+  ],
+  // UNESP 2017 · Q80
+  "800025457": [
+    "Primeiro, onde a lente formaria a imagem sozinha, sem espelho: pela equação de Gauss, $\\dfrac{1}{f}=\\dfrac{1}{p}+\\dfrac{1}{p'}$, com $f=30\\ \\text{cm}$ e objeto a $p=40\\ \\text{cm}$.",
+    "Então $\\dfrac{1}{p'}=\\dfrac{1}{30}-\\dfrac{1}{40}=\\dfrac{1}{120}$, ou seja, a imagem se formaria a $p'=120\\ \\text{cm}$ da lente, do lado do espelho.",
+    "O espelho plano intercepta os raios antes disso e os devolve: ele forma a imagem à mesma distância à sua frente que o ponto de convergência estaria atrás dele. Para a imagem final cair sobre a placa (na lente), o espelho precisa estar bem no meio do caminho entre a placa e esse ponto de $120\\ \\text{cm}$.",
+    "Logo, a distância do espelho à placa é $\\dfrac{120}{2}=60\\ \\text{cm}$: **alternativa C**",
+  ],
+  // UNESP 2017 · Q80
+  "800033751": [
+    "A boia opaca tampa a saída direta da luz: um ponto do tubo só é visto de fora se algum raio dele conseguir sair da água fora do disco da boia, sem sofrer reflexão total.",
+    "O ângulo limite da água para o ar satisfaz $\\sin L=\\dfrac{n_{\\text{ar}}}{n_{\\text{água}}}=\\dfrac{1{,}00}{1{,}25}=0{,}80$, donde $\\cos L=0{,}60$ e $\\tan L=\\dfrac{0{,}80}{0{,}60}=\\dfrac{4}{3}$.",
+    "Para um ponto a uma profundidade $y$, o raio que sai rasante pelo ângulo limite atinge a superfície a uma distância horizontal $y\\tan L=\\dfrac{4}{3}y$ do tubo. Para esse raio escapar da boia, é preciso $\\dfrac{4}{3}y\\geq 20\\ \\text{cm}$, isto é, $y\\geq 15\\ \\text{cm}$: os $15\\ \\text{cm}$ superiores do tubo ficam escondidos.",
+    "Como o tubo tem $100\\ \\text{cm}$, a parte visível mede no máximo $100-15=85\\ \\text{cm}$: **alternativa B**",
+  ],
+  // UNESP 2017 · Q81
+  "800034198": [
+    "Separe as naturezas: radar usa ondas de rádio, que são eletromagnéticas e se propagam até no vácuo; sonar usa som, onda mecânica, que exige meio material.",
+    "Nas duas, a oscilação é diferente do que diz uma das alternativas: a onda sonora é longitudinal (vibração na direção da propagação), enquanto a eletromagnética é transversal.",
+    "Ao mudar de meio, o que a onda mantém é a frequência, fixada pela fonte que a emite; quem se ajusta são a velocidade e, com ela, o comprimento de onda, por $v=\\lambda f$.",
+    "E a velocidade da onda de rádio no ar, próxima da da luz, é enormemente maior que a do som na água — não menor.",
+    "Portanto, as frequências de ambas não dependem do meio de propagação: **alternativa D**",
+  ],
+  // UNESP 2017 · Q82
+  "800055171": [
+    "Potencial é grandeza escalar: soma-se com sinal, sem se importar com a posição. No centro, todas as cargas estão à mesma distância $r$: $V_C=\\dfrac{k_0(+Q)}{r}+\\dfrac{k_0(+Q)}{r}+\\dfrac{k_0(-2Q)}{r}=0$.",
+    "Campo elétrico é vetor: aí a geometria da figura manda. As cargas $q_1$ e $q_2$, ambas $+Q$, estão em extremidades opostas de um diâmetro, então seus campos em C têm o mesmo módulo $\\dfrac{k_0Q}{r^2}$ e sentidos opostos — cancelam-se.",
+    "Sobra apenas o campo de $q_3=-2Q$, apontando para ela, com módulo $E_C=\\dfrac{k_0\\cdot 2Q}{r^2}=\\dfrac{2k_0Q}{r^2}$.",
+    "Portanto, $V_C=0$ e $E_C=\\dfrac{2k_0Q}{r^2}$: **alternativa E**",
+  ],
+  // UNESP 2017 · Q83
+  "800025460": [
+    "Tempo de percurso é distância dividida pela velocidade: $\\Delta t=\\dfrac{22{,}5\\ \\text{km}}{v}$. Calculemos nos dois limites, sempre na velocidade máxima.",
+    "A $70\\ \\text{km/h}$: $\\Delta t_{\\text{antigo}}=\\dfrac{22{,}5}{70}\\ \\text{h}\\approx 0{,}321\\ \\text{h}\\approx 19{,}29\\ \\text{min}$, ou seja, cerca de $19$ minutos e $17$ segundos.",
+    "A $90\\ \\text{km/h}$: $\\Delta t_{\\text{novo}}=\\dfrac{22{,}5}{90}\\ \\text{h}=0{,}25\\ \\text{h}=15$ minutos exatos.",
+    "A economia máxima é $19\\ \\text{min}\\ 17\\ \\text{s}-15\\ \\text{min}=4$ minutos e $17$ segundos: **alternativa E**",
+  ],
+  // UNESP 2017 · Q83
+  "800028007": [
+    "É o motorzinho clássico de espira sobre ímã: a extremidade semirraspada funciona como um interruptor que só deixa a corrente passar durante meia volta, sempre na mesma metade do giro — é isso que mantém o torque sempre no mesmo sentido, com a inércia carregando a outra metade.",
+    "Com A como polo negativo e B como polo positivo, a corrente convencional entra na espira pela extremidade totalmente raspada, do lado de B, percorre a espira e sai pela extremidade semirraspada, do lado de A, quando há contato.",
+    "Sendo X um polo norte voltado para cima, o campo magnético sobre a espira aponta para cima, saindo do ímã.",
+    "Aplicando a força magnética $\\vec{F}=i\\,\\vec{L}\\times\\vec{B}$ ao trecho da espira mais próximo do ímã, onde o campo é mais intenso, a regra da mão direita mostra esse trecho sendo empurrado no sentido que faz a hélice girar no sentido horário, como indicado na figura; a cada meia volta o contato se refaz na mesma posição e o empurrão se repete.",
+    "Portanto: A negativo, B positivo, X norte e giro horário: **alternativa E**",
   ],
 };
