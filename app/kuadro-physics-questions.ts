@@ -67330,5 +67330,2894 @@ export const kuadroPhysicsQuestions: Question[] = [
       "CN-H21"
     ],
     "paebesDescriptorCodes": []
+  },
+  {
+    "id": 800022795,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Força peso",
+    "level": "Difícil",
+    "title": "Em Júpiter a aceleração da gravidade vale aproximadamente 25 m/s² (2,5 x…",
+    "text": "(Eear 2017)\n\nEm Júpiter a aceleração da gravidade vale aproximadamente 25 m/s² (2,5 x maior do que a aceleração da gravidade da Terra). Se uma pessoa possui na Terra um peso de 800 N, quantos newtons esta mesma pessoa pesaria em Júpiter? (Considere a gravidade na Terra g = 10 m/s²)",
+    "options": [
+      "36",
+      "80",
+      "800",
+      "2.000"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-em-jpiter-a-acelerao-da-gravidade-vale-a/22795",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800022796,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Óptica geométrica",
+    "level": "Difícil",
+    "title": "Associe corretamente os princípios da óptica geométrica, com suas respectivas definições, constantes…",
+    "text": "(Eear 2017)\n\nAssocie corretamente os princípios da óptica geométrica, com suas respectivas definições, constantes abaixo.\n\nI. Princípio da propagação retilínea da luz.\n\nII. Princípio da independência dos raios de luz.\n\nIII. Princípio da reversibilidade dos raios de luz.\n\n( ) Num meio homogêneo a luz se propaga em linha reta.\n\n( ) A trajetória ou caminho de um raio não depende do sentido da propagação.\n\n( ) Os raios de luz se propagam independentemente dos demais.\n\nAssinale a alternativa que apresenta a sequência correta para o preenchimento das lacunas acima.",
+    "options": [
+      "I, II e III.",
+      "II, I e III.",
+      "III, II e I.",
+      "I, III e II."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-associe-corretamente-os-princpios-da-pti/22796",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H22"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800022797,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Primeira lei de ohm",
+    "level": "Difícil",
+    "title": "Um aparelho continha as seguintes especificações de trabalho: Entrada 9 V -…",
+    "text": "(Eear 2017)\n\nUm aparelho continha as seguintes especificações de trabalho: Entrada 9 V - 500 mA. A única fonte para ligar o aparelho era de 12 V. Um cidadão fez a seguinte ligação para não danificar o aparelho ligado à fonte:\n\nConsiderando a corrente do circuito igual a 500 mA, qual deve ser o valor da resistência R, em para que o aparelho não seja danificado?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-um-aparelho-continha-as-seguintes-especi/22797",
+    "sourceImage": "/sources/kuadro/eear/22797.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Enunciado garbled: 'qual deve ser o valor da resistência R, em para que...' — falta a unidade (Ω); figura confirma R em série com o aparelho na fonte de 12 V."
+  },
+  {
+    "id": 800024295,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Conservação da energia mecânica",
+    "level": "Difícil",
+    "title": "Uma esfera de 5 kg cai de uma altura de 3,2 metros…",
+    "text": "(Eear 2017 - Adaptada)\n\nUma esfera de 5 kg cai de uma altura de 3,2 metros sobre um dispositivo provido de uma mola de constante elástica 40 N/m para amortecer sua queda, como mostra a figura.\n\nAdotando g = 10 m/s2 e desprezando o atrito no sistema, pode-se afirmar que a velocidade (v) que a esfera atinge o mecanismo, em m/s e a contração da mola (x), em metros, valem:",
+    "options": [
+      "v = 8; x = 2",
+      "v = 16; x = 2",
+      "v = 8;$x = 2\\sqrt{2}$",
+      "v = 16;$x = 2\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-adaptada-uma-esfera-de-5-kg-caide-uma-al/24295",
+    "sourceImage": "/sources/kuadro/eear/24295.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Idealização da questão adaptada: o gabarito (x=2√2 m) só sai convertendo a energia cinética no impacto em energia elástica, desprezando o trabalho do peso durante a compressão da mola; incluindo mgx, x seria ≈4,3 m, fora das alternativas."
+  },
+  {
+    "id": 800024767,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Óptica geométrica",
+    "level": "Difícil",
+    "title": "A tirinha abaixo utiliza um fenômeno físico para a construção da piada.",
+    "text": "(Eear 2017)\n\nA tirinha abaixo utiliza um fenômeno físico para a construção da piada. Que fenômeno é esse?",
+    "options": [
+      "Reflexão",
+      "Refração",
+      "Difração",
+      "Propagação retilínea da luz"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-a-tirinha-abaixo-utiliza-um-fenmeno-fsic/24767",
+    "sourceImage": "/sources/kuadro/eear/24767.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H22"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800025483,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Estudo analítico das lentes",
+    "level": "Difícil",
+    "title": "Uma lente de vidro convergente imersa no ar, tem distância focal igual…",
+    "text": "(Eear 2017)\n\nUma lente de vidro convergente imersa no ar, tem distância focal igual a 3 mm. Um objeto colocado a 3 m de distância conjuga uma imagem através da lente. Neste caso, o módulo do aumento produzido pela lente vale aproximadamente:",
+    "options": [
+      "1",
+      "1·10–1",
+      "1·10–2",
+      "1·10–3"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-uma-lente-de-vidro-convergente-imersa-no/25483",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H22"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800025921,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Binário",
+    "level": "Difícil",
+    "title": "Uma prensa hidráulica possui ramos com áreas iguais a 15 cm2 e…",
+    "text": "(Eear 2017)\n\nUma prensa hidráulica possui ramos com áreas iguais a 15 cm2 e 60 cm2 . Se aplicarmos uma força de intensidade F1 = 8N sobre o êmbolo de menor área, a força transmitida ao êmbolo de maior área será:",
+    "options": [
+      "$\\frac{F_1}{4}$",
+      "$\\frac{F_1}{2}$",
+      "2F_1",
+      "4F_1"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-uma-prensa-hidrulica-possui-ramos-com-re/25921",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800025922,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Binário",
+    "level": "Difícil",
+    "title": "Um paralelepípedo de dimensões 5 x 10 x 20 cm e massa…",
+    "text": "(Eear 2017)\n\nUm paralelepípedo de dimensões 5 x 10 x 20 cm e massa igual a 2kg será colocado sobre uma mesa, num local onde g = 10 m/s2. A pressão exercida pelo paralelepípedo sobre a mesa, quando apoiado sobre sua base de menor área (p1), em função da pressão exercida quando apoiado sobre a base de maior área (p2), será",
+    "options": [
+      "2 p_2",
+      "4 p_2",
+      "$\\frac{p_2}{2}$",
+      "$\\frac{p_2}{4}$"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-um-paraleleppedo-de-dimenses-5-x-10-x-20/25922",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800026004,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Força magnética sobre correntes elétricas",
+    "level": "Difícil",
+    "title": "Dois condutores paralelos extensos são percorridos por correntes de intensidade i1= 3…",
+    "text": "(Eear 2017)\n\nDois condutores paralelos extensos são percorridos por correntes de intensidade i1= 3 A e i2= 7 A. Sabendo-se que a distância entre os centros dos dois condutores é de 15 cm, qual a intensidade da força magnética por unidade de comprimento entre eles, em μ N/m?\n\nAdote:",
+    "options": [
+      "56",
+      "42",
+      "28",
+      "14"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-dois-condutores-paralelos-extensos-so-pe/26004",
+    "sourceImage": "/sources/kuadro/eear/26004.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D",
+      "F_491D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Enunciado truncado em 'Adote:'; o valor de μ0=4π·10⁻⁷ T·m/A está só na figura."
+  },
+  {
+    "id": 800028485,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Gravitação",
+    "level": "Difícil",
+    "title": "Dois corpos de massas m1 e m2 estão separados por uma distância…",
+    "text": "(Eear 2017) Dois corpos de massas m1 e m2 estão separados por uma distância d e interagem entre si com uma força gravitacional F. Se duplicarmos o valor de m1 e reduzirmos a distância entre os corpos pela metade, a nova força de interação gravitacional entre eles, em função de F, será",
+    "options": [
+      "F/8",
+      "F/4",
+      "4F",
+      "8F"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-dois-corpos-de-massas-m1-e-m2-estosepara/28485",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800028489,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Acústica",
+    "level": "Difícil",
+    "title": "A qualidade do som que permite distinguir um som forte de um…",
+    "text": "(Eear 2017) A qualidade do som que permite distinguir um som forte de um som fraco, por meio da amplitude de vibração da fonte sonora é definida como",
+    "options": [
+      "timbre",
+      "altura",
+      "intensidade",
+      "tubo sonoro"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-a-qualidade-do-som-que-permite-distingui/28489",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H1"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800028490,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Acústica",
+    "level": "Difícil",
+    "title": "Analisando a figura do gráfico que representa três ondas sonoras produzidas pela…",
+    "text": "(Eear 2017) Analisando a figura do gráfico que representa três ondas sonoras produzidas pela mesma fonte, assinale a alternativa correta para os três casos representados.",
+    "options": [
+      "As frequências e as intensidades são iguais.",
+      "As frequências e as intensidades são diferentes.",
+      "As frequências são iguais, mas as intensidades são diferentes.",
+      "As frequências são diferentes, mas as intensidades são iguais."
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-analisando-a-figura-do-grfico-que-repres/28490",
+    "sourceImage": "/sources/kuadro/eear/28490.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT103",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H1",
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800035688,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Introdução à cinemática",
+    "level": "Difícil",
+    "title": "Uma aeronave F5 sai da base aérea de Santa Cruz às 16h30min…",
+    "text": "(EEAR 2017) Uma aeronave F5 sai da base aérea de Santa Cruz às 16h30min para fazer um sobrevoo sobre a Escola de Especialistas de Aeronáutica (EEAR), no momento da formatura de seus alunos do Curso de Formação de Sargentos. Sabendo que o avião deve passar sobre o evento exatamente às 16h36min e que a distância entre a referida base aérea e a EEAR é de 155 km, qual a velocidade média, em km/h, que a aeronave deve desenvolver para chegar no horário previsto?",
+    "options": [
+      "1550",
+      "930",
+      "360",
+      "180"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-uma-aeronave-f5-sai-da-base-area-de-sant/35688",
+    "sourceImage": "/sources/kuadro/eear/35688.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800035689,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Funções horárias do movimento uniformemente variado",
+    "level": "Difícil",
+    "title": "Um garoto que se encontra em uma passarela de altura 20 metros,…",
+    "text": "Um garoto que se encontra em uma passarela de altura 20 metros, localizada sobre uma estrada, observa um veículo com teto solar aproximando-se. Sua intenção é abandonar uma bolinha de borracha para que ela caia dentro do carro, pelo teto solar. Se o carro viaja na referida estrada com velocidade constante de 72 km/h, a que distância, em metros, do ponto diretamente abaixo da passarela sobre a estrada deve estar o carro no momento em que o garoto abandonar a bola. Despreze a resistência do ar e adote g = 10 m/s2.",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/um-garoto-que-se-encontra-em-uma-passarela-de-altu/35689",
+    "sourceImage": "/sources/kuadro/eear/35689.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800037694,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Calorimetria",
+    "level": "Difícil",
+    "title": "Um buffet foi contratado para servir 100 convidados em um evento.",
+    "text": "Um buffet foi contratado para servir 100 convidados em um evento. Dentre os itens do cardápio constava água a 10 °C Sabendo que o buffet tinha em seu estoque 30 litros de água a 25 °C, determine a quantidade de gelo, em quilogramas, a 0 °C, necessário para obter água à temperatura de 10 °C.\n\nConsidere que a água e o gelo estão em um sistema isolado.\n\nDados:\n\n- densidade da água 1 g/cm3;\n\n- calor específico da água = 1 cal/ g.°C;\n\n- calor de fusão do gelo = 80 cal/g.°C; e\n\n- calor específico do gelo = 0,5 cal/g.°C",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/um-buffet-foi-contratado-para-servir-100-convidado/37694",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Dados garbled: 'calor de fusão do gelo = 80 cal/g.°C' — a unidade correta é cal/g; o cálculo usa 80 cal/g."
+  },
+  {
+    "id": 800037696,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Calorimetria",
+    "level": "Difícil",
+    "title": "Um estudante irá realizar um experimento de física e precisará de 500…",
+    "text": "Um estudante irá realizar um experimento de física e precisará de 500 g de água a 0 °C. Acontece que ele tem disponível somente um bloco de gelo de massa igual a 500 g e terá que transformá-lo em água. Considerando o sistema isolado, a quantidade de calor, em cal, necessária para que o gelo derreta será:\n\nDados: calor de fusão do gelo = 80 cal/g",
+    "options": [
+      "40",
+      "400",
+      "4.000",
+      "40.000"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/um-estudante-ir-realizar-um-experimento-de-fsica-e/37696",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT301"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H19",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800039067,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Lei de coulomb",
+    "level": "Difícil",
+    "title": "Duas esferas idênticas e eletrizadas com cargas elétricas q1 e q2 se…",
+    "text": "(Eear 2017) Duas esferas idênticas e eletrizadas com cargas elétricas q1 e q2 se atraem com uma força de 9 N. Se a carga da primeira esfera aumentar cinco vezes e a carga da segunda esfera for aumentada oito vezes, qual será o valor da força, em newtons, entre elas?",
+    "options": [
+      "40",
+      "49",
+      "117",
+      "360"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-duas-esferas-idnticas-e-eletrizadas-com-/39067",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800039069,
+    "code": "EEAR 2017 · Q0",
+    "institution": "EEAR",
+    "institutionName": "Escola de Especialistas de Aeronáutica",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Lei de coulomb",
+    "level": "Difícil",
+    "title": "Duas cargas são colocadas em uma região onde há interação elétrica entre…",
+    "text": "(Eear 2017) Duas cargas são colocadas em uma região onde há interação elétrica entre elas. Quando separadas por uma distância d, a força de interação elétrica entre elas tem módulo igual a F. Triplicando-se a distância entre as cargas, a nova força de interação elétrica em relação à força inicial, será",
+    "options": [
+      "diminuída 3 vezes.",
+      "diminuída 9 vezes.",
+      "aumentada 3 vezes.",
+      "aumentada 9 vezes."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/eear/2017/fisica/eear-2017-duas-cargas-so-colocadas-em-uma-regio-on/39069",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800046298,
+    "code": "FAMERP 2017 · Q0",
+    "institution": "FAMERP",
+    "institutionName": "Faculdade de Medicina de São José do Rio Preto",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Cinemática",
+    "level": "Médio",
+    "title": "Uma bola rola sobre uma bancada horizontal e a abandona, com velocidade…",
+    "text": "Uma bola rola sobre uma bancada horizontal e a abandona, com velocidade V0 , caindo até o chão. As figuras representam a visão de cima e a visão de frente desse movimento, mostrando a bola em instantes diferentes durante sua queda, até o momento em que ela toca o solo.\n\nDesprezando a resistência do ar e considerando as informações das figuras, o módulo de V0 é igual a",
+    "options": [
+      "2,4 m/s",
+      "0,6 m/s",
+      "1,2 m/s",
+      "4,8 m/s",
+      "3,6 m/s"
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/famerp/2017/fisica/uma-bola-rola-sobre-uma-bancada-horizontal-e-a-aba/46298",
+    "sourceImage": "/sources/kuadro/famerp/46298.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800005647,
+    "code": "FGV 2016 · Q0",
+    "institution": "FGV",
+    "institutionName": "Fundação Getulio Vargas",
+    "edition": "2016",
+    "phase": "Prova objetiva",
+    "year": 2016,
+    "number": 0,
+    "topic": "Física moderna",
+    "level": "Médio",
+    "title": "Não está longe a época em que aviões poderão voar a velocidades…",
+    "text": "(Fgv 2016) Não está longe a época em que aviões poderão voar a velocidades da ordem de grandeza da velocidade da luz (c) no vácuo. Se um desses aviões, voando a uma velocidade de 0,6.c, passar rente à pista de um aeroporto de 2,5 km, percorrendo- a em sua extensão, para o piloto desse avião a pista terá uma extensão, em km, de",
+    "options": [
+      "1,6",
+      "2,0",
+      "2,3",
+      "2,8",
+      "3,2"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fgv/2016/fisica/fgv-2016-no-est-longe-a-poca-em-que-avies-podero-v/5647",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H22"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800054409,
+    "code": "FGV 2016 · Q0",
+    "institution": "FGV",
+    "institutionName": "Fundação Getulio Vargas",
+    "edition": "2016",
+    "phase": "Prova objetiva",
+    "year": 2016,
+    "number": 0,
+    "topic": "Dilatação",
+    "level": "Médio",
+    "title": "A água (líquida) tem uma dilatação anômala entre 0°C e 4ºC, como…",
+    "text": "(FGV - 2016)\n\nA água (líquida) tem uma dilatação anômala entre 0°C e 4ºC, como ilustra o gráfico a seguir, que mostra como sua densidade\n\n(μ) varia com a temperatura (θ).\n\nUm barco flutua em um lago onde a temperatura da água é de 4ºC, sendo V o volume da parte do barco submersa. Com a chegada de uma frente fria, a temperatura da água torna-se igual\n\na 2ºC. O barco continua a flutuar, sendo, nesse caso, V' o volume\n\nda parte do barco submersa. Os volumes da parte do barco submersa V e V' são tais que",
+    "options": [
+      "V' > V",
+      "V' ≥ V",
+      "V' = V",
+      "V' ≤ V",
+      "V' < V"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fgv/2016/fisica/fgv-2016-a-gua-lquida-tem-uma-dilatao-anmala-entre/54409",
+    "sourceImage": "/sources/kuadro/fgv/54409.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800004934,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Circuito simples",
+    "level": "Médio",
+    "title": "Considere duas pilhas de 1,5 V ligadas em paralelo (com os polos…",
+    "text": "(Uece 2017) Considere duas pilhas de 1,5 V ligadas em paralelo (com os polos iguais entre si) e conectadas a um resistor ôhmico de 15 ohms. A corrente elétrica que passa pelo resistor, em Ampères, é",
+    "options": [
+      "1,0",
+      "0,1",
+      "2,0",
+      "0,2"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/uece-2017-considere-duas-pilhas-de-1-5-v-ligadas-e/4934",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800005123,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Coeficiente de restituição",
+    "level": "Médio",
+    "title": "Duas massas, m1 > m2 ,são presas uma a outra por uma…",
+    "text": "(Uece 2017) Duas massas, m1 > m2 ,são presas uma a outra por uma mola, e o sistema é livre para deslizar sem atrito em uma mesa horizontal. Considerando que, durante oscilação do conjunto, as massas se aproximam e se afastam uma da outra com frequências e amplitudes constantes.\n\nAssumindo que a posição do centro de massa do sistema não se altere, é correto afirmar que:",
+    "options": [
+      "m1 oscila com amplitude menor que m2 e ambas com a mesma frequência.",
+      "m2 oscila com amplitude menor que m1 e ambas com a mesma frequência.",
+      "ambas oscilam com amplitudes e frequências iguais.",
+      "ambas oscilam com amplitudes iguais e m1 com frequência maior."
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/uece-2017-duas-massas-m1-m2-s-o-presas-uma-a-outra/5123",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800035684,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Termodinâmica",
+    "level": "Médio",
+    "title": "Um gás que possa ter sua temperatura, seu volume e sua pressão…",
+    "text": "Um gás que possa ter sua temperatura, seu volume e sua pressão relacionados por PV = nRT apresenta as seguintes características:",
+    "options": [
+      "distância média entre as moléculas muito grande de modo a desprezar as interações intermoleculares, exceto ao colidirem; moléculas sofrem colisões elásticas.",
+      "distância média entre as moléculas muito pequena; moléculas sofrem colisões inelásticas.",
+      "distância média entre as moléculas muito grande de modo a desprezar as interações intermoleculares, exceto ao colidirem; moléculas sofrem colisões inelásticas.",
+      "distância média entre as moléculas muito grande e com fortes interações intermoleculares; moléculas sofrem colisões elásticas."
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/um-gs-que-possa-ter-sua-temperatura-seu-volume-e-s/35684",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800036548,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Óptica geométrica",
+    "level": "Médio",
+    "title": "Dois espelhos planos são posicionados de modo que façam um ângulo de…",
+    "text": "Dois espelhos planos são posicionados de modo que façam um ângulo de 90° entre si. Considere que um raio de luz incide em um deles, é refletido e sofre uma segunda reflexão no outro espelho. Assuma que o raio incidente está em um plano perpendicular aos espelhos.\n\nO ângulo entre o primeiro raio incidente e o raio que sai do conjunto de espelhos é",
+    "options": [
+      "0°.",
+      "90°.",
+      "45°.",
+      "180°."
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/dois-espelhos-planos-so-posicionados-de-modo-que-f/36548",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H22"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Ambiguidade: o raio sai antiparalelo ao incidente; o gabarito 0° trata o ângulo entre as retas/direções (paralelas), não entre os vetores (que seria 180°, alternativa D)."
+  },
+  {
+    "id": 800056605,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Trabalho e potência",
+    "level": "Médio",
+    "title": "Uma pessoa, ao realizar um serviço na fachada de uma casa, fica…",
+    "text": "(UECE 2020) Uma pessoa, ao realizar um serviço na fachada de uma casa, fica apoiada pelos dois pés no topo de uma escada. Suponha que a escada perde o equilíbrio e tomba para trás, sem deslizar o ponto de apoio com o solo. Suponha também que a escada é inderfomável, e que a trajetória do ponto de contato da pessoa com a escada seja um arco de círculo. Considere que a escada exerce sobre o usuário uma força de reação que tem direção radial nesse arco de círculo. Sobre o trabalho realizado pela força de reação da escada sobre os pés do usuário durante a queda, é correto afirmar que:",
+    "options": [
+      "é dado pelo produto da força de reação pelo comprimento do arco de círculo da trajetória",
+      "é nulo pois a força de reação é perpendicular ao deslocamento",
+      "é dado pelo produto da força peso do usuário pelo comprimento do arco de círculo da trajetória",
+      "é nulo pois a força peso é constante"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/uece-2020-uma-pessoa-ao-realizar-um-servio-na-fach/56605",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800059889,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Geradores de energia elétrica",
+    "level": "Médio",
+    "title": "Considere duas pilhas alcalinas de 1,5V ligadas em paralelo, com polos de…",
+    "text": "(UECE 2017) Considere duas pilhas alcalinas de 1,5V ligadas em paralelo, com polos de mesmo sinal ligados entre si. Nessa configuração, a tensão entre os terminais da associação é, em Volts,",
+    "options": [
+      "0,5",
+      "7,5",
+      "1,5",
+      "3,0"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/uece-2017-considere-duas-pilhas-alcalinas-de-1-5v-/59889",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800060135,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Função horária do mhs",
+    "level": "Médio",
+    "title": "Em um oscilador harmônico simples, do tipo massa-mola, a posição e a…",
+    "text": "(Uece-2017) Em um oscilador harmônico simples, do tipo massa-mola, a posição e a velocidade podem variar com o tempo conforme a seguintes funções:",
+    "options": [
+      "sen(wt) e sen(wt)",
+      "sen(wt) e cos(wt)",
+      "cos(wt) e tg(wt)",
+      "tg(wt) e cos(wt)"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/uece-2017-em-um-oscilador-harmnico-simples-do-tipo/60135",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H1",
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800060197,
+    "code": "UECE 2017 · Q0",
+    "institution": "UECE",
+    "institutionName": "Universidade Estadual do Ceará",
+    "edition": "2017",
+    "phase": "Prova objetiva",
+    "year": 2017,
+    "number": 0,
+    "topic": "Energia no mhs",
+    "level": "Médio",
+    "title": "Em um oscilador harmônico simples, a energia potencial na posição de energia…",
+    "text": "(Uece-2017) Em um oscilador harmônico simples, a energia potencial na posição de energia cinética máxima",
+    "options": [
+      "tem um máximo e diminui na vizinhança desse ponto.",
+      "tem um mínimo, aumenta à esquerda e se mantém constante à direita desse ponto.",
+      "tem um mínimo e aumenta na vizinhança desse ponto.",
+      "tem um máximo, aumenta à esquerda e se mantém constante à direita desse ponto"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uece/2017/fisica/uece-2017-em-um-oscilador-harmnico-simples-a-energ/60197",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H1",
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800021544,
+    "code": "UEL 2011 · Q0",
+    "institution": "UEL",
+    "institutionName": "Universidade Estadual de Londrina",
+    "edition": "2011",
+    "phase": "Prova objetiva",
+    "year": 2011,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Um circuito de malha dupla é apresentado na figura a seguir Sabendo-se…",
+    "text": "(Uel 2011) Um circuito de malha dupla é apresentado na figura a seguir\n\nSabendo-se que R1 = 10 Ω, R2 = 15 Ω, ε1 = 12V e ε2 = 10V , o valor da corrente i é:",
+    "options": [
+      "10 A",
+      "10 mA",
+      "1 A",
+      "0,7 A",
+      "0,4 A"
+    ],
+    "answer": 4,
+    "answerLabel": "E",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uel/2011/fisica/uel-2011-um-circuito-de-malha-dupla-apresentado-na/21544",
+    "sourceImage": "/sources/kuadro/uel/21544.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Divergência de gabarito: pelas leis de Kirchhoff com R1=10 Ω, R2=15 Ω, ε1=12 V, ε2=10 V e a topologia da figura, i=56/155≈0,36 A; o gabarito marca 0,4 A (E), que é apenas a alternativa mais próxima (possível arredondamento ou dado original diverso)."
+  },
+  {
+    "id": 800006582,
+    "code": "UERJ 2011 · Q0",
+    "institution": "UERJ",
+    "institutionName": "Universidade do Estado do Rio de Janeiro",
+    "edition": "2011",
+    "phase": "Prova objetiva",
+    "year": 2011,
+    "number": 0,
+    "topic": "Circunferência e círculo",
+    "level": "Médio",
+    "title": "Um ciclista pedala uma bicicleta em trajetória circular de modo que as…",
+    "text": "(UERJ - 2011) Um ciclista pedala uma bicicleta em trajetória circular de modo que as direções dos deslocamentos das rodas mantêm sempre um ângulo de 60º. O diâmetro da roda traseira dessa bicicleta é igual à metade do diâmetro de sua roda dianteira.\n\nO esquema a seguir mostra a bicicleta vista de cima em um dado instante do percurso.\n\nAdmita que, para uma volta completa da bicicleta, N1 é o número de voltas dadas pela roda traseira e N2 o número de voltas dadas pela roda dianteira em torno de seus respectivos eixos de rotação.\n\nA razão é igual a:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uerj/2011/fisica/uerj-2011-um-ciclista-pedala-uma-bicicleta-em-traj/6582",
+    "sourceImage": "/sources/kuadro/uerj/6582.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Enunciado garbled: 'A razão é igual a:' sem indicar N1/N2; presumida a razão N1/N2, que dá 1 (alternativa A)."
+  },
+  {
+    "id": 800036525,
+    "code": "UERJ 2011 · Q0",
+    "institution": "UERJ",
+    "institutionName": "Universidade do Estado do Rio de Janeiro",
+    "edition": "2011",
+    "phase": "Prova objetiva",
+    "year": 2011,
+    "number": 0,
+    "topic": "Cinemática",
+    "level": "Médio",
+    "title": "Um trem em alta velocidade desloca-se ao longo de um trecho retilíneo…",
+    "text": "Um trem em alta velocidade desloca-se ao longo de um trecho retilíneo a uma velocidade constante de 108 km/h. Um passageiro em repouso arremessa horizontalmente ao piso do vagão, de uma altura de 1 m, na mesma direção e sentido do deslocamento do trem, uma bola de borracha que atinge esse piso a uma distância de 5 m do ponto de arremesso. \n\n Se a bola fosse arremessada na mesma direção, mas em sentido oposto ao do deslocamento do trem, a distância, em metros, entre o ponto em que a bola atinge o piso e o ponto de arremesso seria igual a:",
+    "options": [
+      "0.",
+      "5.",
+      "10.",
+      "15."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uerj/2011/fisica/um-trem-em-alta-velocidade-desloca-se-ao-longo-de-/36525",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800036526,
+    "code": "UERJ 2011 · Q0",
+    "institution": "UERJ",
+    "institutionName": "Universidade do Estado do Rio de Janeiro",
+    "edition": "2011",
+    "phase": "Prova objetiva",
+    "year": 2011,
+    "number": 0,
+    "topic": "Cinemática",
+    "level": "Médio",
+    "title": "Um trem em alta velocidade desloca-se ao longo de um trecho retilíneo…",
+    "text": "Um trem em alta velocidade desloca-se ao longo de um trecho retilíneo a uma velocidade constante de 108 km/h. Um passageiro em repouso arremessa horizontalmente ao piso do vagão, de uma altura de 1 m, na mesma direção e sentido do deslocamento do trem, uma bola de borracha que atinge esse piso a uma distância de 5 m do ponto de arremesso. \n\nO intervalo de tempo, em segundos, que a bola leva para atingir o piso é cerca de:",
+    "options": [
+      "0,05.",
+      "0,20.",
+      "0,45.",
+      "1,00."
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/uerj/2011/fisica/um-trem-em-alta-velocidade-desloca-se-ao-longo-de-/36526",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Enunciado não fornece g; usado g≈10 m/s², que reproduz o gabarito 0,45 s."
+  },
+  {
+    "id": 800077083,
+    "code": "FUVEST 2023 · Q13",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 13,
+    "topic": "Primeira lei da termodinâmica",
+    "level": "Difícil",
+    "title": "Diversos processos na indústria de óleo e gás podem envolver misturas de…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nDiversos processos na indústria de óleo e gás podem envolver misturas de gases a diferentes temperaturas. Um sistema isolado é composto por dois compartimentos de mesmo volume: o primeiro é$ocupado por n_{1} = 1 mol e o segundo$é$ocupado por n_{2} = 2 mols de um g$ás ideal monoatômico. Inicialmente cada compartimento encontra-se em equilíbrio té$rmico, com temperatura T_{1}=4T e T_{2}=T , respectivamente, conforme mostra a figura$:\n\nA partir de certo instante, a parede que separa os compartimentos é removida e, após algum tempo, o sistema atinge uma nova temperatura de equilí$brio T_{m} . Supondo que n$ão há trabalho realizado após a remoção da parede, nem troca de calor entre o sistema e o ambiente externo, a temperatura de equilí$brio T_{m}$é dada por:\n\nNote e adote: A energia interna de um gás ideal monoatômico é$dada por U= \\frac{3nRT}{2} , sendo$𝑛 o número de mols, R a constante universal dos gases ideais e T a temperatura absoluta.",
+    "options": [
+      "T",
+      "$\\frac{3T}{2}$",
+      "2T",
+      "$\\frac{5T}{2}$",
+      "4T"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-diversos-processos-na-indstria-/77083",
+    "sourceImage": "/sources/kuadro/fuvest/77083.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077084,
+    "code": "FUVEST 2023 · Q54",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 54,
+    "topic": "Atrito dinâmico",
+    "level": "Difícil",
+    "title": "Pinturas na tumba de um faraó do século XIX a.C.",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nPinturas na tumba de um faraó do século XIX a.C. sugerem que os antigos egípcios adicionavam água à areia em frente aos trenós utilizados para transportar grandes peças, como pedras para pirâmides. Esse transporte era realizado por carregadores que puxavam os trenós sobre a areia.\n\nEm 2014, cientistas realizaram medidas para testar essa hipótese e, sob certas condições, encontraram os coeficientes de atrito cinético entre o trenó e a areia listados na tabela:\n\nConsiderando as informações da tabela, qual conteúdo de água na areia tornaria mais fácil o transporte das peças pelos carregadores?",
+    "options": [
+      "0% (areia seca)",
+      "1,5%",
+      "3,2%",
+      "7,4%",
+      "O conteúdo de água não afeta o transporte."
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-pinturas-na-tumba-de-um-fara-do/77084",
+    "sourceImage": "/sources/kuadro/fuvest/77084.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H19",
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Tabela de coeficientes ausente do texto e da figura recuperados (a imagem é só a pintura); valores usados (0,57; 0,54; 0,50; 0,61) são os da prova original."
+  },
+  {
+    "id": 800077086,
+    "code": "FUVEST 2023 · Q66",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 66,
+    "topic": "Corrente elétrica",
+    "level": "Difícil",
+    "title": "O Brasil é o país recordista mundial em queda de raios, com…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nO Brasil é o país recordista mundial em queda de raios, com uma estimativa de mais de 70 milhões de eventos desse tipo por ano.\n\nUma descarga elétrica dessas pode envolver campos elétricos da ordem de dez kilovolts por metro e um deslocamento de 30 coulombs de carga em um milésimo de segundo.\n\nCom base nessas estimativas e assumindo o campo elétrico como sendo constante, a potência associada a um raio de 100 m de comprimento corresponde a:",
+    "options": [
+      "30 GW",
+      "3 GW",
+      "300 MW",
+      "30 MW",
+      "3 MW"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-o-brasil-o-pas-recordista-mundi/77086",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103",
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [
+      "F_491D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077087,
+    "code": "FUVEST 2023 · Q67",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 67,
+    "topic": "Corrente elétrica",
+    "level": "Difícil",
+    "title": "Termistores são termômetros baseados na variação da resistência elétrica com a temperatura…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nTermistores são termômetros baseados na variação da resistência elétrica com a temperatura e são utilizados em diversos equipamentos, como termômetros digitais domésticos, automóveis, refrigeradores e fornos. A curva de calibração de um termistor é mostrada na figura:\n\nConsidere que o termistor se rompa quando percorrido por uma corrente maior do que 10 mA. Supondo que o termistor seja conectado a uma bateria de 5 V, assinale a alternativa que contém uma faixa de temperaturas em que o dispositivo sempre funcionará adequadamente:\n\nNote e adote: A relação entre a resistência R de um dispositivo, a corrente I que o percorre e a diferença de potencial elétrico V entre seus terminais é V=RI .",
+    "options": [
+      "$10^{\\circ}C$< T <$35^{\\circ}C$",
+      "$20^{\\circ}C$< T <$45^{\\circ}C$",
+      "$30^{\\circ}C$< T <$55^{\\circ}C$",
+      "$40^{\\circ}C$< T <$65^{\\circ}C$",
+      "$50^{\\circ}C$< T <$75^{\\circ}C$"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-termistores-so-termmetros-basea/77087",
+    "sourceImage": "/sources/kuadro/fuvest/77087.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT103",
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [
+      "F_491D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077088,
+    "code": "FUVEST 2023 · Q72",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 72,
+    "topic": "Efeito fotoelétrico",
+    "level": "Difícil",
+    "title": "“De acordo com o órgão responsável pela área de telecomunicações e radiodifusão…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\n“De acordo com o órgão responsável pela área de telecomunicações e radiodifusão dos Estados Unidos, considera-se ionizante qualquer radiação eletromagnética que transporte energia maior que 10 eV (elétron-volts). Essa energia é equivalente àquela transportada pelo ultravioleta longínquo, uma das faixas mais energéticas do ultravioleta, que se estende entre 122 nm e 200 nm de comprimento de onda.”\n\nDisponível em https://mundoeducacao.uol.com.br/. Adaptado.\n\n“De acordo com a professora Patricia Nicolucci, da USP, há dois tipos de radiação: a ionizante e a não ionizante. Mas elas possuem características diferentes de interação com o corpo humano. ‘[Alguns tipos de radiação] são consideradas não ionizantes porque a energia não é suficiente para liberar elétrons quando interagem com o tecido do corpo humano ou qualquer outro material. Já a radiação ionizante, utilizada em medicina nuclear e em radioterapia, tem uma energia maior, o que lhe confere essa característica de tirar elétrons dos átomos da matéria com a qual interage’.”\n\nDisponível em https://www5.usp.br/noticias/. Adaptado. \n\nCom base nos textos e nos seus conhecimentos, assinale a alternativa correta.",
+    "options": [
+      "A luz de lâmpadas brancas, as micro-ondas e o laser vermelho podem ser considerados exemplos de radiação não ionizante.",
+      "Radiação eletromagnética de comprimentos de onda maiores tem um efeito ionizante mais acentuado do que a de comprimentos de onda menores.",
+      "Luz visível não pode ser considerada uma forma de radiação, uma vez que tem efeitos desprezíveis sobre tecidos do corpo humano.",
+      "O efeito fotoelétrico é um exemplo de interação de radiação não ionizante com a matéria.",
+      "A liberação de elétrons de moléculas de tecidos do corpo humano por radiações ionizantes não afeta as propriedades químicas dessas moléculas."
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-de-acordo-com-o-rgo-responsvel-/77088",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103",
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077089,
+    "code": "FUVEST 2023 · Q73",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 73,
+    "topic": "Prisma",
+    "level": "Difícil",
+    "title": "A figura ilustra de maneira simplificada o fenômeno da dispersão da luz…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nA figura ilustra de maneira simplificada o fenômeno da dispersão da luz branca ao incidir sobre um prisma de vidro a partir do ar, mostrando apenas raios refratados correspondentes a três cores diferentes. Um fenômeno análogo é responsável pelo aparecimento do arco-íris após uma chuva.\n\nNa base do fenômeno da dispersão está a refração de raios luminosos quando incidem sobre uma interface que separa dois meios físicos distintos. A descrição matemática da refração é feita pela lei de Snell, conforme apresentada a seguir:\n\n$n_{i,\\lambda }\\ sen \\ \\theta_{i}= n_{r,\\lambda } sen \\ \\theta_{r}$\n\nem que: \n\n$n_{i,\\lambda }$é o índice de refraçã$o da luz de comprimento de onda \\lambda no meio incidente,$\n\n$\\theta _{i}$é o ângulo que o raio incidente faz com a reta normal à interface,\n\n$n_{r,\\lambda }$é o índice de refração da mesma luz no meio refratado e\n\n$\\theta _{r}$é o ângulo que o raio refratado faz com a reta normal à interface.\n\nO índice de refração do ar pode ser tomado como igual a 1 para qualquer comprimento de onda. Com base nessas informações, a relação correta entre os índices de refraçã$o dos raios das cores 1(n_{1}) , 2(n_{2}) e 3(n_{3}) no vidro$é dada por:\n\nNote e adote: A função seno é$crescente quando \\theta est$á entre 0 e 90 graus.",
+    "options": [
+      "$n_{1}= n_{2}= n_{3}$> 1",
+      "$n_{1}$>$n_{2}$>$n_{3}$> 1",
+      "1 <$n_{1}$<$n_{2}$<$n_{3}$",
+      "$n_{1}$<$n_{2}$<$n_{3}$< 1",
+      "1 >$n_{1}$>$n_{2}$>$n_{3}$"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-a-figura-ilustra-de-maneira-sim/77089",
+    "sourceImage": "/sources/kuadro/fuvest/77089.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H22"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077094,
+    "code": "FUVEST 2023 · Q76",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 76,
+    "topic": "Teorema de arquimedes",
+    "level": "Difícil",
+    "title": "Os lagartos do gênero Basiliscus têm a capacidade incomum de correr sobre…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nOs lagartos do gênero Basiliscus têm a capacidade incomum de correr sobre a água. Essa espécie possui uma membrana entre os dedos que aumenta a área superficial de suas patas traseiras. Com uma combinação de forças verticais de suporte e forças horizontais propulsivas geradas pelo movimento de suas patas na água, o lagarto consegue obter impulso resultante para cima e para frente, conforme figura a seguir. Isso garante uma estabilidade dinâmica na superfície da água, em corridas que podem chegar a dezenas de metros, dependendo do peso e da idade do animal.\n\nSobre esse movimento, é correto afirmar:",
+    "options": [
+      "A componente vertical da reação à força gerada pelas patadas na água compensa o peso do animal, fazendo com que ele não afunde.",
+      "O mecanismo de flutuação do lagarto advém de um equilíbrio hidrostático, que pode ser explicado pelo princípio de Arquimedes.",
+      "Por ser um meio viscoso, a água possui um atrito desprezível, facilitando a flutuação.",
+      "A alta salinidade da água é uma condição necessária para que ocorra um equilíbrio entre as forças envolvidas no movimento.",
+      "A tensão superficial da água, por si só, é suficiente para impedir que o animal afunde."
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-os-lagartos-do-gnero-basiliscus/77094",
+    "sourceImage": "/sources/kuadro/fuvest/77094.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077095,
+    "code": "FUVEST 2023 · Q77",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 77,
+    "topic": "Colisões",
+    "level": "Difícil",
+    "title": "Um tradicional brinquedo infantil, conhecido como bate-bate, é composto por duas esferas…",
+    "text": "(FUVEST - 2023 - 1ª fase)\n\nUm tradicional brinquedo infantil, conhecido como bate-bate, é composto por duas esferas (bolinhas) de massas iguais conectadas cada qual por uma corda e amarradas num ponto comum. Desloca-se a bolinha 1 de uma altura h , conforme ilustrado no arranjo:\n\nAo soltar a esfera 1, ela colidirá com a bolinha 2, inicialmente em repouso. Supondo que a colisão seja perfeitamente elástica, verifica-se que, após a colisão, a esfera 2 subirá para a mesma altura h . Imagine agora que uma pequena goma colante seja colocada numa das esferas de modo que, após a colisão, ambas permaneçam unidas. Neste caso, após a colisão, a altura alcançada pelo sistema formado pelas duas bolinhas unidas será:\n\nNote e adote: Desconsiderar a massa da goma.",
+    "options": [
+      "h/8",
+      "h/4",
+      "h/3",
+      "h/2",
+      "h"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-um-tradicional-brinquedo-infant/77095",
+    "sourceImage": "/sources/kuadro/fuvest/77095.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077096,
+    "code": "FUVEST 2023 · Q78",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 78,
+    "topic": "Movimento circular uniforme",
+    "level": "Difícil",
+    "title": "O telescópio espacial James Webb, lançado em dezembro de 2021, move-se nas…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nO telescópio espacial James Webb, lançado em dezembro de 2021, move-se nas proximidades de um ponto especial chamado ponto de Lagrange, sobre o qual um objeto orbita o Sol com o mesmo período de translação que a Terra. O esquema a seguir, fora de escala, representa o Sol, a Terra e o telescópio Webb, com as respectivas massas e distâncias indicadas.\n\nA força resultante necessária para manter um objeto de massa m em uma ó$rbita circular de raio R com velocidade angular \\omega$é$F= m\\omega^{2}R . Sendo F_{T} e F_{W} as intensidades das for$ças gravitacionais resultantes sobre a Terra e sobre o telescópio, respectivamente, assinale a alternativa que descreve a razã$o F_{W}/F_{T} entre essas for$ças.\n\nNote e adote:$Despreze os efeitos gravitacionais da Lua e suponha que m_{W} seja desprez$ível frente às outras massas e que as órbitas sejam perfeitamente circulares. Suponha ainda que o telescópio se situe exatamente sobre o ponto de Lagrange.",
+    "options": [
+      "$\\frac{F_{W}}{F_{T}} = \\frac{m_{W}R_{T}}{m_{T}R_{W}}$",
+      "$\\frac{F_{W}}{F_{T}} = \\frac{(m_{T}+m_{S})R_{W}}{m_{T}R_{T}}$",
+      "$\\frac{F_{W}}{F_{T}} = \\frac{m_{W}R_{W}}{m_{T}R_{T}}$",
+      "$\\frac{F_{W}}{F_{T}} = \\frac{m_{W}(R_{W}-R_{T})}{m_{T}R_{T}}$",
+      "$\\frac{F_{W}}{F_{T}} = \\frac{m_{T}(R_{W}-R_{T})}{m_{W}R_{T}}$"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-o-telescpio-espacial-james-webb/77096",
+    "sourceImage": "/sources/kuadro/fuvest/77096.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800077098,
+    "code": "FUVEST 2023 · Q79",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2023",
+    "phase": "Prova objetiva",
+    "year": 2023,
+    "number": 79,
+    "topic": "Colisões",
+    "level": "Difícil",
+    "title": "O slam ball é um exercício funcional no qual o praticante eleva…",
+    "text": "(FUVEST- 2023 - 1ª fase)\n\nO slam ball é um exercício funcional no qual o praticante eleva uma bola especial acima da cabeça e, após uma breve pausa, a atira no chão, como mostra figura:\n\nConsidere uma pessoa de 1,70 m que eleva uma bola de 6 kg a uma altura de 40 cm acima da sua cabeça. Em seguida, a pessoa realiza sobre a bola um trabalho adicional de 10 calorias para arremessá-la. Se a colisão da bola com o solo for perfeitamente inelástica, a energia total dissipada na colisão será de\n\nNote e adote: Considere 1 \\ cal = 4,2 \\ J e g = 10 \\$m/s^{2} .$",
+    "options": [
+      "10 cal.",
+      "20 cal.",
+      "30 cal.",
+      "40 cal.",
+      "50 cal."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2023/fisica/fuvest-2023-1-fase-o-slam-ball-um-exerccio-funcion/77098",
+    "sourceImage": "/sources/kuadro/fuvest/77098.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800003633,
+    "code": "FUVEST 2006 · Q57",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 57,
+    "topic": "Cinemática",
+    "level": "Difícil",
+    "title": "Um automóvel e um ônibus trafegam em uma estrada plana, mantendo velocidades…",
+    "text": "(FUVEST - 2006 - 1 FASE ) Um automóvel e um ônibus trafegam em uma estrada plana, mantendo velocidades constantes em torno de 100 km/h e 75 km/h, respectivamente. Os dois veículos passam lado a lado em um posto de pedágio. Quarenta minutos (2/3 de hora) depois, nessa mesma estrada, o motorista do ônibus vê o automóvel ultrapassá-lo. Ele supõe, então, que o automóvel deve ter realizado, nesse período, uma parada com duração aproximada de",
+    "options": [
+      "4 minutos.",
+      "7 minutos.",
+      "10 minutos.",
+      "15 minutos.",
+      "25 minutos."
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1-fase-um-automvel-e-um-nibus-trafegam/3633",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800037082,
+    "code": "FUVEST 2006 · Q60",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 60,
+    "topic": "Dinâmica",
+    "level": "Difícil",
+    "title": "Pedro mantém uma dieta de 3 000 kcal diárias e toda essa…",
+    "text": "(FUVEST - 2006 - 1 FASE ) Pedro mantém uma dieta de 3 000 kcal diárias e toda essa energia é consumida por seu organismo a cada dia. Assim, ao final de um mês (30 dias), seu organismo pode ser considerado como equivalente a um aparelho elétrico que, nesse mês, tenha consumido\n\nObs: 1 kW.h é a energia consumida em 1 hora por um equipamento que desenvolve uma potência de 1 kW\n\n1 cal = 4 J",
+    "options": [
+      "50 kW.h",
+      "80 kW.h",
+      "100 kW.h",
+      "175 kW.h",
+      "225 kW.h"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1-fase-pedro-mantm-uma-dieta-de-3-000-/37082",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800004244,
+    "code": "FUVEST 2006 · Q61",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 61,
+    "topic": "Gases",
+    "level": "Difícil",
+    "title": "Um extintor de incêndio cilíndrico, contendo CO2, possui um medidor de pressão…",
+    "text": "(FUVEST - 2006 - 1 FASE ) Um extintor de incêndio cilíndrico, contendo CO2, possui um medidor de pressão interna que, inicialmente, indica 200 atm. Com o tempo, parte do gás escapa, o extintor perde pressão e precisa ser recarregado. Quando a pressão interna for igual a 160 atm, a porcentagem da massa inicial de gás que terá escapado corresponderá a:\n\nObs: Considere que a temperatura permanece constante e o CO2, nessas condições, comporta-se como um gás perfeito 1 atm = 105 N/m2",
+    "options": [
+      "10%.",
+      "20%.",
+      "40%.",
+      "60%.",
+      "75%."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1fase-um-extintor-de-incndio-cilndrico/4244",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800003702,
+    "code": "FUVEST 2006 · Q63",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 63,
+    "topic": "Dinâmica",
+    "level": "Difícil",
+    "title": "Para vencer o atrito e deslocar um grande contêiner C, na direção…",
+    "text": "(FUVEST - 2006 - 1 FASE ) Para vencer o atrito e deslocar um grande contêiner C, na direção indicada, é necessária uma força F = 500 N.\n\nNa tentativa de movê-lo, blocos de massa m = 15 kg são pendurados em um fio, que é esticado entre o contêiner e o ponto P na parede, como na figura. Para movimentar o contêiner, é preciso pendurar no fio, no mínimo,\n\nObs: sen 45° = cos 45° ≈ 0,7\n\ntan 45° = 1",
+    "options": [
+      "1 bloco.",
+      "2 blocos.",
+      "3 blocos.",
+      "4 blocos.",
+      "5 blocos."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1fase-para-vencer-o-atrito-e-deslocar-/3702",
+    "sourceImage": "/sources/kuadro/fuvest/3702.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Valor de g ausente do lote; adotado g = 10 m/s², padrão da prova."
+  },
+  {
+    "id": 800044935,
+    "code": "FUVEST 2006 · Q65",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 65,
+    "topic": "Eletrodinâmica",
+    "level": "Difícil",
+    "title": "Uma bateria possui força eletromotriz ε e resistência interna R0.",
+    "text": "(FUVEST - 2006 - 1 FASE ) Uma bateria possui força eletromotriz ε e resistência interna R0. Para determinar essa resistência, um voltímetro foi ligado aos dois pólos da bateria, obtendo-se V0 = ε (situação I). Em seguida, os terminais da bateria foram conectados a uma lâmpada. Nessas condições, a lâmpada tem resistência R = 4 Ω e o voltímetro indica VA (situação II), de tal forma que V0/VA = 1,2. Dessa experiência, conclui-se que o valor de R0 é",
+    "options": [
+      "0,8 Ω",
+      "0,6 Ω",
+      "0,4 Ω",
+      "0,2 Ω",
+      "0,1 Ω"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1-fase-uma-bateria-possui-fora-eletrom/44935",
+    "sourceImage": "/sources/kuadro/fuvest/44935.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [
+      "F_790D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800041517,
+    "code": "FUVEST 2006 · Q67",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 67,
+    "topic": "Campo magnético",
+    "level": "Difícil",
+    "title": "Sobre uma mesa plana e horizontal, é colocado um ímã em forma…",
+    "text": "(FUVEST - 2006 - 1 FASE ) Sobre uma mesa plana e horizontal, é colocado um ímã em forma de barra, representado na figura, visto de cima, juntamente com algumas linhas de seu campo magnético. Uma pequena bússola é deslocada, lentamente, sobre a mesa, a partir do ponto P, realizando uma volta circular completa em torno do ímã.\n\nAo final desse movimento, a agulha da bússola terá completado, em torno de seu próprio eixo, um número de voltas igual a\n\nObs: Nessas condições, desconsidere o campo magnético da Terra.",
+    "options": [
+      "1/4 de volta.",
+      "1/2 volta.",
+      "1 volta completa.",
+      "2 voltas completas.",
+      "4 voltas completas."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1-fase-sobre-uma-mesa-plana-e-horizont/41517",
+    "sourceImage": "/sources/kuadro/fuvest/41517.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800020412,
+    "code": "FUVEST 2006 · Q68",
+    "institution": "FUVEST",
+    "institutionName": "FUVEST",
+    "edition": "2006",
+    "phase": "Prova objetiva",
+    "year": 2006,
+    "number": 68,
+    "topic": "Cinemática",
+    "level": "Difícil",
+    "title": "A Estação Espacial Internacional mantém atualmente uma órbita circular em torno da…",
+    "text": "(FUVEST - 2006 - 1 FASE ) A Estação Espacial Internacional mantém atualmente uma órbita circular em torno da Terra, de tal forma que permanece sempre em um plano, normal a uma direção fixa no espaço. Esse plano contém o centro da Terra e faz um ângulo de 40° com o eixo de rotação da Terra. Em certo momento, a Estação passa sobre Macapá, que se encontra na linha do Equador. Depois de uma volta completa em sua órbita, a Estação passará novamente sobre o Equador em um ponto que está a uma distância de Macapá de, aproximadamente:\n\nDados da Estação: Período aproximado: 90 minutos\n\n Altura acima da Terra 350 km\n\nDados da Terra: Circunferência no Equador 40 000 km",
+    "options": [
+      "zero km.",
+      "500 km.",
+      "1000 km.",
+      "2500 km.",
+      "5000 km."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/fuvest/2006/fisica/fuvest-2006-1-fase-a-estao-espacial-internacional-/20412",
+    "sourceImage": "/sources/kuadro/fuvest/20412.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800004810,
+    "code": "PUC 2016 · Q0",
+    "institution": "PUC",
+    "institutionName": "Pontifícia Universidade Católica",
+    "edition": "2016",
+    "phase": "Prova objetiva",
+    "year": 2016,
+    "number": 0,
+    "topic": "Colisões",
+    "level": "Médio",
+    "title": "Para responder à questão, analise a situação a seguir.",
+    "text": "(Pucrs 2016) Para responder à questão, analise a situação a seguir. Duas esferas – A e B – de massas respectivamente iguais a 3 kg e 2 kg estão em movimento unidimensional sobre um plano horizontal perfeitamente liso, como mostra a figura 1.\n\nInicialmente as esferas se movimentam em sentidos opostos, colidindo no instante t1. A figura 2 representa a evolução das velocidades em função do tempo para essas esferas imediatamente antes e após a colisão mecânica.\n\nSobre o sistema formado pelas esferas A e B, é correto afirmar:",
+    "options": [
+      "Há conservação da energia cinética do sistema durante a colisão.",
+      "Há dissipação de energia mecânica do sistema durante a colisão.",
+      "A quantidade de movimento total do sistema formado varia durante a colisão.",
+      "A velocidade relativa de afastamento dos corpos após a colisão é diferente de zero.",
+      "A velocidade relativa entre as esferas antes da colisão é inferior à velocidade relativa entre elas após colidirem."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/puc/2016/fisica/pucrs-2016-para-responder-questo-analise-a-situao-/4810",
+    "sourceImage": "/sources/kuadro/puc/4810.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT101",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H20"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Figura faltante: o sourceImage traz só a figura 1 (esferas); a figura 2 (gráfico v x t, que mostra as esferas seguindo juntas) não está no arquivo. Resolução escrita a partir do comportamento descrito nas alternativas/gabarito B."
+  },
+  {
+    "id": 800015748,
+    "code": "PUC 2016 · Q0",
+    "institution": "PUC",
+    "institutionName": "Pontifícia Universidade Católica",
+    "edition": "2016",
+    "phase": "Prova objetiva",
+    "year": 2016,
+    "number": 0,
+    "topic": "Câmara escurade orifício",
+    "level": "Médio",
+    "title": "Quando um objeto O é colocado a uma distância d de uma…",
+    "text": "(Puccamp 2016) Quando um objeto O é colocado a uma distância d de uma câmara escura, forma-se uma imagem de altura i. O mesmo objeto é aproximado 6 m desta mesma câmara e nota-se a formação de uma imagem de altura 3 i.\n\nO valor de d, em metros, é",
+    "options": [
+      "6.",
+      "7.",
+      "8.",
+      "9.",
+      "15."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/puc/2016/fisica/puccamp-2016-quando-um-objeto-o-colocado-a-uma-dis/15748",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800032744,
+    "code": "PUC 2016 · Q0",
+    "institution": "PUC",
+    "institutionName": "Pontifícia Universidade Católica",
+    "edition": "2016",
+    "phase": "Prova objetiva",
+    "year": 2016,
+    "number": 0,
+    "topic": "Análise gráfica",
+    "level": "Médio",
+    "title": "O gráfico a seguir corresponde ao movimento de um móvel que se…",
+    "text": "(PUC - PR - 2016) O gráfico a seguir corresponde ao movimento de um móvel que se desloca sobre o eixo x, dado em metros, em função do tempo t em segundos.\n\nDetermine a velocidade média do objeto durante todo o percurso.",
+    "options": [
+      "-1,8 m/s",
+      "-2,2 m/s",
+      "1,8 m/s",
+      "2,0 m/s",
+      "3,0 m/s"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/puc/2016/fisica/puc-pr-2016-o-grfico-a-seguir-corresponde-ao-movim/32744",
+    "sourceImage": "/sources/kuadro/puc/32744.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800037348,
+    "code": "PUC 2016 · Q0",
+    "institution": "PUC",
+    "institutionName": "Pontifícia Universidade Católica",
+    "edition": "2016",
+    "phase": "Prova objetiva",
+    "year": 2016,
+    "number": 0,
+    "topic": "Campo elétrico",
+    "level": "Médio",
+    "title": "Para responder à questão, considere a figura abaixo, que representa as linhas…",
+    "text": "Para responder à questão, considere a figura abaixo, que representa as linhas de força do campo elé$trico gerado por duas cargas puntuais Q_{A} e Q_{B} .$\n\n$A soma Q_{A} e Q_{B}$é necessariamente um número",
+    "options": [
+      "par.",
+      "ímpar.",
+      "inteiro.",
+      "positivo.",
+      "negativo."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/puc/2016/fisica/para-responder-questo-considere-a-figura-abaixo-qu/37348",
+    "sourceImage": "/sources/kuadro/puc/37348.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024638,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "A água, assim como diversas substâncias, diminui suas dimensões ao ser resfriada.",
+    "text": "(UFU 2014 - Meio do ano) A água, assim como diversas substâncias, diminui suas dimensões ao ser resfriada. No entanto, a água apresenta um comportamento, dito anômalo, entre as temperaturas de 0ºC e 4ºC. Nessa faixa de temperaturas, ela dilata ao ser resfriada e contrai ao ser aquecida.\n\nQual dos fatos descritos abaixo é um efeito desse comportamento físico anômalo da água?",
+    "options": [
+      "Um recipiente totalmente cheio de água, que transborda ao ser aquecido.",
+      "Um bloco de gelo, que flutua em água quando em equilíbrio térmico.",
+      "Uma nuvem, que precipita como chuva de granizo ao encontrar uma região mais fria.",
+      "Uma camada de gelo, que se forma sobre as plantas em uma madrugada fria."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-a-gua-assim-como-diversas-sub/24638",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024639,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Primeira lei de ohm",
+    "level": "Médio",
+    "title": "O funcionamento do motor de um carrinho de brinquedo à pilha pode…",
+    "text": "(UFU 2014 - Meio do ano) O funcionamento do motor de um carrinho de brinquedo à pilha pode ser considerado um exemplo de um circuito gerador – resistor – receptor. Um esquema deste circuito pode ser montado, conforme mostrado na figura, em que ε e ε’ são, respectivamente, os valores da força eletromotriz da pilha e da força contraeletromotriz do motor do carrinho; r e r’ são as suas resistências internas; e R a resistência externa total do circuito. No circuito estão marcados quatro nós distintos, a saber: 1, 2, 3 e 4. \n\nQual dos nós possui maior valor de potencial elétrico?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-o-funcionamento-do-motor-de-u/24639",
+    "sourceImage": "/sources/kuadro/ufu/24639.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT106"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024640,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Uma pessoa, durante o processo de inflar um balão de festa, produz…",
+    "text": "(UFU 2014 - Meio do ano) Uma pessoa, durante o processo de inflar um balão de festa, produz atrito entre o balão e o tecido de lã de sua roupa. Depois do balão cheio, a pessoa observa que ele é atraído por sua mão, mas repelido por um segundo balão inflado de modo similar.\n\nQuais são, respectivamente, as cargas do primeiro balão, da mão da pessoa e do segundo balão?",
+    "options": [
+      "Positivo, positivo, positivo.",
+      "Negativo, neutro, negativo.",
+      "Negativo, positivo, positivo.",
+      "Positivo, neutro, negativo."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-uma-pessoa-durante-o-processo/24640",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024641,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Uma das formas de gerar corrente elétrica em um circuito é fazer…",
+    "text": "(UFU 2014 - Meio do ano) Uma das formas de gerar corrente elétrica em um circuito é fazer com que haja uma variação do fluxo magnético ao longo do tempo em uma região desse circuito. A figura mostra um solenoide que está em repouso, um imã que é aproximado de uma de suas extremidades com velocidade, e a corrente elétrica I induzida no solenoide devido a este movimento.\n\nSe em uma situação igual à mostrada na figura, o solenoide adquirir um movimento na mesma direção e mesmo sentido do movimento do ímã, mas com o dobro da velocidade que mudança ocorrerá na corrente elétrica?",
+    "options": [
+      "Dobrará de intensidade.",
+      "Reduzirá a intensidade pela metade.",
+      "Permanecerá inalterada.",
+      "Inverterá o sentido."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-uma-das-formas-de-gerar-corre/24641",
+    "sourceImage": "/sources/kuadro/ufu/24641.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Figura truncada: o sourceImage é um recorte mínimo (só a seta de v), sem o solenoide/ímã/corrente. O enunciado basta para resolver."
+  },
+  {
+    "id": 800024643,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Em um experimento sobre o efeito fotoelétrico, a superfície de certo metal,…",
+    "text": "(UFU 2014 - Meio do ano) Em um experimento sobre o efeito fotoelétrico, a superfície de certo metal, que possui função trabalho de 2,1 eV, recebe um feixe de luz violeta com comprimento de onda de 412 nm e fótons de 3,0 eV. \n\nQual o maior valor da energia cinética que se observa nos fotoelétrons emitidos pela superfície deste metal?",
+    "options": [
+      "1,5 eV.",
+      "5,1 eV.",
+      "0,7 eV.",
+      "0,9 eV."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-em-um-experimento-sobre-o-efe/24643",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201",
+      "EM13CNT301"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H19"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024644,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Um teste é feito para avaliar os freios de um novo modelo…",
+    "text": "(UFU 2014 - Meio do ano) Um teste é feito para avaliar os freios de um novo modelo de carro, de 1200 Kg de massa. Para isso, foi analisada a distância que o veículo percorre até parar totalmente, a partir do momento em que seus pneus são travados, com uma velocidade de 108 Km/h. O teste é feito em uma pista totalmente plana, cujo coeficiente de atrito cinético entre o pavimento e os pneus é de 0,7. Em tal situação, considerou-se que é desprezível o atrito oferecido pelos rolamentos, assim como efeitos resistivos do ar, e que g = 10m/s2.\n\n A partir da situação descrita, a distância que o novo modelo de carro percorre até parar totalmente é, aproximadamente, de:",
+    "options": [
+      "833 m",
+      "8 m",
+      "64 m",
+      "154 m"
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-um-teste-feito-para-avaliar-o/24644",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024645,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Em um ambiente totalmente escuro, é feito um experimento, que consiste em…",
+    "text": "(UFU 2014 - Meio do ano) Em um ambiente totalmente escuro, é feito um experimento, que consiste em colocar nesse ambiente uma pessoa com visão normal, diante de uma folha em branco, de um gato preto e de um espelho plano. \n\nQual desses três elementos a pessoa verá no ambiente?",
+    "options": [
+      "Nenhum deles, pois o ambiente está desprovido totalmente de luz.",
+      "A folha em branco, pois trata-se do objeto mais claro presente no ambiente.",
+      "O espelho plano, pois possui uma superfície amplamente refletora.",
+      "O gato preto, pois seus olhos brilham, mesmo que no escuro."
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-em-um-ambiente-totalmente-esc/24645",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT201",
+      "EM13CNT301"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H19"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024646,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "Uma pessoa dispõe de um motor que gira a 5.000 rpm e…",
+    "text": "(UFU 2014 - Meio do ano) Uma pessoa dispõe de um motor que gira a 5.000 rpm e o acopla, usando correias que não escorregam, a três polias (1, 2 e 3), de modo a buscar novas configurações de velocidade e de rotação, diferentes das que o motor proporciona. A, B e C são três pontos marcados nas extremidades das polias 1, 2 e 3, respectivamente. Considere, também, que Ra > Rb > Rc. A figura a seguir representa o acoplamento realizado. \n\nQuando acionado o motor, a relação entre as velocidades (V) verificadas nos pontos A, B e C e o número de rotações por minuto (RPM) de cada polia é:",
+    "options": [
+      "VA > VB > VC e RPM1 = RPM2 = RPM3",
+      "VA = VB = VC e RPM1 < RPM2 < RPM3",
+      "VA = VB > VC e RPM1 < RPM2 < RPM3",
+      "VA < VB < VC e RPM1 < RPM2 < RPM3"
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-uma-pessoa-disp-e-de-um-motor/24646",
+    "sourceImage": "/sources/kuadro/ufu/24646.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800024647,
+    "code": "UFU 2014 · Q0",
+    "institution": "UFU",
+    "institutionName": "Universidade Federal de Uberlândia",
+    "edition": "2014",
+    "phase": "Prova objetiva",
+    "year": 2014,
+    "number": 0,
+    "topic": "Física geral",
+    "level": "Médio",
+    "title": "O gráfico a seguir representa o movimento oscilatório de um objeto preso…",
+    "text": "(UFU 2014 - Meio do ano) O gráfico a seguir representa o movimento oscilatório de um objeto preso a uma mola.\n\nQual das alternativas indica corretamente a função horária desse movimento harmônico?",
+    "options": [
+      "x = 4 cos (2π t + π).",
+      "x = - 4 sen (π t + π).",
+      "x = 4 cos (π t + 2π).",
+      "x = 4 cos (π t + π)."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/ufu/2014/fisica/ufu-2014-meio-do-ano-o-gr-fico-a-seguir-representa/24647",
+    "sourceImage": "/sources/kuadro/ufu/24647.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800044112,
+    "code": "UNICAMP 2020 · Q9",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 9,
+    "topic": "Equivalência entre massa e energia",
+    "level": "Difícil",
+    "title": "Nuclear fusion is a reaction in which atomic nuclei merge to form…",
+    "text": "(UNICAMP - 2020 - 1ª fase) \n\nNuclear fusion is a reaction in which atomic nuclei merge to form the nucleus of a new atom. The mass of the new atom’s nucleus is lower than the sum of the merging nuclei’$s masses, a difference that is released as energy. This is, for instance, the reaction that occurs in the Sun. The energy released during fusion can be calculated by the equation E =\\Delta mc^{2} , where \\Delta m is the difference between the initial and final masses in the reaction, and c is the speed of light. When calculating the aforementioned energy, nucleus mass can be conveniently quantified using the atomic mass unit (u), which is roughly equivalent to 900 MeV (1 u \\rightarrow 900 MeV). Consider the hypothetical nuclear fusion reaction _{}^{222}\\textrm{X}+\\, _{}^{4}\\textrm{Y}\\rightarrow\\, _{}^{221}\\textrm{Z} . Note that the masses of _{}^{222}\\textrm{X} , _{}^{4}\\textrm{Y} and _{}^{221}\\textrm{Z} are 222u, 4u, and 221u, respectively.$\n\nThe amount of energy released in this reaction is",
+    "options": [
+      "5 MeV.",
+      "450 MeV.",
+      "900 MeV.",
+      "4500 MeV."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-1-fase-nuclear-fusion-is-a-reaction-i/44112",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800044067,
+    "code": "UNICAMP 2020 · Q45",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 45,
+    "topic": "Curvas de aquecimento e resfriamento",
+    "level": "Difícil",
+    "title": "Em 15 de abril de 2019, a Catedral de Notre-Dame de Paris…",
+    "text": "(UNICAMP - 2020 - 1ª Fase)\n\nEm 15 de abril de 2019, a Catedral de Notre-Dame de Paris ardeu em chamas, atingindo temperaturas de 800 ºC. Estima-se que, na construção da catedral, foram empregadas pelo menos 300 toneladas de chumbo. Material usual à época, o chumbo é um metal pesado com elevado potencial de contaminação em altas temperaturas. Sabendo que o ponto de fusão do chumbo é de 327,5 ºC e seu ponto de ebulição é de 1750 ºC, identifique a curva que pode representar o histórico da temperatura de uma porção de chumbo presente na catedral ao longo do incêndio, bem como o fenômeno corretamente relacionado ao potencial de contaminação.",
+    "options": [
+      "O potencial de contaminação estaria associado à evaporação do chumbo em alta temperatura.",
+      "O potencial de contaminação estaria associado à evaporação do chumbo em alta temperatura.",
+      "O potencial de contaminação estaria associado à evaporação do chumbo em alta temperatura.",
+      "O potencial de contaminação estaria associado à evaporação do chumbo em alta temperatura."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-1-fase-em-15-de-abril-de-2019-a-cated/44067",
+    "sourceImage": "/sources/kuadro/unicamp/44067.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Alternativas garbled: as quatro opções têm o mesmo texto ('evaporação'); nas originais, B e C dizem 'ebulição' e cada alternativa traz sua curva. O sourceImage mostra uma única curva, com patamar de solidificação mais alto que o de fusão (curva incorreta, tipo alternativa A), não a curva D do gabarito."
+  },
+  {
+    "id": 800044093,
+    "code": "UNICAMP 2020 · Q71",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 71,
+    "topic": "Energia",
+    "level": "Difícil",
+    "title": "As agências espaciais NASA (norte-americana) e ESA (europeia) desenvolvem um projeto para…",
+    "text": "(UNICAMP 2020) As agências espaciais NASA (norte-americana) e ESA (europeia) desenvolvem um projeto para desviar a trajetória de um asteroide através da colisão com uma sonda especialmente enviada para esse fim. A previsão é que a sonda DART (do inglês, “Teste de Redirecionamento de Asteroides Duplos”) será lançada com a finalidade de se chocar, em 2022, com Didymoon, um pequeno asteroide que orbita um asteroide maior chamado Didymos.\n\nA massa da sonda DART será de msonda = 300 kg, e ela deverá ter a velocidade vsonda = 6 km/s imediatamente antes de atingir Didymoon. Assim, a energia cinética da sonda antes da colisão será igual a",
+    "options": [
+      "1,8 x 10³ J.",
+      "5,4 x 10³ J.",
+      "1,8 x 106 J.",
+      "5,4 x 109 J."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-as-agncias-espaciais-nasa-norte-ameri/44093",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Garbled leve nas alternativas: expoentes sem sobrescrito ('1,8 x 106 J', '5,4 x 109 J'). Gabarito D confere com o cálculo."
+  },
+  {
+    "id": 800044096,
+    "code": "UNICAMP 2020 · Q72",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 72,
+    "topic": "Energia",
+    "level": "Difícil",
+    "title": "As agências espaciais NASA (norte-americana) e ESA (europeia) desenvolvem um projeto para…",
+    "text": "(UNICAMP 2020) As agências espaciais NASA (norte-americana) e ESA (europeia) desenvolvem um projeto para desviar a trajetória de um asteroide através da colisão com uma sonda especialmente enviada para esse fim. A previsão é que a sonda DART (do inglês, “Teste de Redirecionamento de Asteroides Duplos”) será lançada com a finalidade de se chocar, em 2022, com Didymoon, um pequeno asteroide que orbita um asteroide maior chamado Didymos.\n\nNuma colisão inelástica da sonda DART com o asteroide Didymoon,",
+    "options": [
+      "a energia cinética do conjunto sonda + asteroide é conservada e o momento linear do conjunto também é conservado.",
+      "a energia cinética do conjunto sonda + asteroide não é conservada; já o momento linear do conjunto é conservado.",
+      "a energia cinética do conjunto sonda + asteroide é conservada; já o momento linear do conjunto não é conservado.",
+      "a energia cinética do conjunto sonda + asteroide não é conservada e o momento linear do conjunto também não é conservado."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-as-ag-ncias-espaciais-nasa-norte-amer/44096",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800044104,
+    "code": "UNICAMP 2020 · Q73",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 73,
+    "topic": "Energia",
+    "level": "Difícil",
+    "title": "As agências espaciais NASA (norte-americana) e ESA (europeia) desenvolvem um projeto para…",
+    "text": "(UNICAMP 2020) As agências espaciais NASA (norte-americana) e ESA (europeia) desenvolvem um projeto para desviar a trajetória de um asteroide através da colisão com uma sonda especialmente enviada para esse fim. A previsão é que a sonda DART (do inglês, “Teste de Redirecionamento de Asteroides Duplos”) será lançada com a finalidade de se chocar, em 2022, com Didymoon, um pequeno asteroide que orbita um asteroide maior chamado Didymos.\n\nO asteroide satélite Didymoon descreve uma órbita circular em torno do asteroide principal Didymos. O raio da órbita é r = 1,6 km e o período é T = 12 h. A aceleração centrípeta do satélite vale",
+    "options": [
+      "8,0 X 10-1 km/h².",
+      "4 x 10-1 km/h².",
+      "3,125 x 10-1 km/h².",
+      "6,667 x 10-2 km/h²."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-as-ag-ncias-espaciais-nasa-norte-amer/44104",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H23"
+    ],
+    "paebesDescriptorCodes": [
+      "F_570D"
+    ],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800044116,
+    "code": "UNICAMP 2020 · Q74",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 74,
+    "topic": "Análise dimensional",
+    "level": "Difícil",
+    "title": "As escadas flutuantes em cascata feitas em concreto armado são um elemento…",
+    "text": "(UNICAMP 2020) As escadas flutuantes em cascata feitas em concreto armado são um elemento arquitetônico arrojado, que confere leveza a uma estrutura intrinsecamente massiva. Essas escadas são apoiadas somente na extremidade superior (normalmente em uma parede) e no chão. O esquema abaixo mostra as forç$as aplicadas na escada pela parede ( \\vec{F_p} ) e pelo ch$ã$o ( \\vec{F_c} ), al$ém da forç$a peso ( m\\vec{g} ) aplicada pela Terra, todas pertencentes a um plano vertical.$\n\nCom base nesse esquema, é correto afirmar que",
+    "options": [
+      "$F_pcos(\\theta_p) = F_ccos(\\theta_c) e F_psen(\\theta_p) + F_c sen(\\theta_c) = mg$",
+      "$F_psen(\\theta_p) = F_csen(\\theta_c) e F_pcos(\\theta_p) + F_ccos(\\theta_c) = mg$",
+      "$F_pcos(\\theta_p) = F_ccos(\\theta_c) e F_p + F_c = mg$",
+      "$F_p = F_c e F_psen(\\theta_p) + F_csen(\\theta_c) = mg$"
+    ],
+    "answer": 0,
+    "answerLabel": "A",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-as-escadas-flutuantes-em-cascata-feit/44116",
+    "sourceImage": "/sources/kuadro/unicamp/44116.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H17"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800044120,
+    "code": "UNICAMP 2020 · Q75",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 75,
+    "topic": "Gases",
+    "level": "Difícil",
+    "title": "O CO2 dissolvido em bebidas carbonatadas, como refrigerantes e cervejas, é o…",
+    "text": "(UNICAMP 2020) O CO2 dissolvido em bebidas carbonatadas, como refrigerantes e cervejas, é o responsável pela formação da espuma nessas bebidas e pelo aumento da pressão interna das garrafas, tornando-a superior à pressão atmosférica. O volume de gás no “pescoço” de uma garrafa com uma bebida carbonatada a 7 ºC é igual a 24 ml, e a pressão no interior da garrafa é de 2,8 x 105 Pa. Trate o gás do “pescoço” da garrafa como um gás perfeito. Considere que a constante universal dos gases é$de aproximadamente 8 J/mol.K e que as temperaturas nas escalas Kelvin e Celsius relacionam-se da forma T (K) = \\theta ( ^oC) +273 . O n$úmero de moles de gás no “pescoço” da garrafa é igual a",
+    "options": [
+      "1,2 x 105.",
+      "3,0 x 103.",
+      "1,2 x 10-1.",
+      "3,0 x 10-3."
+    ],
+    "answer": 3,
+    "answerLabel": "D",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-o-co2-dissolvido-em-bebidas-carbonata/44120",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT101"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H21"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Garbled leve nas alternativas: expoentes sem sobrescrito ('1,2 x 105', '3,0 x 10-3'). Gabarito D confere com o cálculo."
+  },
+  {
+    "id": 800044121,
+    "code": "UNICAMP 2020 · Q76",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 76,
+    "topic": "Campo elétrico",
+    "level": "Difícil",
+    "title": "Existem na natureza forças que podemos observar em nosso cotidiano.",
+    "text": "(UNICAMP 2020) Existem na natureza forças que podemos observar em nosso cotidiano. Dentre elas, a força gravitacional da Terra e a força elétrica. Num experimento, solta-se uma bola com carga elétrica positiva, a partir do repouso, de uma determinada altura, numa região em que há um campo elétrico dirigido verticalmente para baixo, e mede-se a velocidade com que ela atinge o chão. O experimento é realizado primeiramente com uma bola de massa m e carga q, e em seguida com uma bola de massa 2m e mesma carga q.",
+    "options": [
+      "as duas bolas terão a mesma velocidade.",
+      "a velocidade de cada bola não depende do campo elétrico.",
+      "a velocidade da bola de massa m é maior que a velocidade da bola de massa 2m",
+      "a velocidade da bola de massa m é menor que a velocidade da bola de massa 2m."
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-existem-na-natureza-foras-que-podemos/44121",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT106",
+      "EM13CNT301"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H19"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Enunciado truncado: falta a frase da pergunta ('é correto afirmar que...') após descrever o experimento; as alternativas completam o sentido."
+  },
+  {
+    "id": 800044122,
+    "code": "UNICAMP 2020 · Q77",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 77,
+    "topic": "Ondas",
+    "level": "Difícil",
+    "title": "Em 2019 foi divulgada a primeira imagem de um buraco negro, obtida…",
+    "text": "(UNICAMP 2020) Em 2019 foi divulgada a primeira imagem de um buraco negro, obtida pelo uso de vários radiotelescópios. Também recentemente, uma equipe da NASA propôs a utilização de telescópios de infravermelho para detectar antecipadamente asteroides que se aproximam da Terra. Considere que um radiotelescópio detecta ondas eletromagnéticas provenientes de objetos celestes distantes na frequência de frádio =1,5 GHz, e que um telescópio de infravermelho detecta ondas eletromagnéticas originadas em corpos do sistema solar na frequência de finfravermelho = 30THz . Qual é a razão entre os correspondentes comprimentos de onda no vá$cuo, \\frac{\\lambda_{radio}}{\\lambda_{infravermelho}}$?",
+    "options": [
+      "5,0 x 10-5.",
+      "6,7 x 10-5.",
+      "2,0 x 104.",
+      "6,0 x 1012."
+    ],
+    "answer": 2,
+    "answerLabel": "C",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-em-2019-foi-divulgada-a-primeira-imag/44122",
+    "sourceImage": "",
+    "essentialFigure": false,
+    "bnccCodes": [
+      "EM13CNT103"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H1"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site."
+  },
+  {
+    "id": 800044133,
+    "code": "UNICAMP 2020 · Q79",
+    "institution": "UNICAMP",
+    "institutionName": "Universidade Estadual de Campinas",
+    "edition": "2020",
+    "phase": "Prova objetiva",
+    "year": 2020,
+    "number": 79,
+    "topic": "Associação de resistores",
+    "level": "Difícil",
+    "title": "Em analogia com um circuito elétrico, a transpiração foliar é regulada pelo…",
+    "text": "(UNICAMP 2020) Em analogia com um circuito elétrico, a transpiração foliar é regulada pelo conjunto de resistências (medidas em segundos/metro) existentes na rota do vapor d’água entre os sítios de evaporação próximos à parede celular no interior da folha e a atmosfera. Simplificadamente, há as resistências dos espaços intercelulares de ar (reia), as induzidas pela presença dos estômatos (rest) e da cutícula (rcut) e a promovida pela massa de ar próxima à superfície das folhas (rcl). O esquema abaixo representa as resistências mencionadas.\n\nA tabela a seguir apresenta os valores das resistências de duas espécies de plantas (espécie 1 e espécie 2).\n\nTendo em vista os dados apresentados e considerando que a condutância é o inverso da resistência, assinale a alternativa que indica a espécie com menor transpiração e sua respectiva condutância total à difusão do vapor d’água entre os sítios de evaporação e a atmosfera.",
+    "options": [
+      "espécie 1; 48 x10-4 m/s.",
+      "espécie 1; 125 x10-4 m/s.",
+      "espécie 2; 30 x 10-4 m/s.",
+      "espécie 2; 200 x 10-4 m/s."
+    ],
+    "answer": 1,
+    "answerLabel": "B",
+    "status": "Importada",
+    "video": "",
+    "scriptStatus": "Pendente",
+    "sourcePage": 0,
+    "sourceFile": "https://old.kuadro.com.br/gabarito/unicamp/2020/fisica/unicamp-2020-em-analogia-com-um-circuito-eltrico-a/44133",
+    "sourceImage": "/sources/kuadro/unicamp/44133.svg",
+    "essentialFigure": true,
+    "bnccCodes": [
+      "EM13CNT106",
+      "EM13CNT201"
+    ],
+    "computingSkillCodes": [],
+    "enemDescriptorCodes": [
+      "CN-H5",
+      "CN-H19"
+    ],
+    "paebesDescriptorCodes": [],
+    "curationNotes": "Recuperada na reconciliação dos 233 Kuadro (17/12/2026): estava no TS antigo do Canal e fora do site. Tabela faltante: o texto cita a tabela de resistências das espécies 1 e 2, mas ela não está no enunciado nem no sourceImage (só o esquema do circuito). Valores usados (esp.1: 10/30/120/50; esp.2: 30/10/280/15 s/m) recuperados da prova oficial UNICAMP 2020 Q79."
   }
 ];
