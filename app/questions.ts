@@ -3,6 +3,8 @@ import { simuladaoQuestions } from './simuladao-questions';
 import { kuadroPhysicsQuestions } from './kuadro-physics-questions';
 import { kuadroDiscursiveQuestions } from './kuadro-discursive-questions';
 import { amaQuestions } from './ama-questions';
+import { obfQuestions } from './obf-questions';
+import { obaQuestions } from './oba-questions';
 import { amaResolutions } from './ama-resolutions';
 import { itaResolutions } from './ita-resolutions';
 import { imeResolutions } from './ime-resolutions';
@@ -53,6 +55,8 @@ const importedQuestionsBase: Question[] = [
   ...kuadroPhysicsQuestions,
   ...kuadroDiscursiveQuestions,
   ...amaQuestions,
+  ...obfQuestions,
+  ...obaQuestions,
   {
     "id": 2026013,
     "code": "ITA 2026 · Q13",
