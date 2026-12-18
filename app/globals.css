@@ -173,3 +173,5 @@ main .profile{width:34px;height:34px;flex:none}
   main .board-toggle:before{content:'✎';font-size:15px}
   .institution-filter{font-size:10px}
 }
+
+.year-select:disabled{opacity:.55;cursor:not-allowed;background:#f1efe8}

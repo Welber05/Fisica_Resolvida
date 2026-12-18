@@ -178,10 +178,14 @@ export default function QuestionsClient({
         institution: string;
         edition: string;
         year: number;
+        count: number;
       }
     >();
+    // Sem banca escolhida a caixa Edição fica vazia: a lista longa
+    // de todas as edições sai de cena e só aparecem as da banca.
+    if (institution === 'Todas') return [];
     for (const question of questions) {
-      if (institution !== 'Todas' && question.institution !== institution) {
+      if (question.institution !== institution) {
         continue;
       }
       const key = examKey(question);
@@ -193,16 +197,20 @@ export default function QuestionsClient({
           institution: question.institution,
           edition: question.edition,
           year: question.year,
+          count: 1,
         });
-      } else if (
-        question.year > 0 &&
-        (existing.year <= 0 || question.year < existing.year)
-      ) {
-        existing.year = question.year;
+      } else {
+        existing.count += 1;
+        if (
+          question.year > 0 &&
+          (existing.year <= 0 || question.year < existing.year)
+        ) {
+          existing.year = question.year;
+        }
       }
     }
-    // Agrupado por banca (ordem alfabética) e, dentro da banca, ano
-    // crescente; edição sem ano vai para o fim do grupo. O desempate
+    // Só as edições da banca escolhida, em ano crescente; edição
+    // sem ano vai para o fim da lista. O desempate
     // pelo nome da edição mantém, por exemplo, ENEM 2012 antes de
     // ENEM PPL 2012 e IME 2006/2007 antes de IME 2007/2008.
     return Array.from(byKey.values()).sort(
@@ -214,18 +222,35 @@ export default function QuestionsClient({
     );
   }, [questions, institution]);
 
-  const editionGroups = useMemo(() => {
-    const groups: { institution: string; items: typeof editions }[] = [];
-    for (const item of editions) {
-      const last = groups[groups.length - 1];
-      if (last && last.institution === item.institution) {
-        last.items.push(item);
-      } else {
-        groups.push({ institution: item.institution, items: [item] });
-      }
-    }
-    return groups;
-  }, [editions]);
+  // Caixas encadeadas Banca -> Edição, usadas no acervo e no gerador.
+  const bancaOptions = (
+    <>
+      <option value="Todas">
+        Todas as bancas ({questions.length})
+      </option>
+      {institutions
+        .filter((item) => item !== 'Todas')
+        .map((item) => (
+          <option key={item} value={item}>
+            {item} ({institutionCounts[item] ?? 0})
+          </option>
+        ))}
+    </>
+  );
+  const editionOptions = (
+    <>
+      <option value="Todas">
+        {institution === 'Todas'
+          ? 'Escolha uma banca primeiro'
+          : 'Todas as edições de ' + institution}
+      </option>
+      {editions.map((item) => (
+        <option key={item.key} value={item.key}>
+          {item.edition} ({item.count})
+        </option>
+      ))}
+    </>
+  );
 
   const topicScope = useMemo(
     () =>
@@ -642,27 +667,28 @@ export default function QuestionsClient({
               />
             </div>
 
-            <p className="label">INSTITUIÇÃO</p>
-            <div className="institution-row">
-              {institutions.map((item) => (
-                <button
-                  key={item}
-                  className={
-                    institution === item
-                      ? 'institution-filter active'
-                      : 'institution-filter'
-                  }
-                  onClick={() => chooseInstitution(item)}
-                >
-                  <span>{item}</span>
-                  <b>
-                    {item === 'Todas'
-                      ? questions.length
-                      : institutionCounts[item]}
-                  </b>
-                </button>
-              ))}
-            </div>
+            <p className="label">BANCA</p>
+            <select
+              className="year-select"
+              aria-label="Filtrar por banca"
+              value={institution}
+              onChange={(event) =>
+                chooseInstitution(event.target.value as InstitutionFilter)
+              }
+            >
+              {bancaOptions}
+            </select>
+
+            <p className="label">EDIÇÃO</p>
+            <select
+              className="year-select"
+              aria-label="Filtrar por edição"
+              value={edition}
+              disabled={institution === 'Todas'}
+              onChange={(event) => chooseEdition(event.target.value)}
+            >
+              {editionOptions}
+            </select>
 
             <p className="label">TIPO</p>
             <div className="difficulty-row">
@@ -685,25 +711,6 @@ export default function QuestionsClient({
                 </button>
               ))}
             </div>
-
-            <p className="label">EDIÇÃO</p>
-            <select
-              className="year-select"
-              aria-label="Filtrar por edição"
-              value={edition}
-              onChange={(event) => chooseEdition(event.target.value)}
-            >
-              <option value="Todas">Todas as edições</option>
-              {editionGroups.map((group) => (
-                <optgroup key={group.institution} label={group.institution}>
-                  {group.items.map((item) => (
-                    <option key={item.key} value={item.key}>
-                      {item.edition}
-                    </option>
-                  ))}
-                </optgroup>
-              ))}
-            </select>
 
             <p className="label">ASSUNTO</p>
             <button
@@ -1049,33 +1056,21 @@ export default function QuestionsClient({
               </h2>
               <div className="pick-tools">
                 <select
-                  aria-label="Instituição no gerador"
+                  aria-label="Banca no gerador"
                   value={institution}
                   onChange={(event) =>
                     chooseInstitution(event.target.value as InstitutionFilter)
                   }
                 >
-                  <option value="Todas">ITA + IME + ENEM + Simuladão</option>
-                  <option value="ITA">ITA</option>
-                  <option value="IME">IME</option>
-                  <option value="ENEM">ENEM</option>
-                  <option value="FTD">FTD / Simuladão</option>
+                  {bancaOptions}
                 </select>
                 <select
                   aria-label="Edição no gerador"
                   value={edition}
+                  disabled={institution === 'Todas'}
                   onChange={(event) => chooseEdition(event.target.value)}
                 >
-                  <option value="Todas">Todas as edições</option>
-                  {editionGroups.map((group) => (
-                    <optgroup key={group.institution} label={group.institution}>
-                      {group.items.map((item) => (
-                        <option key={item.key} value={item.key}>
-                          {item.edition}
-                        </option>
-                      ))}
-                    </optgroup>
-                  ))}
+                  {editionOptions}
                 </select>
                 <select
                   aria-label="Dificuldade no gerador"
