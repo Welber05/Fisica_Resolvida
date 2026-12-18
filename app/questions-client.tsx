@@ -47,9 +47,20 @@ const topicIcons: Record<string, string> = {
   'Eletrodinâmica': 'ϟ',
 };
 
+// Ordenação determinística dos filtros: alfabética em pt-BR e, nas
+// edições, agrupada por banca com ano crescente dentro de cada banca.
+// Vale para qualquer banca/edição nova que entrar no acervo, sem
+// depender da ordem em que as questões foram inseridas.
+const filterCollator = new Intl.Collator('pt-BR', {
+  numeric: true,
+  sensitivity: 'base',
+});
+
 const institutions: InstitutionFilter[] = [
   'Todas',
-  ...Array.from(new Set(importedQuestions.map((question) => question.institution))).sort(),
+  ...Array.from(
+    new Set(importedQuestions.map((question) => question.institution)),
+  ).sort((a, b) => filterCollator.compare(a, b)),
 ];
 const difficultyLevels: DifficultyFilter[] = ['Todas', 'Fácil', 'Médio', 'Difícil'];
 const typeLevels: TypeFilter[] = ['Todas', 'Objetivas', 'Discursivas'];
@@ -159,20 +170,62 @@ export default function QuestionsClient({
   }, [questions]);
 
   const editions = useMemo(() => {
-    const seen = new Set<string>();
-    return questions
-      .filter(
-        (question) =>
-          institution === 'Todas' || question.institution === institution,
-      )
-      .filter((question) => {
-        const key = examKey(question);
-        if (seen.has(key)) return false;
-        seen.add(key);
-        return true;
-      })
-      .map((question) => ({ key: examKey(question), label: examLabel(question) }));
+    const byKey = new Map<
+      string,
+      {
+        key: string;
+        label: string;
+        institution: string;
+        edition: string;
+        year: number;
+      }
+    >();
+    for (const question of questions) {
+      if (institution !== 'Todas' && question.institution !== institution) {
+        continue;
+      }
+      const key = examKey(question);
+      const existing = byKey.get(key);
+      if (!existing) {
+        byKey.set(key, {
+          key,
+          label: examLabel(question),
+          institution: question.institution,
+          edition: question.edition,
+          year: question.year,
+        });
+      } else if (
+        question.year > 0 &&
+        (existing.year <= 0 || question.year < existing.year)
+      ) {
+        existing.year = question.year;
+      }
+    }
+    // Agrupado por banca (ordem alfabética) e, dentro da banca, ano
+    // crescente; edição sem ano vai para o fim do grupo. O desempate
+    // pelo nome da edição mantém, por exemplo, ENEM 2012 antes de
+    // ENEM PPL 2012 e IME 2006/2007 antes de IME 2007/2008.
+    return Array.from(byKey.values()).sort(
+      (a, b) =>
+        filterCollator.compare(a.institution, b.institution) ||
+        (a.year > 0 ? a.year : Number.POSITIVE_INFINITY) -
+          (b.year > 0 ? b.year : Number.POSITIVE_INFINITY) ||
+        filterCollator.compare(a.edition, b.edition),
+    );
   }, [questions, institution]);
+
+  const editionGroups = useMemo(() => {
+    const groups: { institution: string; items: typeof editions }[] = [];
+    for (const item of editions) {
+      const last = groups[groups.length - 1];
+      if (last && last.institution === item.institution) {
+        last.items.push(item);
+      } else {
+        groups.push({ institution: item.institution, items: [item] });
+      }
+    }
+    return groups;
+  }, [editions]);
 
   const topicScope = useMemo(
     () =>
@@ -187,7 +240,10 @@ export default function QuestionsClient({
   );
 
   const topics = useMemo(
-    () => Array.from(new Set(topicScope.map((question) => question.topic))),
+    () =>
+      Array.from(new Set(topicScope.map((question) => question.topic))).sort(
+        (a, b) => filterCollator.compare(a, b),
+      ),
     [topicScope],
   );
 
@@ -638,10 +694,14 @@ export default function QuestionsClient({
               onChange={(event) => chooseEdition(event.target.value)}
             >
               <option value="Todas">Todas as edições</option>
-              {editions.map((item) => (
-                <option key={item.key} value={item.key}>
-                  {item.label}
-                </option>
+              {editionGroups.map((group) => (
+                <optgroup key={group.institution} label={group.institution}>
+                  {group.items.map((item) => (
+                    <option key={item.key} value={item.key}>
+                      {item.edition}
+                    </option>
+                  ))}
+                </optgroup>
               ))}
             </select>
 
@@ -1007,10 +1067,14 @@ export default function QuestionsClient({
                   onChange={(event) => chooseEdition(event.target.value)}
                 >
                   <option value="Todas">Todas as edições</option>
-                  {editions.map((item) => (
-                    <option key={item.key} value={item.key}>
-                      {item.label}
-                    </option>
+                  {editionGroups.map((group) => (
+                    <optgroup key={group.institution} label={group.institution}>
+                      {group.items.map((item) => (
+                        <option key={item.key} value={item.key}>
+                          {item.edition}
+                        </option>
+                      ))}
+                    </optgroup>
                   ))}
                 </select>
                 <select
@@ -1265,11 +1329,13 @@ export default function QuestionsClient({
               <label>
                 Assunto
                 <select name="topic">
-                  {Array.from(new Set(questions.map((question) => question.topic))).map(
-                    (item) => (
+                  {Array.from(
+                    new Set(questions.map((question) => question.topic)),
+                  )
+                    .sort((a, b) => filterCollator.compare(a, b))
+                    .map((item) => (
                       <option key={item}>{item}</option>
-                    ),
-                  )}
+                    ))}
                 </select>
               </label>
               <label>
