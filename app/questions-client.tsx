@@ -8,7 +8,7 @@ import { bnccForQuestion, bnccLabel, bnccSkills } from '@/lib/bncc';
 import { applyQuestionCurations, normalizeQuestionText } from '@/lib/question-overrides';
 import type { QuestionCuration, SafeUser, TeacherSchool } from '@/lib/user-types';
 
-type View = 'questoes' | 'prova' | 'cadastro' | 'roteiros';
+type View = 'bancas' | 'questoes' | 'prova' | 'cadastro' | 'roteiros';
 type InstitutionFilter = 'Todas' | Question['institution'];
 type DifficultyFilter = 'Todas' | 'Fácil' | 'Médio' | 'Difícil';
 type TypeFilter = 'Todas' | 'Objetivas' | 'Discursivas';
@@ -24,28 +24,6 @@ function questionImages(question: Question) {
       ? [question.sourceImage]
       : [];
 }
-
-const topicIcons: Record<string, string> = {
-  'Mecânica': '↗',
-  'Eletricidade': 'ϟ',
-  'Eletrostática': '⊕',
-  'Eletromagnetismo': '∿',
-  'Óptica': '◈',
-  'Termologia': '♨',
-  'Gravitação': '◎',
-  'Oscilações': '∿',
-  'Ondulatória': '≈',
-  'Fluidos': '≋',
-  'Física moderna': 'ℏ',
-  'Física geral': 'Σ',
-  'Cinemática': '↗',
-  'Dinâmica': '↘',
-  'Estática': '□',
-  'Hidrostática': '≋',
-  'Hidrodinâmica': '≋',
-  'Óptica Geométrica': '◈',
-  'Eletrodinâmica': 'ϟ',
-};
 
 // Ordenação determinística dos filtros: alfabética em pt-BR e, nas
 // edições, agrupada por banca com ano crescente dentro de cada banca.
@@ -115,17 +93,21 @@ export default function QuestionsClient({
     [questionCurations],
   );
   const [questions, setQuestions] = useState<Question[]>(curatedQuestions);
-  const [active, setActive] = useState(curatedQuestions[0] ?? importedQuestions[0]);
-  const [choice, setChoice] = useState<number | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [selectedQuestion, setActive] = useState(curatedQuestions[0] ?? importedQuestions[0]);
+  const [answerState, setAnswerState] = useState<{
+    questionId: number;
+    choice: number | null;
+    checked: boolean;
+  }>({ questionId: -1, choice: null, checked: false });
   const [topic, setTopic] = useState('Todos');
   const [institution, setInstitution] = useState<InstitutionFilter>('Todas');
   const [edition, setEdition] = useState('Todas');
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('Todas');
   const [questionType, setQuestionType] = useState<TypeFilter>('Todas');
   const [bncc, setBncc] = useState('Todas');
+  const [enemDescriptor, setEnemDescriptor] = useState('Todos');
   const [query, setQuery] = useState('');
-  const [view, setView] = useState<View>('questoes');
+  const [view, setView] = useState<View>('bancas');
   // No celular os filtros nascem recolhidos: a questão abre primeiro.
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [selected, setSelected] = useState<number[]>(
@@ -272,21 +254,71 @@ export default function QuestionsClient({
     [topicScope],
   );
 
-  const difficultyScope = useMemo(
+  // Classificações opcionais usam somente códigos registrados nos
+  // dados. BNCC e descritor do ENEM são parciais no acervo, então as
+  // opções e contagens mostram apenas o que existe, sem inferência.
+  const topicOptions = useMemo(
     () =>
-      topicScope.filter(
-        (question) => topic === 'Todos' || question.topic === topic,
-      ),
-    [topicScope, topic],
+      topics.map((item) => ({
+        value: item,
+        count: topicScope.filter((question) => question.topic === item).length,
+      })),
+    [topics, topicScope],
   );
-
-  const bnccScope = useMemo(
+  const bnccOptions = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const question of topicScope) {
+      for (const code of new Set(question.bnccCodes ?? [])) {
+        counts.set(code, (counts.get(code) ?? 0) + 1);
+      }
+    }
+    return Array.from(counts, ([code, count]) => ({ code, count })).sort(
+      (a, b) => filterCollator.compare(a.code, b.code),
+    );
+  }, [topicScope]);
+  const bnccClassified = useMemo(
+    () => topicScope.filter((question) => question.bnccCodes?.length).length,
+    [topicScope],
+  );
+  const enemDescriptorOptions = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const question of topicScope) {
+      for (const code of new Set(question.enemDescriptorCodes ?? [])) {
+        counts.set(code, (counts.get(code) ?? 0) + 1);
+      }
+    }
+    return Array.from(counts, ([code, count]) => ({ code, count })).sort(
+      (a, b) => filterCollator.compare(a.code, b.code),
+    );
+  }, [topicScope]);
+  const enemDescriptorClassified = useMemo(
     () =>
-      difficultyScope.filter(
-        (question) =>
-          difficulty === 'Todas' || normalizedLevel(question) === difficulty,
-      ),
-    [difficultyScope, difficulty],
+      topicScope.filter((question) => question.enemDescriptorCodes?.length)
+        .length,
+    [topicScope],
+  );
+  const bankCards = useMemo(
+    () =>
+      institutions
+        .filter((item) => item !== 'Todas')
+        .map((item) => {
+          const bankQuestions = questions.filter(
+            (question) => question.institution === item,
+          );
+          const years = bankQuestions
+            .map((question) => question.year)
+            .filter((year) => year > 0);
+          return {
+            institution: item,
+            name: bankQuestions[0]?.institutionName ?? item,
+            count: bankQuestions.length,
+            editions: new Set(bankQuestions.map((question) => question.edition))
+              .size,
+            firstYear: years.length ? Math.min(...years) : null,
+            lastYear: years.length ? Math.max(...years) : null,
+          };
+        }),
+    [questions],
   );
 
   const filtered = useMemo(
@@ -299,21 +331,41 @@ export default function QuestionsClient({
           (difficulty === 'Todas' || normalizedLevel(question) === difficulty) &&
           (questionType === 'Todas' ||
             (questionType === 'Discursivas') === isDiscursive(question)) &&
-          (bncc === 'Todas' ||
-            bnccForQuestion(question).some((skill) => skill.code === bncc)) &&
+          (bncc === 'Todas' || (question.bnccCodes ?? []).includes(bncc)) &&
+          (enemDescriptor === 'Todos' ||
+            (question.enemDescriptorCodes ?? []).includes(enemDescriptor)) &&
           (
             question.title +
             question.text +
             question.code +
             question.status +
             question.sourceFile +
-            bnccForQuestion(question).map(bnccLabel).join(' ')
+            bnccForQuestion(question).map(bnccLabel).join(' ') +
+            (question.bnccCodes ?? []).join(' ') +
+            (question.enemDescriptorCodes ?? []).join(' ')
           )
             .toLowerCase()
             .includes(query.toLowerCase()),
       ),
-    [questions, institution, edition, topic, difficulty, questionType, bncc, query],
+    [questions, institution, edition, topic, difficulty, questionType, bncc, enemDescriptor, query],
   );
+
+  const active =
+    view === 'questoes' &&
+    filtered.length > 0 &&
+    !filtered.some((question) => question.id === selectedQuestion.id)
+      ? filtered[0]
+      : selectedQuestion;
+  const choice = answerState.questionId === active.id ? answerState.choice : null;
+  const checked = answerState.questionId === active.id && answerState.checked;
+  const setChoice = (next: number | null) =>
+    setAnswerState({ questionId: active.id, choice: next, checked: false });
+  const setChecked = (next: boolean) =>
+    setAnswerState((current) => ({
+      questionId: active.id,
+      choice: current.questionId === active.id ? current.choice : null,
+      checked: next,
+    }));
 
   const roteiro =
     questions.find((question) => question.id === scriptQuestion) ?? questions[0];
@@ -383,6 +435,7 @@ export default function QuestionsClient({
     setTopic('Todos');
     setDifficulty('Todas');
     setBncc('Todas');
+    setEnemDescriptor('Todos');
     const first = questions.find(
       (question) => next === 'Todas' || question.institution === next,
     );
@@ -399,6 +452,7 @@ export default function QuestionsClient({
     setTopic('Todos');
     setDifficulty('Todas');
     setBncc('Todas');
+    setEnemDescriptor('Todos');
     const first = questions.find(
       (question) =>
         (institution === 'Todas' || question.institution === institution) &&
@@ -410,6 +464,21 @@ export default function QuestionsClient({
       setChecked(false);
       setShowSource(false);
     }
+  }
+
+  function openBank(next: InstitutionFilter) {
+    chooseInstitution(next);
+    setFiltersOpen(false);
+    setView('questoes');
+  }
+
+  function clearOptionalFilters() {
+    setTopic('Todos');
+    setDifficulty('Todas');
+    setBncc('Todas');
+    setEnemDescriptor('Todos');
+    setQuestionType('Todas');
+    setQuery('');
   }
 
   function downloadText(filename: string, content: string) {
@@ -593,8 +662,8 @@ export default function QuestionsClient({
         </Link>
         <nav>
           <button
-            className={view === 'questoes' ? 'on' : ''}
-            onClick={() => navigate('questoes')}
+            className={view === 'bancas' || view === 'questoes' ? 'on' : ''}
+            onClick={() => navigate('bancas')}
           >
             Banco de questões
           </button>
@@ -639,6 +708,53 @@ export default function QuestionsClient({
         </a>
       </header>
 
+
+      {view === 'bancas' && (
+        <section className="bank-home">
+          <div className="bank-home-head">
+            <p className="eyebrow">BANCO DE QUESTÕES</p>
+            <h1>Escolha uma banca</h1>
+            <p>
+              {questions.length} questões de Física em {bankCards.length} bancas.
+              Toque em um quadro para abrir as questões daquela banca.
+            </p>
+          </div>
+          <div className="bank-grid">
+            {bankCards.map((bank) => (
+              <button
+                key={bank.institution}
+                type="button"
+                className="bank-card"
+                onClick={() => openBank(bank.institution)}
+                aria-label={
+                  'Abrir questões de ' + bank.institution + ', ' + bank.count + ' questões'
+                }
+              >
+                <strong>{bank.institution}</strong>
+                <span>{bank.name}</span>
+                <b>{bank.count} questões</b>
+                <small>
+                  {bank.editions} {bank.editions === 1 ? 'edição' : 'edições'}
+                  {bank.firstYear && bank.lastYear
+                    ? ' · ' +
+                      (bank.firstYear === bank.lastYear
+                        ? bank.firstYear
+                        : bank.firstYear + '–' + bank.lastYear)
+                    : ''}
+                </small>
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            className="primary bank-home-all"
+            onClick={() => openBank('Todas')}
+          >
+            Ver todas as questões →
+          </button>
+        </section>
+      )}
+
       {view === 'questoes' && (
         <div className="workspace">
           <aside className={filtersOpen ? 'filters open' : 'filters'}>
@@ -657,6 +773,13 @@ export default function QuestionsClient({
               </button>
             </div>
             <div className="filters-body">
+            <button
+              type="button"
+              className="back-to-banks"
+              onClick={() => navigate('bancas')}
+            >
+              ← Todas as bancas
+            </button>
             <div className="search">
               <span>⌕</span>
               <input
@@ -667,7 +790,8 @@ export default function QuestionsClient({
               />
             </div>
 
-            <p className="label">BANCA</p>
+            <h3 className="filter-section">Filtros obrigatórios</h3>
+            <p className="label">BANCA *</p>
             <select
               className="year-select"
               aria-label="Filtrar por banca"
@@ -679,16 +803,100 @@ export default function QuestionsClient({
               {bancaOptions}
             </select>
 
-            <p className="label">EDIÇÃO</p>
+            <p className="label">ANO / EDIÇÃO *</p>
             <select
               className="year-select"
-              aria-label="Filtrar por edição"
+              aria-label="Filtrar por ano ou edição"
               value={edition}
               disabled={institution === 'Todas'}
               onChange={(event) => chooseEdition(event.target.value)}
             >
               {editionOptions}
             </select>
+            <p className="filter-note">
+              Escolha a banca e depois o ano. “Todas as edições” mantém a
+              banca inteira.
+            </p>
+
+            <h3 className="filter-section">Filtros classificatórios</h3>
+            <p className="filter-note">Opcionais: refine só se quiser.</p>
+
+            <p className="label">ASSUNTO / OBJETO CURRICULAR</p>
+            <select
+              className="year-select"
+              aria-label="Filtrar por assunto"
+              value={topic}
+              onChange={(event) => setTopic(event.target.value)}
+            >
+              <option value="Todos">Todos os assuntos ({topicScope.length})</option>
+              {topicOptions.map((item) => (
+                <option key={item.value} value={item.value}>
+                  {item.value} ({item.count})
+                </option>
+              ))}
+            </select>
+
+            <p className="label">HABILIDADE DA BNCC</p>
+            <select
+              className="year-select"
+              aria-label="Filtrar por habilidade da BNCC"
+              value={bncc}
+              onChange={(event) => setBncc(event.target.value)}
+            >
+              <option value="Todas">Todas as habilidades registradas</option>
+              {bnccOptions.map((item) => {
+                const skill = bnccSkills.find((entry) => entry.code === item.code);
+                return (
+                  <option key={item.code} value={item.code}>
+                    {skill ? bnccLabel(skill) : item.code} ({item.count})
+                  </option>
+                );
+              })}
+            </select>
+            <p className="filter-note">
+              Código BNCC registrado em {bnccClassified} de {topicScope.length}{' '}
+              questões deste recorte.
+            </p>
+
+            <p className="label">DESCRITOR DO ENEM</p>
+            <select
+              className="year-select"
+              aria-label="Filtrar por descritor do ENEM"
+              value={enemDescriptor}
+              onChange={(event) => setEnemDescriptor(event.target.value)}
+            >
+              <option value="Todos">Todos os descritores registrados</option>
+              {enemDescriptorOptions.map((item) => (
+                <option key={item.code} value={item.code}>
+                  {item.code} ({item.count})
+                </option>
+              ))}
+            </select>
+            <p className="filter-note">
+              Descritor registrado em {enemDescriptorClassified} de{' '}
+              {topicScope.length} questões deste recorte.
+            </p>
+
+            <p className="label">DIFICULDADE</p>
+            <div className="difficulty-row">
+              {difficultyLevels.map((item) => (
+                <button
+                  key={item}
+                  className={difficulty === item ? 'difficulty active' : 'difficulty'}
+                  onClick={() => setDifficulty(item)}
+                >
+                  <span>{item}</span>
+                  <b>
+                    {
+                      topicScope.filter(
+                        (question) =>
+                          item === 'Todas' || normalizedLevel(question) === item,
+                      ).length
+                    }
+                  </b>
+                </button>
+              ))}
+            </div>
 
             <p className="label">TIPO</p>
             <div className="difficulty-row">
@@ -703,98 +911,42 @@ export default function QuestionsClient({
                     {
                       questions.filter(
                         (question) =>
-                          item === 'Todas' ||
-                          (item === 'Discursivas') === isDiscursive(question),
+                          (institution === 'Todas' ||
+                            question.institution === institution) &&
+                          (edition === 'Todas' || examKey(question) === edition) &&
+                          (item === 'Todas' ||
+                            (item === 'Discursivas') === isDiscursive(question)),
                       ).length
                     }
                   </b>
                 </button>
               ))}
             </div>
-
-            <p className="label">ASSUNTO</p>
             <button
-              className={topic === 'Todos' ? 'filter active' : 'filter'}
-              onClick={() => setTopic('Todos')}
+              type="button"
+              className="clear-optional"
+              onClick={clearOptionalFilters}
             >
-              <span>◎</span>
-              Todos
-              <b>{topicScope.length}</b>
+              Limpar filtros opcionais e busca
             </button>
-            {topics.map((item) => (
-              <button
-                key={item}
-                className={topic === item ? 'filter active' : 'filter'}
-                onClick={() => {
-                  setTopic(item);
-                  setDifficulty('Todas');
-                  setBncc('Todas');
-                }}
-              >
-                <span>{topicIcons[item] || '•'}</span>
-                {item}
-                <b>
-                  {
-                    topicScope.filter((question) => question.topic === item)
-                      .length
-                  }
-                </b>
-              </button>
-            ))}
-
-            <p className="label">CLASSIFICAÇÃO</p>
-            <div className="difficulty-row">
-              {difficultyLevels.map((item) => (
-                <button
-                  key={item}
-                  className={difficulty === item ? 'difficulty active' : 'difficulty'}
-                  onClick={() => {
-                    setDifficulty(item);
-                    setBncc('Todas');
-                  }}
-                >
-                  <span>{item}</span>
-                  <b>
-                    {
-                      difficultyScope.filter(
-                        (question) =>
-                          item === 'Todas' || normalizedLevel(question) === item,
-                      ).length
-                    }
-                  </b>
-                </button>
-              ))}
-            </div>
-
-            <p className="label">BNCC · HABILIDADES</p>
-            <select
-              className="year-select"
-              aria-label="Filtrar por habilidade da BNCC"
-              value={bncc}
-              onChange={(event) => setBncc(event.target.value)}
-            >
-              <option value="Todas">Todas as habilidades</option>
-              {bnccSkills.map((skill) => (
-                <option key={skill.code} value={skill.code}>
-                  {bnccLabel(skill)} ({bnccScope.filter((question) => bnccForQuestion(question).some((item) => item.code === skill.code)).length})
-                </option>
-              ))}
-            </select>
-            <div className="generator-card">
-              <span>✦</span>
-              <h3>{questions.length} questões importadas</h3>
-              <p>
-                Objetivas com gabarito e discursivas de treino, com marcação
-                de origem e figuras para conferência.
-              </p>
-              <button onClick={() => navigate('prova')}>
-                Criar atividade →
-              </button>
-            </div>
             </div>
           </aside>
 
           <section className="question">
+            {filtered.length === 0 ? (
+              <div className="empty-filter">
+                <p className="eyebrow">SEM RESULTADO</p>
+                <h2>Nenhuma questão com essa combinação.</h2>
+                <p>
+                  A banca e o ano continuam escolhidos. Limpe os filtros
+                  classificatórios e a busca para voltar às questões do recorte.
+                </p>
+                <button type="button" className="primary" onClick={clearOptionalFilters}>
+                  Limpar filtros opcionais
+                </button>
+              </div>
+            ) : (
+              <>
             <div className="crumb">
               {active.institution} {active.edition}
               <span>/</span>
@@ -1034,6 +1186,8 @@ export default function QuestionsClient({
                 Próxima →
               </button>
             </div>
+              </>
+            )}
           </section>
         </div>
       )}
@@ -1102,10 +1256,37 @@ export default function QuestionsClient({
                   value={bncc}
                   onChange={(event) => setBncc(event.target.value)}
                 >
-                  <option value="Todas">Todas as habilidades BNCC</option>
-                  {bnccSkills.map((skill) => (
-                    <option key={skill.code} value={skill.code}>
-                      {bnccLabel(skill)}
+                  <option value="Todas">Todas as habilidades BNCC registradas</option>
+                  {bnccOptions.map((item) => {
+                    const skill = bnccSkills.find((entry) => entry.code === item.code);
+                    return (
+                      <option key={item.code} value={item.code}>
+                        {skill ? bnccLabel(skill) : item.code} ({item.count})
+                      </option>
+                    );
+                  })}
+                </select>
+                <select
+                  aria-label="Assunto no gerador"
+                  value={topic}
+                  onChange={(event) => setTopic(event.target.value)}
+                >
+                  <option value="Todos">Todos os assuntos ({topicScope.length})</option>
+                  {topicOptions.map((item) => (
+                    <option key={item.value} value={item.value}>
+                      {item.value} ({item.count})
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Descritor do ENEM no gerador"
+                  value={enemDescriptor}
+                  onChange={(event) => setEnemDescriptor(event.target.value)}
+                >
+                  <option value="Todos">Todos os descritores ENEM registrados</option>
+                  {enemDescriptorOptions.map((item) => (
+                    <option key={item.code} value={item.code}>
+                      {item.code} ({item.count})
                     </option>
                   ))}
                 </select>

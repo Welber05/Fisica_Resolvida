@@ -175,3 +175,33 @@ main .profile{width:34px;height:34px;flex:none}
 }
 
 .year-select:disabled{opacity:.55;cursor:not-allowed;background:#f1efe8}
+
+
+/* Home de questões: quadros das bancas fora da tela da questão. */
+.bank-home{max-width:1180px;margin:0 auto;padding:34px clamp(16px,4vw,56px) 48px}
+.bank-home-head{max-width:720px;margin-bottom:24px}
+.bank-home-head h1{font:700 clamp(30px,4vw,46px) Georgia;margin:6px 0 10px}
+.bank-home-head p:last-child{color:var(--muted);font-size:16px;line-height:1.55;margin:0}
+.bank-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.bank-card{border:1px solid var(--line);background:#fff;padding:18px;text-align:left;cursor:pointer;display:grid;gap:6px;min-height:132px;align-content:start}
+.bank-card:hover,.bank-card:focus-visible{border-color:var(--orange);box-shadow:0 10px 28px #17344314;outline:none}
+.bank-card strong{font:700 24px Georgia;color:var(--navy);overflow-wrap:anywhere}
+.bank-card span{font-size:12px;line-height:1.4;color:var(--muted);min-height:34px}
+.bank-card b{font-size:14px;color:var(--orange)}
+.bank-card small{font-size:11px;color:#879198}
+.bank-home-all{display:block;margin:22px auto 0;padding:14px 22px}
+.back-to-banks{border:0;background:none;color:var(--orange);font-size:12px;font-weight:800;padding:0 0 14px;cursor:pointer;text-align:left}
+.filter-section{font:700 15px Georgia;color:var(--navy);margin:24px 0 4px;padding-top:16px;border-top:1px solid var(--line)}
+.filter-note{font-size:11px;line-height:1.45;color:var(--muted);margin:6px 0 0}
+.clear-optional{width:100%;margin-top:22px;border:1px solid var(--line);background:#fff;padding:10px 12px;font-size:12px;font-weight:800;cursor:pointer}
+.empty-filter{max-width:620px;margin:8vh auto;background:#fff;border:1px solid var(--line);padding:28px}
+.empty-filter h2{font:700 28px Georgia;margin:8px 0}
+.empty-filter p{color:var(--muted);line-height:1.55}
+@media(max-width:720px){
+  .bank-home{padding:22px 14px 36px}
+  .bank-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .bank-card{padding:14px;min-height:122px}
+  .bank-card strong{font-size:20px}
+  .bank-home-all{width:100%}
+}
+@media(max-width:400px){.bank-grid{grid-template-columns:1fr 1fr}.bank-card span{min-height:0}}
