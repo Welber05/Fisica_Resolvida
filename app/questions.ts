@@ -6,6 +6,9 @@ import { amaQuestions } from './ama-questions';
 import { obfQuestions } from './obf-questions';
 import { obaQuestions } from './oba-questions';
 import { sitesOnlineQuestions } from './sites-online-questions';
+import { oneeQuestions } from './onee-questions';
+import { obfepQuestions } from './obfep-questions';
+import { ocfQuestions } from './ocf-questions';
 import { amaResolutions } from './ama-resolutions';
 import { itaResolutions } from './ita-resolutions';
 import { imeResolutions } from './ime-resolutions';
@@ -59,6 +62,9 @@ const importedQuestionsBase: Question[] = [
   ...obfQuestions,
   ...obaQuestions,
   ...sitesOnlineQuestions,
+  ...oneeQuestions,
+  ...obfepQuestions,
+  ...ocfQuestions,
   {
     "id": 2026013,
     "code": "ITA 2026 · Q13",
